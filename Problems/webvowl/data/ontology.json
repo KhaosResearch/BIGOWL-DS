@@ -109,7 +109,7 @@
       "IRI-based" : "hasFeature"
     },
     "domain" : "2",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "1"
   } ]
 }
