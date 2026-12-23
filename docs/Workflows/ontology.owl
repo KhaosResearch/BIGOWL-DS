@@ -12,7 +12,7 @@
         <owl:versionIRI rdf:resource="https://w3id.org/BIGOWLWorkflows"/>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-07-14T09:00:00</terms:created>
         <terms:creator>Khaos Research</terms:creator>
-        <terms:description>This ontology is used tto guide the correct orchestration of a workflow, including elements like tasks, components, parameters, etc. This ontology imports BIGOWLData and BIGOWLAlgorithms to define all the pieces in a workflow.</terms:description>
+        <terms:description>This ontology is used to guide the correct orchestration of a workflow, including elements like tasks, components, parameters, etc. This ontology imports BIGOWLData and BIGOWLAlgorithms to define all the pieces in a workflow.</terms:description>
         <terms:license rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://opensource.org/licenses/MIT</terms:license>
         <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-23T12:00:00</terms:modified>
         <terms:publisher>Khaos Research</terms:publisher>

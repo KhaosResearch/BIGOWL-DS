@@ -1324,7 +1324,7 @@
     ],
     "http://purl.org/dc/terms/description": [
       {
-        "@value": "This ontology is used tto guide the correct orchestration of a workflow, including elements like tasks, components, parameters, etc. This ontology imports BIGOWLData and BIGOWLAlgorithms to define all the pieces in a workflow."
+        "@value": "This ontology is used to guide the correct orchestration of a workflow, including elements like tasks, components, parameters, etc. This ontology imports BIGOWLData and BIGOWLAlgorithms to define all the pieces in a workflow."
       }
     ],
     "http://purl.org/dc/terms/license": [

@@ -10,7 +10,7 @@
                                     owl:versionIRI <https://w3id.org/BIGOWLWorkflows> ;
                                     <http://purl.org/dc/terms/created> "2022-07-14T09:00:00"^^xsd:dateTime ;
                                     <http://purl.org/dc/terms/creator> "Khaos Research" ;
-                                    <http://purl.org/dc/terms/description> "This ontology is used tto guide the correct orchestration of a workflow, including elements like tasks, components, parameters, etc. This ontology imports BIGOWLData and BIGOWLAlgorithms to define all the pieces in a workflow." ;
+                                    <http://purl.org/dc/terms/description> "This ontology is used to guide the correct orchestration of a workflow, including elements like tasks, components, parameters, etc. This ontology imports BIGOWLData and BIGOWLAlgorithms to define all the pieces in a workflow." ;
                                     <http://purl.org/dc/terms/license> "https://opensource.org/licenses/MIT"^^rdfs:Literal ;
                                     <http://purl.org/dc/terms/modified> "2026-12-23T12:00:00"^^xsd:dateTime ;
                                     <http://purl.org/dc/terms/publisher> "Khaos Research" ;
