@@ -8,6 +8,8 @@ To view BIGOWL's original documentation, please refer to the official repository
 
 ## Ontologies
 
+![BIGOWLWorkflows imports BIGOWLData and BIGOWLAlgorithms. BIGOWLAlgorithms imports BIGOWLProblems.](images/modules.svg)
+
 | Ontology | What it describes |
 |---|---|
 | [BIGOWL](BIGOWL/index-en.html) | All of the following together |

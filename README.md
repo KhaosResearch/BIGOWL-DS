@@ -7,6 +7,12 @@ To view BIGOWL's original documentation, please refer to the official repository
 [KhaosResearch/BIGOWL](https://github.com/KhaosResearch/BIGOWL).
 
 
+## Ontologies
+
+![BIGOWLWorkflows imports BIGOWLData and BIGOWLAlgorithms. BIGOWLAlgorithms imports BIGOWLProblems.](docs/images/modules.svg)
+
+[BIGOWL](https://khaosresearch.github.io/BIGOWL-DS/BIGOWL/index-en.html) contains the four modules: [Workflows](https://khaosresearch.github.io/BIGOWL-DS/Workflows/index-en.html), [Data](https://khaosresearch.github.io/BIGOWL-DS/Data/index-en.html), [Algorithms](https://khaosresearch.github.io/BIGOWL-DS/Algorithms/index-en.html) and [Problems](https://khaosresearch.github.io/BIGOWL-DS/Problems/index-en.html). Each page has its own diagram and an example.
+
 ## Data formats and workflow validation
 
 `docs/Data` describes the formats that workflow components exchange. Each one is a subclass of `Data`, with its usual media type and file extension, so a component can ask for "a table" (`TabularDataSet`) or for "a table in CSV" (`Csv`).
