@@ -107,13 +107,13 @@
     "id" : "29",
     "type" : "owl:Class"
   }, {
+    "id" : "18",
+    "type" : "owl:Class"
+  }, {
     "id" : "11",
     "type" : "owl:Class"
   }, {
     "id" : "20",
-    "type" : "owl:Class"
-  }, {
-    "id" : "18",
     "type" : "owl:Class"
   }, {
     "id" : "34",
@@ -303,6 +303,20 @@
     "attributes" : [ "external" ],
     "id" : "29"
   }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/DTC",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Trains a decision tree classifier."
+    },
+    "label" : {
+      "IRI-based" : "DTC",
+      "en" : "DTC"
+    },
+    "attributes" : [ "external" ],
+    "id" : "18",
+    "superClasses" : [ "12" ]
+  }, {
     "iri" : "https://w3id.org/BIGOWLAlgorithms/RF",
     "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
     "instances" : 0,
@@ -329,20 +343,6 @@
     },
     "attributes" : [ "external" ],
     "id" : "20",
-    "superClasses" : [ "12" ]
-  }, {
-    "iri" : "https://w3id.org/BIGOWLAlgorithms/DTC",
-    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
-    "instances" : 0,
-    "description" : {
-      "en" : "Trains a decision tree classifier."
-    },
-    "label" : {
-      "IRI-based" : "DTC",
-      "en" : "DTC"
-    },
-    "attributes" : [ "external" ],
-    "id" : "18",
     "superClasses" : [ "12" ]
   }, {
     "iri" : "https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm",
@@ -852,7 +852,7 @@
       "en" : "solves"
     },
     "domain" : "29",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "58"
   }, {
     "iri" : "https://w3id.org/BIGOWLProblems/hasFeature",

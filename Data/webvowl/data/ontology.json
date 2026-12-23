@@ -158,7 +158,7 @@
     "id" : "67",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "49",
+    "id" : "50",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "38",
@@ -640,16 +640,6 @@
         "en" : "Double"
       }
     }, {
-      "iri" : "https://w3id.org/BIGOWLData/Boolean",
-      "baseIri" : "https://w3id.org/BIGOWLData",
-      "description" : {
-        "en" : "True or false."
-      },
-      "labels" : {
-        "IRI-based" : "Boolean",
-        "en" : "Boolean"
-      }
-    }, {
       "iri" : "https://w3id.org/BIGOWLData/String",
       "baseIri" : "https://w3id.org/BIGOWLData",
       "description" : {
@@ -658,6 +648,16 @@
       "labels" : {
         "IRI-based" : "String",
         "en" : "String"
+      }
+    }, {
+      "iri" : "https://w3id.org/BIGOWLData/Boolean",
+      "baseIri" : "https://w3id.org/BIGOWLData",
+      "description" : {
+        "en" : "True or false."
+      },
+      "labels" : {
+        "IRI-based" : "Boolean",
+        "en" : "Boolean"
       }
     } ],
     "attributes" : [ "external" ],
@@ -694,7 +694,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#int",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "49",
+    "id" : "50",
     "label" : {
       "IRI-based" : "int"
     }
@@ -879,12 +879,12 @@
       "typicalFileExtension" : [ {
         "identifier" : "typicalFileExtension",
         "language" : "undefined",
-        "value" : "fastq",
+        "value" : "fq",
         "type" : "label"
       }, {
         "identifier" : "typicalFileExtension",
         "language" : "undefined",
-        "value" : "fq",
+        "value" : "fastq",
         "type" : "label"
       } ],
       "typicalMediaType" : [ {
@@ -1257,22 +1257,22 @@
       "typicalFileExtension" : [ {
         "identifier" : "typicalFileExtension",
         "language" : "undefined",
-        "value" : "ttl",
-        "type" : "label"
-      }, {
-        "identifier" : "typicalFileExtension",
-        "language" : "undefined",
         "value" : "rdf",
         "type" : "label"
       }, {
         "identifier" : "typicalFileExtension",
         "language" : "undefined",
-        "value" : "nt",
+        "value" : "jsonld",
         "type" : "label"
       }, {
         "identifier" : "typicalFileExtension",
         "language" : "undefined",
-        "value" : "jsonld",
+        "value" : "ttl",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "nt",
         "type" : "label"
       } ],
       "typicalMediaType" : [ {
@@ -1533,12 +1533,12 @@
       "typicalFileExtension" : [ {
         "identifier" : "typicalFileExtension",
         "language" : "undefined",
-        "value" : "pkl",
+        "value" : "pickle",
         "type" : "label"
       }, {
         "identifier" : "typicalFileExtension",
         "language" : "undefined",
-        "value" : "pickle",
+        "value" : "pkl",
         "type" : "label"
       } ],
       "typicalMediaType" : [ {
@@ -1698,16 +1698,6 @@
         "en" : "File"
       }
     }, {
-      "iri" : "https://w3id.org/BIGOWLData/InputColumn",
-      "baseIri" : "https://w3id.org/BIGOWLData",
-      "description" : {
-        "en" : "A column of an input table."
-      },
-      "labels" : {
-        "IRI-based" : "InputColumn",
-        "en" : "Input Column"
-      }
-    }, {
       "iri" : "https://w3id.org/BIGOWLData/List",
       "baseIri" : "https://w3id.org/BIGOWLData",
       "description" : {
@@ -1716,6 +1706,16 @@
       "labels" : {
         "IRI-based" : "List",
         "en" : "List"
+      }
+    }, {
+      "iri" : "https://w3id.org/BIGOWLData/InputColumn",
+      "baseIri" : "https://w3id.org/BIGOWLData",
+      "description" : {
+        "en" : "A column of an input table."
+      },
+      "labels" : {
+        "IRI-based" : "InputColumn",
+        "en" : "Input Column"
       }
     } ],
     "attributes" : [ "external" ],
@@ -1769,7 +1769,7 @@
     "id" : "48",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "50",
+    "id" : "49",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "57",
@@ -1999,7 +1999,7 @@
       "en" : "mapping"
     },
     "domain" : "2",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "4"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/hasCellInColumn",
@@ -2027,7 +2027,7 @@
       "en" : "is label"
     },
     "domain" : "14",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "17"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/leaf_size",
@@ -2041,7 +2041,7 @@
       "en" : "leaf size"
     },
     "domain" : "20",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "19"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/metric",
@@ -2055,7 +2055,7 @@
       "en" : "metric"
     },
     "domain" : "20",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "25"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/skiprows",
@@ -2069,7 +2069,7 @@
       "en" : "skiprows"
     },
     "domain" : "2",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "42"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/represents",
@@ -2083,7 +2083,7 @@
       "en" : "represents"
     },
     "domain" : "44",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "43"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/numberOfColumns",
@@ -2097,7 +2097,7 @@
       "en" : "number of columns"
     },
     "domain" : "2",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "45"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/algorithm",
@@ -2111,22 +2111,8 @@
       "en" : "algorithm"
     },
     "domain" : "20",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "46"
-  }, {
-    "iri" : "https://w3id.org/BIGOWLData/hasPosition",
-    "baseIri" : "https://w3id.org/BIGOWLData",
-    "range" : "49",
-    "description" : {
-      "en" : "Position of the column in the dataset."
-    },
-    "label" : {
-      "IRI-based" : "hasPosition",
-      "en" : "has position"
-    },
-    "domain" : "14",
-    "attributes" : [ "datatype", "external" ],
-    "id" : "48"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/quoting",
     "baseIri" : "https://w3id.org/BIGOWLData",
@@ -2139,8 +2125,22 @@
       "en" : "quoting"
     },
     "domain" : "2",
-    "attributes" : [ "datatype", "external" ],
-    "id" : "50"
+    "attributes" : [ "external", "datatype" ],
+    "id" : "48"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/hasPosition",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "50",
+    "description" : {
+      "en" : "Position of the column in the dataset."
+    },
+    "label" : {
+      "IRI-based" : "hasPosition",
+      "en" : "has position"
+    },
+    "domain" : "14",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "49"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/escapeChar",
     "baseIri" : "https://w3id.org/BIGOWLData",
@@ -2153,7 +2153,7 @@
       "en" : "escape char"
     },
     "domain" : "2",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "57"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/weights",
@@ -2167,7 +2167,7 @@
       "en" : "weights"
     },
     "domain" : "20",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "63"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/hasColumnName",
@@ -2181,7 +2181,7 @@
       "en" : "has column name"
     },
     "domain" : "14",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "65"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/lineDelimiter",
@@ -2195,22 +2195,22 @@
       "en" : "line delimiter"
     },
     "domain" : "2",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "69"
   }, {
     "range" : "34",
     "domain" : "41",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "70"
   }, {
     "range" : "34",
     "domain" : "72",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "71"
   }, {
     "range" : "34",
     "domain" : "74",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "73"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/metric_params",
@@ -2224,7 +2224,7 @@
       "en" : "metric params"
     },
     "domain" : "20",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "77"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/skipInitialSpace",
@@ -2238,7 +2238,7 @@
       "en" : "skip initial space"
     },
     "domain" : "2",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "78"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/commentChar",
@@ -2252,57 +2252,57 @@
       "en" : "comment char"
     },
     "domain" : "2",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "79"
   }, {
     "range" : "54",
     "domain" : "56",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "81"
   }, {
     "range" : "35",
     "domain" : "9",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "82"
   }, {
     "range" : "34",
     "domain" : "53",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "86"
   }, {
     "range" : "34",
     "domain" : "75",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "87"
   }, {
     "range" : "28",
     "domain" : "38",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "89"
   }, {
     "range" : "28",
     "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "90"
   }, {
     "range" : "35",
     "domain" : "40",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "91"
   }, {
     "range" : "28",
     "domain" : "39",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "92"
   }, {
     "range" : "28",
     "domain" : "36",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "93"
   }, {
     "range" : "28",
     "domain" : "35",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "94"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/strict",
@@ -2316,7 +2316,7 @@
       "en" : "strict"
     },
     "domain" : "2",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "95"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/n_jobs",
@@ -2330,7 +2330,7 @@
       "en" : "n jobs"
     },
     "domain" : "20",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "97"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/fileFormat",
@@ -2344,7 +2344,7 @@
       "en" : "file format"
     },
     "domain" : "28",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "98"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/quoteChar",
@@ -2358,22 +2358,22 @@
       "en" : "quote char"
     },
     "domain" : "2",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "101"
   }, {
     "range" : "28",
     "domain" : "34",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "103"
   }, {
     "range" : "28",
     "domain" : "31",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "104"
   }, {
     "range" : "28",
     "domain" : "30",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "105"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/numberOfLines",
@@ -2387,47 +2387,47 @@
       "en" : "number of lines"
     },
     "domain" : "2",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "106"
   }, {
     "range" : "28",
     "domain" : "33",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "107"
   }, {
     "range" : "28",
     "domain" : "32",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "108"
   }, {
     "range" : "28",
     "domain" : "29",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "109"
   }, {
     "range" : "74",
     "domain" : "111",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "110"
   }, {
     "range" : "53",
     "domain" : "52",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "112"
   }, {
     "range" : "31",
     "domain" : "2",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "114"
   }, {
     "range" : "116",
     "domain" : "55",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "115"
   }, {
     "range" : "30",
     "domain" : "102",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "117"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/n_neighbors",
@@ -2441,7 +2441,7 @@
       "en" : "n neighbors"
     },
     "domain" : "20",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "118"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/hasRowPosition",
@@ -2455,7 +2455,7 @@
       "en" : "has row position"
     },
     "domain" : "15",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "119"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/doubleQuote",
@@ -2469,7 +2469,7 @@
       "en" : "double quote"
     },
     "domain" : "2",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "120"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/hasColumn",
@@ -2488,12 +2488,12 @@
   }, {
     "range" : "72",
     "domain" : "126",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "125"
   }, {
     "range" : "128",
     "domain" : "116",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "127"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/resource",
@@ -2507,47 +2507,47 @@
       "en" : "resource"
     },
     "domain" : "20",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "129"
   }, {
     "range" : "55",
     "domain" : "54",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "130"
   }, {
     "range" : "2",
     "domain" : "41",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "131"
   }, {
     "range" : "133",
     "domain" : "20",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "132"
   }, {
     "range" : "55",
     "domain" : "133",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "134"
   }, {
     "range" : "2",
     "domain" : "113",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "135"
   }, {
     "range" : "61",
     "domain" : "100",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "136"
   }, {
     "range" : "2",
     "domain" : "124",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "137"
   }, {
     "range" : "2",
     "domain" : "123",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "138"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/p",
@@ -2561,7 +2561,7 @@
       "en" : "p"
     },
     "domain" : "20",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "139"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/pathTabularDataSet",
@@ -2575,17 +2575,17 @@
       "en" : "path tabular data set"
     },
     "domain" : "2",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "140"
   }, {
     "range" : "9",
     "domain" : "88",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "141"
   }, {
     "range" : "9",
     "domain" : "76",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "142"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/encoding",
@@ -2599,32 +2599,32 @@
       "en" : "encoding"
     },
     "domain" : "2",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "143"
   }, {
     "range" : "61",
     "domain" : "60",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "145"
   }, {
     "range" : "36",
     "domain" : "84",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "146"
   }, {
     "range" : "36",
     "domain" : "83",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "147"
   }, {
     "range" : "9",
     "domain" : "8",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "148"
   }, {
     "range" : "36",
     "domain" : "85",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "149"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/hasColumnPosition",
@@ -2638,7 +2638,7 @@
       "en" : "has column position"
     },
     "domain" : "15",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "150"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/hasHeader",
@@ -2652,7 +2652,7 @@
       "en" : "has header"
     },
     "domain" : "2",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "154"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/hasCellInRow",
@@ -2694,7 +2694,7 @@
       "en" : "delimiter"
     },
     "domain" : "2",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "157"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/label",
@@ -2708,7 +2708,7 @@
       "en" : "label"
     },
     "domain" : "20",
-    "attributes" : [ "datatype", "external" ],
+    "attributes" : [ "external", "datatype" ],
     "id" : "158"
   } ]
 }
