@@ -14,13 +14,14 @@
         <terms:creator>Khaos Research</terms:creator>
         <terms:description>This ontology covers all possible kinds. It has two main subclasses: DataMiningAlgorithm and OptimizationAlgorithm, which are used to distinguish between these two families of algorithms. The former is included in the form of equivalence with the class DM-Algorithm, which is linked from DMOP.</terms:description>
         <terms:license rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://opensource.org/licenses/MIT</terms:license>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-16T13:00:00</terms:modified>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-23T12:00:00</terms:modified>
         <terms:publisher>Khaos Research</terms:publisher>
         <terms:rights>(c) Khaos Research</terms:rights>
         <terms:title>BIGOWLAlgorithms</terms:title>
         <vann:preferredNamespacePrefix>BIGOWLAlgorithms</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri>https://w3id.org/BIGOWLAlgorithms</vann:preferredNamespaceUri>
         <rdfs:label>BIGOWLAlgorithms Ontology</rdfs:label>
+        <owl:versionInfo>1.1.0</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -33,12 +34,10 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
-
     
 
 
     <!-- http://purl.org/dc/terms/created -->
-
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/created"/>
     
@@ -46,13 +45,11 @@
 
     <!-- http://purl.org/dc/terms/creator -->
 
-
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
     
 
 
     <!-- http://purl.org/dc/terms/description -->
-
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
     
@@ -60,13 +57,11 @@
 
     <!-- http://purl.org/dc/terms/license -->
 
-
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
     
 
 
     <!-- http://purl.org/dc/terms/modified -->
-
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
     
@@ -74,13 +69,11 @@
 
     <!-- http://purl.org/dc/terms/publisher -->
 
-
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/publisher"/>
     
 
 
     <!-- http://purl.org/dc/terms/rights -->
-
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/rights"/>
     
@@ -88,20 +81,17 @@
 
     <!-- http://purl.org/dc/terms/title -->
 
-
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
     
 
 
     <!-- http://purl.org/vocab/vann/preferredNamespacePrefix -->
 
-
     <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix"/>
     
 
 
     <!-- http://purl.org/vocab/vann/preferredNamespaceUri -->
-
 
     <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri"/>
     
@@ -115,16 +105,15 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
-
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/solves -->
 
-
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLAlgorithms/solves">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLAlgorithms/Algorithm"/>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLProblems/Problem"/>
+        <rdfs:label xml:lang="en">solves</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -137,12 +126,10 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
-
     
 
 
     <!-- http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm -->
-
 
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm"/>
@@ -152,7 +139,6 @@
 
     <!-- http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm -->
 
-
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm"/>
     </owl:Class>
@@ -161,7 +147,6 @@
 
     <!-- http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm -->
 
-
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm"/>
     </owl:Class>
@@ -169,7 +154,6 @@
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/Algorithm -->
-
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/Algorithm">
         <terms:description xml:lang="en">Covers algorithms used to solve Problems</terms:description>
@@ -180,237 +164,263 @@
 
     <!-- https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm"/>
+        <terms:description xml:lang="en">Predicts the class of new data with a trained classifier.</terms:description>
+        <rdfs:label xml:lang="en">Classification Predicting Algorithm</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm"/>
+        <terms:description xml:lang="en">Measures how well a classifier works.</terms:description>
+        <rdfs:label xml:lang="en">Classification Testing Algorithm</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm"/>
+        <terms:description xml:lang="en">Trains a network that combines convolutional and LSTM layers.</terms:description>
+        <rdfs:label xml:lang="en">Conv Net LSTM</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm"/>
+        <terms:description xml:lang="en">Predicts with a network that combines convolutional and LSTM layers.</terms:description>
+        <rdfs:label xml:lang="en">Conv Net LSTMPredict</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"/>
+        <terms:description xml:lang="en">Tests a network that combines convolutional and LSTM layers.</terms:description>
+        <rdfs:label xml:lang="en">Conv Net LSTMTesting</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/DTC -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DTC">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm"/>
+        <terms:description xml:lang="en">Trains a decision tree classifier.</terms:description>
+        <rdfs:label xml:lang="en">DTC</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/DTCPredict -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DTCPredict">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm"/>
+        <terms:description xml:lang="en">Predicts with a decision tree classifier.</terms:description>
+        <rdfs:label xml:lang="en">DTCPredict</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/DTCTesting -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DTCTesting">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"/>
+        <terms:description xml:lang="en">Tests a decision tree classifier.</terms:description>
+        <rdfs:label xml:lang="en">DTCTesting</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/Algorithm"/>
+        <terms:description xml:lang="en">Analyses data.</terms:description>
+        <rdfs:label xml:lang="en">Data Analysing Algorithm</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/DataCollectionAlgorithm -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DataCollectionAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/Algorithm"/>
+        <terms:description xml:lang="en">Obtains the data that the workflow uses.</terms:description>
+        <rdfs:label xml:lang="en">Data Collection Algorithm</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/DataFlowAlgorithm -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DataFlowAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/Algorithm"/>
+        <terms:description xml:lang="en">Controls how the data move through the workflow.</terms:description>
+        <rdfs:label xml:lang="en">Data Flow Algorithm</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/Algorithm"/>
+        <terms:description xml:lang="en">Cleans, transforms or combines data.</terms:description>
+        <rdfs:label xml:lang="en">Data Processing Algorithm</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/DataSinkAlgorithm -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DataSinkAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/Algorithm"/>
+        <terms:description xml:lang="en">Stores or displays the results.</terms:description>
+        <rdfs:label xml:lang="en">Data Sink Algorithm</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/KNN -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/KNN">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm"/>
+        <terms:description xml:lang="en">Trains a k-nearest neighbours classifier.</terms:description>
+        <rdfs:label xml:lang="en">KNN</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/KNNPredict -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/KNNPredict">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm"/>
+        <terms:description xml:lang="en">Predicts with a k-nearest neighbours classifier.</terms:description>
+        <rdfs:label xml:lang="en">KNNPredict</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/KNNTesting -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/KNNTesting">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"/>
+        <terms:description xml:lang="en">Tests a k-nearest neighbours classifier.</terms:description>
+        <rdfs:label xml:lang="en">KNNTesting</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm"/>
+        <terms:description xml:lang="en">Predicts with a trained model.</terms:description>
+        <rdfs:label xml:lang="en">Predicting Algorithm</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/RF -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/RF">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm"/>
+        <terms:description xml:lang="en">Trains a random forest classifier.</terms:description>
+        <rdfs:label xml:lang="en">RF</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/RFPredict -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/RFPredict">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm"/>
+        <terms:description xml:lang="en">Predicts with a random forest classifier.</terms:description>
+        <rdfs:label xml:lang="en">RFPredict</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/RFTesting -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/RFTesting">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"/>
+        <terms:description xml:lang="en">Tests a random forest classifier.</terms:description>
+        <rdfs:label xml:lang="en">RFTesting</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/SVM -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/SVM">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm"/>
+        <terms:description xml:lang="en">Trains a support vector machine classifier.</terms:description>
+        <rdfs:label xml:lang="en">SVM</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/SVMPredict -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/SVMPredict">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm"/>
+        <terms:description xml:lang="en">Predicts with a support vector machine classifier.</terms:description>
+        <rdfs:label xml:lang="en">SVMPredict</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/SVMTesting -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/SVMTesting">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"/>
+        <terms:description xml:lang="en">Tests a support vector machine classifier.</terms:description>
+        <rdfs:label xml:lang="en">SVMTesting</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm"/>
+        <terms:description xml:lang="en">Tests a trained model.</terms:description>
+        <rdfs:label xml:lang="en">Testing Algorithm</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm"/>
+        <terms:description xml:lang="en">Runs in a remote service that is called through its API.</terms:description>
+        <rdfs:label xml:lang="en">Web Service Algorithm</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLProblems/Problem -->
 
-
-    <owl:Class rdf:about="https://w3id.org/BIGOWLProblems/Problem"/>
+    <owl:Class rdf:about="https://w3id.org/BIGOWLProblems/Problem">
+        <terms:description xml:lang="en">Problem that an algorithm solves.</terms:description>
+        <rdfs:label xml:lang="en">Problem</rdfs:label>
+    </owl:Class>
 </rdf:RDF>
 
 
 
-<!-- Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/ -->
-
+<!-- Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi -->
 

@@ -1,0 +1,164 @@
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix data: <https://w3id.org/BIGOWLData/> .
+@prefix wf:   <https://w3id.org/BIGOWLWorkflows/> .
+@prefix dmop: <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#> .
+@prefix s:    <https://w3id.org/BIGOWL/shapes/> .
+
+# SHACL counterpart of the SWRL rules of the original BIGOWL (compatibleWith, isConnected, isCorrect,
+# isCorrectWorkflow). Load BIGOWLData in the validated graph: the rules walk rdfs:subClassOf.
+#
+# Severity: only a broken workflow is a sh:Violation. Formats raise sh:Warning (they do not match) or sh:Info
+# (they may match, or cannot be checked), because a declared format can be wrong and must not block the user.
+
+<https://w3id.org/BIGOWL/shapes> a owl:Ontology ;
+    dct:title "BIGOWL workflow shapes" ;
+    owl:versionInfo "1.1.0" ;
+    sh:declare [ sh:prefix "rdfs" ; sh:namespace "http://www.w3.org/2000/01/rdf-schema#"^^xsd:anyURI ] ,
+               [ sh:prefix "data" ; sh:namespace "https://w3id.org/BIGOWLData/"^^xsd:anyURI ] ,
+               [ sh:prefix "wf" ; sh:namespace "https://w3id.org/BIGOWLWorkflows/"^^xsd:anyURI ] .
+
+s:PortShape a sh:NodeShape ;
+    sh:targetSubjectsOf wf:portDataClass ;
+    sh:property [ sh:path wf:portDataClass ; sh:maxCount 1 ; sh:nodeKind sh:IRI ;
+                  sh:message "A port declares exactly one data class, identified by its IRI." ] .
+
+s:ConnectionShape a sh:NodeShape ;
+    sh:targetClass wf:Connection ;
+    sh:property [ sh:path wf:fromTask ; sh:minCount 1 ; sh:maxCount 1 ; sh:message "The connection needs one origin task." ] ;
+    sh:property [ sh:path wf:toTask ; sh:minCount 1 ; sh:maxCount 1 ; sh:message "The connection needs one destination task." ] ;
+    sh:property [ sh:path wf:fromPort ; sh:minCount 1 ; sh:maxCount 1 ; sh:message "The connection needs one origin port." ] ;
+    sh:property [ sh:path wf:toPort ; sh:minCount 1 ; sh:maxCount 1 ; sh:message "The connection needs one destination port." ] .
+
+s:IncompatibleConnectionShape a sh:NodeShape ;
+    sh:targetClass wf:Connection ;
+    sh:severity sh:Warning ;
+    sh:sparql [
+        sh:message "The output is {?out} but the input expects {?in}." ;
+        sh:prefixes <https://w3id.org/BIGOWL/shapes> ;
+        sh:select """
+            SELECT $this ?out ?in WHERE {
+                $this wf:fromPort/wf:portDataClass ?out ; wf:toPort/wf:portDataClass ?in .
+                FILTER NOT EXISTS { ?out rdfs:subClassOf* ?in }
+                FILTER NOT EXISTS { ?in rdfs:subClassOf* ?out }
+                FILTER NOT EXISTS { ?out rdfs:subClassOf*/data:mayBeReadAs ?in }
+            }""" ] .
+
+s:ReviewConnectionShape a sh:NodeShape ;
+    sh:targetClass wf:Connection ;
+    sh:severity sh:Info ;
+    sh:sparql [
+        sh:message "Review it: the output is {?out}, which is only sometimes what the input expects, {?in}." ;
+        sh:prefixes <https://w3id.org/BIGOWL/shapes> ;
+        sh:select """
+            SELECT $this ?out ?in WHERE {
+                $this wf:fromPort/wf:portDataClass ?out ; wf:toPort/wf:portDataClass ?in .
+                FILTER NOT EXISTS { ?out rdfs:subClassOf* ?in }
+                FILTER ( EXISTS { ?in rdfs:subClassOf* ?out } || EXISTS { ?out rdfs:subClassOf*/data:mayBeReadAs ?in } )
+            }""" ] .
+
+s:UnknownConnectionShape a sh:NodeShape ;
+    sh:targetClass wf:Connection ;
+    sh:severity sh:Info ;
+    sh:sparql [
+        sh:message "The formats cannot be checked: port {?port} does not declare its data class." ;
+        sh:prefixes <https://w3id.org/BIGOWL/shapes> ;
+        sh:select """
+            SELECT $this ?port WHERE {
+                $this wf:fromPort|wf:toPort ?port .
+                FILTER NOT EXISTS { ?port wf:portDataClass ?c }
+            }""" ] .
+
+s:RequiredInputShape a sh:NodeShape ;
+    sh:targetClass wf:Task ;
+    sh:sparql [
+        sh:message "The required input {?port} is not connected." ;
+        sh:prefixes <https://w3id.org/BIGOWL/shapes> ;
+        sh:select """
+            SELECT $this ?port WHERE {
+                $this wf:hasComponent/wf:hasInputPort ?port .
+                ?port wf:isRequiredPort true .
+                FILTER NOT EXISTS { ?c wf:toTask $this ; wf:toPort ?port }
+            }""" ] .
+
+s:AcyclicShape a sh:NodeShape ;
+    sh:targetClass wf:Task ;
+    sh:sparql [
+        sh:message "The task depends on its own output: the workflow has a cycle." ;
+        sh:prefixes <https://w3id.org/BIGOWL/shapes> ;
+        sh:select "SELECT $this WHERE { $this (^wf:fromTask/wf:toTask)+ $this }" ] .
+
+# --- Parameters -------------------------------------------------------------------------------------------------
+# Only the parameters of a task need a value: in the catalogue they may be empty until somebody uses the component.
+# The value of the task (hasDataValue) wins over the default one (hasDefaultValue).
+
+s:RequiredParameterShape a sh:NodeShape ;
+    sh:targetClass dmop:Parameter ;
+    sh:sparql [
+        sh:message "The required parameter \"{?name}\" has no value." ;
+        sh:prefixes <https://w3id.org/BIGOWL/shapes> ;
+        sh:select """
+            SELECT $this ?name WHERE {
+                $this wf:isObligatory true ; wf:hasName ?name .
+                ?task a wf:Task ; wf:hasParameter $this .
+                OPTIONAL { $this wf:hasDataValue ?own } OPTIONAL { $this wf:hasDefaultValue ?def }
+                FILTER ( STR(COALESCE(?own, ?def, "")) = "" )
+            }""" ] .
+
+s:ParameterTypeShape a sh:NodeShape ;
+    sh:targetClass dmop:Parameter ;
+    sh:sparql [
+        sh:message "The parameter \"{?name}\" expects {?type} but its value is \"{?value}\"." ;
+        sh:prefixes <https://w3id.org/BIGOWL/shapes> ;
+        sh:select """
+            SELECT $this ?name ?type ?value WHERE {
+                $this wf:hasDataType ?type ; wf:hasName ?name .
+                OPTIONAL { $this wf:hasDataValue ?own } OPTIONAL { $this wf:hasDefaultValue ?def }
+                BIND ( STR(COALESCE(?own, ?def, "")) AS ?value )
+                FILTER ( ?value != "" )
+                FILTER ( ( ?type = data:Integer && !REGEX(?value, "^[+-]?[0-9]+$") )
+                      || ( ?type IN (data:Double, data:Float) && !REGEX(?value, "^[+-]?([0-9]+[.]?[0-9]*|[.][0-9]+)([eE][+-]?[0-9]+)?$") )
+                      || ( ?type = data:Boolean && !REGEX(?value, "^(true|false)$", "i") ) )
+            }""" ] .
+
+s:ParameterRangeShape a sh:NodeShape ;
+    sh:targetClass dmop:Parameter ;
+    sh:sparql [
+        sh:message "The value \"{?value}\" of the parameter \"{?name}\" is not one of the allowed ones or is out of range." ;
+        sh:prefixes <https://w3id.org/BIGOWL/shapes> ;
+        sh:select """
+            PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+            SELECT DISTINCT $this ?name ?value WHERE {
+                $this wf:hasName ?name .
+                OPTIONAL { $this wf:hasDataValue ?own } OPTIONAL { $this wf:hasDefaultValue ?def }
+                BIND ( STR(COALESCE(?own, ?def, "")) AS ?value )
+                FILTER ( ?value != "" )
+                OPTIONAL { $this wf:minimumValue ?min } OPTIONAL { $this wf:maximumValue ?max }
+                BIND ( EXISTS { $this wf:allowedValue ?any } AS ?closed )
+                BIND ( EXISTS { $this wf:allowedValue ?ok . FILTER ( STR(?ok) = ?value ) } AS ?listed )
+                BIND ( COALESCE(xsd:double(?value) < xsd:double(?min), false) AS ?low )
+                BIND ( COALESCE(xsd:double(?value) > xsd:double(?max), false) AS ?high )
+                FILTER ( ( ?closed && !?listed ) || ?low || ?high )
+            }""" ] .
+
+# --- Data ---------------------------------------------------------------------------------------------------------
+# It needs the header of the actual file (BIGOWLData/hasColumn, hasColumnName) on the connection.
+
+s:ColumnShape a sh:NodeShape ;
+    sh:targetClass dmop:Parameter ;
+    sh:sparql [
+        sh:message "The parameter \"{?name}\" names the column \"{?value}\", which the received table does not have." ;
+        sh:prefixes <https://w3id.org/BIGOWL/shapes> ;
+        sh:select """
+            SELECT $this ?name ?value WHERE {
+                $this wf:namesColumnOf ?port ; wf:hasName ?name .
+                ?connection wf:toPort ?port ; wf:carriesData ?table .
+                FILTER EXISTS { ?table data:hasColumn ?some }
+                OPTIONAL { $this wf:hasDataValue ?own } OPTIONAL { $this wf:hasDefaultValue ?def }
+                BIND ( STR(COALESCE(?own, ?def, "")) AS ?value )
+                FILTER ( ?value != "" )
+                FILTER NOT EXISTS { ?table data:hasColumn/data:hasColumnName ?column . FILTER ( STR(?column) = ?value ) }
+            }""" ] .
