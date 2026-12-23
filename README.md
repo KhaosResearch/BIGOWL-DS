@@ -30,3 +30,15 @@ To view BIGOWL's original documentation, please refer to the official repository
 - `mayBeReadAs` marks pairs that sometimes match, such as an XML file that holds an OWL ontology.
 - Labels and descriptions for the classes and properties that lacked them.
 - No IRI has been removed or renamed.
+
+## Documentation
+
+The HTML pages are generated from `docs/<module>/ontology.owl` with [Widoco](https://github.com/dgarijo/Widoco), so do not edit them by hand. The `Documentation` workflow builds and checks them in each pull request, and publishes them to the `gh-pages` branch when the change reaches `main`.
+
+When you change an ontology, update its four files (`.owl`, `.ttl`, `.nt` and `.jsonld`): the workflow fails if they do not say the same. To see the result before pushing:
+
+```bash
+scripts/generate-docs.sh               # needs Java 17; writes build/site
+python scripts/check-docs.py           # needs rdflib
+python -m http.server -d build/site    # then open http://localhost:8000/BIGOWL/index-en.html
+```
