@@ -1,0 +1,33 @@
+// Diagram of the introduction. After a change: scripts/pages/render.sh
+digraph {
+  rankdir=BT; bgcolor="transparent"; nodesep=0.5; ranksep=0.5;
+  node [shape=box style="rounded,filled" fillcolor="#e8f1fb" color="#2f6fab" fontname="Arial" fontsize=13 margin="0.14,0.07" target="_self"];
+  edge [color="#555555" fontname="Arial" fontsize=11 fontcolor="#333333" arrowsize=0.8 target="_self"];
+  da [label="Data" URL="#Data"];
+  ds [label="Dataset" URL="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass"];
+  ta [label="TabularDataSet" URL="#TabularDataSet"];
+  te [label="Text" URL="#Text"];
+  im [label="Image" URL="#Image"];
+  bi [label="Bin" URL="#Bin"];
+  cs [label="Csv" URL="#Csv"];
+  co [label="Column" URL="#Column"];
+  ro [label="Row" URL="#Row"];
+  ce [label="Cell" URL="#Cell"];
+  pt [label="PrimitiveType" URL="#PrimitiveType"];
+  st [label="StructuredType" URL="#StructuredType"];
+  dt [label="DataType" URL="#DataType"];
+  ds -> da [arrowhead=empty];
+  te -> da [arrowhead=empty];
+  im -> da [arrowhead=empty];
+  bi -> da [arrowhead=empty];
+  ta -> ds [arrowhead=empty];
+  cs -> ta [arrowhead=empty];
+  cs -> te [arrowhead=empty];
+  ta -> co [label=" hasColumn " URL="#hasColumn"];
+  ta -> ro [label=" hasRow " URL="#hasRow"];
+  co -> ce [label=" hasCellInColumn " URL="#hasCellInColumn"];
+  ro -> ce [label=" hasCellInRow " URL="#hasCellInRow"];
+  co -> pt [label=" hasDataPrimitiveTypeColumn " URL="#hasDataPrimitiveTypeColumn"];
+  pt -> dt [arrowhead=empty];
+  st -> dt [arrowhead=empty];
+}

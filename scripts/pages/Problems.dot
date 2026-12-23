@@ -1,0 +1,11 @@
+// Diagram of the introduction. After a change: scripts/pages/render.sh
+digraph {
+  rankdir=LR; bgcolor="transparent"; nodesep=0.35; ranksep=0.6;
+  node [shape=box style="rounded,filled" fillcolor="#e8f1fb" color="#2f6fab" fontname="Arial" fontsize=13 margin="0.14,0.07" target="_self"];
+  edge [color="#555555" fontname="Arial" fontsize=11 fontcolor="#333333" arrowsize=0.8 target="_self"];
+  al [label="Algorithm" URL="../Algorithms/index-en.html#Algorithm" style="rounded,filled,dashed" fillcolor="#f5f5f5" color="#888888"];
+  pb [label="Problem" URL="#Problem"];
+  tx [label="text" style="rounded,dashed" color="#888888"];
+  al -> pb [label=" solves " URL="../Algorithms/index-en.html#solves"];
+  pb -> tx [label=" hasFeature " URL="#hasFeature"];
+}

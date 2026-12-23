@@ -1,0 +1,8 @@
+<p>This module describes a workflow. A <a href="#Component">Component</a> is a reusable processing step, and a <a href="#Task">Task</a> is the use of a component in a specific workflow. The ports are the inputs and outputs of the component, and each <a href="#Connection">Connection</a> takes the data from an output port to an input port. The diagram shows the main classes. An empty arrowhead goes from a class to its more general class, and the dashed boxes belong to other modules.</p>
+{{diagram}}
+<h3>Example</h3>
+<p>Two components: one reads a table and the other trains a classifier with it.</p>
+{{example Components}}
+<p>The workflow that uses them. The training task sets two parameters: the number of neighbours, which cannot be lower than 1, and the name of the column to predict, which must exist in the table received.</p>
+{{example Workflow}}
+<p>The <a href="../shapes/workflow-shapes.ttl">SHACL shapes</a> check these conditions before the workflow runs, and the <a href="../examples/workflow.ttl">complete example</a> passes them.</p>
