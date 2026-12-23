@@ -14,13 +14,14 @@
         <terms:creator>Khaos Research</terms:creator>
         <terms:description>This ontology is used tto guide the correct orchestration of a workflow, including elements like tasks, components, parameters, etc. This ontology imports BIGOWLData and BIGOWLAlgorithms to define all the pieces in a workflow.</terms:description>
         <terms:license rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://opensource.org/licenses/MIT</terms:license>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-10-16T13:00:00</terms:modified>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-23T12:00:00</terms:modified>
         <terms:publisher>Khaos Research</terms:publisher>
         <terms:rights>(c) Khaos Research</terms:rights>
         <terms:title>BIGOWLWorkflows</terms:title>
         <vann:preferredNamespacePrefix>BIGOWLWorkflows</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri>https://w3id.org/BIGOWLWorkflows</vann:preferredNamespaceUri>
         <rdfs:label>BIGOWLWorkflows Ontology</rdfs:label>
+        <owl:versionInfo>1.1.0</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -33,12 +34,10 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
-
     
 
 
     <!-- http://purl.org/dc/terms/created -->
-
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/created"/>
     
@@ -46,13 +45,11 @@
 
     <!-- http://purl.org/dc/terms/creator -->
 
-
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
     
 
 
     <!-- http://purl.org/dc/terms/description -->
-
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
     
@@ -60,13 +57,11 @@
 
     <!-- http://purl.org/dc/terms/license -->
 
-
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
     
 
 
     <!-- http://purl.org/dc/terms/modified -->
-
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
     
@@ -74,13 +69,11 @@
 
     <!-- http://purl.org/dc/terms/publisher -->
 
-
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/publisher"/>
     
 
 
     <!-- http://purl.org/dc/terms/rights -->
-
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/rights"/>
     
@@ -88,20 +81,17 @@
 
     <!-- http://purl.org/dc/terms/title -->
 
-
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
     
 
 
     <!-- http://purl.org/vocab/vann/preferredNamespacePrefix -->
 
-
     <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix"/>
     
 
 
     <!-- http://purl.org/vocab/vann/preferredNamespaceUri -->
-
 
     <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri"/>
     
@@ -115,82 +105,150 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
+    
 
+
+    <!-- https://w3id.org/BIGOWLWorkflows/carriesData -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/carriesData">
+        <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Connection"/>
+        <rdfs:range rdf:resource="https://w3id.org/BIGOWLData/Data"/>
+        <terms:description xml:lang="en">Actual data that travels through the connection. It is known once the origin task has finished, or before running when the file already exists.</terms:description>
+        <rdfs:label xml:lang="en">carries data</rdfs:label>
+    </owl:ObjectProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/connectedTo -->
 
-
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/connectedTo">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Task"/>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLWorkflows/Task"/>
+        <terms:description xml:lang="en">The output of the first task feeds the second one. Use Connection when the port matters.</terms:description>
+        <rdfs:label xml:lang="en">connected to</rdfs:label>
     </owl:ObjectProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/correspondsToTemplate -->
 
-
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/correspondsToTemplate">
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"/>
         <rdfs:range rdf:resource="http://www.opmw.org/ontology/WorkflowTemplate"/>
+        <rdfs:label xml:lang="en">corresponds to template</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/BIGOWLWorkflows/fromPort -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/fromPort">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Connection"/>
+        <rdfs:range rdf:resource="https://w3id.org/BIGOWLWorkflows/OutputPort"/>
+        <terms:description xml:lang="en">Output port that produces the data.</terms:description>
+        <rdfs:label xml:lang="en">from port</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/BIGOWLWorkflows/fromTask -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/fromTask">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Connection"/>
+        <rdfs:range rdf:resource="https://w3id.org/BIGOWLWorkflows/Task"/>
+        <terms:description xml:lang="en">Task that produces the data.</terms:description>
+        <rdfs:label xml:lang="en">from task</rdfs:label>
     </owl:ObjectProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/hasAlgorithm -->
 
-
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/hasAlgorithm">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Component"/>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLAlgorithms/Algorithm"/>
+        <rdfs:label xml:lang="en">has algorithm</rdfs:label>
     </owl:ObjectProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/hasChannelOutput -->
 
-
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/hasChannelOutput">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Task"/>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLWorkflows/Channel"/>
+        <rdfs:label xml:lang="en">has channel output</rdfs:label>
     </owl:ObjectProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/hasComponent -->
 
-
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/hasComponent">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Task"/>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLWorkflows/Component"/>
+        <terms:description xml:lang="en">Component that the task runs.</terms:description>
+        <rdfs:label xml:lang="en">has component</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/BIGOWLWorkflows/hasConnection -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/hasConnection">
+        <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"/>
+        <rdfs:range rdf:resource="https://w3id.org/BIGOWLWorkflows/Connection"/>
+        <terms:description xml:lang="en">Connection that belongs to the workflow.</terms:description>
+        <rdfs:label xml:lang="en">has connection</rdfs:label>
     </owl:ObjectProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/hasDataType -->
 
-
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/hasDataType">
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"/>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLData/DataType"/>
+        <rdfs:label xml:lang="en">has data type</rdfs:label>
     </owl:ObjectProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/hasImplementation -->
 
-
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/hasImplementation">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Component"/>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLWorkflows/Implementation"/>
+        <rdfs:label xml:lang="en">has implementation</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/BIGOWLWorkflows/hasInputPort -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/hasInputPort">
+        <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Component"/>
+        <rdfs:range rdf:resource="https://w3id.org/BIGOWLWorkflows/InputPort"/>
+        <terms:description xml:lang="en">Input of the component.</terms:description>
+        <rdfs:label xml:lang="en">has input port</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/BIGOWLWorkflows/hasOutputPort -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/hasOutputPort">
+        <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Component"/>
+        <rdfs:range rdf:resource="https://w3id.org/BIGOWLWorkflows/OutputPort"/>
+        <terms:description xml:lang="en">Output of the component.</terms:description>
+        <rdfs:label xml:lang="en">has output port</rdfs:label>
     </owl:ObjectProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/hasParameter -->
-
 
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/hasParameter">
         <rdfs:domain>
@@ -202,42 +260,64 @@
             </owl:Class>
         </rdfs:domain>
         <rdfs:range rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"/>
+        <rdfs:label xml:lang="en">has parameter</rdfs:label>
     </owl:ObjectProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/hasTask -->
 
-
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/hasTask">
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"/>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLWorkflows/Task"/>
+        <terms:description xml:lang="en">Task that belongs to the workflow.</terms:description>
+        <rdfs:label xml:lang="en">has task</rdfs:label>
     </owl:ObjectProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/instanceParameterOf -->
 
-
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/instanceParameterOf">
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"/>
         <rdfs:range rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"/>
+        <rdfs:label xml:lang="en">instance parameter of</rdfs:label>
     </owl:ObjectProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/isAVersionOf -->
 
-
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/isAVersionOf">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Component"/>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLWorkflows/Component"/>
+        <rdfs:label xml:lang="en">is aversion of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/BIGOWLWorkflows/namesColumnOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/namesColumnOf">
+        <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"/>
+        <rdfs:range rdf:resource="https://w3id.org/BIGOWLWorkflows/InputPort"/>
+        <terms:description xml:lang="en">The value of the parameter is the name of a column of the table received in that input.</terms:description>
+        <rdfs:label xml:lang="en">names column of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/BIGOWLWorkflows/portDataClass -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/portDataClass">
+        <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Port"/>
+        <terms:description xml:lang="en">Subclass of BIGOWLData/Data that the port accepts or produces. The value is the class itself, not an instance.</terms:description>
+        <rdfs:label xml:lang="en">port data class</rdfs:label>
     </owl:ObjectProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/specifiesInputClass -->
-
 
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/specifiesInputClass">
         <rdfs:domain>
@@ -249,12 +329,13 @@
             </owl:Class>
         </rdfs:domain>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLData/Data"/>
+        <terms:description xml:lang="en">Data that the component or task takes as input. It does not tell inputs apart: use hasInputPort when there are several.</terms:description>
+        <rdfs:label xml:lang="en">specifies input class</rdfs:label>
     </owl:ObjectProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/specifiesOutputClass -->
-
 
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/specifiesOutputClass">
         <rdfs:domain>
@@ -266,16 +347,42 @@
             </owl:Class>
         </rdfs:domain>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLData/Data"/>
+        <terms:description xml:lang="en">Data that the component or task produces. It does not tell outputs apart: use hasOutputPort when there are several.</terms:description>
+        <rdfs:label xml:lang="en">specifies output class</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/BIGOWLWorkflows/toPort -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/toPort">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Connection"/>
+        <rdfs:range rdf:resource="https://w3id.org/BIGOWLWorkflows/InputPort"/>
+        <terms:description xml:lang="en">Input port that receives the data.</terms:description>
+        <rdfs:label xml:lang="en">to port</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/BIGOWLWorkflows/toTask -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/toTask">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Connection"/>
+        <rdfs:range rdf:resource="https://w3id.org/BIGOWLWorkflows/Task"/>
+        <terms:description xml:lang="en">Task that receives the data.</terms:description>
+        <rdfs:label xml:lang="en">to task</rdfs:label>
     </owl:ObjectProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/wasLaunchedBy -->
 
-
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLWorkflows/wasLaunchedBy">
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"/>
         <rdfs:range rdf:resource="http://purl.org/net/opmv/ns#Agent"/>
+        <rdfs:label xml:lang="en">was launched by</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -288,32 +395,40 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
+    
 
+
+    <!-- https://w3id.org/BIGOWLWorkflows/allowedValue -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/allowedValue">
+        <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"/>
+        <terms:description xml:lang="en">Value that the parameter admits. When there is at least one, no other value is valid.</terms:description>
+        <rdfs:label xml:lang="en">allowed value</rdfs:label>
+    </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/className -->
 
-
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/className">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Implementation"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">class name</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/classNameSerialized -->
 
-
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/classNameSerialized">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Channel"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">class name serialized</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/endedAt -->
-
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/endedAt">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Task"/>
@@ -327,32 +442,34 @@
         </rdfs:range>
         <rdfs:comment>The time at which an activity ended. See also prov:startedAtTime.
 http://www.w3.org/ns/prov#endedAtTime</rdfs:comment>
+        <rdfs:label xml:lang="en">ended at</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/hasDataValue -->
 
-
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/hasDataValue">
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <terms:description xml:lang="en">Value given to the parameter in this task. It takes precedence over the default value.</terms:description>
+        <rdfs:label xml:lang="en">has data value</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/hasDefaultValue -->
 
-
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/hasDefaultValue">
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <terms:description xml:lang="en">Value used when the task gives none.</terms:description>
+        <rdfs:label xml:lang="en">has default value</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/hasDocumentation -->
-
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/hasDocumentation">
         <rdfs:domain rdf:resource="http://www.opmw.org/ontology/WorkflowTemplate"/>
@@ -367,82 +484,118 @@ http://www.w3.org/ns/prov#endedAtTime</rdfs:comment>
         <rdfs:comment>Property that binds a workflow template to its documentation.
 
 http://www.opmw.org/ontology/hasDocumentation</rdfs:comment>
+        <rdfs:label xml:lang="en">has documentation</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/hasListValue -->
 
-
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/hasListValue">
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">has list value</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/hasName -->
 
-
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/hasName">
         <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">has name</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/implementationLanguage -->
 
-
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/implementationLanguage">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Implementation"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">implementation language</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/isCorrectWorkflow -->
 
-
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/isCorrectWorkflow">
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <terms:description xml:lang="en">Result of validating the workflow, for example with the SHACL shapes in docs/shapes.</terms:description>
+        <rdfs:label xml:lang="en">is correct workflow</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/isObligatory -->
 
-
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/isObligatory">
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <terms:description xml:lang="en">Whether the parameter needs a value to run the component.</terms:description>
+        <rdfs:label xml:lang="en">is obligatory</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/BIGOWLWorkflows/isRequiredPort -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/isRequiredPort">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Port"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <terms:description xml:lang="en">Whether the task needs data in this port to run.</terms:description>
+        <rdfs:label xml:lang="en">is required port</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/BIGOWLWorkflows/maximumValue -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/maximumValue">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"/>
+        <terms:description xml:lang="en">Highest number that the parameter admits.</terms:description>
+        <rdfs:label xml:lang="en">maximum value</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/BIGOWLWorkflows/minimumValue -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/minimumValue">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"/>
+        <terms:description xml:lang="en">Lowest number that the parameter admits.</terms:description>
+        <rdfs:label xml:lang="en">minimum value</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/module -->
 
-
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/module">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Implementation"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">module</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/numTask -->
 
-
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/numTask">
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <rdfs:label xml:lang="en">num task</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/numberOfInputs -->
-
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/numberOfInputs">
         <rdfs:domain>
@@ -454,12 +607,12 @@ http://www.opmw.org/ontology/hasDocumentation</rdfs:comment>
             </owl:Class>
         </rdfs:domain>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <rdfs:label xml:lang="en">number of inputs</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/numberOfOutputs -->
-
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/numberOfOutputs">
         <rdfs:domain>
@@ -471,42 +624,42 @@ http://www.opmw.org/ontology/hasDocumentation</rdfs:comment>
             </owl:Class>
         </rdfs:domain>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <rdfs:label xml:lang="en">number of outputs</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/order -->
 
-
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/order">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Task"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <rdfs:label xml:lang="en">order</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/private -->
 
-
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/private">
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label xml:lang="en">private</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/range -->
 
-
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/range">
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">range</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/startedAt -->
-
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/startedAt">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Task"/>
@@ -521,12 +674,12 @@ http://www.opmw.org/ontology/hasDocumentation</rdfs:comment>
         <rdfs:comment>The time at which an activity started. See also prov:endedAtTime.
 
 http://www.w3.org/ns/prov#startedAtTime</rdfs:comment>
+        <rdfs:label xml:lang="en">started at</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/version -->
-
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/version">
         <rdfs:domain>
@@ -538,16 +691,17 @@ http://www.w3.org/ns/prov#startedAtTime</rdfs:comment>
             </owl:Class>
         </rdfs:domain>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">version</rdfs:label>
     </owl:DatatypeProperty>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/workflow -->
 
-
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLWorkflows/workflow">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLWorkflows/Component"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="en">workflow</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -560,12 +714,10 @@ http://www.w3.org/ns/prov#startedAtTime</rdfs:comment>
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
-
     
 
 
     <!-- http://purl.org/net/opmv/ns#Agent -->
-
 
     <owl:Class rdf:about="http://purl.org/net/opmv/ns#Agent"/>
     
@@ -573,13 +725,11 @@ http://www.w3.org/ns/prov#startedAtTime</rdfs:comment>
 
     <!-- http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter -->
 
-
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"/>
     
 
 
     <!-- http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow -->
-
 
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"/>
     
@@ -587,43 +737,45 @@ http://www.w3.org/ns/prov#startedAtTime</rdfs:comment>
 
     <!-- http://www.opmw.org/ontology/WorkflowTemplate -->
 
-
     <owl:Class rdf:about="http://www.opmw.org/ontology/WorkflowTemplate"/>
     
 
 
     <!-- https://w3id.org/BIGOWLAlgorithms/Algorithm -->
 
-
-    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/Algorithm"/>
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/Algorithm">
+        <rdfs:label xml:lang="en">Algorithm</rdfs:label>
+    </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLData/Data -->
 
-
-    <owl:Class rdf:about="https://w3id.org/BIGOWLData/Data"/>
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/Data">
+        <rdfs:label xml:lang="en">Data</rdfs:label>
+    </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLData/DataType -->
 
-
-    <owl:Class rdf:about="https://w3id.org/BIGOWLData/DataType"/>
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/DataType">
+        <rdfs:label xml:lang="en">Data Type</rdfs:label>
+    </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/Channel -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/Channel">
+        <terms:description xml:lang="en">Means by which a task delivers its output.</terms:description>
         <rdfs:comment>Represents a topic when a workflow is executed, this class is used for annotating the process of execution</rdfs:comment>
+        <rdfs:label xml:lang="en">Channel</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/Component -->
-
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/Component">
         <terms:description xml:lang="en">Represents each processing step in the analytic workflow; it encapsulates a concrete functionality with its parameters and I/O</terms:description>
@@ -632,8 +784,16 @@ http://www.w3.org/ns/prov#startedAtTime</rdfs:comment>
     
 
 
-    <!-- https://w3id.org/BIGOWLWorkflows/DataAnalysing -->
+    <!-- https://w3id.org/BIGOWLWorkflows/Connection -->
 
+    <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/Connection">
+        <terms:description xml:lang="en">Link from an output port of a task to an input port of another task.</terms:description>
+        <rdfs:label xml:lang="en">Connection</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLWorkflows/DataAnalysing -->
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/DataAnalysing">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLWorkflows/Component"/>
@@ -645,7 +805,6 @@ http://www.w3.org/ns/prov#startedAtTime</rdfs:comment>
 
     <!-- https://w3id.org/BIGOWLWorkflows/DataCollection -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/DataCollection">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLWorkflows/Component"/>
         <terms:description xml:lang="en">Connects to data sources and gathers the data required for analysis.</terms:description>
@@ -656,9 +815,9 @@ http://www.w3.org/ns/prov#startedAtTime</rdfs:comment>
 
     <!-- https://w3id.org/BIGOWLWorkflows/DataFlow -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/DataFlow">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLWorkflows/Component"/>
+        <terms:description xml:lang="en">Controls how the data move through the workflow.</terms:description>
         <rdfs:label xml:lang="en">Data Flow</rdfs:label>
     </owl:Class>
     
@@ -666,9 +825,9 @@ http://www.w3.org/ns/prov#startedAtTime</rdfs:comment>
 
     <!-- https://w3id.org/BIGOWLWorkflows/DataIngestion -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/DataIngestion">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLWorkflows/DataCollection"/>
+        <terms:description xml:lang="en">Loads data from an external source into the workflow.</terms:description>
         <rdfs:label xml:lang="en">Data Ingestion</rdfs:label>
     </owl:Class>
     
@@ -676,16 +835,15 @@ http://www.w3.org/ns/prov#startedAtTime</rdfs:comment>
 
     <!-- https://w3id.org/BIGOWLWorkflows/DataMining -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/DataMining">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLWorkflows/MachineLearning"/>
+        <terms:description xml:lang="en">Extracts patterns from the data.</terms:description>
         <rdfs:label xml:lang="en">Data Mining</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/DataProcessing -->
-
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/DataProcessing">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLWorkflows/Component"/>
@@ -697,7 +855,6 @@ http://www.w3.org/ns/prov#startedAtTime</rdfs:comment>
 
     <!-- https://w3id.org/BIGOWLWorkflows/DataSink -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/DataSink">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLWorkflows/Component"/>
         <terms:description xml:lang="en">Final step in the data flow; stores and/or visualizes analysis results.</terms:description>
@@ -708,9 +865,9 @@ http://www.w3.org/ns/prov#startedAtTime</rdfs:comment>
 
     <!-- https://w3id.org/BIGOWLWorkflows/DataTransform -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/DataTransform">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLWorkflows/DataProcessing"/>
+        <terms:description xml:lang="en">Changes the structure or the format of the data.</terms:description>
         <rdfs:label xml:lang="en">Data Transform</rdfs:label>
     </owl:Class>
     
@@ -718,28 +875,58 @@ http://www.w3.org/ns/prov#startedAtTime</rdfs:comment>
 
     <!-- https://w3id.org/BIGOWLWorkflows/Implementation -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/Implementation">
+        <terms:description xml:lang="en">Software that implements a component.</terms:description>
         <rdfs:label xml:lang="en">Implementation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLWorkflows/InputPort -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/InputPort">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLWorkflows/Port"/>
+        <owl:disjointWith rdf:resource="https://w3id.org/BIGOWLWorkflows/OutputPort"/>
+        <terms:description xml:lang="en">Input of a component.</terms:description>
+        <rdfs:label xml:lang="en">Input port</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/MachineLearning -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/MachineLearning">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLWorkflows/DataAnalysing"/>
+        <terms:description xml:lang="en">Trains, tests or applies a machine learning model.</terms:description>
         <rdfs:label xml:lang="en">Machine Learning</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLWorkflows/OutputPort -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/OutputPort">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLWorkflows/Port"/>
+        <terms:description xml:lang="en">Output of a component.</terms:description>
+        <rdfs:label xml:lang="en">Output port</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLWorkflows/Port -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/Port">
+        <terms:description xml:lang="en">Named input or output of a component.</terms:description>
+        <rdfs:label xml:lang="en">Port</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/RemoveOutlier -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/RemoveOutlier">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLWorkflows/DataProcessing"/>
+        <terms:description xml:lang="en">Removes outliers from a dataset.</terms:description>
         <rdfs:label xml:lang="en">Remove Outlier</rdfs:label>
     </owl:Class>
     
@@ -747,9 +934,9 @@ http://www.w3.org/ns/prov#startedAtTime</rdfs:comment>
 
     <!-- https://w3id.org/BIGOWLWorkflows/Split -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/Split">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLWorkflows/DataProcessing"/>
+        <terms:description xml:lang="en">Splits a dataset into parts.</terms:description>
         <rdfs:label xml:lang="en">Split</rdfs:label>
     </owl:Class>
     
@@ -757,16 +944,15 @@ http://www.w3.org/ns/prov#startedAtTime</rdfs:comment>
 
     <!-- https://w3id.org/BIGOWLWorkflows/SplitShuffle -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/SplitShuffle">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLWorkflows/Split"/>
-        <rdfs:label xml:lang="en">Split Suffle</rdfs:label>
+        <terms:description xml:lang="en">Splits a dataset into parts after shuffling it.</terms:description>
+        <rdfs:label xml:lang="en">Split Shuffle</rdfs:label>
     </owl:Class>
     
 
 
     <!-- https://w3id.org/BIGOWLWorkflows/Task -->
-
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/Task">
         <terms:description xml:lang="en">Executable instance of a Component within a workflow; includes execution order and compatibility between connected tasks.</terms:description>
@@ -777,14 +963,14 @@ http://www.w3.org/ns/prov#startedAtTime</rdfs:comment>
 
     <!-- https://w3id.org/BIGOWLWorkflows/WebService -->
 
-
     <owl:Class rdf:about="https://w3id.org/BIGOWLWorkflows/WebService">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLWorkflows/DataProcessing"/>
+        <terms:description xml:lang="en">Calls a remote service through its API.</terms:description>
+        <rdfs:label xml:lang="en">Web Service</rdfs:label>
     </owl:Class>
 </rdf:RDF>
 
 
 
-<!-- Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/ -->
-
+<!-- Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi -->
 
