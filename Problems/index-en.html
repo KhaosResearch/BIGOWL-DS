@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/BIGOWLProblems","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/BIGOWLProblems","name":"BIGOWLProblems", "headline":"This ontology is used to represent the problem class and its properties. Problem is oriented to the specific problem domain (Smart Cities, Biology, etc.).", "dateReleased":"2022-07-14T09:00:00", "dateModified":"2025-10-16T13:00:00", "license":"https://opensource.org/licenses/MIT", "author":[{"@type":"Person","name":"Khaos Research"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/BIGOWLProblems/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/BIGOWLProblems/","name":"BIGOWLProblems", "headline":"This ontology is used to represent the problem class and its properties. Problem is oriented to the specific problem domain (Smart Cities, Biology, etc.).", "dateReleased":"2022-07-14T09:00:00", "dateModified":"2026-12-23T23:00:00", "version":"1.2.0", "license":"https://opensource.org/licenses/MIT", "author":[{"@type":"Person","name":"Khaos Research"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -70,11 +70,13 @@ $(function(){
 
 
 <dl>
-<dt>Modified on: 2025-10-16T13:00:00</dt>
+<dt>Modified on: 2026-12-23T23:00:00</dt>
 <dt>This version:</dt>
 <dd><a href="https://w3id.org/BIGOWLProblems">https://w3id.org/BIGOWLProblems</a></dd>
 <dt>Latest version:</dt>
 <dd><a href="https://w3id.org/BIGOWLProblems">https://w3id.org/BIGOWLProblems</a></dd>
+<dt>Revision:</dt>
+<dd>1.2.0</dd>
 <dt>Authors:</dt>
 <dd>Khaos Research</dd>
 
@@ -83,7 +85,7 @@ $(function(){
 <dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/badge/License-https://opensource.org/licenses/MIT-blue.svg" alt="https://opensource.org/licenses/MIT" /></a>
 </dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
 <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd><dt>Cite as:</dt>
-<dd>Khaos Research. BIGOWLProblems. Retrieved from: https://w3id.org/BIGOWLProblems</dd>
+<dd>Khaos Research. BIGOWLProblems. Revision: 1.2.0. Retrieved from: https://w3id.org/BIGOWLProblems</dd>
 </dl>
 
 <a href="provenance/provenance-en.html" target="_blank">Provenance of this page</a><hr/>
@@ -130,15 +132,13 @@ This ontology has the following classes and properties.</span>
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     class="hlist">
    <li>
-      <a href="#/Problem" title="https://w3id.org/BIGOWLProblems/Problem">Problem</a>
+      <a href="#Problem" title="https://w3id.org/BIGOWLProblems/Problem">Problem</a>
    </li>
 </ul><h4>Data Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     class="hlist">
    <li>
-      <a href="#/hasFeature" title="https://w3id.org/BIGOWLProblems/hasFeature">
-         <span>has Feature</span>
-      </a>
+      <a href="#hasFeature" title="https://w3id.org/BIGOWLProblems/hasFeature">has feature</a>
    </li>
 </ul><h4>Annotation Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -210,9 +210,9 @@ This section provides details for each class and property defined by BIGOWLProbl
 <div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="classes">
  <h3 id="classes-headline" class="list">Classes</h3>
  <ul class="hlist">
-  <li><a href="#/Problem" title="https://w3id.org/BIGOWLProblems/Problem">Problem</a></li>
+  <li><a href="#Problem" title="https://w3id.org/BIGOWLProblems/Problem">Problem</a></li>
  </ul>
- <div class="entity" id="/Problem">
+ <div class="entity" id="Problem">
   <h3>Problem<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLProblems/Problem</p>
   <dl class="description">
@@ -220,17 +220,17 @@ This section provides details for each class and property defined by BIGOWLProbl
     is in domain of
    </dt>
    <dd>
-    <a href="#/hasFeature" title="https://w3id.org/BIGOWLProblems/hasFeature">has Feature</a> <sup class="type-dp" title="data property">dp</sup>
+    <a href="#hasFeature" title="https://w3id.org/BIGOWLProblems/hasFeature">has feature</a> <sup class="type-dp" title="data property">dp</sup>
    </dd>
   </dl>
  </div>
 </div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="dataproperties">
  <h3 id="dataproperties-headline" class="list">Data Properties</h3>
  <ul class="hlist">
-  <li><a href="#/hasFeature" title="https://w3id.org/BIGOWLProblems/hasFeature"> <span>has Feature</span> </a></li>
+  <li><a href="#hasFeature" title="https://w3id.org/BIGOWLProblems/hasFeature">has feature</a></li>
  </ul>
- <div class="entity" id="/hasFeature">
-  <h3>has Feature<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+ <div class="entity" id="hasFeature">
+  <h3>has feature<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLProblems/hasFeature</p>
   <div class="description">
    <dl>
@@ -238,7 +238,7 @@ This section provides details for each class and property defined by BIGOWLProbl
      has domain
     </dt>
     <dd>
-     <a href="#/Problem" title="https://w3id.org/BIGOWLProblems/Problem">Problem</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Problem" title="https://w3id.org/BIGOWLProblems/Problem">Problem</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range

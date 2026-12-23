@@ -7,10 +7,10 @@
       "undefined" : "BIGOWLData"
     },
     "iri" : "https://w3id.org/BIGOWLData",
-    "version" : "1.1.0",
+    "version" : "1.2.0",
     "author" : [ "Khaos Research" ],
     "description" : {
-      "undefined" : "This ontology contains all the classes and properties related to data. Data is devoted to annotating all the data flowing throughout the analytic workflow. It is declared as EquivalentTo IO-Class of DMOP. This aligning enables datatypes defined by third parties’ ontologies to be contextualised in the analysis. BIGOWLData contains the main data properties defined for this class, namely: path, to annotate the origin of data; and hasDataType, which establishes the relationship with class DataType. This last is used to define the data type, i.e. PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (Graph, Tree, Matrix, Vector, Tuple, etc.)."
+      "undefined" : "This ontology contains the classes and properties related to data. Data annotates all the data flowing throughout the analytic workflow, and its subclasses are the formats that the components exchange. The columns, rows and cells of a TabularDataSet can also be described, and pathTabularDataSet records the origin of the table. DataType defines the type of a value: PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (File, Folder, List, etc.)."
     },
     "labels" : {
       "undefined" : "BIGOWLData Ontology"
@@ -20,7 +20,7 @@
         "identifier" : "license",
         "language" : "undefined",
         "value" : "https://opensource.org/licenses/MIT",
-        "type" : "label"
+        "type" : "iri"
       } ],
       "creator" : [ {
         "identifier" : "creator",
@@ -49,7 +49,7 @@
       "modified" : [ {
         "identifier" : "modified",
         "language" : "undefined",
-        "value" : "2026-12-23T12:00:00",
+        "value" : "2026-12-23T23:00:00",
         "type" : "label"
       } ],
       "publisher" : [ {
@@ -61,13 +61,13 @@
       "preferredNamespaceUri" : [ {
         "identifier" : "preferredNamespaceUri",
         "language" : "undefined",
-        "value" : "https://w3id.org/BIGOWLData",
+        "value" : "https://w3id.org/BIGOWLData/",
         "type" : "label"
       } ],
       "versionInfo" : [ {
         "identifier" : "versionInfo",
         "language" : "undefined",
-        "value" : "1.1.0",
+        "value" : "1.2.0",
         "type" : "label"
       } ],
       "title" : [ {
@@ -122,10 +122,10 @@
     "id" : "28",
     "type" : "owl:Class"
   }, {
-    "id" : "35",
+    "id" : "40",
     "type" : "owl:Class"
   }, {
-    "id" : "41",
+    "id" : "35",
     "type" : "owl:Class"
   }, {
     "id" : "51",
@@ -137,7 +137,7 @@
     "id" : "26",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "54",
+    "id" : "56",
     "type" : "owl:Class"
   }, {
     "id" : "59",
@@ -188,10 +188,10 @@
     "id" : "32",
     "type" : "owl:Class"
   }, {
-    "id" : "61",
+    "id" : "15",
     "type" : "owl:Class"
   }, {
-    "id" : "15",
+    "id" : "61",
     "type" : "owl:Class"
   }, {
     "id" : "102",
@@ -230,7 +230,7 @@
     "id" : "122",
     "type" : "owl:Class"
   }, {
-    "id" : "55",
+    "id" : "57",
     "type" : "owl:Class"
   }, {
     "id" : "126",
@@ -260,13 +260,13 @@
     "id" : "144",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "58",
+    "id" : "55",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "37",
     "type" : "owl:Class"
   }, {
-    "id" : "99",
+    "id" : "98",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "66",
@@ -293,13 +293,13 @@
     "id" : "123",
     "type" : "owl:Class"
   }, {
-    "id" : "40",
+    "id" : "41",
     "type" : "owl:Class"
   }, {
     "id" : "88",
     "type" : "owl:Class"
   }, {
-    "id" : "56",
+    "id" : "58",
     "type" : "owl:Class"
   }, {
     "id" : "83",
@@ -453,35 +453,6 @@
     "attributes" : [ "external" ],
     "id" : "28"
   }, {
-    "iri" : "https://w3id.org/BIGOWLData/Bin",
-    "baseIri" : "https://w3id.org/BIGOWLData",
-    "instances" : 0,
-    "description" : {
-      "en" : "Binary file with no more specific class."
-    },
-    "annotations" : {
-      "typicalFileExtension" : [ {
-        "identifier" : "typicalFileExtension",
-        "language" : "undefined",
-        "value" : "bin",
-        "type" : "label"
-      } ],
-      "typicalMediaType" : [ {
-        "identifier" : "typicalMediaType",
-        "language" : "undefined",
-        "value" : "application/octet-stream",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "Bin",
-      "undefined" : "BIN"
-    },
-    "subClasses" : [ "40", "9" ],
-    "attributes" : [ "external" ],
-    "id" : "35",
-    "superClasses" : [ "28" ]
-  }, {
     "iri" : "https://w3id.org/BIGOWLData/Csv",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "instances" : 0,
@@ -512,8 +483,37 @@
       "en" : "CSV"
     },
     "attributes" : [ "external" ],
-    "id" : "41",
+    "id" : "40",
     "superClasses" : [ "2", "34" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Bin",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Binary file with no more specific class."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "bin",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/octet-stream",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Bin",
+      "en" : "BIN"
+    },
+    "subClasses" : [ "41", "9" ],
+    "attributes" : [ "external" ],
+    "id" : "35",
+    "superClasses" : [ "28" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
@@ -560,13 +560,17 @@
     "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel",
     "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
     "instances" : 0,
-    "label" : {
-      "IRI-based" : "DiscriminantFunctionModel"
+    "description" : {
+      "en" : "Classification model that maps each input directly to a class, without estimating probabilities."
     },
-    "subClasses" : [ "56" ],
+    "label" : {
+      "IRI-based" : "DiscriminantFunctionModel",
+      "en" : "Discriminant Function Model"
+    },
+    "subClasses" : [ "58" ],
     "attributes" : [ "external" ],
-    "id" : "54",
-    "superClasses" : [ "55" ]
+    "id" : "56",
+    "superClasses" : [ "57" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
@@ -588,44 +592,72 @@
     "individuals" : [ {
       "iri" : "https://w3id.org/BIGOWLData/Date",
       "baseIri" : "https://w3id.org/BIGOWLData",
+      "description" : {
+        "en" : "Calendar date without the time."
+      },
       "labels" : {
-        "IRI-based" : "Date"
+        "IRI-based" : "Date",
+        "en" : "Date"
       }
     }, {
       "iri" : "https://w3id.org/BIGOWLData/Timestamp",
       "baseIri" : "https://w3id.org/BIGOWLData",
+      "description" : {
+        "en" : "Date and time."
+      },
       "labels" : {
-        "IRI-based" : "Timestamp"
+        "IRI-based" : "Timestamp",
+        "en" : "Timestamp"
       }
     }, {
       "iri" : "https://w3id.org/BIGOWLData/Float",
       "baseIri" : "https://w3id.org/BIGOWLData",
+      "description" : {
+        "en" : "Single-precision floating-point number."
+      },
       "labels" : {
-        "IRI-based" : "Float"
+        "IRI-based" : "Float",
+        "en" : "Float"
       }
     }, {
       "iri" : "https://w3id.org/BIGOWLData/Integer",
       "baseIri" : "https://w3id.org/BIGOWLData",
+      "description" : {
+        "en" : "Whole number."
+      },
       "labels" : {
-        "IRI-based" : "Integer"
+        "IRI-based" : "Integer",
+        "en" : "Integer"
       }
     }, {
       "iri" : "https://w3id.org/BIGOWLData/Double",
       "baseIri" : "https://w3id.org/BIGOWLData",
+      "description" : {
+        "en" : "Double-precision floating-point number."
+      },
       "labels" : {
-        "IRI-based" : "Double"
+        "IRI-based" : "Double",
+        "en" : "Double"
       }
     }, {
       "iri" : "https://w3id.org/BIGOWLData/Boolean",
       "baseIri" : "https://w3id.org/BIGOWLData",
+      "description" : {
+        "en" : "True or false."
+      },
       "labels" : {
-        "IRI-based" : "Boolean"
+        "IRI-based" : "Boolean",
+        "en" : "Boolean"
       }
     }, {
       "iri" : "https://w3id.org/BIGOWLData/String",
       "baseIri" : "https://w3id.org/BIGOWLData",
+      "description" : {
+        "en" : "Text."
+      },
       "labels" : {
-        "IRI-based" : "String"
+        "IRI-based" : "String",
+        "en" : "String"
       }
     } ],
     "attributes" : [ "external" ],
@@ -689,7 +721,7 @@
     },
     "label" : {
       "IRI-based" : "Pdf",
-      "undefined" : "PDF"
+      "en" : "PDF"
     },
     "attributes" : [ "external" ],
     "id" : "38",
@@ -731,7 +763,7 @@
     },
     "label" : {
       "IRI-based" : "HTML",
-      "undefined" : "HTML"
+      "en" : "HTML"
     },
     "attributes" : [ "external" ],
     "id" : "75",
@@ -747,12 +779,12 @@
       "typicalFileExtension" : [ {
         "identifier" : "typicalFileExtension",
         "language" : "undefined",
-        "value" : "h5",
+        "value" : "hdf5",
         "type" : "label"
       }, {
         "identifier" : "typicalFileExtension",
         "language" : "undefined",
-        "value" : "hdf5",
+        "value" : "h5",
         "type" : "label"
       } ],
       "typicalMediaType" : [ {
@@ -794,7 +826,7 @@
       "IRI-based" : "Text",
       "en" : "Text"
     },
-    "subClasses" : [ "75", "53", "41", "74", "72" ],
+    "subClasses" : [ "75", "53", "40", "74", "72" ],
     "attributes" : [ "external" ],
     "id" : "34",
     "superClasses" : [ "28" ]
@@ -864,25 +896,11 @@
     },
     "label" : {
       "IRI-based" : "Fastq",
-      "undefined" : "Fastq"
+      "en" : "Fastq"
     },
     "attributes" : [ "external" ],
     "id" : "32",
     "superClasses" : [ "28" ]
-  }, {
-    "iri" : "https://w3id.org/BIGOWLData/DataType",
-    "baseIri" : "https://w3id.org/BIGOWLData",
-    "instances" : 0,
-    "description" : {
-      "en" : "Classify the data used/produced; distinguish between Primitive data types and Structured data types."
-    },
-    "label" : {
-      "IRI-based" : "DataType",
-      "en" : "Data Type"
-    },
-    "subClasses" : [ "60", "100" ],
-    "attributes" : [ "external" ],
-    "id" : "61"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/Cell",
     "baseIri" : "https://w3id.org/BIGOWLData",
@@ -896,6 +914,20 @@
     },
     "attributes" : [ "external" ],
     "id" : "15"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/DataType",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Type of the data that is used or produced. It is either primitive or structured."
+    },
+    "label" : {
+      "IRI-based" : "DataType",
+      "en" : "Data Type"
+    },
+    "subClasses" : [ "60", "100" ],
+    "attributes" : [ "external" ],
+    "id" : "61"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/ShapefileZip",
     "baseIri" : "https://w3id.org/BIGOWLData",
@@ -947,7 +979,7 @@
     },
     "label" : {
       "IRI-based" : "TempFile",
-      "undefined" : "Temp File"
+      "en" : "Temp File"
     },
     "attributes" : [ "external" ],
     "id" : "39",
@@ -1080,9 +1112,9 @@
     },
     "label" : {
       "IRI-based" : "TabularDataSet",
-      "undefined" : "Tabular Dataset"
+      "en" : "Tabular Dataset"
     },
-    "subClasses" : [ "113", "122", "123", "41" ],
+    "subClasses" : [ "113", "122", "123", "40" ],
     "attributes" : [ "external" ],
     "id" : "2",
     "superClasses" : [ "31" ]
@@ -1095,7 +1127,7 @@
     },
     "label" : {
       "IRI-based" : "Map",
-      "undefined" : "Map"
+      "en" : "Map"
     },
     "attributes" : [ "external" ],
     "id" : "33",
@@ -1132,12 +1164,16 @@
     "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel",
     "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
     "instances" : 0,
-    "label" : {
-      "IRI-based" : "ClassificationModel"
+    "description" : {
+      "en" : "Predictive model whose target is one of a finite set of classes."
     },
-    "subClasses" : [ "54", "133" ],
+    "label" : {
+      "IRI-based" : "ClassificationModel",
+      "en" : "Classification Model"
+    },
+    "subClasses" : [ "56", "133" ],
     "attributes" : [ "external" ],
-    "id" : "55",
+    "id" : "57",
     "superClasses" : [ "116" ]
   }, {
     "iri" : "https://w3id.org/BIGOWLData/Owl",
@@ -1171,8 +1207,12 @@
     "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel",
     "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
     "instances" : 0,
+    "description" : {
+      "en" : "Classification model that decides the class of new data from the k closest training examples. Its properties match the parameters of KNeighborsClassifier in scikit-learn."
+    },
     "label" : {
-      "IRI-based" : "KNearestNeighborModel"
+      "IRI-based" : "KNearestNeighborModel",
+      "en" : "K-Nearest Neighbor Model"
     },
     "attributes" : [ "external" ],
     "id" : "20",
@@ -1181,19 +1221,27 @@
     "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel",
     "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
     "instances" : 0,
+    "description" : {
+      "en" : "Classification model that learns how the class depends on the input, without modelling how the inputs are distributed."
+    },
     "label" : {
-      "IRI-based" : "DiscriminativeModel"
+      "IRI-based" : "DiscriminativeModel",
+      "en" : "Discriminative Model"
     },
     "subClasses" : [ "20" ],
     "attributes" : [ "external" ],
     "id" : "133",
-    "superClasses" : [ "55" ]
+    "superClasses" : [ "57" ]
   }, {
     "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model",
     "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
     "instances" : 0,
+    "description" : {
+      "en" : "Model obtained by applying a modelling algorithm to a dataset."
+    },
     "label" : {
-      "IRI-based" : "DM-Model"
+      "IRI-based" : "DM-Model",
+      "en" : "Data Mining Model"
     },
     "subClasses" : [ "116" ],
     "attributes" : [ "external" ],
@@ -1209,7 +1257,7 @@
       "typicalFileExtension" : [ {
         "identifier" : "typicalFileExtension",
         "language" : "undefined",
-        "value" : "ttl",
+        "value" : "rdf",
         "type" : "label"
       }, {
         "identifier" : "typicalFileExtension",
@@ -1219,7 +1267,7 @@
       }, {
         "identifier" : "typicalFileExtension",
         "language" : "undefined",
-        "value" : "rdf",
+        "value" : "ttl",
         "type" : "label"
       }, {
         "identifier" : "typicalFileExtension",
@@ -1236,7 +1284,7 @@
     },
     "label" : {
       "IRI-based" : "RDF",
-      "undefined" : "RDF"
+      "en" : "RDF"
     },
     "subClasses" : [ "126" ],
     "attributes" : [ "external" ],
@@ -1294,7 +1342,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "58",
+    "id" : "55",
     "label" : {
       "IRI-based" : "string"
     }
@@ -1321,7 +1369,7 @@
     },
     "label" : {
       "IRI-based" : "Rar",
-      "undefined" : "RAR"
+      "en" : "RAR"
     },
     "attributes" : [ "external" ],
     "id" : "37",
@@ -1329,7 +1377,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "99",
+    "id" : "98",
     "label" : {
       "IRI-based" : "string"
     }
@@ -1472,7 +1520,7 @@
       "en" : "NumPy array"
     },
     "attributes" : [ "external" ],
-    "id" : "40",
+    "id" : "41",
     "superClasses" : [ "35" ]
   }, {
     "iri" : "https://w3id.org/BIGOWLData/Pickle",
@@ -1485,12 +1533,12 @@
       "typicalFileExtension" : [ {
         "identifier" : "typicalFileExtension",
         "language" : "undefined",
-        "value" : "pkl",
+        "value" : "pickle",
         "type" : "label"
       }, {
         "identifier" : "typicalFileExtension",
         "language" : "undefined",
-        "value" : "pickle",
+        "value" : "pkl",
         "type" : "label"
       } ],
       "typicalMediaType" : [ {
@@ -1511,12 +1559,16 @@
     "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NeuralNetworkModel",
     "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
     "instances" : 0,
+    "description" : {
+      "en" : "Model made of layers of connected units whose weights are learned from the data."
+    },
     "label" : {
-      "IRI-based" : "NeuralNetworkModel"
+      "IRI-based" : "NeuralNetworkModel",
+      "en" : "Neural Network Model"
     },
     "attributes" : [ "external" ],
-    "id" : "56",
-    "superClasses" : [ "54" ]
+    "id" : "58",
+    "superClasses" : [ "56" ]
   }, {
     "iri" : "https://w3id.org/BIGOWLData/GeoRaster",
     "baseIri" : "https://w3id.org/BIGOWLData",
@@ -1528,17 +1580,17 @@
       "typicalFileExtension" : [ {
         "identifier" : "typicalFileExtension",
         "language" : "undefined",
-        "value" : "jp2",
-        "type" : "label"
-      }, {
-        "identifier" : "typicalFileExtension",
-        "language" : "undefined",
         "value" : "tif",
         "type" : "label"
       }, {
         "identifier" : "typicalFileExtension",
         "language" : "undefined",
         "value" : "tiff",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "jp2",
         "type" : "label"
       } ],
       "typicalMediaType" : [ {
@@ -1578,7 +1630,7 @@
     },
     "label" : {
       "IRI-based" : "Json",
-      "undefined" : "JSON"
+      "en" : "JSON"
     },
     "subClasses" : [ "111" ],
     "attributes" : [ "external" ],
@@ -1588,10 +1640,14 @@
     "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel",
     "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
     "instances" : 0,
-    "label" : {
-      "IRI-based" : "PredictiveModel"
+    "description" : {
+      "en" : "Model that predicts the value of a target variable for new data."
     },
-    "subClasses" : [ "55" ],
+    "label" : {
+      "IRI-based" : "PredictiveModel",
+      "en" : "Predictive Model"
+    },
+    "subClasses" : [ "57" ],
     "attributes" : [ "external" ],
     "id" : "116",
     "superClasses" : [ "128" ]
@@ -1599,8 +1655,12 @@
     "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass",
     "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
     "instances" : 0,
+    "description" : {
+      "en" : "Collection of data that is handled as a unit."
+    },
     "label" : {
-      "IRI-based" : "DataSetClass"
+      "IRI-based" : "DataSetClass",
+      "en" : "Dataset"
     },
     "subClasses" : [ "2" ],
     "attributes" : [ "external" ],
@@ -1620,26 +1680,42 @@
     "individuals" : [ {
       "iri" : "https://w3id.org/BIGOWLData/Folder",
       "baseIri" : "https://w3id.org/BIGOWLData",
+      "description" : {
+        "en" : "A folder that contains files."
+      },
       "labels" : {
-        "IRI-based" : "Folder"
+        "IRI-based" : "Folder",
+        "en" : "Folder"
       }
     }, {
       "iri" : "https://w3id.org/BIGOWLData/File",
       "baseIri" : "https://w3id.org/BIGOWLData",
+      "description" : {
+        "en" : "A file."
+      },
       "labels" : {
-        "IRI-based" : "File"
-      }
-    }, {
-      "iri" : "https://w3id.org/BIGOWLData/List",
-      "baseIri" : "https://w3id.org/BIGOWLData",
-      "labels" : {
-        "IRI-based" : "List"
+        "IRI-based" : "File",
+        "en" : "File"
       }
     }, {
       "iri" : "https://w3id.org/BIGOWLData/InputColumn",
       "baseIri" : "https://w3id.org/BIGOWLData",
+      "description" : {
+        "en" : "A column of an input table."
+      },
       "labels" : {
-        "IRI-based" : "InputColumn"
+        "IRI-based" : "InputColumn",
+        "en" : "Input Column"
+      }
+    }, {
+      "iri" : "https://w3id.org/BIGOWLData/List",
+      "baseIri" : "https://w3id.org/BIGOWLData",
+      "description" : {
+        "en" : "Ordered collection of values."
+      },
+      "labels" : {
+        "IRI-based" : "List",
+        "en" : "List"
       }
     } ],
     "attributes" : [ "external" ],
@@ -1696,7 +1772,7 @@
     "id" : "49",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "57",
+    "id" : "54",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "63",
@@ -1762,7 +1838,7 @@
     "id" : "97",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "98",
+    "id" : "99",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "101",
@@ -1901,6 +1977,9 @@
     "iri" : "https://w3id.org/BIGOWLData/hasRow",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "3",
+    "description" : {
+      "en" : "Row of the dataset."
+    },
     "label" : {
       "IRI-based" : "hasRow",
       "en" : "has row"
@@ -1912,6 +1991,9 @@
     "iri" : "https://w3id.org/BIGOWLData/mapping",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "5",
+    "description" : {
+      "en" : "Correspondence between the columns of the dataset and other names, as text."
+    },
     "label" : {
       "IRI-based" : "mapping",
       "en" : "mapping"
@@ -1923,6 +2005,9 @@
     "iri" : "https://w3id.org/BIGOWLData/hasCellInColumn",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "15",
+    "description" : {
+      "en" : "Cell that belongs to the column."
+    },
     "label" : {
       "IRI-based" : "hasCellInColumn",
       "en" : "has cell in column"
@@ -1934,6 +2019,9 @@
     "iri" : "https://w3id.org/BIGOWLData/isLabel",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "18",
+    "description" : {
+      "en" : "Whether the column holds the value to predict, called the label in supervised learning."
+    },
     "label" : {
       "IRI-based" : "isLabel",
       "en" : "is label"
@@ -1945,6 +2033,9 @@
     "iri" : "https://w3id.org/BIGOWLData/leaf_size",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "21",
+    "description" : {
+      "en" : "Leaf size of the tree used to find the neighbours. It affects speed and memory."
+    },
     "label" : {
       "IRI-based" : "leaf_size",
       "en" : "leaf size"
@@ -1956,6 +2047,9 @@
     "iri" : "https://w3id.org/BIGOWLData/metric",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "26",
+    "description" : {
+      "en" : "Distance used to compare examples, such as minkowski or euclidean."
+    },
     "label" : {
       "IRI-based" : "metric",
       "en" : "metric"
@@ -1967,6 +2061,9 @@
     "iri" : "https://w3id.org/BIGOWLData/skiprows",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "0",
+    "description" : {
+      "en" : "Number of lines to skip at the start of the file."
+    },
     "label" : {
       "IRI-based" : "skiprows",
       "en" : "skiprows"
@@ -1978,6 +2075,9 @@
     "iri" : "https://w3id.org/BIGOWLData/numberOfColumns",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "22",
+    "description" : {
+      "en" : "Number of columns of the dataset."
+    },
     "label" : {
       "IRI-based" : "numberOfColumns",
       "en" : "number of columns"
@@ -1989,6 +2089,9 @@
     "iri" : "https://w3id.org/BIGOWLData/represents",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "12",
+    "description" : {
+      "en" : "What the element stands for, as free text."
+    },
     "label" : {
       "IRI-based" : "represents",
       "en" : "represents"
@@ -2000,6 +2103,9 @@
     "iri" : "https://w3id.org/BIGOWLData/algorithm",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "47",
+    "description" : {
+      "en" : "Method used to find the nearest neighbours: auto, ball_tree, kd_tree or brute."
+    },
     "label" : {
       "IRI-based" : "algorithm",
       "en" : "algorithm"
@@ -2011,6 +2117,9 @@
     "iri" : "https://w3id.org/BIGOWLData/quoting",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "16",
+    "description" : {
+      "en" : "Which fields are enclosed in quotes, for example all of them or only those that need it."
+    },
     "label" : {
       "IRI-based" : "quoting",
       "en" : "quoting"
@@ -2022,6 +2131,9 @@
     "iri" : "https://w3id.org/BIGOWLData/hasPosition",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "50",
+    "description" : {
+      "en" : "Position of the column in the dataset."
+    },
     "label" : {
       "IRI-based" : "hasPosition",
       "en" : "has position"
@@ -2032,18 +2144,24 @@
   }, {
     "iri" : "https://w3id.org/BIGOWLData/escapeChar",
     "baseIri" : "https://w3id.org/BIGOWLData",
-    "range" : "58",
+    "range" : "55",
+    "description" : {
+      "en" : "Character that removes any special meaning from the one that follows it."
+    },
     "label" : {
       "IRI-based" : "escapeChar",
       "en" : "escape char"
     },
     "domain" : "2",
     "attributes" : [ "external", "datatype" ],
-    "id" : "57"
+    "id" : "54"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/weights",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "64",
+    "description" : {
+      "en" : "Weight of each neighbour in the decision: uniform, or distance to give more weight to the closest ones."
+    },
     "label" : {
       "IRI-based" : "weights",
       "en" : "weights"
@@ -2055,6 +2173,9 @@
     "iri" : "https://w3id.org/BIGOWLData/hasColumnName",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "66",
+    "description" : {
+      "en" : "Name of the column."
+    },
     "label" : {
       "IRI-based" : "hasColumnName",
       "en" : "has column name"
@@ -2066,6 +2187,9 @@
     "iri" : "https://w3id.org/BIGOWLData/lineDelimiter",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "67",
+    "description" : {
+      "en" : "Character or characters that end each line."
+    },
     "label" : {
       "IRI-based" : "lineDelimiter",
       "en" : "line delimiter"
@@ -2075,23 +2199,26 @@
     "id" : "69"
   }, {
     "range" : "34",
-    "domain" : "41",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "40",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "70"
   }, {
     "range" : "34",
     "domain" : "72",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "71"
   }, {
     "range" : "34",
     "domain" : "74",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "73"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/metric_params",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "51",
+    "description" : {
+      "en" : "Additional arguments of the distance, as text."
+    },
     "label" : {
       "IRI-based" : "metric_params",
       "en" : "metric params"
@@ -2103,6 +2230,9 @@
     "iri" : "https://w3id.org/BIGOWLData/skipInitialSpace",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "6",
+    "description" : {
+      "en" : "Whether the spaces that follow the delimiter are ignored."
+    },
     "label" : {
       "IRI-based" : "skipInitialSpace",
       "en" : "skip initial space"
@@ -2114,6 +2244,9 @@
     "iri" : "https://w3id.org/BIGOWLData/commentChar",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "80",
+    "description" : {
+      "en" : "Character that starts a comment. The rest of the line is ignored."
+    },
     "label" : {
       "IRI-based" : "commentChar",
       "en" : "comment char"
@@ -2122,59 +2255,62 @@
     "attributes" : [ "external", "datatype" ],
     "id" : "79"
   }, {
-    "range" : "54",
-    "domain" : "56",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "56",
+    "domain" : "58",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "81"
   }, {
     "range" : "35",
     "domain" : "9",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "82"
   }, {
     "range" : "34",
     "domain" : "53",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "86"
   }, {
     "range" : "34",
     "domain" : "75",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "87"
   }, {
     "range" : "28",
     "domain" : "38",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "89"
   }, {
     "range" : "28",
     "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "90"
   }, {
     "range" : "35",
-    "domain" : "40",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "41",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "91"
   }, {
     "range" : "28",
     "domain" : "39",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "92"
   }, {
     "range" : "28",
     "domain" : "36",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "93"
   }, {
     "range" : "28",
     "domain" : "35",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "94"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/strict",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "96",
+    "description" : {
+      "en" : "Whether malformed input causes an error."
+    },
     "label" : {
       "IRI-based" : "strict",
       "en" : "strict"
@@ -2183,20 +2319,9 @@
     "attributes" : [ "external", "datatype" ],
     "id" : "95"
   }, {
-    "iri" : "https://w3id.org/BIGOWLData/n_jobs",
-    "baseIri" : "https://w3id.org/BIGOWLData",
-    "range" : "59",
-    "label" : {
-      "IRI-based" : "n_jobs",
-      "en" : "n jobs"
-    },
-    "domain" : "20",
-    "attributes" : [ "external", "datatype" ],
-    "id" : "97"
-  }, {
     "iri" : "https://w3id.org/BIGOWLData/fileFormat",
     "baseIri" : "https://w3id.org/BIGOWLData",
-    "range" : "99",
+    "range" : "98",
     "description" : {
       "en" : "Format of a concrete file, as free text. To declare what a component accepts, use a subclass of Data instead."
     },
@@ -2206,11 +2331,28 @@
     },
     "domain" : "28",
     "attributes" : [ "external", "datatype" ],
-    "id" : "98"
+    "id" : "97"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/n_jobs",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "59",
+    "description" : {
+      "en" : "Number of parallel jobs used to find the neighbours, as text. The value -1 uses all the processors."
+    },
+    "label" : {
+      "IRI-based" : "n_jobs",
+      "en" : "n jobs"
+    },
+    "domain" : "20",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "99"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/quoteChar",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "10",
+    "description" : {
+      "en" : "Character that encloses the fields that contain special characters."
+    },
     "label" : {
       "IRI-based" : "quoteChar",
       "en" : "quote char"
@@ -2221,22 +2363,25 @@
   }, {
     "range" : "28",
     "domain" : "34",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "103"
   }, {
     "range" : "28",
     "domain" : "31",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "104"
   }, {
     "range" : "28",
     "domain" : "30",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "105"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/numberOfLines",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "27",
+    "description" : {
+      "en" : "Number of lines of the dataset."
+    },
     "label" : {
       "IRI-based" : "numberOfLines",
       "en" : "number of lines"
@@ -2247,47 +2392,50 @@
   }, {
     "range" : "28",
     "domain" : "33",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "107"
   }, {
     "range" : "28",
     "domain" : "32",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "108"
   }, {
     "range" : "28",
     "domain" : "29",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "109"
   }, {
     "range" : "74",
     "domain" : "111",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "110"
   }, {
     "range" : "53",
     "domain" : "52",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "112"
   }, {
     "range" : "31",
     "domain" : "2",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "114"
   }, {
     "range" : "116",
-    "domain" : "55",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "57",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "115"
   }, {
     "range" : "30",
     "domain" : "102",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "117"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/n_neighbors",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "23",
+    "description" : {
+      "en" : "Number of neighbours (k) that decide the class."
+    },
     "label" : {
       "IRI-based" : "n_neighbors",
       "en" : "n neighbors"
@@ -2299,6 +2447,9 @@
     "iri" : "https://w3id.org/BIGOWLData/hasRowPosition",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "68",
+    "description" : {
+      "en" : "Position of the row to which the cell belongs."
+    },
     "label" : {
       "IRI-based" : "hasRowPosition",
       "en" : "has row position"
@@ -2310,6 +2461,9 @@
     "iri" : "https://w3id.org/BIGOWLData/doubleQuote",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "121",
+    "description" : {
+      "en" : "How a quote character is written inside a quoted field: twice, or after the escape character."
+    },
     "label" : {
       "IRI-based" : "doubleQuote",
       "en" : "double quote"
@@ -2321,6 +2475,9 @@
     "iri" : "https://w3id.org/BIGOWLData/hasColumn",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "14",
+    "description" : {
+      "en" : "Column of the dataset."
+    },
     "label" : {
       "IRI-based" : "hasColumn",
       "en" : "has column"
@@ -2331,17 +2488,20 @@
   }, {
     "range" : "72",
     "domain" : "126",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "125"
   }, {
     "range" : "128",
     "domain" : "116",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "127"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/resource",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "7",
+    "description" : {
+      "en" : "Resource associated with the model, such as the file that contains it."
+    },
     "label" : {
       "IRI-based" : "resource",
       "en" : "resource"
@@ -2350,49 +2510,52 @@
     "attributes" : [ "external", "datatype" ],
     "id" : "129"
   }, {
-    "range" : "55",
-    "domain" : "54",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "57",
+    "domain" : "56",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "130"
   }, {
     "range" : "2",
-    "domain" : "41",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "40",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "131"
   }, {
     "range" : "133",
     "domain" : "20",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "132"
   }, {
-    "range" : "55",
+    "range" : "57",
     "domain" : "133",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "134"
   }, {
     "range" : "2",
     "domain" : "113",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "135"
   }, {
     "range" : "61",
     "domain" : "100",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "136"
   }, {
     "range" : "2",
     "domain" : "123",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "137"
   }, {
     "range" : "2",
     "domain" : "122",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "138"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/p",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "24",
+    "description" : {
+      "en" : "Power of the Minkowski distance: 1 is the Manhattan distance and 2 is the Euclidean distance."
+    },
     "label" : {
       "IRI-based" : "p",
       "en" : "p"
@@ -2404,6 +2567,9 @@
     "iri" : "https://w3id.org/BIGOWLData/pathTabularDataSet",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "11",
+    "description" : {
+      "en" : "Location of the dataset. It records where the data come from."
+    },
     "label" : {
       "IRI-based" : "pathTabularDataSet",
       "en" : "path tabular data set"
@@ -2414,17 +2580,20 @@
   }, {
     "range" : "9",
     "domain" : "88",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "141"
   }, {
     "range" : "9",
     "domain" : "76",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "142"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/encoding",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "144",
+    "description" : {
+      "en" : "Character encoding of the file, such as UTF-8."
+    },
     "label" : {
       "IRI-based" : "encoding",
       "en" : "encoding"
@@ -2435,32 +2604,35 @@
   }, {
     "range" : "61",
     "domain" : "60",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "145"
   }, {
     "range" : "36",
     "domain" : "84",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "146"
   }, {
     "range" : "36",
     "domain" : "83",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "147"
   }, {
     "range" : "9",
     "domain" : "8",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "148"
   }, {
     "range" : "36",
     "domain" : "85",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "149"
   }, {
     "iri" : "https://w3id.org/BIGOWLData/hasColumnPosition",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "151",
+    "description" : {
+      "en" : "Position of the column to which the cell belongs."
+    },
     "label" : {
       "IRI-based" : "hasColumnPosition",
       "en" : "has column position"
@@ -2472,6 +2644,9 @@
     "iri" : "https://w3id.org/BIGOWLData/hasHeader",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "153",
+    "description" : {
+      "en" : "Whether the first line holds the names of the columns."
+    },
     "label" : {
       "IRI-based" : "hasHeader",
       "en" : "has header"
@@ -2483,6 +2658,9 @@
     "iri" : "https://w3id.org/BIGOWLData/hasCellInRow",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "15",
+    "description" : {
+      "en" : "Cell that belongs to the row."
+    },
     "label" : {
       "IRI-based" : "hasCellInRow",
       "en" : "has cell in row"
@@ -2494,6 +2672,9 @@
     "iri" : "https://w3id.org/BIGOWLData/hasDataPrimitiveTypeColumn",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "60",
+    "description" : {
+      "en" : "Primitive type of the values in the column."
+    },
     "label" : {
       "IRI-based" : "hasDataPrimitiveTypeColumn",
       "en" : "has data primitive type column"
@@ -2505,6 +2686,9 @@
     "iri" : "https://w3id.org/BIGOWLData/delimiter",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "152",
+    "description" : {
+      "en" : "Character that separates the columns."
+    },
     "label" : {
       "IRI-based" : "delimiter",
       "en" : "delimiter"
@@ -2516,6 +2700,9 @@
     "iri" : "https://w3id.org/BIGOWLData/label",
     "baseIri" : "https://w3id.org/BIGOWLData",
     "range" : "62",
+    "description" : {
+      "en" : "Column that holds the class to predict."
+    },
     "label" : {
       "IRI-based" : "label",
       "en" : "label"

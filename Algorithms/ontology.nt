@@ -1,15 +1,3 @@
-<https://w3id.org/BIGOWLAlgorithms> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://w3id.org/BIGOWLAlgorithms> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/BIGOWLAlgorithms> .
-<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/dc/terms/created> "2022-07-14T09:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/dc/terms/creator> "Khaos Research" .
-<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/dc/terms/description> "This ontology covers all possible kinds. It has two main subclasses: DataMiningAlgorithm and OptimizationAlgorithm, which are used to distinguish between these two families of algorithms. The former is included in the form of equivalence with the class DM-Algorithm, which is linked from DMOP." .
-<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/dc/terms/license> "https://opensource.org/licenses/MIT"^^<http://www.w3.org/2000/01/rdf-schema#Literal> .
-<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/dc/terms/publisher> "Khaos Research" .
-<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/dc/terms/rights> "(c) Khaos Research" .
-<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/dc/terms/title> "BIGOWLAlgorithms" .
-<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/vocab/vann/preferredNamespacePrefix> "BIGOWLAlgorithms" .
-<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/BIGOWLAlgorithms" .
-<https://w3id.org/BIGOWLAlgorithms> <http://www.w3.org/2000/01/rdf-schema#label> "BIGOWLAlgorithms Ontology" .
 <http://purl.org/dc/terms/created> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 <http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 <http://purl.org/dc/terms/description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
@@ -20,121 +8,141 @@
 <http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 <http://purl.org/vocab/vann/preferredNamespacePrefix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 <http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> <http://purl.org/dc/terms/description> "Trains a classifier with labelled data."@en .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Classification Modeling Algorithm"@en .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm> <http://purl.org/dc/terms/description> "Trains, tests or applies a machine learning model."@en .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Machine Learning Algorithm"@en .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm> <http://purl.org/dc/terms/description> "Learns a model from the data."@en .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Modeling Algorithm"@en .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/Algorithm> <http://purl.org/dc/terms/description> "Algorithm that solves a problem."@en .
+<https://w3id.org/BIGOWLAlgorithms/Algorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/Algorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Algorithm"@en .
+<https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> <http://purl.org/dc/terms/description> "Predicts the class of new data with a trained classifier."@en .
+<https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Classification Predicting Algorithm"@en .
+<https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> <http://purl.org/dc/terms/description> "Measures how well a classifier works."@en .
+<https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Classification Testing Algorithm"@en .
+<https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM> <http://purl.org/dc/terms/description> "Trains a network that combines convolutional and LSTM layers."@en .
+<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM> <http://www.w3.org/2000/01/rdf-schema#label> "Conv Net LSTM"@en .
+<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict> <http://purl.org/dc/terms/description> "Predicts with a network that combines convolutional and LSTM layers."@en .
+<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict> <http://www.w3.org/2000/01/rdf-schema#label> "Conv Net LSTM Predict"@en .
+<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting> <http://purl.org/dc/terms/description> "Tests a network that combines convolutional and LSTM layers."@en .
+<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting> <http://www.w3.org/2000/01/rdf-schema#label> "Conv Net LSTM Testing"@en .
+<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/DTC> <http://purl.org/dc/terms/description> "Trains a decision tree classifier."@en .
+<https://w3id.org/BIGOWLAlgorithms/DTC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/DTC> <http://www.w3.org/2000/01/rdf-schema#label> "DTC"@en .
+<https://w3id.org/BIGOWLAlgorithms/DTC> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/DTCPredict> <http://purl.org/dc/terms/description> "Predicts with a decision tree classifier."@en .
+<https://w3id.org/BIGOWLAlgorithms/DTCPredict> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/DTCPredict> <http://www.w3.org/2000/01/rdf-schema#label> "DTC Predict"@en .
+<https://w3id.org/BIGOWLAlgorithms/DTCPredict> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/DTCTesting> <http://purl.org/dc/terms/description> "Tests a decision tree classifier."@en .
+<https://w3id.org/BIGOWLAlgorithms/DTCTesting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/DTCTesting> <http://www.w3.org/2000/01/rdf-schema#label> "DTC Testing"@en .
+<https://w3id.org/BIGOWLAlgorithms/DTCTesting> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm> <http://purl.org/dc/terms/description> "Analyses data."@en .
+<https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Data Analysing Algorithm"@en .
+<https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/Algorithm> .
+<https://w3id.org/BIGOWLAlgorithms/DataCollectionAlgorithm> <http://purl.org/dc/terms/description> "Obtains the data that the workflow uses."@en .
+<https://w3id.org/BIGOWLAlgorithms/DataCollectionAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/DataCollectionAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Data Collection Algorithm"@en .
+<https://w3id.org/BIGOWLAlgorithms/DataCollectionAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/Algorithm> .
+<https://w3id.org/BIGOWLAlgorithms/DataFlowAlgorithm> <http://purl.org/dc/terms/description> "Controls how the data move through the workflow."@en .
+<https://w3id.org/BIGOWLAlgorithms/DataFlowAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/DataFlowAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Data Flow Algorithm"@en .
+<https://w3id.org/BIGOWLAlgorithms/DataFlowAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/Algorithm> .
+<https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm> <http://purl.org/dc/terms/description> "Cleans, transforms or combines data."@en .
+<https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Data Processing Algorithm"@en .
+<https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/Algorithm> .
+<https://w3id.org/BIGOWLAlgorithms/DataSinkAlgorithm> <http://purl.org/dc/terms/description> "Stores or displays the results."@en .
+<https://w3id.org/BIGOWLAlgorithms/DataSinkAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/DataSinkAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Data Sink Algorithm"@en .
+<https://w3id.org/BIGOWLAlgorithms/DataSinkAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/Algorithm> .
+<https://w3id.org/BIGOWLAlgorithms/KNN> <http://purl.org/dc/terms/description> "Trains a k-nearest neighbours classifier."@en .
+<https://w3id.org/BIGOWLAlgorithms/KNN> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/KNN> <http://www.w3.org/2000/01/rdf-schema#label> "KNN"@en .
+<https://w3id.org/BIGOWLAlgorithms/KNN> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/KNNPredict> <http://purl.org/dc/terms/description> "Predicts with a k-nearest neighbours classifier."@en .
+<https://w3id.org/BIGOWLAlgorithms/KNNPredict> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/KNNPredict> <http://www.w3.org/2000/01/rdf-schema#label> "KNN Predict"@en .
+<https://w3id.org/BIGOWLAlgorithms/KNNPredict> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/KNNTesting> <http://purl.org/dc/terms/description> "Tests a k-nearest neighbours classifier."@en .
+<https://w3id.org/BIGOWLAlgorithms/KNNTesting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/KNNTesting> <http://www.w3.org/2000/01/rdf-schema#label> "KNN Testing"@en .
+<https://w3id.org/BIGOWLAlgorithms/KNNTesting> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm> <http://purl.org/dc/terms/description> "Predicts with a trained model."@en .
+<https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Predicting Algorithm"@en .
+<https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/RF> <http://purl.org/dc/terms/description> "Trains a random forest classifier."@en .
+<https://w3id.org/BIGOWLAlgorithms/RF> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/RF> <http://www.w3.org/2000/01/rdf-schema#label> "RF"@en .
+<https://w3id.org/BIGOWLAlgorithms/RF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/RFPredict> <http://purl.org/dc/terms/description> "Predicts with a random forest classifier."@en .
+<https://w3id.org/BIGOWLAlgorithms/RFPredict> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/RFPredict> <http://www.w3.org/2000/01/rdf-schema#label> "RF Predict"@en .
+<https://w3id.org/BIGOWLAlgorithms/RFPredict> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/RFTesting> <http://purl.org/dc/terms/description> "Tests a random forest classifier."@en .
+<https://w3id.org/BIGOWLAlgorithms/RFTesting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/RFTesting> <http://www.w3.org/2000/01/rdf-schema#label> "RF Testing"@en .
+<https://w3id.org/BIGOWLAlgorithms/RFTesting> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/SVM> <http://purl.org/dc/terms/description> "Trains a support vector machine classifier."@en .
+<https://w3id.org/BIGOWLAlgorithms/SVM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/SVM> <http://www.w3.org/2000/01/rdf-schema#label> "SVM"@en .
+<https://w3id.org/BIGOWLAlgorithms/SVM> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/SVMPredict> <http://purl.org/dc/terms/description> "Predicts with a support vector machine classifier."@en .
+<https://w3id.org/BIGOWLAlgorithms/SVMPredict> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/SVMPredict> <http://www.w3.org/2000/01/rdf-schema#label> "SVM Predict"@en .
+<https://w3id.org/BIGOWLAlgorithms/SVMPredict> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/SVMTesting> <http://purl.org/dc/terms/description> "Tests a support vector machine classifier."@en .
+<https://w3id.org/BIGOWLAlgorithms/SVMTesting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/SVMTesting> <http://www.w3.org/2000/01/rdf-schema#label> "SVM Testing"@en .
+<https://w3id.org/BIGOWLAlgorithms/SVMTesting> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm> <http://purl.org/dc/terms/description> "Tests a trained model."@en .
+<https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Testing Algorithm"@en .
+<https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm> <http://purl.org/dc/terms/description> "Runs in a remote service that is called through its API."@en .
+<https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Web Service Algorithm"@en .
+<https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm> .
+<https://w3id.org/BIGOWLAlgorithms/solves> <http://purl.org/dc/terms/description> "Problem that the algorithm solves."@en .
 <https://w3id.org/BIGOWLAlgorithms/solves> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLAlgorithms/solves> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLAlgorithms/Algorithm> .
-<https://w3id.org/BIGOWLAlgorithms/solves> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLProblems/Problem> .
-<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm> .
-<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm> .
-<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/Algorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/Algorithm> <http://purl.org/dc/terms/description> "Covers algorithms used to solve Problems"@en .
-<https://w3id.org/BIGOWLAlgorithms/Algorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Algorithm"@en .
-<https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/DTC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/DTC> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/DTCPredict> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/DTCPredict> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/DTCTesting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/DTCTesting> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/Algorithm> .
-<https://w3id.org/BIGOWLAlgorithms/DataCollectionAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/DataCollectionAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/Algorithm> .
-<https://w3id.org/BIGOWLAlgorithms/DataFlowAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/DataFlowAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/Algorithm> .
-<https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/Algorithm> .
-<https://w3id.org/BIGOWLAlgorithms/DataSinkAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/DataSinkAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/Algorithm> .
-<https://w3id.org/BIGOWLAlgorithms/KNN> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/KNN> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/KNNPredict> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/KNNPredict> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/KNNTesting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/KNNTesting> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/RF> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/RF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/RFPredict> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/RFPredict> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/RFTesting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/RFTesting> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/SVM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/SVM> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/SVMPredict> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/SVMPredict> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/SVMTesting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/SVMTesting> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm> .
-<https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm> .
-<https://w3id.org/BIGOWLProblems/Problem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> <http://purl.org/dc/terms/description> "Predicts the class of new data with a trained classifier."@en .
-<https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Classification Predicting Algorithm"@en .
-<https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> <http://purl.org/dc/terms/description> "Measures how well a classifier works."@en .
-<https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Classification Testing Algorithm"@en .
-<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM> <http://purl.org/dc/terms/description> "Trains a network that combines convolutional and LSTM layers."@en .
-<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM> <http://www.w3.org/2000/01/rdf-schema#label> "Conv Net LSTM"@en .
-<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict> <http://purl.org/dc/terms/description> "Predicts with a network that combines convolutional and LSTM layers."@en .
-<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict> <http://www.w3.org/2000/01/rdf-schema#label> "Conv Net LSTMPredict"@en .
-<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting> <http://purl.org/dc/terms/description> "Tests a network that combines convolutional and LSTM layers."@en .
-<https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting> <http://www.w3.org/2000/01/rdf-schema#label> "Conv Net LSTMTesting"@en .
-<https://w3id.org/BIGOWLAlgorithms/DTC> <http://purl.org/dc/terms/description> "Trains a decision tree classifier."@en .
-<https://w3id.org/BIGOWLAlgorithms/DTC> <http://www.w3.org/2000/01/rdf-schema#label> "DTC"@en .
-<https://w3id.org/BIGOWLAlgorithms/DTCPredict> <http://purl.org/dc/terms/description> "Predicts with a decision tree classifier."@en .
-<https://w3id.org/BIGOWLAlgorithms/DTCPredict> <http://www.w3.org/2000/01/rdf-schema#label> "DTCPredict"@en .
-<https://w3id.org/BIGOWLAlgorithms/DTCTesting> <http://purl.org/dc/terms/description> "Tests a decision tree classifier."@en .
-<https://w3id.org/BIGOWLAlgorithms/DTCTesting> <http://www.w3.org/2000/01/rdf-schema#label> "DTCTesting"@en .
-<https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm> <http://purl.org/dc/terms/description> "Analyses data."@en .
-<https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Data Analysing Algorithm"@en .
-<https://w3id.org/BIGOWLAlgorithms/DataCollectionAlgorithm> <http://purl.org/dc/terms/description> "Obtains the data that the workflow uses."@en .
-<https://w3id.org/BIGOWLAlgorithms/DataCollectionAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Data Collection Algorithm"@en .
-<https://w3id.org/BIGOWLAlgorithms/DataFlowAlgorithm> <http://purl.org/dc/terms/description> "Controls how the data move through the workflow."@en .
-<https://w3id.org/BIGOWLAlgorithms/DataFlowAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Data Flow Algorithm"@en .
-<https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm> <http://purl.org/dc/terms/description> "Cleans, transforms or combines data."@en .
-<https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Data Processing Algorithm"@en .
-<https://w3id.org/BIGOWLAlgorithms/DataSinkAlgorithm> <http://purl.org/dc/terms/description> "Stores or displays the results."@en .
-<https://w3id.org/BIGOWLAlgorithms/DataSinkAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Data Sink Algorithm"@en .
-<https://w3id.org/BIGOWLAlgorithms/KNN> <http://purl.org/dc/terms/description> "Trains a k-nearest neighbours classifier."@en .
-<https://w3id.org/BIGOWLAlgorithms/KNN> <http://www.w3.org/2000/01/rdf-schema#label> "KNN"@en .
-<https://w3id.org/BIGOWLAlgorithms/KNNPredict> <http://purl.org/dc/terms/description> "Predicts with a k-nearest neighbours classifier."@en .
-<https://w3id.org/BIGOWLAlgorithms/KNNPredict> <http://www.w3.org/2000/01/rdf-schema#label> "KNNPredict"@en .
-<https://w3id.org/BIGOWLAlgorithms/KNNTesting> <http://purl.org/dc/terms/description> "Tests a k-nearest neighbours classifier."@en .
-<https://w3id.org/BIGOWLAlgorithms/KNNTesting> <http://www.w3.org/2000/01/rdf-schema#label> "KNNTesting"@en .
-<https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm> <http://purl.org/dc/terms/description> "Predicts with a trained model."@en .
-<https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Predicting Algorithm"@en .
-<https://w3id.org/BIGOWLAlgorithms/RF> <http://purl.org/dc/terms/description> "Trains a random forest classifier."@en .
-<https://w3id.org/BIGOWLAlgorithms/RF> <http://www.w3.org/2000/01/rdf-schema#label> "RF"@en .
-<https://w3id.org/BIGOWLAlgorithms/RFPredict> <http://purl.org/dc/terms/description> "Predicts with a random forest classifier."@en .
-<https://w3id.org/BIGOWLAlgorithms/RFPredict> <http://www.w3.org/2000/01/rdf-schema#label> "RFPredict"@en .
-<https://w3id.org/BIGOWLAlgorithms/RFTesting> <http://purl.org/dc/terms/description> "Tests a random forest classifier."@en .
-<https://w3id.org/BIGOWLAlgorithms/RFTesting> <http://www.w3.org/2000/01/rdf-schema#label> "RFTesting"@en .
-<https://w3id.org/BIGOWLAlgorithms/SVM> <http://purl.org/dc/terms/description> "Trains a support vector machine classifier."@en .
-<https://w3id.org/BIGOWLAlgorithms/SVM> <http://www.w3.org/2000/01/rdf-schema#label> "SVM"@en .
-<https://w3id.org/BIGOWLAlgorithms/SVMPredict> <http://purl.org/dc/terms/description> "Predicts with a support vector machine classifier."@en .
-<https://w3id.org/BIGOWLAlgorithms/SVMPredict> <http://www.w3.org/2000/01/rdf-schema#label> "SVMPredict"@en .
-<https://w3id.org/BIGOWLAlgorithms/SVMTesting> <http://purl.org/dc/terms/description> "Tests a support vector machine classifier."@en .
-<https://w3id.org/BIGOWLAlgorithms/SVMTesting> <http://www.w3.org/2000/01/rdf-schema#label> "SVMTesting"@en .
-<https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm> <http://purl.org/dc/terms/description> "Tests a trained model."@en .
-<https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Testing Algorithm"@en .
-<https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm> <http://purl.org/dc/terms/description> "Runs in a remote service that is called through its API."@en .
-<https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Web Service Algorithm"@en .
 <https://w3id.org/BIGOWLAlgorithms/solves> <http://www.w3.org/2000/01/rdf-schema#label> "solves"@en .
-<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/dc/terms/modified> "2026-12-23T12:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://w3id.org/BIGOWLAlgorithms> <http://www.w3.org/2002/07/owl#versionInfo> "1.1.0" .
+<https://w3id.org/BIGOWLAlgorithms/solves> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLProblems/Problem> .
+<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/dc/terms/created> "2022-07-14T09:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/dc/terms/creator> "Khaos Research" .
+<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/dc/terms/description> "This ontology classifies the algorithms that the components of a workflow run. It has five main subclasses, one for each kind of component: data collection, data processing, data analysis, data flow and data sink. Data analysis includes the machine learning algorithms that train, test and apply classifiers, some of which come from DMOP. The property solves links an algorithm with a problem of BIGOWLProblems." .
+<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/dc/terms/license> <https://opensource.org/licenses/MIT> .
+<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/dc/terms/modified> "2026-12-23T23:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/dc/terms/publisher> "Khaos Research" .
+<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/dc/terms/rights> "(c) Khaos Research" .
+<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/dc/terms/title> "BIGOWLAlgorithms" .
+<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/vocab/vann/preferredNamespacePrefix> "BIGOWLAlgorithms" .
+<https://w3id.org/BIGOWLAlgorithms> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/BIGOWLAlgorithms/" .
+<https://w3id.org/BIGOWLAlgorithms> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://w3id.org/BIGOWLAlgorithms> <http://www.w3.org/2000/01/rdf-schema#label> "BIGOWLAlgorithms Ontology" .
+<https://w3id.org/BIGOWLAlgorithms> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/BIGOWLProblems> .
+<https://w3id.org/BIGOWLAlgorithms> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/BIGOWLAlgorithms> .
+<https://w3id.org/BIGOWLAlgorithms> <http://www.w3.org/2002/07/owl#versionInfo> "1.2.0" .
 <https://w3id.org/BIGOWLProblems/Problem> <http://purl.org/dc/terms/description> "Problem that an algorithm solves."@en .
+<https://w3id.org/BIGOWLProblems/Problem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/BIGOWLProblems/Problem> <http://www.w3.org/2000/01/rdf-schema#label> "Problem"@en .

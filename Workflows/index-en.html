@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/BIGOWLWorkflows","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/BIGOWLWorkflows","name":"BIGOWLWorkflows", "headline":"This ontology is used to guide the correct orchestration of a workflow, including elements like tasks, components, parameters, etc. This ontology imports BIGOWLData and BIGOWLAlgorithms to define all the pieces in a workflow.", "dateReleased":"2022-07-14T09:00:00", "dateModified":"2026-12-23T12:00:00", "version":"1.1.0", "license":"https://opensource.org/licenses/MIT", "author":[{"@type":"Person","name":"Khaos Research"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/BIGOWLWorkflows/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/BIGOWLWorkflows/","name":"BIGOWLWorkflows", "headline":"This ontology is used to guide the correct orchestration of a workflow, including elements like tasks, components, parameters, etc. This ontology imports BIGOWLData and BIGOWLAlgorithms to define all the pieces in a workflow.", "dateReleased":"2022-07-14T09:00:00", "dateModified":"2026-12-23T23:00:00", "version":"1.2.0", "license":"https://opensource.org/licenses/MIT", "author":[{"@type":"Person","name":"Khaos Research"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -70,22 +70,25 @@ $(function(){
 
 
 <dl>
-<dt>Modified on: 2026-12-23T12:00:00</dt>
+<dt>Modified on: 2026-12-23T23:00:00</dt>
 <dt>This version:</dt>
 <dd><a href="https://w3id.org/BIGOWLWorkflows">https://w3id.org/BIGOWLWorkflows</a></dd>
 <dt>Latest version:</dt>
 <dd><a href="https://w3id.org/BIGOWLWorkflows">https://w3id.org/BIGOWLWorkflows</a></dd>
 <dt>Revision:</dt>
-<dd>1.1.0</dd>
+<dd>1.2.0</dd>
 <dt>Authors:</dt>
 <dd>Khaos Research</dd>
 
 <dt>Publisher:</dt>
 <dd>Khaos Research</dd>
+<dt>Imported Ontologies:</dt>
+<dd><a href="https://w3id.org/BIGOWLAlgorithms">BIGOWLAlgorithms</a></dd><dd><a href="https://w3id.org/BIGOWLData">BIGOWLData</a></dd><dd><a href="https://w3id.org/BIGOWLProblems">BIGOWLProblems</a></dd>
+
 <dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/badge/License-https://opensource.org/licenses/MIT-blue.svg" alt="https://opensource.org/licenses/MIT" /></a>
 </dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
 <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd><dt>Cite as:</dt>
-<dd>Khaos Research. BIGOWLWorkflows. Revision: 1.1.0. Retrieved from: https://w3id.org/BIGOWLWorkflows</dd>
+<dd>Khaos Research. BIGOWLWorkflows. Revision: 1.2.0. Retrieved from: https://w3id.org/BIGOWLWorkflows</dd>
 </dl>
 
 <a href="provenance/provenance-en.html" target="_blank">Provenance of this page</a><hr/>
@@ -137,240 +140,254 @@ This ontology has the following classes and properties.</span>
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     class="hlist">
    <li>
+      <a href="#http://purl.org/net/opmv/ns#Agent" title="http://purl.org/net/opmv/ns#Agent">Agent</a>
+   </li>
+   <li>
       <a href="#https://w3id.org/BIGOWLAlgorithms/Algorithm" title="https://w3id.org/BIGOWLAlgorithms/Algorithm">Algorithm</a>
    </li>
    <li>
-      <a href="#/Channel" title="https://w3id.org/BIGOWLWorkflows/Channel">Channel</a>
+      <a href="#Channel" title="https://w3id.org/BIGOWLWorkflows/Channel">Channel</a>
    </li>
    <li>
-      <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a>
+      <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a>
    </li>
    <li>
-      <a href="#/Connection" title="https://w3id.org/BIGOWLWorkflows/Connection">Connection</a>
+      <a href="#Connection" title="https://w3id.org/BIGOWLWorkflows/Connection">Connection</a>
    </li>
    <li>
       <a href="#https://w3id.org/BIGOWLData/Data" title="https://w3id.org/BIGOWLData/Data">Data</a>
    </li>
    <li>
-      <a href="#/DataAnalysing" title="https://w3id.org/BIGOWLWorkflows/DataAnalysing">Data Analysing</a>
+      <a href="#DataAnalysing" title="https://w3id.org/BIGOWLWorkflows/DataAnalysing">Data Analysing</a>
    </li>
    <li>
-      <a href="#/DataCollection" title="https://w3id.org/BIGOWLWorkflows/DataCollection">Data Collection</a>
+      <a href="#DataCollection" title="https://w3id.org/BIGOWLWorkflows/DataCollection">Data Collection</a>
    </li>
    <li>
-      <a href="#/DataFlow" title="https://w3id.org/BIGOWLWorkflows/DataFlow">Data Flow</a>
+      <a href="#DataFlow" title="https://w3id.org/BIGOWLWorkflows/DataFlow">Data Flow</a>
    </li>
    <li>
-      <a href="#/DataIngestion" title="https://w3id.org/BIGOWLWorkflows/DataIngestion">Data Ingestion</a>
+      <a href="#DataIngestion" title="https://w3id.org/BIGOWLWorkflows/DataIngestion">Data Ingestion</a>
    </li>
    <li>
-      <a href="#/DataMining" title="https://w3id.org/BIGOWLWorkflows/DataMining">Data Mining</a>
+      <a href="#DataMining" title="https://w3id.org/BIGOWLWorkflows/DataMining">Data Mining</a>
    </li>
    <li>
-      <a href="#/DataProcessing" title="https://w3id.org/BIGOWLWorkflows/DataProcessing">Data Processing</a>
+      <a href="#DataProcessing" title="https://w3id.org/BIGOWLWorkflows/DataProcessing">Data Processing</a>
    </li>
    <li>
-      <a href="#/DataSink" title="https://w3id.org/BIGOWLWorkflows/DataSink">Data Sink</a>
+      <a href="#DataSink" title="https://w3id.org/BIGOWLWorkflows/DataSink">Data Sink</a>
    </li>
    <li>
-      <a href="#/DataTransform" title="https://w3id.org/BIGOWLWorkflows/DataTransform">Data Transform</a>
+      <a href="#DataTransform" title="https://w3id.org/BIGOWLWorkflows/DataTransform">Data Transform</a>
    </li>
    <li>
       <a href="#https://w3id.org/BIGOWLData/DataType" title="https://w3id.org/BIGOWLData/DataType">Data Type</a>
    </li>
    <li>
-      <a href="#/Implementation" title="https://w3id.org/BIGOWLWorkflows/Implementation">Implementation</a>
+      <a href="#Implementation" title="https://w3id.org/BIGOWLWorkflows/Implementation">Implementation</a>
    </li>
    <li>
-      <a href="#/InputPort" title="https://w3id.org/BIGOWLWorkflows/InputPort">Input port</a>
+      <a href="#InputPort" title="https://w3id.org/BIGOWLWorkflows/InputPort">Input port</a>
    </li>
    <li>
-      <a href="#/MachineLearning"
+      <a href="#MachineLearning"
          title="https://w3id.org/BIGOWLWorkflows/MachineLearning">Machine Learning</a>
    </li>
    <li>
-      <a href="#/OutputPort" title="https://w3id.org/BIGOWLWorkflows/OutputPort">Output port</a>
+      <a href="#OutputPort" title="https://w3id.org/BIGOWLWorkflows/OutputPort">Output port</a>
    </li>
    <li>
-      <a href="#/Port" title="https://w3id.org/BIGOWLWorkflows/Port">Port</a>
+      <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
+         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a>
    </li>
    <li>
-      <a href="#/RemoveOutlier" title="https://w3id.org/BIGOWLWorkflows/RemoveOutlier">Remove Outlier</a>
+      <a href="#Port" title="https://w3id.org/BIGOWLWorkflows/Port">Port</a>
    </li>
    <li>
-      <a href="#/Split" title="https://w3id.org/BIGOWLWorkflows/Split">Split</a>
+      <a href="#RemoveOutlier" title="https://w3id.org/BIGOWLWorkflows/RemoveOutlier">Remove Outlier</a>
    </li>
    <li>
-      <a href="#/SplitShuffle" title="https://w3id.org/BIGOWLWorkflows/SplitShuffle">Split Shuffle</a>
+      <a href="#Split" title="https://w3id.org/BIGOWLWorkflows/Split">Split</a>
    </li>
    <li>
-      <a href="#/Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a>
+      <a href="#SplitShuffle" title="https://w3id.org/BIGOWLWorkflows/SplitShuffle">Split Shuffle</a>
    </li>
    <li>
-      <a href="#/WebService" title="https://w3id.org/BIGOWLWorkflows/WebService">Web Service</a>
+      <a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a>
+   </li>
+   <li>
+      <a href="#WebService" title="https://w3id.org/BIGOWLWorkflows/WebService">Web Service</a>
+   </li>
+   <li>
+      <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"
+         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow">Workflow</a>
+   </li>
+   <li>
+      <a href="#http://www.opmw.org/ontology/WorkflowTemplate" title="http://www.opmw.org/ontology/WorkflowTemplate">Workflow Template</a>
    </li>
 </ul><h4>Object Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     class="hlist">
    <li>
-      <a href="#/carriesData" title="https://w3id.org/BIGOWLWorkflows/carriesData">carries data</a>
+      <a href="#carriesData" title="https://w3id.org/BIGOWLWorkflows/carriesData">carries data</a>
    </li>
    <li>
-      <a href="#/connectedTo" title="https://w3id.org/BIGOWLWorkflows/connectedTo">connected to</a>
+      <a href="#connectedTo" title="https://w3id.org/BIGOWLWorkflows/connectedTo">connected to</a>
    </li>
    <li>
-      <a href="#/correspondsToTemplate"
+      <a href="#correspondsToTemplate"
          title="https://w3id.org/BIGOWLWorkflows/correspondsToTemplate">corresponds to template</a>
    </li>
    <li>
-      <a href="#/fromPort" title="https://w3id.org/BIGOWLWorkflows/fromPort">from port</a>
+      <a href="#fromPort" title="https://w3id.org/BIGOWLWorkflows/fromPort">from port</a>
    </li>
    <li>
-      <a href="#/fromTask" title="https://w3id.org/BIGOWLWorkflows/fromTask">from task</a>
+      <a href="#fromTask" title="https://w3id.org/BIGOWLWorkflows/fromTask">from task</a>
    </li>
    <li>
-      <a href="#/hasAlgorithm" title="https://w3id.org/BIGOWLWorkflows/hasAlgorithm">has algorithm</a>
+      <a href="#hasAlgorithm" title="https://w3id.org/BIGOWLWorkflows/hasAlgorithm">has algorithm</a>
    </li>
    <li>
-      <a href="#/hasChannelOutput"
+      <a href="#hasChannelOutput"
          title="https://w3id.org/BIGOWLWorkflows/hasChannelOutput">has channel output</a>
    </li>
    <li>
-      <a href="#/hasComponent" title="https://w3id.org/BIGOWLWorkflows/hasComponent">has component</a>
+      <a href="#hasComponent" title="https://w3id.org/BIGOWLWorkflows/hasComponent">has component</a>
    </li>
    <li>
-      <a href="#/hasConnection" title="https://w3id.org/BIGOWLWorkflows/hasConnection">has connection</a>
+      <a href="#hasConnection" title="https://w3id.org/BIGOWLWorkflows/hasConnection">has connection</a>
    </li>
    <li>
-      <a href="#/hasDataType" title="https://w3id.org/BIGOWLWorkflows/hasDataType">has data type</a>
+      <a href="#hasDataType" title="https://w3id.org/BIGOWLWorkflows/hasDataType">has data type</a>
    </li>
    <li>
-      <a href="#/hasImplementation"
+      <a href="#hasImplementation"
          title="https://w3id.org/BIGOWLWorkflows/hasImplementation">has implementation</a>
    </li>
    <li>
-      <a href="#/hasInputPort" title="https://w3id.org/BIGOWLWorkflows/hasInputPort">has input port</a>
+      <a href="#hasInputPort" title="https://w3id.org/BIGOWLWorkflows/hasInputPort">has input port</a>
    </li>
    <li>
-      <a href="#/hasOutputPort" title="https://w3id.org/BIGOWLWorkflows/hasOutputPort">has output port</a>
+      <a href="#hasOutputPort" title="https://w3id.org/BIGOWLWorkflows/hasOutputPort">has output port</a>
    </li>
    <li>
-      <a href="#/hasParameter" title="https://w3id.org/BIGOWLWorkflows/hasParameter">has parameter</a>
+      <a href="#hasParameter" title="https://w3id.org/BIGOWLWorkflows/hasParameter">has parameter</a>
    </li>
    <li>
-      <a href="#/hasTask" title="https://w3id.org/BIGOWLWorkflows/hasTask">has task</a>
+      <a href="#hasTask" title="https://w3id.org/BIGOWLWorkflows/hasTask">has task</a>
    </li>
    <li>
-      <a href="#/instanceParameterOf"
+      <a href="#instanceParameterOf"
          title="https://w3id.org/BIGOWLWorkflows/instanceParameterOf">instance parameter of</a>
    </li>
    <li>
-      <a href="#/isAVersionOf" title="https://w3id.org/BIGOWLWorkflows/isAVersionOf">is aversion of</a>
+      <a href="#isAVersionOf" title="https://w3id.org/BIGOWLWorkflows/isAVersionOf">is a version of</a>
    </li>
    <li>
-      <a href="#/namesColumnOf" title="https://w3id.org/BIGOWLWorkflows/namesColumnOf">names column of</a>
+      <a href="#namesColumnOf" title="https://w3id.org/BIGOWLWorkflows/namesColumnOf">names column of</a>
    </li>
    <li>
-      <a href="#/portDataClass" title="https://w3id.org/BIGOWLWorkflows/portDataClass">port data class</a>
+      <a href="#portDataClass" title="https://w3id.org/BIGOWLWorkflows/portDataClass">port data class</a>
    </li>
    <li>
-      <a href="#/specifiesInputClass"
+      <a href="#specifiesInputClass"
          title="https://w3id.org/BIGOWLWorkflows/specifiesInputClass">specifies input class</a>
    </li>
    <li>
-      <a href="#/specifiesOutputClass"
+      <a href="#specifiesOutputClass"
          title="https://w3id.org/BIGOWLWorkflows/specifiesOutputClass">specifies output class</a>
    </li>
    <li>
-      <a href="#/toPort" title="https://w3id.org/BIGOWLWorkflows/toPort">to port</a>
+      <a href="#toPort" title="https://w3id.org/BIGOWLWorkflows/toPort">to port</a>
    </li>
    <li>
-      <a href="#/toTask" title="https://w3id.org/BIGOWLWorkflows/toTask">to task</a>
+      <a href="#toTask" title="https://w3id.org/BIGOWLWorkflows/toTask">to task</a>
    </li>
    <li>
-      <a href="#/wasLaunchedBy" title="https://w3id.org/BIGOWLWorkflows/wasLaunchedBy">was launched by</a>
+      <a href="#wasLaunchedBy" title="https://w3id.org/BIGOWLWorkflows/wasLaunchedBy">was launched by</a>
    </li>
 </ul><h4>Data Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     class="hlist">
    <li>
-      <a href="#/allowedValue" title="https://w3id.org/BIGOWLWorkflows/allowedValue">allowed value</a>
+      <a href="#allowedValue" title="https://w3id.org/BIGOWLWorkflows/allowedValue">allowed value</a>
    </li>
    <li>
-      <a href="#/className" title="https://w3id.org/BIGOWLWorkflows/className">class name</a>
+      <a href="#className" title="https://w3id.org/BIGOWLWorkflows/className">class name</a>
    </li>
    <li>
-      <a href="#/classNameSerialized"
+      <a href="#classNameSerialized"
          title="https://w3id.org/BIGOWLWorkflows/classNameSerialized">class name serialized</a>
    </li>
    <li>
-      <a href="#/endedAt" title="https://w3id.org/BIGOWLWorkflows/endedAt">ended at</a>
+      <a href="#endedAt" title="https://w3id.org/BIGOWLWorkflows/endedAt">ended at</a>
    </li>
    <li>
-      <a href="#/hasDataValue" title="https://w3id.org/BIGOWLWorkflows/hasDataValue">has data value</a>
+      <a href="#hasDataValue" title="https://w3id.org/BIGOWLWorkflows/hasDataValue">has data value</a>
    </li>
    <li>
-      <a href="#/hasDefaultValue" title="https://w3id.org/BIGOWLWorkflows/hasDefaultValue">has default value</a>
+      <a href="#hasDefaultValue" title="https://w3id.org/BIGOWLWorkflows/hasDefaultValue">has default value</a>
    </li>
    <li>
-      <a href="#/hasDocumentation"
+      <a href="#hasDocumentation"
          title="https://w3id.org/BIGOWLWorkflows/hasDocumentation">has documentation</a>
    </li>
    <li>
-      <a href="#/hasListValue" title="https://w3id.org/BIGOWLWorkflows/hasListValue">has list value</a>
+      <a href="#hasListValue" title="https://w3id.org/BIGOWLWorkflows/hasListValue">has list value</a>
    </li>
    <li>
-      <a href="#/hasName" title="https://w3id.org/BIGOWLWorkflows/hasName">has name</a>
+      <a href="#hasName" title="https://w3id.org/BIGOWLWorkflows/hasName">has name</a>
    </li>
    <li>
-      <a href="#/implementationLanguage"
+      <a href="#implementationLanguage"
          title="https://w3id.org/BIGOWLWorkflows/implementationLanguage">implementation language</a>
    </li>
    <li>
-      <a href="#/isCorrectWorkflow"
+      <a href="#isCorrectWorkflow"
          title="https://w3id.org/BIGOWLWorkflows/isCorrectWorkflow">is correct workflow</a>
    </li>
    <li>
-      <a href="#/isObligatory" title="https://w3id.org/BIGOWLWorkflows/isObligatory">is obligatory</a>
+      <a href="#isObligatory" title="https://w3id.org/BIGOWLWorkflows/isObligatory">is obligatory</a>
    </li>
    <li>
-      <a href="#/isRequiredPort" title="https://w3id.org/BIGOWLWorkflows/isRequiredPort">is required port</a>
+      <a href="#isRequiredPort" title="https://w3id.org/BIGOWLWorkflows/isRequiredPort">is required port</a>
    </li>
    <li>
-      <a href="#/maximumValue" title="https://w3id.org/BIGOWLWorkflows/maximumValue">maximum value</a>
+      <a href="#maximumValue" title="https://w3id.org/BIGOWLWorkflows/maximumValue">maximum value</a>
    </li>
    <li>
-      <a href="#/minimumValue" title="https://w3id.org/BIGOWLWorkflows/minimumValue">minimum value</a>
+      <a href="#minimumValue" title="https://w3id.org/BIGOWLWorkflows/minimumValue">minimum value</a>
    </li>
    <li>
-      <a href="#/module" title="https://w3id.org/BIGOWLWorkflows/module">module</a>
+      <a href="#module" title="https://w3id.org/BIGOWLWorkflows/module">module</a>
    </li>
    <li>
-      <a href="#/numTask" title="https://w3id.org/BIGOWLWorkflows/numTask">num task</a>
+      <a href="#numTask" title="https://w3id.org/BIGOWLWorkflows/numTask">num task</a>
    </li>
    <li>
-      <a href="#/numberOfInputs" title="https://w3id.org/BIGOWLWorkflows/numberOfInputs">number of inputs</a>
+      <a href="#numberOfInputs" title="https://w3id.org/BIGOWLWorkflows/numberOfInputs">number of inputs</a>
    </li>
    <li>
-      <a href="#/numberOfOutputs" title="https://w3id.org/BIGOWLWorkflows/numberOfOutputs">number of outputs</a>
+      <a href="#numberOfOutputs" title="https://w3id.org/BIGOWLWorkflows/numberOfOutputs">number of outputs</a>
    </li>
    <li>
-      <a href="#/order" title="https://w3id.org/BIGOWLWorkflows/order">order</a>
+      <a href="#order" title="https://w3id.org/BIGOWLWorkflows/order">order</a>
    </li>
    <li>
-      <a href="#/private" title="https://w3id.org/BIGOWLWorkflows/private">private</a>
+      <a href="#private" title="https://w3id.org/BIGOWLWorkflows/private">private</a>
    </li>
    <li>
-      <a href="#/range" title="https://w3id.org/BIGOWLWorkflows/range">range</a>
+      <a href="#range" title="https://w3id.org/BIGOWLWorkflows/range">range</a>
    </li>
    <li>
-      <a href="#/startedAt" title="https://w3id.org/BIGOWLWorkflows/startedAt">started at</a>
+      <a href="#startedAt" title="https://w3id.org/BIGOWLWorkflows/startedAt">started at</a>
    </li>
    <li>
-      <a href="#/version" title="https://w3id.org/BIGOWLWorkflows/version">version</a>
+      <a href="#version" title="https://w3id.org/BIGOWLWorkflows/version">version</a>
    </li>
    <li>
-      <a href="#/workflow" title="https://w3id.org/BIGOWLWorkflows/workflow">workflow</a>
+      <a href="#workflow" title="https://w3id.org/BIGOWLWorkflows/workflow">workflow</a>
    </li>
 </ul><h4>Annotation Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -442,31 +459,47 @@ This section provides details for each class and property defined by BIGOWLWorkf
 <div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="classes">
  <h3 id="classes-headline" class="list">Classes</h3>
  <ul class="hlist">
+  <li><a href="#http://purl.org/net/opmv/ns#Agent" title="http://purl.org/net/opmv/ns#Agent">Agent</a></li>
   <li><a href="#https://w3id.org/BIGOWLAlgorithms/Algorithm" title="https://w3id.org/BIGOWLAlgorithms/Algorithm">Algorithm</a></li>
-  <li><a href="#/Channel" title="https://w3id.org/BIGOWLWorkflows/Channel">Channel</a></li>
-  <li><a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a></li>
-  <li><a href="#/Connection" title="https://w3id.org/BIGOWLWorkflows/Connection">Connection</a></li>
+  <li><a href="#Channel" title="https://w3id.org/BIGOWLWorkflows/Channel">Channel</a></li>
+  <li><a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a></li>
+  <li><a href="#Connection" title="https://w3id.org/BIGOWLWorkflows/Connection">Connection</a></li>
   <li><a href="#https://w3id.org/BIGOWLData/Data" title="https://w3id.org/BIGOWLData/Data">Data</a></li>
-  <li><a href="#/DataAnalysing" title="https://w3id.org/BIGOWLWorkflows/DataAnalysing">Data Analysing</a></li>
-  <li><a href="#/DataCollection" title="https://w3id.org/BIGOWLWorkflows/DataCollection">Data Collection</a></li>
-  <li><a href="#/DataFlow" title="https://w3id.org/BIGOWLWorkflows/DataFlow">Data Flow</a></li>
-  <li><a href="#/DataIngestion" title="https://w3id.org/BIGOWLWorkflows/DataIngestion">Data Ingestion</a></li>
-  <li><a href="#/DataMining" title="https://w3id.org/BIGOWLWorkflows/DataMining">Data Mining</a></li>
-  <li><a href="#/DataProcessing" title="https://w3id.org/BIGOWLWorkflows/DataProcessing">Data Processing</a></li>
-  <li><a href="#/DataSink" title="https://w3id.org/BIGOWLWorkflows/DataSink">Data Sink</a></li>
-  <li><a href="#/DataTransform" title="https://w3id.org/BIGOWLWorkflows/DataTransform">Data Transform</a></li>
+  <li><a href="#DataAnalysing" title="https://w3id.org/BIGOWLWorkflows/DataAnalysing">Data Analysing</a></li>
+  <li><a href="#DataCollection" title="https://w3id.org/BIGOWLWorkflows/DataCollection">Data Collection</a></li>
+  <li><a href="#DataFlow" title="https://w3id.org/BIGOWLWorkflows/DataFlow">Data Flow</a></li>
+  <li><a href="#DataIngestion" title="https://w3id.org/BIGOWLWorkflows/DataIngestion">Data Ingestion</a></li>
+  <li><a href="#DataMining" title="https://w3id.org/BIGOWLWorkflows/DataMining">Data Mining</a></li>
+  <li><a href="#DataProcessing" title="https://w3id.org/BIGOWLWorkflows/DataProcessing">Data Processing</a></li>
+  <li><a href="#DataSink" title="https://w3id.org/BIGOWLWorkflows/DataSink">Data Sink</a></li>
+  <li><a href="#DataTransform" title="https://w3id.org/BIGOWLWorkflows/DataTransform">Data Transform</a></li>
   <li><a href="#https://w3id.org/BIGOWLData/DataType" title="https://w3id.org/BIGOWLData/DataType">Data Type</a></li>
-  <li><a href="#/Implementation" title="https://w3id.org/BIGOWLWorkflows/Implementation">Implementation</a></li>
-  <li><a href="#/InputPort" title="https://w3id.org/BIGOWLWorkflows/InputPort">Input port</a></li>
-  <li><a href="#/MachineLearning" title="https://w3id.org/BIGOWLWorkflows/MachineLearning">Machine Learning</a></li>
-  <li><a href="#/OutputPort" title="https://w3id.org/BIGOWLWorkflows/OutputPort">Output port</a></li>
-  <li><a href="#/Port" title="https://w3id.org/BIGOWLWorkflows/Port">Port</a></li>
-  <li><a href="#/RemoveOutlier" title="https://w3id.org/BIGOWLWorkflows/RemoveOutlier">Remove Outlier</a></li>
-  <li><a href="#/Split" title="https://w3id.org/BIGOWLWorkflows/Split">Split</a></li>
-  <li><a href="#/SplitShuffle" title="https://w3id.org/BIGOWLWorkflows/SplitShuffle">Split Shuffle</a></li>
-  <li><a href="#/Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a></li>
-  <li><a href="#/WebService" title="https://w3id.org/BIGOWLWorkflows/WebService">Web Service</a></li>
+  <li><a href="#Implementation" title="https://w3id.org/BIGOWLWorkflows/Implementation">Implementation</a></li>
+  <li><a href="#InputPort" title="https://w3id.org/BIGOWLWorkflows/InputPort">Input port</a></li>
+  <li><a href="#MachineLearning" title="https://w3id.org/BIGOWLWorkflows/MachineLearning">Machine Learning</a></li>
+  <li><a href="#OutputPort" title="https://w3id.org/BIGOWLWorkflows/OutputPort">Output port</a></li>
+  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a></li>
+  <li><a href="#Port" title="https://w3id.org/BIGOWLWorkflows/Port">Port</a></li>
+  <li><a href="#RemoveOutlier" title="https://w3id.org/BIGOWLWorkflows/RemoveOutlier">Remove Outlier</a></li>
+  <li><a href="#Split" title="https://w3id.org/BIGOWLWorkflows/Split">Split</a></li>
+  <li><a href="#SplitShuffle" title="https://w3id.org/BIGOWLWorkflows/SplitShuffle">Split Shuffle</a></li>
+  <li><a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a></li>
+  <li><a href="#WebService" title="https://w3id.org/BIGOWLWorkflows/WebService">Web Service</a></li>
+  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow">Workflow</a></li>
+  <li><a href="#http://www.opmw.org/ontology/WorkflowTemplate" title="http://www.opmw.org/ontology/WorkflowTemplate">Workflow Template</a></li>
  </ul>
+ <div class="entity" id="http://purl.org/net/opmv/ns#Agent">
+  <h3>Agent<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.org/net/opmv/ns#Agent</p>
+  <dl class="description">
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#wasLaunchedBy" title="https://w3id.org/BIGOWLWorkflows/wasLaunchedBy">was launched by</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="https://w3id.org/BIGOWLAlgorithms/Algorithm">
   <h3>Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/Algorithm</p>
@@ -475,11 +508,11 @@ This section provides details for each class and property defined by BIGOWLWorkf
     is in range of
    </dt>
    <dd>
-    <a href="#/hasAlgorithm" title="https://w3id.org/BIGOWLWorkflows/hasAlgorithm">has algorithm</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#hasAlgorithm" title="https://w3id.org/BIGOWLWorkflows/hasAlgorithm">has algorithm</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Channel">
+ <div class="entity" id="Channel">
   <h3>Channel<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/Channel</p>
   <div class="comment">
@@ -490,17 +523,17 @@ This section provides details for each class and property defined by BIGOWLWorkf
     is in domain of
    </dt>
    <dd>
-    <a href="#/classNameSerialized" title="https://w3id.org/BIGOWLWorkflows/classNameSerialized">class name serialized</a> <sup class="type-dp" title="data property">dp</sup>
+    <a href="#classNameSerialized" title="https://w3id.org/BIGOWLWorkflows/classNameSerialized">class name serialized</a> <sup class="type-dp" title="data property">dp</sup>
    </dd>
    <dt>
     is in range of
    </dt>
    <dd>
-    <a href="#/hasChannelOutput" title="https://w3id.org/BIGOWLWorkflows/hasChannelOutput">has channel output</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#hasChannelOutput" title="https://w3id.org/BIGOWLWorkflows/hasChannelOutput">has channel output</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Component">
+ <div class="entity" id="Component">
   <h3>Component<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/Component</p>
   <dl class="description">
@@ -508,23 +541,23 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has sub-classes
    </dt>
    <dd>
-    <a href="#/DataAnalysing" title="https://w3id.org/BIGOWLWorkflows/DataAnalysing">Data Analysing</a> <sup class="type-c" title="class">c</sup>, <a href="#/DataCollection" title="https://w3id.org/BIGOWLWorkflows/DataCollection">Data Collection</a> <sup class="type-c" title="class">c</sup>, <a href="#/DataFlow" title="https://w3id.org/BIGOWLWorkflows/DataFlow">Data Flow</a> <sup class="type-c" title="class">c</sup>, <a href="#/DataProcessing" title="https://w3id.org/BIGOWLWorkflows/DataProcessing">Data Processing</a> <sup class="type-c" title="class">c</sup>, <a href="#/DataSink" title="https://w3id.org/BIGOWLWorkflows/DataSink">Data Sink</a> <sup class="type-c" title="class">c</sup>
+    <a href="#DataAnalysing" title="https://w3id.org/BIGOWLWorkflows/DataAnalysing">Data Analysing</a> <sup class="type-c" title="class">c</sup>, <a href="#DataCollection" title="https://w3id.org/BIGOWLWorkflows/DataCollection">Data Collection</a> <sup class="type-c" title="class">c</sup>, <a href="#DataFlow" title="https://w3id.org/BIGOWLWorkflows/DataFlow">Data Flow</a> <sup class="type-c" title="class">c</sup>, <a href="#DataProcessing" title="https://w3id.org/BIGOWLWorkflows/DataProcessing">Data Processing</a> <sup class="type-c" title="class">c</sup>, <a href="#DataSink" title="https://w3id.org/BIGOWLWorkflows/DataSink">Data Sink</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     is in domain of
    </dt>
    <dd>
-    <a href="#/hasAlgorithm" title="https://w3id.org/BIGOWLWorkflows/hasAlgorithm">has algorithm</a> <sup class="type-op" title="object property">op</sup>, <a href="#/hasImplementation" title="https://w3id.org/BIGOWLWorkflows/hasImplementation">has implementation</a> <sup class="type-op" title="object property">op</sup>, <a href="#/hasInputPort" title="https://w3id.org/BIGOWLWorkflows/hasInputPort">has input port</a> <sup class="type-op" title="object property">op</sup>, <a href="#/hasOutputPort" title="https://w3id.org/BIGOWLWorkflows/hasOutputPort">has output port</a> <sup class="type-op" title="object property">op</sup>, <a href="#/hasParameter" title="https://w3id.org/BIGOWLWorkflows/hasParameter">has parameter</a> <sup class="type-op" title="object property">op</sup>, <a href="#/isAVersionOf" title="https://w3id.org/BIGOWLWorkflows/isAVersionOf">is aversion of</a> <sup class="type-op" title="object property">op</sup>, <a href="#/numberOfInputs" title="https://w3id.org/BIGOWLWorkflows/numberOfInputs">number of inputs</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/numberOfOutputs" title="https://w3id.org/BIGOWLWorkflows/numberOfOutputs">number of outputs</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/specifiesInputClass" title="https://w3id.org/BIGOWLWorkflows/specifiesInputClass">specifies input class</a> <sup class="type-op" title="object property">op</sup>, <a href="#/specifiesOutputClass" title="https://w3id.org/BIGOWLWorkflows/specifiesOutputClass">specifies output class</a> <sup class="type-op" title="object property">op</sup>, <a href="#/version" title="https://w3id.org/BIGOWLWorkflows/version">version</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/workflow" title="https://w3id.org/BIGOWLWorkflows/workflow">workflow</a> <sup class="type-dp" title="data property">dp</sup>
+    <a href="#hasAlgorithm" title="https://w3id.org/BIGOWLWorkflows/hasAlgorithm">has algorithm</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasImplementation" title="https://w3id.org/BIGOWLWorkflows/hasImplementation">has implementation</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasInputPort" title="https://w3id.org/BIGOWLWorkflows/hasInputPort">has input port</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasOutputPort" title="https://w3id.org/BIGOWLWorkflows/hasOutputPort">has output port</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasParameter" title="https://w3id.org/BIGOWLWorkflows/hasParameter">has parameter</a> <sup class="type-op" title="object property">op</sup>, <a href="#isAVersionOf" title="https://w3id.org/BIGOWLWorkflows/isAVersionOf">is a version of</a> <sup class="type-op" title="object property">op</sup>, <a href="#numberOfInputs" title="https://w3id.org/BIGOWLWorkflows/numberOfInputs">number of inputs</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#numberOfOutputs" title="https://w3id.org/BIGOWLWorkflows/numberOfOutputs">number of outputs</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#specifiesInputClass" title="https://w3id.org/BIGOWLWorkflows/specifiesInputClass">specifies input class</a> <sup class="type-op" title="object property">op</sup>, <a href="#specifiesOutputClass" title="https://w3id.org/BIGOWLWorkflows/specifiesOutputClass">specifies output class</a> <sup class="type-op" title="object property">op</sup>, <a href="#version" title="https://w3id.org/BIGOWLWorkflows/version">version</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#workflow" title="https://w3id.org/BIGOWLWorkflows/workflow">workflow</a> <sup class="type-dp" title="data property">dp</sup>
    </dd>
    <dt>
     is in range of
    </dt>
    <dd>
-    <a href="#/hasComponent" title="https://w3id.org/BIGOWLWorkflows/hasComponent">has component</a> <sup class="type-op" title="object property">op</sup>, <a href="#/isAVersionOf" title="https://w3id.org/BIGOWLWorkflows/isAVersionOf">is aversion of</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#hasComponent" title="https://w3id.org/BIGOWLWorkflows/hasComponent">has component</a> <sup class="type-op" title="object property">op</sup>, <a href="#isAVersionOf" title="https://w3id.org/BIGOWLWorkflows/isAVersionOf">is a version of</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Connection">
+ <div class="entity" id="Connection">
   <h3>Connection<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/Connection</p>
   <dl class="description">
@@ -532,13 +565,13 @@ This section provides details for each class and property defined by BIGOWLWorkf
     is in domain of
    </dt>
    <dd>
-    <a href="#/carriesData" title="https://w3id.org/BIGOWLWorkflows/carriesData">carries data</a> <sup class="type-op" title="object property">op</sup>, <a href="#/fromPort" title="https://w3id.org/BIGOWLWorkflows/fromPort">from port</a> <sup class="type-op" title="object property">op</sup>, <a href="#/fromTask" title="https://w3id.org/BIGOWLWorkflows/fromTask">from task</a> <sup class="type-op" title="object property">op</sup>, <a href="#/toPort" title="https://w3id.org/BIGOWLWorkflows/toPort">to port</a> <sup class="type-op" title="object property">op</sup>, <a href="#/toTask" title="https://w3id.org/BIGOWLWorkflows/toTask">to task</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#carriesData" title="https://w3id.org/BIGOWLWorkflows/carriesData">carries data</a> <sup class="type-op" title="object property">op</sup>, <a href="#fromPort" title="https://w3id.org/BIGOWLWorkflows/fromPort">from port</a> <sup class="type-op" title="object property">op</sup>, <a href="#fromTask" title="https://w3id.org/BIGOWLWorkflows/fromTask">from task</a> <sup class="type-op" title="object property">op</sup>, <a href="#toPort" title="https://w3id.org/BIGOWLWorkflows/toPort">to port</a> <sup class="type-op" title="object property">op</sup>, <a href="#toTask" title="https://w3id.org/BIGOWLWorkflows/toTask">to task</a> <sup class="type-op" title="object property">op</sup>
    </dd>
    <dt>
     is in range of
    </dt>
    <dd>
-    <a href="#/hasConnection" title="https://w3id.org/BIGOWLWorkflows/hasConnection">has connection</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#hasConnection" title="https://w3id.org/BIGOWLWorkflows/hasConnection">has connection</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
@@ -550,11 +583,11 @@ This section provides details for each class and property defined by BIGOWLWorkf
     is in range of
    </dt>
    <dd>
-    <a href="#/carriesData" title="https://w3id.org/BIGOWLWorkflows/carriesData">carries data</a> <sup class="type-op" title="object property">op</sup>, <a href="#/specifiesInputClass" title="https://w3id.org/BIGOWLWorkflows/specifiesInputClass">specifies input class</a> <sup class="type-op" title="object property">op</sup>, <a href="#/specifiesOutputClass" title="https://w3id.org/BIGOWLWorkflows/specifiesOutputClass">specifies output class</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#carriesData" title="https://w3id.org/BIGOWLWorkflows/carriesData">carries data</a> <sup class="type-op" title="object property">op</sup>, <a href="#specifiesInputClass" title="https://w3id.org/BIGOWLWorkflows/specifiesInputClass">specifies input class</a> <sup class="type-op" title="object property">op</sup>, <a href="#specifiesOutputClass" title="https://w3id.org/BIGOWLWorkflows/specifiesOutputClass">specifies output class</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/DataAnalysing">
+ <div class="entity" id="DataAnalysing">
   <h3>Data Analysing<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/DataAnalysing</p>
   <dl class="description">
@@ -562,17 +595,17 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has super-classes
    </dt>
    <dd>
-    <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has sub-classes
    </dt>
    <dd>
-    <a href="#/MachineLearning" title="https://w3id.org/BIGOWLWorkflows/MachineLearning">Machine Learning</a> <sup class="type-c" title="class">c</sup>
+    <a href="#MachineLearning" title="https://w3id.org/BIGOWLWorkflows/MachineLearning">Machine Learning</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/DataCollection">
+ <div class="entity" id="DataCollection">
   <h3>Data Collection<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/DataCollection</p>
   <dl class="description">
@@ -580,17 +613,17 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has super-classes
    </dt>
    <dd>
-    <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has sub-classes
    </dt>
    <dd>
-    <a href="#/DataIngestion" title="https://w3id.org/BIGOWLWorkflows/DataIngestion">Data Ingestion</a> <sup class="type-c" title="class">c</sup>
+    <a href="#DataIngestion" title="https://w3id.org/BIGOWLWorkflows/DataIngestion">Data Ingestion</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/DataFlow">
+ <div class="entity" id="DataFlow">
   <h3>Data Flow<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/DataFlow</p>
   <dl class="description">
@@ -598,11 +631,11 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has super-classes
    </dt>
    <dd>
-    <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/DataIngestion">
+ <div class="entity" id="DataIngestion">
   <h3>Data Ingestion<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/DataIngestion</p>
   <dl class="description">
@@ -610,11 +643,11 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has super-classes
    </dt>
    <dd>
-    <a href="#/DataCollection" title="https://w3id.org/BIGOWLWorkflows/DataCollection">Data Collection</a> <sup class="type-c" title="class">c</sup>
+    <a href="#DataCollection" title="https://w3id.org/BIGOWLWorkflows/DataCollection">Data Collection</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/DataMining">
+ <div class="entity" id="DataMining">
   <h3>Data Mining<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/DataMining</p>
   <dl class="description">
@@ -622,11 +655,11 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has super-classes
    </dt>
    <dd>
-    <a href="#/MachineLearning" title="https://w3id.org/BIGOWLWorkflows/MachineLearning">Machine Learning</a> <sup class="type-c" title="class">c</sup>
+    <a href="#MachineLearning" title="https://w3id.org/BIGOWLWorkflows/MachineLearning">Machine Learning</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/DataProcessing">
+ <div class="entity" id="DataProcessing">
   <h3>Data Processing<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/DataProcessing</p>
   <dl class="description">
@@ -634,17 +667,17 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has super-classes
    </dt>
    <dd>
-    <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has sub-classes
    </dt>
    <dd>
-    <a href="#/DataTransform" title="https://w3id.org/BIGOWLWorkflows/DataTransform">Data Transform</a> <sup class="type-c" title="class">c</sup>, <a href="#/RemoveOutlier" title="https://w3id.org/BIGOWLWorkflows/RemoveOutlier">Remove Outlier</a> <sup class="type-c" title="class">c</sup>, <a href="#/Split" title="https://w3id.org/BIGOWLWorkflows/Split">Split</a> <sup class="type-c" title="class">c</sup>, <a href="#/WebService" title="https://w3id.org/BIGOWLWorkflows/WebService">Web Service</a> <sup class="type-c" title="class">c</sup>
+    <a href="#DataTransform" title="https://w3id.org/BIGOWLWorkflows/DataTransform">Data Transform</a> <sup class="type-c" title="class">c</sup>, <a href="#RemoveOutlier" title="https://w3id.org/BIGOWLWorkflows/RemoveOutlier">Remove Outlier</a> <sup class="type-c" title="class">c</sup>, <a href="#Split" title="https://w3id.org/BIGOWLWorkflows/Split">Split</a> <sup class="type-c" title="class">c</sup>, <a href="#WebService" title="https://w3id.org/BIGOWLWorkflows/WebService">Web Service</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/DataSink">
+ <div class="entity" id="DataSink">
   <h3>Data Sink<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/DataSink</p>
   <dl class="description">
@@ -652,11 +685,11 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has super-classes
    </dt>
    <dd>
-    <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/DataTransform">
+ <div class="entity" id="DataTransform">
   <h3>Data Transform<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/DataTransform</p>
   <dl class="description">
@@ -664,7 +697,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has super-classes
    </dt>
    <dd>
-    <a href="#/DataProcessing" title="https://w3id.org/BIGOWLWorkflows/DataProcessing">Data Processing</a> <sup class="type-c" title="class">c</sup>
+    <a href="#DataProcessing" title="https://w3id.org/BIGOWLWorkflows/DataProcessing">Data Processing</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -676,11 +709,11 @@ This section provides details for each class and property defined by BIGOWLWorkf
     is in range of
    </dt>
    <dd>
-    <a href="#/hasDataType" title="https://w3id.org/BIGOWLWorkflows/hasDataType">has data type</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#hasDataType" title="https://w3id.org/BIGOWLWorkflows/hasDataType">has data type</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Implementation">
+ <div class="entity" id="Implementation">
   <h3>Implementation<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/Implementation</p>
   <dl class="description">
@@ -688,17 +721,17 @@ This section provides details for each class and property defined by BIGOWLWorkf
     is in domain of
    </dt>
    <dd>
-    <a href="#/className" title="https://w3id.org/BIGOWLWorkflows/className">class name</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/implementationLanguage" title="https://w3id.org/BIGOWLWorkflows/implementationLanguage">implementation language</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/module" title="https://w3id.org/BIGOWLWorkflows/module">module</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/version" title="https://w3id.org/BIGOWLWorkflows/version">version</a> <sup class="type-dp" title="data property">dp</sup>
+    <a href="#className" title="https://w3id.org/BIGOWLWorkflows/className">class name</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#implementationLanguage" title="https://w3id.org/BIGOWLWorkflows/implementationLanguage">implementation language</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#module" title="https://w3id.org/BIGOWLWorkflows/module">module</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#version" title="https://w3id.org/BIGOWLWorkflows/version">version</a> <sup class="type-dp" title="data property">dp</sup>
    </dd>
    <dt>
     is in range of
    </dt>
    <dd>
-    <a href="#/hasImplementation" title="https://w3id.org/BIGOWLWorkflows/hasImplementation">has implementation</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#hasImplementation" title="https://w3id.org/BIGOWLWorkflows/hasImplementation">has implementation</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/InputPort">
+ <div class="entity" id="InputPort">
   <h3>Input port<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/InputPort</p>
   <dl class="description">
@@ -706,23 +739,23 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has super-classes
    </dt>
    <dd>
-    <a href="#/Port" title="https://w3id.org/BIGOWLWorkflows/Port">Port</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Port" title="https://w3id.org/BIGOWLWorkflows/Port">Port</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     is in range of
    </dt>
    <dd>
-    <a href="#/hasInputPort" title="https://w3id.org/BIGOWLWorkflows/hasInputPort">has input port</a> <sup class="type-op" title="object property">op</sup>, <a href="#/namesColumnOf" title="https://w3id.org/BIGOWLWorkflows/namesColumnOf">names column of</a> <sup class="type-op" title="object property">op</sup>, <a href="#/toPort" title="https://w3id.org/BIGOWLWorkflows/toPort">to port</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#hasInputPort" title="https://w3id.org/BIGOWLWorkflows/hasInputPort">has input port</a> <sup class="type-op" title="object property">op</sup>, <a href="#namesColumnOf" title="https://w3id.org/BIGOWLWorkflows/namesColumnOf">names column of</a> <sup class="type-op" title="object property">op</sup>, <a href="#toPort" title="https://w3id.org/BIGOWLWorkflows/toPort">to port</a> <sup class="type-op" title="object property">op</sup>
    </dd>
    <dt>
     is disjoint with
    </dt>
    <dd>
-    <a href="#/OutputPort" title="https://w3id.org/BIGOWLWorkflows/OutputPort">Output port</a> <sup class="type-c" title="class">c</sup>
+    <a href="#OutputPort" title="https://w3id.org/BIGOWLWorkflows/OutputPort">Output port</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/MachineLearning">
+ <div class="entity" id="MachineLearning">
   <h3>Machine Learning<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/MachineLearning</p>
   <dl class="description">
@@ -730,17 +763,17 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has super-classes
    </dt>
    <dd>
-    <a href="#/DataAnalysing" title="https://w3id.org/BIGOWLWorkflows/DataAnalysing">Data Analysing</a> <sup class="type-c" title="class">c</sup>
+    <a href="#DataAnalysing" title="https://w3id.org/BIGOWLWorkflows/DataAnalysing">Data Analysing</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has sub-classes
    </dt>
    <dd>
-    <a href="#/DataMining" title="https://w3id.org/BIGOWLWorkflows/DataMining">Data Mining</a> <sup class="type-c" title="class">c</sup>
+    <a href="#DataMining" title="https://w3id.org/BIGOWLWorkflows/DataMining">Data Mining</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/OutputPort">
+ <div class="entity" id="OutputPort">
   <h3>Output port<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/OutputPort</p>
   <dl class="description">
@@ -748,23 +781,41 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has super-classes
    </dt>
    <dd>
-    <a href="#/Port" title="https://w3id.org/BIGOWLWorkflows/Port">Port</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Port" title="https://w3id.org/BIGOWLWorkflows/Port">Port</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     is in range of
    </dt>
    <dd>
-    <a href="#/fromPort" title="https://w3id.org/BIGOWLWorkflows/fromPort">from port</a> <sup class="type-op" title="object property">op</sup>, <a href="#/hasOutputPort" title="https://w3id.org/BIGOWLWorkflows/hasOutputPort">has output port</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#fromPort" title="https://w3id.org/BIGOWLWorkflows/fromPort">from port</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasOutputPort" title="https://w3id.org/BIGOWLWorkflows/hasOutputPort">has output port</a> <sup class="type-op" title="object property">op</sup>
    </dd>
    <dt>
     is disjoint with
    </dt>
    <dd>
-    <a href="#/InputPort" title="https://w3id.org/BIGOWLWorkflows/InputPort">Input port</a> <sup class="type-c" title="class">c</sup>
+    <a href="#InputPort" title="https://w3id.org/BIGOWLWorkflows/InputPort">Input port</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Port">
+ <div class="entity" id="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">
+  <h3>Parameter<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter</p>
+  <dl class="description">
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#allowedValue" title="https://w3id.org/BIGOWLWorkflows/allowedValue">allowed value</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#hasDataType" title="https://w3id.org/BIGOWLWorkflows/hasDataType">has data type</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasDataValue" title="https://w3id.org/BIGOWLWorkflows/hasDataValue">has data value</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#hasDefaultValue" title="https://w3id.org/BIGOWLWorkflows/hasDefaultValue">has default value</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#hasListValue" title="https://w3id.org/BIGOWLWorkflows/hasListValue">has list value</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#instanceParameterOf" title="https://w3id.org/BIGOWLWorkflows/instanceParameterOf">instance parameter of</a> <sup class="type-op" title="object property">op</sup>, <a href="#isObligatory" title="https://w3id.org/BIGOWLWorkflows/isObligatory">is obligatory</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#maximumValue" title="https://w3id.org/BIGOWLWorkflows/maximumValue">maximum value</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#minimumValue" title="https://w3id.org/BIGOWLWorkflows/minimumValue">minimum value</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#namesColumnOf" title="https://w3id.org/BIGOWLWorkflows/namesColumnOf">names column of</a> <sup class="type-op" title="object property">op</sup>, <a href="#private" title="https://w3id.org/BIGOWLWorkflows/private">private</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#range" title="https://w3id.org/BIGOWLWorkflows/range">range</a> <sup class="type-dp" title="data property">dp</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#hasParameter" title="https://w3id.org/BIGOWLWorkflows/hasParameter">has parameter</a> <sup class="type-op" title="object property">op</sup>, <a href="#instanceParameterOf" title="https://w3id.org/BIGOWLWorkflows/instanceParameterOf">instance parameter of</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Port">
   <h3>Port<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/Port</p>
   <dl class="description">
@@ -772,17 +823,17 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has sub-classes
    </dt>
    <dd>
-    <a href="#/InputPort" title="https://w3id.org/BIGOWLWorkflows/InputPort">Input port</a> <sup class="type-c" title="class">c</sup>, <a href="#/OutputPort" title="https://w3id.org/BIGOWLWorkflows/OutputPort">Output port</a> <sup class="type-c" title="class">c</sup>
+    <a href="#InputPort" title="https://w3id.org/BIGOWLWorkflows/InputPort">Input port</a> <sup class="type-c" title="class">c</sup>, <a href="#OutputPort" title="https://w3id.org/BIGOWLWorkflows/OutputPort">Output port</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     is in domain of
    </dt>
    <dd>
-    <a href="#/isRequiredPort" title="https://w3id.org/BIGOWLWorkflows/isRequiredPort">is required port</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/portDataClass" title="https://w3id.org/BIGOWLWorkflows/portDataClass">port data class</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#isRequiredPort" title="https://w3id.org/BIGOWLWorkflows/isRequiredPort">is required port</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#portDataClass" title="https://w3id.org/BIGOWLWorkflows/portDataClass">port data class</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/RemoveOutlier">
+ <div class="entity" id="RemoveOutlier">
   <h3>Remove Outlier<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/RemoveOutlier</p>
   <dl class="description">
@@ -790,11 +841,11 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has super-classes
    </dt>
    <dd>
-    <a href="#/DataProcessing" title="https://w3id.org/BIGOWLWorkflows/DataProcessing">Data Processing</a> <sup class="type-c" title="class">c</sup>
+    <a href="#DataProcessing" title="https://w3id.org/BIGOWLWorkflows/DataProcessing">Data Processing</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Split">
+ <div class="entity" id="Split">
   <h3>Split<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/Split</p>
   <dl class="description">
@@ -802,17 +853,17 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has super-classes
    </dt>
    <dd>
-    <a href="#/DataProcessing" title="https://w3id.org/BIGOWLWorkflows/DataProcessing">Data Processing</a> <sup class="type-c" title="class">c</sup>
+    <a href="#DataProcessing" title="https://w3id.org/BIGOWLWorkflows/DataProcessing">Data Processing</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has sub-classes
    </dt>
    <dd>
-    <a href="#/SplitShuffle" title="https://w3id.org/BIGOWLWorkflows/SplitShuffle">Split Shuffle</a> <sup class="type-c" title="class">c</sup>
+    <a href="#SplitShuffle" title="https://w3id.org/BIGOWLWorkflows/SplitShuffle">Split Shuffle</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/SplitShuffle">
+ <div class="entity" id="SplitShuffle">
   <h3>Split Shuffle<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/SplitShuffle</p>
   <dl class="description">
@@ -820,11 +871,11 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has super-classes
    </dt>
    <dd>
-    <a href="#/Split" title="https://w3id.org/BIGOWLWorkflows/Split">Split</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Split" title="https://w3id.org/BIGOWLWorkflows/Split">Split</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Task">
+ <div class="entity" id="Task">
   <h3>Task<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/Task</p>
   <dl class="description">
@@ -832,17 +883,17 @@ This section provides details for each class and property defined by BIGOWLWorkf
     is in domain of
    </dt>
    <dd>
-    <a href="#/connectedTo" title="https://w3id.org/BIGOWLWorkflows/connectedTo">connected to</a> <sup class="type-op" title="object property">op</sup>, <a href="#/endedAt" title="https://w3id.org/BIGOWLWorkflows/endedAt">ended at</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/hasChannelOutput" title="https://w3id.org/BIGOWLWorkflows/hasChannelOutput">has channel output</a> <sup class="type-op" title="object property">op</sup>, <a href="#/hasComponent" title="https://w3id.org/BIGOWLWorkflows/hasComponent">has component</a> <sup class="type-op" title="object property">op</sup>, <a href="#/hasParameter" title="https://w3id.org/BIGOWLWorkflows/hasParameter">has parameter</a> <sup class="type-op" title="object property">op</sup>, <a href="#/numberOfInputs" title="https://w3id.org/BIGOWLWorkflows/numberOfInputs">number of inputs</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/numberOfOutputs" title="https://w3id.org/BIGOWLWorkflows/numberOfOutputs">number of outputs</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/order" title="https://w3id.org/BIGOWLWorkflows/order">order</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/specifiesInputClass" title="https://w3id.org/BIGOWLWorkflows/specifiesInputClass">specifies input class</a> <sup class="type-op" title="object property">op</sup>, <a href="#/specifiesOutputClass" title="https://w3id.org/BIGOWLWorkflows/specifiesOutputClass">specifies output class</a> <sup class="type-op" title="object property">op</sup>, <a href="#/startedAt" title="https://w3id.org/BIGOWLWorkflows/startedAt">started at</a> <sup class="type-dp" title="data property">dp</sup>
+    <a href="#connectedTo" title="https://w3id.org/BIGOWLWorkflows/connectedTo">connected to</a> <sup class="type-op" title="object property">op</sup>, <a href="#endedAt" title="https://w3id.org/BIGOWLWorkflows/endedAt">ended at</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#hasChannelOutput" title="https://w3id.org/BIGOWLWorkflows/hasChannelOutput">has channel output</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasComponent" title="https://w3id.org/BIGOWLWorkflows/hasComponent">has component</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasParameter" title="https://w3id.org/BIGOWLWorkflows/hasParameter">has parameter</a> <sup class="type-op" title="object property">op</sup>, <a href="#numberOfInputs" title="https://w3id.org/BIGOWLWorkflows/numberOfInputs">number of inputs</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#numberOfOutputs" title="https://w3id.org/BIGOWLWorkflows/numberOfOutputs">number of outputs</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#order" title="https://w3id.org/BIGOWLWorkflows/order">order</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#specifiesInputClass" title="https://w3id.org/BIGOWLWorkflows/specifiesInputClass">specifies input class</a> <sup class="type-op" title="object property">op</sup>, <a href="#specifiesOutputClass" title="https://w3id.org/BIGOWLWorkflows/specifiesOutputClass">specifies output class</a> <sup class="type-op" title="object property">op</sup>, <a href="#startedAt" title="https://w3id.org/BIGOWLWorkflows/startedAt">started at</a> <sup class="type-dp" title="data property">dp</sup>
    </dd>
    <dt>
     is in range of
    </dt>
    <dd>
-    <a href="#/connectedTo" title="https://w3id.org/BIGOWLWorkflows/connectedTo">connected to</a> <sup class="type-op" title="object property">op</sup>, <a href="#/fromTask" title="https://w3id.org/BIGOWLWorkflows/fromTask">from task</a> <sup class="type-op" title="object property">op</sup>, <a href="#/hasTask" title="https://w3id.org/BIGOWLWorkflows/hasTask">has task</a> <sup class="type-op" title="object property">op</sup>, <a href="#/toTask" title="https://w3id.org/BIGOWLWorkflows/toTask">to task</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#connectedTo" title="https://w3id.org/BIGOWLWorkflows/connectedTo">connected to</a> <sup class="type-op" title="object property">op</sup>, <a href="#fromTask" title="https://w3id.org/BIGOWLWorkflows/fromTask">from task</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasTask" title="https://w3id.org/BIGOWLWorkflows/hasTask">has task</a> <sup class="type-op" title="object property">op</sup>, <a href="#toTask" title="https://w3id.org/BIGOWLWorkflows/toTask">to task</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/WebService">
+ <div class="entity" id="WebService">
   <h3>Web Service<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/WebService</p>
   <dl class="description">
@@ -850,39 +901,69 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has super-classes
    </dt>
    <dd>
-    <a href="#/DataProcessing" title="https://w3id.org/BIGOWLWorkflows/DataProcessing">Data Processing</a> <sup class="type-c" title="class">c</sup>
+    <a href="#DataProcessing" title="https://w3id.org/BIGOWLWorkflows/DataProcessing">Data Processing</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow">
+  <h3>Workflow<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow</p>
+  <dl class="description">
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#correspondsToTemplate" title="https://w3id.org/BIGOWLWorkflows/correspondsToTemplate">corresponds to template</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasConnection" title="https://w3id.org/BIGOWLWorkflows/hasConnection">has connection</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasTask" title="https://w3id.org/BIGOWLWorkflows/hasTask">has task</a> <sup class="type-op" title="object property">op</sup>, <a href="#isCorrectWorkflow" title="https://w3id.org/BIGOWLWorkflows/isCorrectWorkflow">is correct workflow</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#numTask" title="https://w3id.org/BIGOWLWorkflows/numTask">num task</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#wasLaunchedBy" title="https://w3id.org/BIGOWLWorkflows/wasLaunchedBy">was launched by</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://www.opmw.org/ontology/WorkflowTemplate">
+  <h3>Workflow Template<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.opmw.org/ontology/WorkflowTemplate</p>
+  <dl class="description">
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#hasDocumentation" title="https://w3id.org/BIGOWLWorkflows/hasDocumentation">has documentation</a> <sup class="type-dp" title="data property">dp</sup>
+   </dd>
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#correspondsToTemplate" title="https://w3id.org/BIGOWLWorkflows/correspondsToTemplate">corresponds to template</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
 </div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="objectproperties">
  <h3 id="properties" class="list">Object Properties</h3>
  <ul class="hlist">
-  <li><a href="#/carriesData" title="https://w3id.org/BIGOWLWorkflows/carriesData">carries data</a></li>
-  <li><a href="#/connectedTo" title="https://w3id.org/BIGOWLWorkflows/connectedTo">connected to</a></li>
-  <li><a href="#/correspondsToTemplate" title="https://w3id.org/BIGOWLWorkflows/correspondsToTemplate">corresponds to template</a></li>
-  <li><a href="#/fromPort" title="https://w3id.org/BIGOWLWorkflows/fromPort">from port</a></li>
-  <li><a href="#/fromTask" title="https://w3id.org/BIGOWLWorkflows/fromTask">from task</a></li>
-  <li><a href="#/hasAlgorithm" title="https://w3id.org/BIGOWLWorkflows/hasAlgorithm">has algorithm</a></li>
-  <li><a href="#/hasChannelOutput" title="https://w3id.org/BIGOWLWorkflows/hasChannelOutput">has channel output</a></li>
-  <li><a href="#/hasComponent" title="https://w3id.org/BIGOWLWorkflows/hasComponent">has component</a></li>
-  <li><a href="#/hasConnection" title="https://w3id.org/BIGOWLWorkflows/hasConnection">has connection</a></li>
-  <li><a href="#/hasDataType" title="https://w3id.org/BIGOWLWorkflows/hasDataType">has data type</a></li>
-  <li><a href="#/hasImplementation" title="https://w3id.org/BIGOWLWorkflows/hasImplementation">has implementation</a></li>
-  <li><a href="#/hasInputPort" title="https://w3id.org/BIGOWLWorkflows/hasInputPort">has input port</a></li>
-  <li><a href="#/hasOutputPort" title="https://w3id.org/BIGOWLWorkflows/hasOutputPort">has output port</a></li>
-  <li><a href="#/hasParameter" title="https://w3id.org/BIGOWLWorkflows/hasParameter">has parameter</a></li>
-  <li><a href="#/hasTask" title="https://w3id.org/BIGOWLWorkflows/hasTask">has task</a></li>
-  <li><a href="#/instanceParameterOf" title="https://w3id.org/BIGOWLWorkflows/instanceParameterOf">instance parameter of</a></li>
-  <li><a href="#/isAVersionOf" title="https://w3id.org/BIGOWLWorkflows/isAVersionOf">is aversion of</a></li>
-  <li><a href="#/namesColumnOf" title="https://w3id.org/BIGOWLWorkflows/namesColumnOf">names column of</a></li>
-  <li><a href="#/portDataClass" title="https://w3id.org/BIGOWLWorkflows/portDataClass">port data class</a></li>
-  <li><a href="#/specifiesInputClass" title="https://w3id.org/BIGOWLWorkflows/specifiesInputClass">specifies input class</a></li>
-  <li><a href="#/specifiesOutputClass" title="https://w3id.org/BIGOWLWorkflows/specifiesOutputClass">specifies output class</a></li>
-  <li><a href="#/toPort" title="https://w3id.org/BIGOWLWorkflows/toPort">to port</a></li>
-  <li><a href="#/toTask" title="https://w3id.org/BIGOWLWorkflows/toTask">to task</a></li>
-  <li><a href="#/wasLaunchedBy" title="https://w3id.org/BIGOWLWorkflows/wasLaunchedBy">was launched by</a></li>
+  <li><a href="#carriesData" title="https://w3id.org/BIGOWLWorkflows/carriesData">carries data</a></li>
+  <li><a href="#connectedTo" title="https://w3id.org/BIGOWLWorkflows/connectedTo">connected to</a></li>
+  <li><a href="#correspondsToTemplate" title="https://w3id.org/BIGOWLWorkflows/correspondsToTemplate">corresponds to template</a></li>
+  <li><a href="#fromPort" title="https://w3id.org/BIGOWLWorkflows/fromPort">from port</a></li>
+  <li><a href="#fromTask" title="https://w3id.org/BIGOWLWorkflows/fromTask">from task</a></li>
+  <li><a href="#hasAlgorithm" title="https://w3id.org/BIGOWLWorkflows/hasAlgorithm">has algorithm</a></li>
+  <li><a href="#hasChannelOutput" title="https://w3id.org/BIGOWLWorkflows/hasChannelOutput">has channel output</a></li>
+  <li><a href="#hasComponent" title="https://w3id.org/BIGOWLWorkflows/hasComponent">has component</a></li>
+  <li><a href="#hasConnection" title="https://w3id.org/BIGOWLWorkflows/hasConnection">has connection</a></li>
+  <li><a href="#hasDataType" title="https://w3id.org/BIGOWLWorkflows/hasDataType">has data type</a></li>
+  <li><a href="#hasImplementation" title="https://w3id.org/BIGOWLWorkflows/hasImplementation">has implementation</a></li>
+  <li><a href="#hasInputPort" title="https://w3id.org/BIGOWLWorkflows/hasInputPort">has input port</a></li>
+  <li><a href="#hasOutputPort" title="https://w3id.org/BIGOWLWorkflows/hasOutputPort">has output port</a></li>
+  <li><a href="#hasParameter" title="https://w3id.org/BIGOWLWorkflows/hasParameter">has parameter</a></li>
+  <li><a href="#hasTask" title="https://w3id.org/BIGOWLWorkflows/hasTask">has task</a></li>
+  <li><a href="#instanceParameterOf" title="https://w3id.org/BIGOWLWorkflows/instanceParameterOf">instance parameter of</a></li>
+  <li><a href="#isAVersionOf" title="https://w3id.org/BIGOWLWorkflows/isAVersionOf">is a version of</a></li>
+  <li><a href="#namesColumnOf" title="https://w3id.org/BIGOWLWorkflows/namesColumnOf">names column of</a></li>
+  <li><a href="#portDataClass" title="https://w3id.org/BIGOWLWorkflows/portDataClass">port data class</a></li>
+  <li><a href="#specifiesInputClass" title="https://w3id.org/BIGOWLWorkflows/specifiesInputClass">specifies input class</a></li>
+  <li><a href="#specifiesOutputClass" title="https://w3id.org/BIGOWLWorkflows/specifiesOutputClass">specifies output class</a></li>
+  <li><a href="#toPort" title="https://w3id.org/BIGOWLWorkflows/toPort">to port</a></li>
+  <li><a href="#toTask" title="https://w3id.org/BIGOWLWorkflows/toTask">to task</a></li>
+  <li><a href="#wasLaunchedBy" title="https://w3id.org/BIGOWLWorkflows/wasLaunchedBy">was launched by</a></li>
  </ul>
- <div class="entity" id="/carriesData">
+ <div class="entity" id="carriesData">
   <h3>carries data<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/carriesData</p>
   <div class="description">
@@ -891,7 +972,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Connection" title="https://w3id.org/BIGOWLWorkflows/Connection">Connection</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Connection" title="https://w3id.org/BIGOWLWorkflows/Connection">Connection</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -902,7 +983,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/connectedTo">
+ <div class="entity" id="connectedTo">
   <h3>connected to<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/connectedTo</p>
   <div class="description">
@@ -911,18 +992,18 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/correspondsToTemplate">
+ <div class="entity" id="correspondsToTemplate">
   <h3>corresponds to template<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/correspondsToTemplate</p>
   <div class="description">
@@ -931,18 +1012,18 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow">Workflow</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow">Workflow</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="http://www.opmw.org/ontology/WorkflowTemplate" target="_blank" title="http://www.opmw.org/ontology/WorkflowTemplate">Workflow Template</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.opmw.org/ontology/WorkflowTemplate" title="http://www.opmw.org/ontology/WorkflowTemplate">Workflow Template</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/fromPort">
+ <div class="entity" id="fromPort">
   <h3>from port<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/fromPort</p>
   <div class="description">
@@ -952,18 +1033,18 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Connection" title="https://w3id.org/BIGOWLWorkflows/Connection">Connection</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Connection" title="https://w3id.org/BIGOWLWorkflows/Connection">Connection</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/OutputPort" title="https://w3id.org/BIGOWLWorkflows/OutputPort">Output port</a> <sup class="type-c" title="class">c</sup>
+     <a href="#OutputPort" title="https://w3id.org/BIGOWLWorkflows/OutputPort">Output port</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/fromTask">
+ <div class="entity" id="fromTask">
   <h3>from task<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/fromTask</p>
   <div class="description">
@@ -973,18 +1054,18 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Connection" title="https://w3id.org/BIGOWLWorkflows/Connection">Connection</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Connection" title="https://w3id.org/BIGOWLWorkflows/Connection">Connection</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasAlgorithm">
+ <div class="entity" id="hasAlgorithm">
   <h3>has algorithm<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasAlgorithm</p>
   <div class="description">
@@ -993,7 +1074,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1004,7 +1085,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasChannelOutput">
+ <div class="entity" id="hasChannelOutput">
   <h3>has channel output<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasChannelOutput</p>
   <div class="description">
@@ -1013,18 +1094,18 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/Channel" title="https://w3id.org/BIGOWLWorkflows/Channel">Channel</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Channel" title="https://w3id.org/BIGOWLWorkflows/Channel">Channel</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasComponent">
+ <div class="entity" id="hasComponent">
   <h3>has component<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasComponent</p>
   <div class="description">
@@ -1033,18 +1114,18 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasConnection">
+ <div class="entity" id="hasConnection">
   <h3>has connection<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasConnection</p>
   <div class="description">
@@ -1053,18 +1134,18 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow">Workflow</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow">Workflow</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/Connection" title="https://w3id.org/BIGOWLWorkflows/Connection">Connection</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Connection" title="https://w3id.org/BIGOWLWorkflows/Connection">Connection</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasDataType">
+ <div class="entity" id="hasDataType">
   <h3>has data type<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasDataType</p>
   <div class="description">
@@ -1073,7 +1154,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1084,7 +1165,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasImplementation">
+ <div class="entity" id="hasImplementation">
   <h3>has implementation<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasImplementation</p>
   <div class="description">
@@ -1093,18 +1174,18 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/Implementation" title="https://w3id.org/BIGOWLWorkflows/Implementation">Implementation</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Implementation" title="https://w3id.org/BIGOWLWorkflows/Implementation">Implementation</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasInputPort">
+ <div class="entity" id="hasInputPort">
   <h3>has input port<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasInputPort</p>
   <div class="description">
@@ -1113,18 +1194,18 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/InputPort" title="https://w3id.org/BIGOWLWorkflows/InputPort">Input port</a> <sup class="type-c" title="class">c</sup>
+     <a href="#InputPort" title="https://w3id.org/BIGOWLWorkflows/InputPort">Input port</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasOutputPort">
+ <div class="entity" id="hasOutputPort">
   <h3>has output port<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasOutputPort</p>
   <div class="description">
@@ -1133,18 +1214,18 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/OutputPort" title="https://w3id.org/BIGOWLWorkflows/OutputPort">Output port</a> <sup class="type-c" title="class">c</sup>
+     <a href="#OutputPort" title="https://w3id.org/BIGOWLWorkflows/OutputPort">Output port</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasParameter">
+ <div class="entity" id="hasParameter">
   <h3>has parameter<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasParameter</p>
   <div class="description">
@@ -1153,18 +1234,18 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#/Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasTask">
+ <div class="entity" id="hasTask">
   <h3>has task<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasTask</p>
   <div class="description">
@@ -1173,18 +1254,18 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow">Workflow</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow">Workflow</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/instanceParameterOf">
+ <div class="entity" id="instanceParameterOf">
   <h3>instance parameter of<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/instanceParameterOf</p>
   <div class="description">
@@ -1193,19 +1274,19 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/isAVersionOf">
-  <h3>is aversion of<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+ <div class="entity" id="isAVersionOf">
+  <h3>is a version of<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/isAVersionOf</p>
   <div class="description">
    <dl>
@@ -1213,18 +1294,18 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/namesColumnOf">
+ <div class="entity" id="namesColumnOf">
   <h3>names column of<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/namesColumnOf</p>
   <div class="description">
@@ -1233,18 +1314,18 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/InputPort" title="https://w3id.org/BIGOWLWorkflows/InputPort">Input port</a> <sup class="type-c" title="class">c</sup>
+     <a href="#InputPort" title="https://w3id.org/BIGOWLWorkflows/InputPort">Input port</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/portDataClass">
+ <div class="entity" id="portDataClass">
   <h3>port data class<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/portDataClass</p>
   <div class="description">
@@ -1253,12 +1334,12 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Port" title="https://w3id.org/BIGOWLWorkflows/Port">Port</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Port" title="https://w3id.org/BIGOWLWorkflows/Port">Port</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/specifiesInputClass">
+ <div class="entity" id="specifiesInputClass">
   <h3>specifies input class<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/specifiesInputClass</p>
   <div class="description">
@@ -1267,7 +1348,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#/Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1278,7 +1359,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/specifiesOutputClass">
+ <div class="entity" id="specifiesOutputClass">
   <h3>specifies output class<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/specifiesOutputClass</p>
   <div class="description">
@@ -1287,7 +1368,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#/Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1298,7 +1379,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/toPort">
+ <div class="entity" id="toPort">
   <h3>to port<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/toPort</p>
   <div class="description">
@@ -1308,18 +1389,18 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Connection" title="https://w3id.org/BIGOWLWorkflows/Connection">Connection</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Connection" title="https://w3id.org/BIGOWLWorkflows/Connection">Connection</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/InputPort" title="https://w3id.org/BIGOWLWorkflows/InputPort">Input port</a> <sup class="type-c" title="class">c</sup>
+     <a href="#InputPort" title="https://w3id.org/BIGOWLWorkflows/InputPort">Input port</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/toTask">
+ <div class="entity" id="toTask">
   <h3>to task<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/toTask</p>
   <div class="description">
@@ -1329,18 +1410,18 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Connection" title="https://w3id.org/BIGOWLWorkflows/Connection">Connection</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Connection" title="https://w3id.org/BIGOWLWorkflows/Connection">Connection</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/wasLaunchedBy">
+ <div class="entity" id="wasLaunchedBy">
   <h3>was launched by<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/wasLaunchedBy</p>
   <div class="description">
@@ -1349,13 +1430,13 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow">Workflow</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow">Workflow</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="http://purl.org/net/opmv/ns#Agent" target="_blank" title="http://purl.org/net/opmv/ns#Agent">Agent</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://purl.org/net/opmv/ns#Agent" title="http://purl.org/net/opmv/ns#Agent">Agent</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
@@ -1363,33 +1444,33 @@ This section provides details for each class and property defined by BIGOWLWorkf
 </div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="dataproperties">
  <h3 id="dataproperties-headline" class="list">Data Properties</h3>
  <ul class="hlist">
-  <li><a href="#/allowedValue" title="https://w3id.org/BIGOWLWorkflows/allowedValue">allowed value</a></li>
-  <li><a href="#/className" title="https://w3id.org/BIGOWLWorkflows/className">class name</a></li>
-  <li><a href="#/classNameSerialized" title="https://w3id.org/BIGOWLWorkflows/classNameSerialized">class name serialized</a></li>
-  <li><a href="#/endedAt" title="https://w3id.org/BIGOWLWorkflows/endedAt">ended at</a></li>
-  <li><a href="#/hasDataValue" title="https://w3id.org/BIGOWLWorkflows/hasDataValue">has data value</a></li>
-  <li><a href="#/hasDefaultValue" title="https://w3id.org/BIGOWLWorkflows/hasDefaultValue">has default value</a></li>
-  <li><a href="#/hasDocumentation" title="https://w3id.org/BIGOWLWorkflows/hasDocumentation">has documentation</a></li>
-  <li><a href="#/hasListValue" title="https://w3id.org/BIGOWLWorkflows/hasListValue">has list value</a></li>
-  <li><a href="#/hasName" title="https://w3id.org/BIGOWLWorkflows/hasName">has name</a></li>
-  <li><a href="#/implementationLanguage" title="https://w3id.org/BIGOWLWorkflows/implementationLanguage">implementation language</a></li>
-  <li><a href="#/isCorrectWorkflow" title="https://w3id.org/BIGOWLWorkflows/isCorrectWorkflow">is correct workflow</a></li>
-  <li><a href="#/isObligatory" title="https://w3id.org/BIGOWLWorkflows/isObligatory">is obligatory</a></li>
-  <li><a href="#/isRequiredPort" title="https://w3id.org/BIGOWLWorkflows/isRequiredPort">is required port</a></li>
-  <li><a href="#/maximumValue" title="https://w3id.org/BIGOWLWorkflows/maximumValue">maximum value</a></li>
-  <li><a href="#/minimumValue" title="https://w3id.org/BIGOWLWorkflows/minimumValue">minimum value</a></li>
-  <li><a href="#/module" title="https://w3id.org/BIGOWLWorkflows/module">module</a></li>
-  <li><a href="#/numTask" title="https://w3id.org/BIGOWLWorkflows/numTask">num task</a></li>
-  <li><a href="#/numberOfInputs" title="https://w3id.org/BIGOWLWorkflows/numberOfInputs">number of inputs</a></li>
-  <li><a href="#/numberOfOutputs" title="https://w3id.org/BIGOWLWorkflows/numberOfOutputs">number of outputs</a></li>
-  <li><a href="#/order" title="https://w3id.org/BIGOWLWorkflows/order">order</a></li>
-  <li><a href="#/private" title="https://w3id.org/BIGOWLWorkflows/private">private</a></li>
-  <li><a href="#/range" title="https://w3id.org/BIGOWLWorkflows/range">range</a></li>
-  <li><a href="#/startedAt" title="https://w3id.org/BIGOWLWorkflows/startedAt">started at</a></li>
-  <li><a href="#/version" title="https://w3id.org/BIGOWLWorkflows/version">version</a></li>
-  <li><a href="#/workflow" title="https://w3id.org/BIGOWLWorkflows/workflow">workflow</a></li>
+  <li><a href="#allowedValue" title="https://w3id.org/BIGOWLWorkflows/allowedValue">allowed value</a></li>
+  <li><a href="#className" title="https://w3id.org/BIGOWLWorkflows/className">class name</a></li>
+  <li><a href="#classNameSerialized" title="https://w3id.org/BIGOWLWorkflows/classNameSerialized">class name serialized</a></li>
+  <li><a href="#endedAt" title="https://w3id.org/BIGOWLWorkflows/endedAt">ended at</a></li>
+  <li><a href="#hasDataValue" title="https://w3id.org/BIGOWLWorkflows/hasDataValue">has data value</a></li>
+  <li><a href="#hasDefaultValue" title="https://w3id.org/BIGOWLWorkflows/hasDefaultValue">has default value</a></li>
+  <li><a href="#hasDocumentation" title="https://w3id.org/BIGOWLWorkflows/hasDocumentation">has documentation</a></li>
+  <li><a href="#hasListValue" title="https://w3id.org/BIGOWLWorkflows/hasListValue">has list value</a></li>
+  <li><a href="#hasName" title="https://w3id.org/BIGOWLWorkflows/hasName">has name</a></li>
+  <li><a href="#implementationLanguage" title="https://w3id.org/BIGOWLWorkflows/implementationLanguage">implementation language</a></li>
+  <li><a href="#isCorrectWorkflow" title="https://w3id.org/BIGOWLWorkflows/isCorrectWorkflow">is correct workflow</a></li>
+  <li><a href="#isObligatory" title="https://w3id.org/BIGOWLWorkflows/isObligatory">is obligatory</a></li>
+  <li><a href="#isRequiredPort" title="https://w3id.org/BIGOWLWorkflows/isRequiredPort">is required port</a></li>
+  <li><a href="#maximumValue" title="https://w3id.org/BIGOWLWorkflows/maximumValue">maximum value</a></li>
+  <li><a href="#minimumValue" title="https://w3id.org/BIGOWLWorkflows/minimumValue">minimum value</a></li>
+  <li><a href="#module" title="https://w3id.org/BIGOWLWorkflows/module">module</a></li>
+  <li><a href="#numTask" title="https://w3id.org/BIGOWLWorkflows/numTask">num task</a></li>
+  <li><a href="#numberOfInputs" title="https://w3id.org/BIGOWLWorkflows/numberOfInputs">number of inputs</a></li>
+  <li><a href="#numberOfOutputs" title="https://w3id.org/BIGOWLWorkflows/numberOfOutputs">number of outputs</a></li>
+  <li><a href="#order" title="https://w3id.org/BIGOWLWorkflows/order">order</a></li>
+  <li><a href="#private" title="https://w3id.org/BIGOWLWorkflows/private">private</a></li>
+  <li><a href="#range" title="https://w3id.org/BIGOWLWorkflows/range">range</a></li>
+  <li><a href="#startedAt" title="https://w3id.org/BIGOWLWorkflows/startedAt">started at</a></li>
+  <li><a href="#version" title="https://w3id.org/BIGOWLWorkflows/version">version</a></li>
+  <li><a href="#workflow" title="https://w3id.org/BIGOWLWorkflows/workflow">workflow</a></li>
  </ul>
- <div class="entity" id="/allowedValue">
+ <div class="entity" id="allowedValue">
   <h3>allowed value<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/allowedValue</p>
   <div class="description">
@@ -1398,12 +1479,12 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/className">
+ <div class="entity" id="className">
   <h3>class name<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/className</p>
   <div class="description">
@@ -1412,7 +1493,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Implementation" title="https://w3id.org/BIGOWLWorkflows/Implementation">Implementation</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Implementation" title="https://w3id.org/BIGOWLWorkflows/Implementation">Implementation</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1423,7 +1504,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/classNameSerialized">
+ <div class="entity" id="classNameSerialized">
   <h3>class name serialized<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/classNameSerialized</p>
   <div class="description">
@@ -1432,7 +1513,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Channel" title="https://w3id.org/BIGOWLWorkflows/Channel">Channel</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Channel" title="https://w3id.org/BIGOWLWorkflows/Channel">Channel</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1443,19 +1524,16 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/endedAt">
+ <div class="entity" id="endedAt">
   <h3>ended at<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/endedAt</p>
-  <div class="comment">
-   <span class="markdown">The time at which an activity ended. See also prov:startedAtTime. http://www.w3.org/ns/prov#endedAtTime</span>
-  </div>
   <div class="description">
    <dl>
     <dt>
      has domain
     </dt>
     <dd>
-     <a href="#/Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1466,7 +1544,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasDataValue">
+ <div class="entity" id="hasDataValue">
   <h3>has data value<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasDataValue</p>
   <div class="description">
@@ -1475,7 +1553,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1486,7 +1564,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasDefaultValue">
+ <div class="entity" id="hasDefaultValue">
   <h3>has default value<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasDefaultValue</p>
   <div class="description">
@@ -1495,7 +1573,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1506,19 +1584,16 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasDocumentation">
+ <div class="entity" id="hasDocumentation">
   <h3>has documentation<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasDocumentation</p>
-  <div class="comment">
-   <span class="markdown">Property that binds a workflow template to its documentation. http://www.opmw.org/ontology/hasDocumentation</span>
-  </div>
   <div class="description">
    <dl>
     <dt>
      has domain
     </dt>
     <dd>
-     <a href="http://www.opmw.org/ontology/WorkflowTemplate" target="_blank" title="http://www.opmw.org/ontology/WorkflowTemplate">Workflow Template</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.opmw.org/ontology/WorkflowTemplate" title="http://www.opmw.org/ontology/WorkflowTemplate">Workflow Template</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1529,7 +1604,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasListValue">
+ <div class="entity" id="hasListValue">
   <h3>has list value<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasListValue</p>
   <div class="description">
@@ -1538,7 +1613,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1549,7 +1624,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasName">
+ <div class="entity" id="hasName">
   <h3>has name<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasName</p>
   <div class="description">
@@ -1569,7 +1644,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/implementationLanguage">
+ <div class="entity" id="implementationLanguage">
   <h3>implementation language<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/implementationLanguage</p>
   <div class="description">
@@ -1578,7 +1653,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Implementation" title="https://w3id.org/BIGOWLWorkflows/Implementation">Implementation</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Implementation" title="https://w3id.org/BIGOWLWorkflows/Implementation">Implementation</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1589,7 +1664,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/isCorrectWorkflow">
+ <div class="entity" id="isCorrectWorkflow">
   <h3>is correct workflow<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/isCorrectWorkflow</p>
   <div class="description">
@@ -1598,7 +1673,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow">Workflow</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow">Workflow</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1609,7 +1684,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/isObligatory">
+ <div class="entity" id="isObligatory">
   <h3>is obligatory<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/isObligatory</p>
   <div class="description">
@@ -1618,7 +1693,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1629,7 +1704,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/isRequiredPort">
+ <div class="entity" id="isRequiredPort">
   <h3>is required port<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/isRequiredPort</p>
   <div class="description">
@@ -1639,7 +1714,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Port" title="https://w3id.org/BIGOWLWorkflows/Port">Port</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Port" title="https://w3id.org/BIGOWLWorkflows/Port">Port</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1650,7 +1725,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/maximumValue">
+ <div class="entity" id="maximumValue">
   <h3>maximum value<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/maximumValue</p>
   <div class="description">
@@ -1660,12 +1735,12 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/minimumValue">
+ <div class="entity" id="minimumValue">
   <h3>minimum value<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/minimumValue</p>
   <div class="description">
@@ -1675,12 +1750,12 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/module">
+ <div class="entity" id="module">
   <h3>module<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/module</p>
   <div class="description">
@@ -1689,7 +1764,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Implementation" title="https://w3id.org/BIGOWLWorkflows/Implementation">Implementation</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Implementation" title="https://w3id.org/BIGOWLWorkflows/Implementation">Implementation</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1700,7 +1775,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/numTask">
+ <div class="entity" id="numTask">
   <h3>num task<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/numTask</p>
   <div class="description">
@@ -1709,7 +1784,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow">Workflow</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow">Workflow</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1720,7 +1795,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/numberOfInputs">
+ <div class="entity" id="numberOfInputs">
   <h3>number of inputs<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/numberOfInputs</p>
   <div class="description">
@@ -1729,7 +1804,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#/Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1740,7 +1815,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/numberOfOutputs">
+ <div class="entity" id="numberOfOutputs">
   <h3>number of outputs<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/numberOfOutputs</p>
   <div class="description">
@@ -1749,7 +1824,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#/Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1760,7 +1835,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/order">
+ <div class="entity" id="order">
   <h3>order<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/order</p>
   <div class="description">
@@ -1769,7 +1844,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1780,7 +1855,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/private">
+ <div class="entity" id="private">
   <h3>private<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/private</p>
   <div class="description">
@@ -1789,7 +1864,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1800,7 +1875,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/range">
+ <div class="entity" id="range">
   <h3>range<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/range</p>
   <div class="description">
@@ -1809,7 +1884,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1820,19 +1895,16 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/startedAt">
+ <div class="entity" id="startedAt">
   <h3>started at<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/startedAt</p>
-  <div class="comment">
-   <span class="markdown">The time at which an activity started. See also prov:endedAtTime. http://www.w3.org/ns/prov#startedAtTime</span>
-  </div>
   <div class="description">
    <dl>
     <dt>
      has domain
     </dt>
     <dd>
-     <a href="#/Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1843,7 +1915,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/version">
+ <div class="entity" id="version">
   <h3>version<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/version</p>
   <div class="description">
@@ -1852,7 +1924,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#/Implementation" title="https://w3id.org/BIGOWLWorkflows/Implementation">Implementation</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#Implementation" title="https://w3id.org/BIGOWLWorkflows/Implementation">Implementation</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1863,7 +1935,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dl>
   </div>
  </div>
- <div class="entity" id="/workflow">
+ <div class="entity" id="workflow">
   <h3>workflow<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/workflow</p>
   <div class="description">
@@ -1872,7 +1944,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
      has domain
     </dt>
     <dd>
-     <a href="#/Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range

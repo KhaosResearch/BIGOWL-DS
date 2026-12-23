@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/BIGOWLData","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/BIGOWLData","name":"BIGOWLData", "headline":"This ontology contains all the classes and properties related to data. Data is devoted to annotating all the data flowing throughout the analytic workflow. It is declared as EquivalentTo IO-Class of DMOP. This aligning enables datatypes defined by third parties’ ontologies to be contextualised in the analysis. BIGOWLData contains the main data properties defined for this class, namely: path, to annotate the origin of data; and hasDataType, which establishes the relationship with class DataType. This last is used to define the data type, i.e. PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (Graph, Tree, Matrix, Vector, Tuple, etc.).", "dateReleased":"2022-07-14T09:00:00", "dateModified":"2026-12-23T12:00:00", "version":"1.1.0", "license":"https://opensource.org/licenses/MIT", "author":[{"@type":"Person","name":"Khaos Research"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/BIGOWLData/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/BIGOWLData/","name":"BIGOWLData", "headline":"This ontology contains the classes and properties related to data. Data annotates all the data flowing throughout the analytic workflow, and its subclasses are the formats that the components exchange. The columns, rows and cells of a TabularDataSet can also be described, and pathTabularDataSet records the origin of the table. DataType defines the type of a value: PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (File, Folder, List, etc.).", "dateReleased":"2022-07-14T09:00:00", "dateModified":"2026-12-23T23:00:00", "version":"1.2.0", "license":"https://opensource.org/licenses/MIT", "author":[{"@type":"Person","name":"Khaos Research"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -70,13 +70,13 @@ $(function(){
 
 
 <dl>
-<dt>Modified on: 2026-12-23T12:00:00</dt>
+<dt>Modified on: 2026-12-23T23:00:00</dt>
 <dt>This version:</dt>
 <dd><a href="https://w3id.org/BIGOWLData">https://w3id.org/BIGOWLData</a></dd>
 <dt>Latest version:</dt>
 <dd><a href="https://w3id.org/BIGOWLData">https://w3id.org/BIGOWLData</a></dd>
 <dt>Revision:</dt>
-<dd>1.1.0</dd>
+<dd>1.2.0</dd>
 <dt>Authors:</dt>
 <dd>Khaos Research</dd>
 
@@ -85,7 +85,7 @@ $(function(){
 <dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/badge/License-https://opensource.org/licenses/MIT-blue.svg" alt="https://opensource.org/licenses/MIT" /></a>
 </dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
 <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd><dt>Cite as:</dt>
-<dd>Khaos Research. BIGOWLData. Revision: 1.1.0. Retrieved from: https://w3id.org/BIGOWLData</dd>
+<dd>Khaos Research. BIGOWLData. Revision: 1.2.0. Retrieved from: https://w3id.org/BIGOWLData</dd>
 </dl>
 
 <a href="provenance/provenance-en.html" target="_blank">Provenance of this page</a><hr/>
@@ -95,7 +95,7 @@ $(function(){
 <span>Ontology Specification Draft</span>
 </div>
 </div>     <div id="abstract"><h2>Abstract</h2><span class="markdown">
-This ontology contains all the classes and properties related to data. Data is devoted to annotating all the data flowing throughout the analytic workflow. It is declared as EquivalentTo IO-Class of DMOP. This aligning enables datatypes defined by third parties’ ontologies to be contextualised in the analysis. BIGOWLData contains the main data properties defined for this class, namely: path, to annotate the origin of data; and hasDataType, which establishes the relationship with class DataType. This last is used to define the data type, i.e. PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (Graph, Tree, Matrix, Vector, Tuple, etc.).</span>
+This ontology contains the classes and properties related to data. Data annotates all the data flowing throughout the analytic workflow, and its subclasses are the formats that the components exchange. The columns, rows and cells of a TabularDataSet can also be described, and pathTabularDataSet records the origin of the table. DataType defines the type of a value: PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (File, Folder, List, etc.).</span>
 </div>
 <div id="toc"></div> 
 
@@ -133,281 +133,271 @@ This ontology has the following classes and properties.</span>
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     class="hlist">
    <li>
-      <a href="#/Bin" title="https://w3id.org/BIGOWLData/Bin">BIN</a>
+      <a href="#Bin" title="https://w3id.org/BIGOWLData/Bin">BIN</a>
    </li>
    <li>
-      <a href="#/Cell" title="https://w3id.org/BIGOWLData/Cell">Cell</a>
+      <a href="#Cell" title="https://w3id.org/BIGOWLData/Cell">Cell</a>
    </li>
    <li>
-      <a href="#/ClassificationMetric" title="https://w3id.org/BIGOWLData/ClassificationMetric">Classification Metric</a>
+      <a href="#ClassificationMetric" title="https://w3id.org/BIGOWLData/ClassificationMetric">Classification Metric</a>
    </li>
    <li>
       <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel"
-         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel">
-         <span>Classification Model</span>
-      </a>
+         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel">Classification Model</a>
    </li>
    <li>
-      <a href="#/Column" title="https://w3id.org/BIGOWLData/Column">Column</a>
+      <a href="#Column" title="https://w3id.org/BIGOWLData/Column">Column</a>
    </li>
    <li>
-      <a href="#/Csv" title="https://w3id.org/BIGOWLData/Csv">CSV</a>
+      <a href="#Csv" title="https://w3id.org/BIGOWLData/Csv">CSV</a>
    </li>
    <li>
-      <a href="#/Data" title="https://w3id.org/BIGOWLData/Data">Data</a>
+      <a href="#Data" title="https://w3id.org/BIGOWLData/Data">Data</a>
+   </li>
+   <li>
+      <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model"
+         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model">Data Mining Model</a>
+   </li>
+   <li>
+      <a href="#DataType" title="https://w3id.org/BIGOWLData/DataType">Data Type</a>
    </li>
    <li>
       <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass"
-         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass">
-         <span>Data Set Class</span>
-      </a>
-   </li>
-   <li>
-      <a href="#/DataType" title="https://w3id.org/BIGOWLData/DataType">Data Type</a>
+         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass">Dataset</a>
    </li>
    <li>
       <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel"
-         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel">
-         <span>Discriminant Function Model</span>
-      </a>
+         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel">Discriminant Function Model</a>
    </li>
    <li>
       <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel"
-         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel">
-         <span>Discriminative Model</span>
-      </a>
+         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel">Discriminative Model</a>
    </li>
    <li>
-      <a href="#/Xlsx" title="https://w3id.org/BIGOWLData/Xlsx">Excel workbook</a>
+      <a href="#Xlsx" title="https://w3id.org/BIGOWLData/Xlsx">Excel workbook</a>
    </li>
    <li>
-      <a href="#/Fastq" title="https://w3id.org/BIGOWLData/Fastq">Fastq</a>
+      <a href="#Fastq" title="https://w3id.org/BIGOWLData/Fastq">Fastq</a>
    </li>
    <li>
-      <a href="#/GeoJson" title="https://w3id.org/BIGOWLData/GeoJson">GeoJSON</a>
+      <a href="#GeoJson" title="https://w3id.org/BIGOWLData/GeoJson">GeoJSON</a>
    </li>
    <li>
-      <a href="#/GeoRaster" title="https://w3id.org/BIGOWLData/GeoRaster">Georeferenced raster</a>
+      <a href="#GeoRaster" title="https://w3id.org/BIGOWLData/GeoRaster">Georeferenced raster</a>
    </li>
    <li>
-      <a href="#/Hdf5" title="https://w3id.org/BIGOWLData/Hdf5">HDF5 model</a>
+      <a href="#Hdf5" title="https://w3id.org/BIGOWLData/Hdf5">HDF5 model</a>
    </li>
    <li>
-      <a href="#/HTML" title="https://w3id.org/BIGOWLData/HTML">HTML</a>
+      <a href="#HTML" title="https://w3id.org/BIGOWLData/HTML">HTML</a>
    </li>
    <li>
-      <a href="#/Image" title="https://w3id.org/BIGOWLData/Image">Image</a>
+      <a href="#Image" title="https://w3id.org/BIGOWLData/Image">Image</a>
    </li>
    <li>
-      <a href="#/Json" title="https://w3id.org/BIGOWLData/Json">JSON</a>
+      <a href="#Json" title="https://w3id.org/BIGOWLData/Json">JSON</a>
    </li>
    <li>
       <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel"
-         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">
-         <span>K Nearest Neighbor Model</span>
-      </a>
+         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K-Nearest Neighbor Model</a>
    </li>
    <li>
-      <a href="#/Map" title="https://w3id.org/BIGOWLData/Map">Map</a>
+      <a href="#Map" title="https://w3id.org/BIGOWLData/Map">Map</a>
    </li>
    <li>
       <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NeuralNetworkModel"
-         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NeuralNetworkModel">
-         <span>Neural Network Model</span>
-      </a>
+         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NeuralNetworkModel">Neural Network Model</a>
    </li>
    <li>
-      <a href="#/NumpyArray" title="https://w3id.org/BIGOWLData/NumpyArray">NumPy array</a>
+      <a href="#NumpyArray" title="https://w3id.org/BIGOWLData/NumpyArray">NumPy array</a>
    </li>
    <li>
-      <a href="#/Onnx" title="https://w3id.org/BIGOWLData/Onnx">ONNX model</a>
+      <a href="#Onnx" title="https://w3id.org/BIGOWLData/Onnx">ONNX model</a>
    </li>
    <li>
-      <a href="#/Owl" title="https://w3id.org/BIGOWLData/Owl">OWL ontology file</a>
+      <a href="#Owl" title="https://w3id.org/BIGOWLData/Owl">OWL ontology file</a>
    </li>
    <li>
-      <a href="#/Pdf" title="https://w3id.org/BIGOWLData/Pdf">PDF</a>
+      <a href="#Pdf" title="https://w3id.org/BIGOWLData/Pdf">PDF</a>
    </li>
    <li>
-      <a href="#/Pickle" title="https://w3id.org/BIGOWLData/Pickle">Pickled model</a>
+      <a href="#Pickle" title="https://w3id.org/BIGOWLData/Pickle">Pickled model</a>
    </li>
    <li>
-      <a href="#/Png" title="https://w3id.org/BIGOWLData/Png">PNG image</a>
+      <a href="#Png" title="https://w3id.org/BIGOWLData/Png">PNG image</a>
    </li>
    <li>
       <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel"
-         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel">
-         <span>Predictive Model</span>
-      </a>
+         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel">Predictive Model</a>
    </li>
    <li>
-      <a href="#/PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a>
+      <a href="#PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a>
    </li>
    <li>
-      <a href="#/Rar" title="https://w3id.org/BIGOWLData/Rar">RAR</a>
+      <a href="#Rar" title="https://w3id.org/BIGOWLData/Rar">RAR</a>
    </li>
    <li>
-      <a href="#/RDF" title="https://w3id.org/BIGOWLData/RDF">RDF</a>
+      <a href="#RDF" title="https://w3id.org/BIGOWLData/RDF">RDF</a>
    </li>
    <li>
-      <a href="#/Row" title="https://w3id.org/BIGOWLData/Row">Row</a>
+      <a href="#Row" title="https://w3id.org/BIGOWLData/Row">Row</a>
    </li>
    <li>
-      <a href="#/SecurityModel" title="https://w3id.org/BIGOWLData/SecurityModel">Security model</a>
+      <a href="#SecurityModel" title="https://w3id.org/BIGOWLData/SecurityModel">Security model</a>
    </li>
    <li>
-      <a href="#/Spss" title="https://w3id.org/BIGOWLData/Spss">SPSS data file</a>
+      <a href="#Spss" title="https://w3id.org/BIGOWLData/Spss">SPSS data file</a>
    </li>
    <li>
-      <a href="#/StructuredType" title="https://w3id.org/BIGOWLData/StructuredType">Structured Type</a>
+      <a href="#StructuredType" title="https://w3id.org/BIGOWLData/StructuredType">Structured Type</a>
    </li>
    <li>
-      <a href="#/Svg" title="https://w3id.org/BIGOWLData/Svg">SVG image</a>
+      <a href="#Svg" title="https://w3id.org/BIGOWLData/Svg">SVG image</a>
    </li>
    <li>
-      <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a>
+      <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a>
    </li>
    <li>
-      <a href="#/TempFile" title="https://w3id.org/BIGOWLData/TempFile">Temp File</a>
+      <a href="#TempFile" title="https://w3id.org/BIGOWLData/TempFile">Temp File</a>
    </li>
    <li>
-      <a href="#/Text" title="https://w3id.org/BIGOWLData/Text">Text</a>
+      <a href="#Text" title="https://w3id.org/BIGOWLData/Text">Text</a>
    </li>
    <li>
-      <a href="#/ModelFile" title="https://w3id.org/BIGOWLData/ModelFile">Trained model file</a>
+      <a href="#ModelFile" title="https://w3id.org/BIGOWLData/ModelFile">Trained model file</a>
    </li>
    <li>
-      <a href="#/Docx" title="https://w3id.org/BIGOWLData/Docx">Word document</a>
+      <a href="#Docx" title="https://w3id.org/BIGOWLData/Docx">Word document</a>
    </li>
    <li>
-      <a href="#/Xml" title="https://w3id.org/BIGOWLData/Xml">XML</a>
+      <a href="#Xml" title="https://w3id.org/BIGOWLData/Xml">XML</a>
    </li>
    <li>
-      <a href="#/Zip" title="https://w3id.org/BIGOWLData/Zip">ZIP</a>
+      <a href="#Zip" title="https://w3id.org/BIGOWLData/Zip">ZIP</a>
    </li>
    <li>
-      <a href="#/ShapefileZip" title="https://w3id.org/BIGOWLData/ShapefileZip">Zipped shapefile</a>
+      <a href="#ShapefileZip" title="https://w3id.org/BIGOWLData/ShapefileZip">Zipped shapefile</a>
    </li>
 </ul><h4>Object Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     class="hlist">
    <li>
-      <a href="#/hasCellInColumn" title="https://w3id.org/BIGOWLData/hasCellInColumn">has cell in column</a>
+      <a href="#hasCellInColumn" title="https://w3id.org/BIGOWLData/hasCellInColumn">has cell in column</a>
    </li>
    <li>
-      <a href="#/hasCellInRow" title="https://w3id.org/BIGOWLData/hasCellInRow">has cell in row</a>
+      <a href="#hasCellInRow" title="https://w3id.org/BIGOWLData/hasCellInRow">has cell in row</a>
    </li>
    <li>
-      <a href="#/hasColumn" title="https://w3id.org/BIGOWLData/hasColumn">has column</a>
+      <a href="#hasColumn" title="https://w3id.org/BIGOWLData/hasColumn">has column</a>
    </li>
    <li>
-      <a href="#/hasDataPrimitiveTypeColumn"
+      <a href="#hasDataPrimitiveTypeColumn"
          title="https://w3id.org/BIGOWLData/hasDataPrimitiveTypeColumn">has data primitive type column</a>
    </li>
    <li>
-      <a href="#/hasRow" title="https://w3id.org/BIGOWLData/hasRow">has row</a>
+      <a href="#hasRow" title="https://w3id.org/BIGOWLData/hasRow">has row</a>
    </li>
 </ul><h4>Data Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     class="hlist">
    <li>
-      <a href="#/algorithm" title="https://w3id.org/BIGOWLData/algorithm">algorithm</a>
+      <a href="#algorithm" title="https://w3id.org/BIGOWLData/algorithm">algorithm</a>
    </li>
    <li>
-      <a href="#/commentChar" title="https://w3id.org/BIGOWLData/commentChar">comment char</a>
+      <a href="#commentChar" title="https://w3id.org/BIGOWLData/commentChar">comment char</a>
    </li>
    <li>
-      <a href="#/delimiter" title="https://w3id.org/BIGOWLData/delimiter">delimiter</a>
+      <a href="#delimiter" title="https://w3id.org/BIGOWLData/delimiter">delimiter</a>
    </li>
    <li>
-      <a href="#/doubleQuote" title="https://w3id.org/BIGOWLData/doubleQuote">double quote</a>
+      <a href="#doubleQuote" title="https://w3id.org/BIGOWLData/doubleQuote">double quote</a>
    </li>
    <li>
-      <a href="#/encoding" title="https://w3id.org/BIGOWLData/encoding">encoding</a>
+      <a href="#encoding" title="https://w3id.org/BIGOWLData/encoding">encoding</a>
    </li>
    <li>
-      <a href="#/escapeChar" title="https://w3id.org/BIGOWLData/escapeChar">escape char</a>
+      <a href="#escapeChar" title="https://w3id.org/BIGOWLData/escapeChar">escape char</a>
    </li>
    <li>
-      <a href="#/fileFormat" title="https://w3id.org/BIGOWLData/fileFormat">file format</a>
+      <a href="#fileFormat" title="https://w3id.org/BIGOWLData/fileFormat">file format</a>
    </li>
    <li>
-      <a href="#/hasColumnName" title="https://w3id.org/BIGOWLData/hasColumnName">has column name</a>
+      <a href="#hasColumnName" title="https://w3id.org/BIGOWLData/hasColumnName">has column name</a>
    </li>
    <li>
-      <a href="#/hasColumnPosition" title="https://w3id.org/BIGOWLData/hasColumnPosition">has column position</a>
+      <a href="#hasColumnPosition" title="https://w3id.org/BIGOWLData/hasColumnPosition">has column position</a>
    </li>
    <li>
-      <a href="#/hasHeader" title="https://w3id.org/BIGOWLData/hasHeader">has header</a>
+      <a href="#hasHeader" title="https://w3id.org/BIGOWLData/hasHeader">has header</a>
    </li>
    <li>
-      <a href="#/hasPosition" title="https://w3id.org/BIGOWLData/hasPosition">has position</a>
+      <a href="#hasPosition" title="https://w3id.org/BIGOWLData/hasPosition">has position</a>
    </li>
    <li>
-      <a href="#/hasRowPosition" title="https://w3id.org/BIGOWLData/hasRowPosition">has row position</a>
+      <a href="#hasRowPosition" title="https://w3id.org/BIGOWLData/hasRowPosition">has row position</a>
    </li>
    <li>
-      <a href="#/isLabel" title="https://w3id.org/BIGOWLData/isLabel">is label</a>
+      <a href="#isLabel" title="https://w3id.org/BIGOWLData/isLabel">is label</a>
    </li>
    <li>
-      <a href="#/label" title="https://w3id.org/BIGOWLData/label">label</a>
+      <a href="#label" title="https://w3id.org/BIGOWLData/label">label</a>
    </li>
    <li>
-      <a href="#/leaf_size" title="https://w3id.org/BIGOWLData/leaf_size">leaf size</a>
+      <a href="#leaf_size" title="https://w3id.org/BIGOWLData/leaf_size">leaf size</a>
    </li>
    <li>
-      <a href="#/lineDelimiter" title="https://w3id.org/BIGOWLData/lineDelimiter">line delimiter</a>
+      <a href="#lineDelimiter" title="https://w3id.org/BIGOWLData/lineDelimiter">line delimiter</a>
    </li>
    <li>
-      <a href="#/mapping" title="https://w3id.org/BIGOWLData/mapping">mapping</a>
+      <a href="#mapping" title="https://w3id.org/BIGOWLData/mapping">mapping</a>
    </li>
    <li>
-      <a href="#/metric" title="https://w3id.org/BIGOWLData/metric">metric</a>
+      <a href="#metric" title="https://w3id.org/BIGOWLData/metric">metric</a>
    </li>
    <li>
-      <a href="#/metric_params" title="https://w3id.org/BIGOWLData/metric_params">metric params</a>
+      <a href="#metric_params" title="https://w3id.org/BIGOWLData/metric_params">metric params</a>
    </li>
    <li>
-      <a href="#/n_jobs" title="https://w3id.org/BIGOWLData/n_jobs">n jobs</a>
+      <a href="#n_jobs" title="https://w3id.org/BIGOWLData/n_jobs">n jobs</a>
    </li>
    <li>
-      <a href="#/n_neighbors" title="https://w3id.org/BIGOWLData/n_neighbors">n neighbors</a>
+      <a href="#n_neighbors" title="https://w3id.org/BIGOWLData/n_neighbors">n neighbors</a>
    </li>
    <li>
-      <a href="#/numberOfColumns" title="https://w3id.org/BIGOWLData/numberOfColumns">number of columns</a>
+      <a href="#numberOfColumns" title="https://w3id.org/BIGOWLData/numberOfColumns">number of columns</a>
    </li>
    <li>
-      <a href="#/numberOfLines" title="https://w3id.org/BIGOWLData/numberOfLines">number of lines</a>
+      <a href="#numberOfLines" title="https://w3id.org/BIGOWLData/numberOfLines">number of lines</a>
    </li>
    <li>
-      <a href="#/p" title="https://w3id.org/BIGOWLData/p">p</a>
+      <a href="#p" title="https://w3id.org/BIGOWLData/p">p</a>
    </li>
    <li>
-      <a href="#/pathTabularDataSet" title="https://w3id.org/BIGOWLData/pathTabularDataSet">path tabular data set</a>
+      <a href="#pathTabularDataSet" title="https://w3id.org/BIGOWLData/pathTabularDataSet">path tabular data set</a>
    </li>
    <li>
-      <a href="#/quoteChar" title="https://w3id.org/BIGOWLData/quoteChar">quote char</a>
+      <a href="#quoteChar" title="https://w3id.org/BIGOWLData/quoteChar">quote char</a>
    </li>
    <li>
-      <a href="#/quoting" title="https://w3id.org/BIGOWLData/quoting">quoting</a>
+      <a href="#quoting" title="https://w3id.org/BIGOWLData/quoting">quoting</a>
    </li>
    <li>
-      <a href="#/represents" title="https://w3id.org/BIGOWLData/represents">represents</a>
+      <a href="#represents" title="https://w3id.org/BIGOWLData/represents">represents</a>
    </li>
    <li>
-      <a href="#/resource" title="https://w3id.org/BIGOWLData/resource">resource</a>
+      <a href="#resource" title="https://w3id.org/BIGOWLData/resource">resource</a>
    </li>
    <li>
-      <a href="#/skipInitialSpace" title="https://w3id.org/BIGOWLData/skipInitialSpace">skip initial space</a>
+      <a href="#skipInitialSpace" title="https://w3id.org/BIGOWLData/skipInitialSpace">skip initial space</a>
    </li>
    <li>
-      <a href="#/skiprows" title="https://w3id.org/BIGOWLData/skiprows">skiprows</a>
+      <a href="#skiprows" title="https://w3id.org/BIGOWLData/skiprows">skiprows</a>
    </li>
    <li>
-      <a href="#/strict" title="https://w3id.org/BIGOWLData/strict">strict</a>
+      <a href="#strict" title="https://w3id.org/BIGOWLData/strict">strict</a>
    </li>
    <li>
-      <a href="#/weights" title="https://w3id.org/BIGOWLData/weights">weights</a>
+      <a href="#weights" title="https://w3id.org/BIGOWLData/weights">weights</a>
    </li>
 </ul><h4>Annotation Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -433,7 +423,7 @@ This ontology has the following classes and properties.</span>
       </a>
    </li>
    <li>
-      <a href="#/mayBeReadAs" title="https://w3id.org/BIGOWLData/mayBeReadAs">may be read as</a>
+      <a href="#mayBeReadAs" title="https://w3id.org/BIGOWLData/mayBeReadAs">may be read as</a>
    </li>
    <li>
       <a href="#http://purl.org/dc/terms/modified" title="http://purl.org/dc/terms/modified">
@@ -467,68 +457,46 @@ This ontology has the following classes and properties.</span>
       </a>
    </li>
    <li>
-      <a href="#/typicalFileExtension" title="https://w3id.org/BIGOWLData/typicalFileExtension">Typical file extension</a>
+      <a href="#typicalFileExtension" title="https://w3id.org/BIGOWLData/typicalFileExtension">Typical file extension</a>
    </li>
    <li>
-      <a href="#/typicalMediaType" title="https://w3id.org/BIGOWLData/typicalMediaType">Typical media type</a>
+      <a href="#typicalMediaType" title="https://w3id.org/BIGOWLData/typicalMediaType">Typical media type</a>
    </li>
 </ul><h4>Named Individuals</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     class="hlist">
    <li>
-      <a href="#/Boolean" title="https://w3id.org/BIGOWLData/Boolean">
-         <span>Boolean</span>
-      </a>
+      <a href="#Boolean" title="https://w3id.org/BIGOWLData/Boolean">Boolean</a>
    </li>
    <li>
-      <a href="#/Date" title="https://w3id.org/BIGOWLData/Date">
-         <span>Date</span>
-      </a>
+      <a href="#Date" title="https://w3id.org/BIGOWLData/Date">Date</a>
    </li>
    <li>
-      <a href="#/Double" title="https://w3id.org/BIGOWLData/Double">
-         <span>Double</span>
-      </a>
+      <a href="#Double" title="https://w3id.org/BIGOWLData/Double">Double</a>
    </li>
    <li>
-      <a href="#/File" title="https://w3id.org/BIGOWLData/File">
-         <span>File</span>
-      </a>
+      <a href="#File" title="https://w3id.org/BIGOWLData/File">File</a>
    </li>
    <li>
-      <a href="#/Float" title="https://w3id.org/BIGOWLData/Float">
-         <span>Float</span>
-      </a>
+      <a href="#Float" title="https://w3id.org/BIGOWLData/Float">Float</a>
    </li>
    <li>
-      <a href="#/Folder" title="https://w3id.org/BIGOWLData/Folder">
-         <span>Folder</span>
-      </a>
+      <a href="#Folder" title="https://w3id.org/BIGOWLData/Folder">Folder</a>
    </li>
    <li>
-      <a href="#/InputColumn" title="https://w3id.org/BIGOWLData/InputColumn">
-         <span>Input Column</span>
-      </a>
+      <a href="#InputColumn" title="https://w3id.org/BIGOWLData/InputColumn">Input Column</a>
    </li>
    <li>
-      <a href="#/Integer" title="https://w3id.org/BIGOWLData/Integer">
-         <span>Integer</span>
-      </a>
+      <a href="#Integer" title="https://w3id.org/BIGOWLData/Integer">Integer</a>
    </li>
    <li>
-      <a href="#/List" title="https://w3id.org/BIGOWLData/List">
-         <span>List</span>
-      </a>
+      <a href="#List" title="https://w3id.org/BIGOWLData/List">List</a>
    </li>
    <li>
-      <a href="#/String" title="https://w3id.org/BIGOWLData/String">
-         <span>String</span>
-      </a>
+      <a href="#String" title="https://w3id.org/BIGOWLData/String">String</a>
    </li>
    <li>
-      <a href="#/Timestamp" title="https://w3id.org/BIGOWLData/Timestamp">
-         <span>Timestamp</span>
-      </a>
+      <a href="#Timestamp" title="https://w3id.org/BIGOWLData/Timestamp">Timestamp</a>
    </li>
 </ul><iframe src="webvowl/index.html"></iframe> 
 </div>
@@ -537,7 +505,7 @@ This ontology has the following classes and properties.</span>
 <!--DESCRIPTION SECTION-->
     <div id="description"><h2 id="desc" class="list">BIGOWLData Ontology: Description <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
 
-<span class="markdown">This ontology contains all the classes and properties related to data. Data is devoted to annotating all the data flowing throughout the analytic workflow. It is declared as EquivalentTo IO-Class of DMOP. This aligning enables datatypes defined by third parties’ ontologies to be contextualised in the analysis. BIGOWLData contains the main data properties defined for this class, namely: path, to annotate the origin of data; and hasDataType, which establishes the relationship with class DataType. This last is used to define the data type, i.e. PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (Graph, Tree, Matrix, Vector, Tuple, etc.).</span></div>
+<span class="markdown">This ontology contains the classes and properties related to data. Data annotates all the data flowing throughout the analytic workflow, and its subclasses are the formats that the components exchange. The columns, rows and cells of a TabularDataSet can also be described, and pathTabularDataSet records the origin of the table. DataType defines the type of a value: PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (File, Folder, List, etc.).</span></div>
    
 
 <!--CROSSREF SECTION-->
@@ -546,53 +514,54 @@ This section provides details for each class and property defined by BIGOWLData 
 <div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="classes">
  <h3 id="classes-headline" class="list">Classes</h3>
  <ul class="hlist">
-  <li><a href="#/Bin" title="https://w3id.org/BIGOWLData/Bin">BIN</a></li>
-  <li><a href="#/Cell" title="https://w3id.org/BIGOWLData/Cell">Cell</a></li>
-  <li><a href="#/ClassificationMetric" title="https://w3id.org/BIGOWLData/ClassificationMetric">Classification Metric</a></li>
-  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel"> <span>Classification Model</span> </a></li>
-  <li><a href="#/Column" title="https://w3id.org/BIGOWLData/Column">Column</a></li>
-  <li><a href="#/Csv" title="https://w3id.org/BIGOWLData/Csv">CSV</a></li>
-  <li><a href="#/Data" title="https://w3id.org/BIGOWLData/Data">Data</a></li>
-  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass"> <span>Data Set Class</span> </a></li>
-  <li><a href="#/DataType" title="https://w3id.org/BIGOWLData/DataType">Data Type</a></li>
-  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel"> <span>Discriminant Function Model</span> </a></li>
-  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel"> <span>Discriminative Model</span> </a></li>
-  <li><a href="#/Xlsx" title="https://w3id.org/BIGOWLData/Xlsx">Excel workbook</a></li>
-  <li><a href="#/Fastq" title="https://w3id.org/BIGOWLData/Fastq">Fastq</a></li>
-  <li><a href="#/GeoJson" title="https://w3id.org/BIGOWLData/GeoJson">GeoJSON</a></li>
-  <li><a href="#/GeoRaster" title="https://w3id.org/BIGOWLData/GeoRaster">Georeferenced raster</a></li>
-  <li><a href="#/Hdf5" title="https://w3id.org/BIGOWLData/Hdf5">HDF5 model</a></li>
-  <li><a href="#/HTML" title="https://w3id.org/BIGOWLData/HTML">HTML</a></li>
-  <li><a href="#/Image" title="https://w3id.org/BIGOWLData/Image">Image</a></li>
-  <li><a href="#/Json" title="https://w3id.org/BIGOWLData/Json">JSON</a></li>
-  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel"> <span>K Nearest Neighbor Model</span> </a></li>
-  <li><a href="#/Map" title="https://w3id.org/BIGOWLData/Map">Map</a></li>
-  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NeuralNetworkModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NeuralNetworkModel"> <span>Neural Network Model</span> </a></li>
-  <li><a href="#/NumpyArray" title="https://w3id.org/BIGOWLData/NumpyArray">NumPy array</a></li>
-  <li><a href="#/Onnx" title="https://w3id.org/BIGOWLData/Onnx">ONNX model</a></li>
-  <li><a href="#/Owl" title="https://w3id.org/BIGOWLData/Owl">OWL ontology file</a></li>
-  <li><a href="#/Pdf" title="https://w3id.org/BIGOWLData/Pdf">PDF</a></li>
-  <li><a href="#/Pickle" title="https://w3id.org/BIGOWLData/Pickle">Pickled model</a></li>
-  <li><a href="#/Png" title="https://w3id.org/BIGOWLData/Png">PNG image</a></li>
-  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel"> <span>Predictive Model</span> </a></li>
-  <li><a href="#/PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a></li>
-  <li><a href="#/Rar" title="https://w3id.org/BIGOWLData/Rar">RAR</a></li>
-  <li><a href="#/RDF" title="https://w3id.org/BIGOWLData/RDF">RDF</a></li>
-  <li><a href="#/Row" title="https://w3id.org/BIGOWLData/Row">Row</a></li>
-  <li><a href="#/SecurityModel" title="https://w3id.org/BIGOWLData/SecurityModel">Security model</a></li>
-  <li><a href="#/Spss" title="https://w3id.org/BIGOWLData/Spss">SPSS data file</a></li>
-  <li><a href="#/StructuredType" title="https://w3id.org/BIGOWLData/StructuredType">Structured Type</a></li>
-  <li><a href="#/Svg" title="https://w3id.org/BIGOWLData/Svg">SVG image</a></li>
-  <li><a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a></li>
-  <li><a href="#/TempFile" title="https://w3id.org/BIGOWLData/TempFile">Temp File</a></li>
-  <li><a href="#/Text" title="https://w3id.org/BIGOWLData/Text">Text</a></li>
-  <li><a href="#/ModelFile" title="https://w3id.org/BIGOWLData/ModelFile">Trained model file</a></li>
-  <li><a href="#/Docx" title="https://w3id.org/BIGOWLData/Docx">Word document</a></li>
-  <li><a href="#/Xml" title="https://w3id.org/BIGOWLData/Xml">XML</a></li>
-  <li><a href="#/Zip" title="https://w3id.org/BIGOWLData/Zip">ZIP</a></li>
-  <li><a href="#/ShapefileZip" title="https://w3id.org/BIGOWLData/ShapefileZip">Zipped shapefile</a></li>
+  <li><a href="#Bin" title="https://w3id.org/BIGOWLData/Bin">BIN</a></li>
+  <li><a href="#Cell" title="https://w3id.org/BIGOWLData/Cell">Cell</a></li>
+  <li><a href="#ClassificationMetric" title="https://w3id.org/BIGOWLData/ClassificationMetric">Classification Metric</a></li>
+  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel">Classification Model</a></li>
+  <li><a href="#Column" title="https://w3id.org/BIGOWLData/Column">Column</a></li>
+  <li><a href="#Csv" title="https://w3id.org/BIGOWLData/Csv">CSV</a></li>
+  <li><a href="#Data" title="https://w3id.org/BIGOWLData/Data">Data</a></li>
+  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model">Data Mining Model</a></li>
+  <li><a href="#DataType" title="https://w3id.org/BIGOWLData/DataType">Data Type</a></li>
+  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass">Dataset</a></li>
+  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel">Discriminant Function Model</a></li>
+  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel">Discriminative Model</a></li>
+  <li><a href="#Xlsx" title="https://w3id.org/BIGOWLData/Xlsx">Excel workbook</a></li>
+  <li><a href="#Fastq" title="https://w3id.org/BIGOWLData/Fastq">Fastq</a></li>
+  <li><a href="#GeoJson" title="https://w3id.org/BIGOWLData/GeoJson">GeoJSON</a></li>
+  <li><a href="#GeoRaster" title="https://w3id.org/BIGOWLData/GeoRaster">Georeferenced raster</a></li>
+  <li><a href="#Hdf5" title="https://w3id.org/BIGOWLData/Hdf5">HDF5 model</a></li>
+  <li><a href="#HTML" title="https://w3id.org/BIGOWLData/HTML">HTML</a></li>
+  <li><a href="#Image" title="https://w3id.org/BIGOWLData/Image">Image</a></li>
+  <li><a href="#Json" title="https://w3id.org/BIGOWLData/Json">JSON</a></li>
+  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K-Nearest Neighbor Model</a></li>
+  <li><a href="#Map" title="https://w3id.org/BIGOWLData/Map">Map</a></li>
+  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NeuralNetworkModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NeuralNetworkModel">Neural Network Model</a></li>
+  <li><a href="#NumpyArray" title="https://w3id.org/BIGOWLData/NumpyArray">NumPy array</a></li>
+  <li><a href="#Onnx" title="https://w3id.org/BIGOWLData/Onnx">ONNX model</a></li>
+  <li><a href="#Owl" title="https://w3id.org/BIGOWLData/Owl">OWL ontology file</a></li>
+  <li><a href="#Pdf" title="https://w3id.org/BIGOWLData/Pdf">PDF</a></li>
+  <li><a href="#Pickle" title="https://w3id.org/BIGOWLData/Pickle">Pickled model</a></li>
+  <li><a href="#Png" title="https://w3id.org/BIGOWLData/Png">PNG image</a></li>
+  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel">Predictive Model</a></li>
+  <li><a href="#PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a></li>
+  <li><a href="#Rar" title="https://w3id.org/BIGOWLData/Rar">RAR</a></li>
+  <li><a href="#RDF" title="https://w3id.org/BIGOWLData/RDF">RDF</a></li>
+  <li><a href="#Row" title="https://w3id.org/BIGOWLData/Row">Row</a></li>
+  <li><a href="#SecurityModel" title="https://w3id.org/BIGOWLData/SecurityModel">Security model</a></li>
+  <li><a href="#Spss" title="https://w3id.org/BIGOWLData/Spss">SPSS data file</a></li>
+  <li><a href="#StructuredType" title="https://w3id.org/BIGOWLData/StructuredType">Structured Type</a></li>
+  <li><a href="#Svg" title="https://w3id.org/BIGOWLData/Svg">SVG image</a></li>
+  <li><a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a></li>
+  <li><a href="#TempFile" title="https://w3id.org/BIGOWLData/TempFile">Temp File</a></li>
+  <li><a href="#Text" title="https://w3id.org/BIGOWLData/Text">Text</a></li>
+  <li><a href="#ModelFile" title="https://w3id.org/BIGOWLData/ModelFile">Trained model file</a></li>
+  <li><a href="#Docx" title="https://w3id.org/BIGOWLData/Docx">Word document</a></li>
+  <li><a href="#Xml" title="https://w3id.org/BIGOWLData/Xml">XML</a></li>
+  <li><a href="#Zip" title="https://w3id.org/BIGOWLData/Zip">ZIP</a></li>
+  <li><a href="#ShapefileZip" title="https://w3id.org/BIGOWLData/ShapefileZip">Zipped shapefile</a></li>
  </ul>
- <div class="entity" id="/Bin">
+ <div class="entity" id="Bin">
   <h3>BIN<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Bin</p>
   <dl class="description">
@@ -600,17 +569,17 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has sub-classes
    </dt>
    <dd>
-    <a href="#/NumpyArray" title="https://w3id.org/BIGOWLData/NumpyArray">NumPy array</a> <sup class="type-c" title="class">c</sup>, <a href="#/ModelFile" title="https://w3id.org/BIGOWLData/ModelFile">Trained model file</a> <sup class="type-c" title="class">c</sup>
+    <a href="#NumpyArray" title="https://w3id.org/BIGOWLData/NumpyArray">NumPy array</a> <sup class="type-c" title="class">c</sup>, <a href="#ModelFile" title="https://w3id.org/BIGOWLData/ModelFile">Trained model file</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Cell">
+ <div class="entity" id="Cell">
   <h3>Cell<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Cell</p>
   <dl class="description">
@@ -618,17 +587,17 @@ This section provides details for each class and property defined by BIGOWLData 
     is in domain of
    </dt>
    <dd>
-    <a href="#/hasColumnPosition" title="https://w3id.org/BIGOWLData/hasColumnPosition">has column position</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/hasRowPosition" title="https://w3id.org/BIGOWLData/hasRowPosition">has row position</a> <sup class="type-dp" title="data property">dp</sup>
+    <a href="#hasColumnPosition" title="https://w3id.org/BIGOWLData/hasColumnPosition">has column position</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#hasRowPosition" title="https://w3id.org/BIGOWLData/hasRowPosition">has row position</a> <sup class="type-dp" title="data property">dp</sup>
    </dd>
    <dt>
     is in range of
    </dt>
    <dd>
-    <a href="#/hasCellInColumn" title="https://w3id.org/BIGOWLData/hasCellInColumn">has cell in column</a> <sup class="type-op" title="object property">op</sup>, <a href="#/hasCellInRow" title="https://w3id.org/BIGOWLData/hasCellInRow">has cell in row</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#hasCellInColumn" title="https://w3id.org/BIGOWLData/hasCellInColumn">has cell in column</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasCellInRow" title="https://w3id.org/BIGOWLData/hasCellInRow">has cell in row</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/ClassificationMetric">
+ <div class="entity" id="ClassificationMetric">
   <h3>Classification Metric<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/ClassificationMetric</p>
   <dl class="description">
@@ -636,7 +605,7 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+    <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -658,7 +627,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Column">
+ <div class="entity" id="Column">
   <h3>Column<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Column</p>
   <dl class="description">
@@ -666,17 +635,17 @@ This section provides details for each class and property defined by BIGOWLData 
     is in domain of
    </dt>
    <dd>
-    <a href="#/hasCellInColumn" title="https://w3id.org/BIGOWLData/hasCellInColumn">has cell in column</a> <sup class="type-op" title="object property">op</sup>, <a href="#/hasColumnName" title="https://w3id.org/BIGOWLData/hasColumnName">has column name</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/hasDataPrimitiveTypeColumn" title="https://w3id.org/BIGOWLData/hasDataPrimitiveTypeColumn">has data primitive type column</a> <sup class="type-op" title="object property">op</sup>, <a href="#/hasPosition" title="https://w3id.org/BIGOWLData/hasPosition">has position</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/isLabel" title="https://w3id.org/BIGOWLData/isLabel">is label</a> <sup class="type-dp" title="data property">dp</sup>
+    <a href="#hasCellInColumn" title="https://w3id.org/BIGOWLData/hasCellInColumn">has cell in column</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasColumnName" title="https://w3id.org/BIGOWLData/hasColumnName">has column name</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#hasDataPrimitiveTypeColumn" title="https://w3id.org/BIGOWLData/hasDataPrimitiveTypeColumn">has data primitive type column</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasPosition" title="https://w3id.org/BIGOWLData/hasPosition">has position</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#isLabel" title="https://w3id.org/BIGOWLData/isLabel">is label</a> <sup class="type-dp" title="data property">dp</sup>
    </dd>
    <dt>
     is in range of
    </dt>
    <dd>
-    <a href="#/hasColumn" title="https://w3id.org/BIGOWLData/hasColumn">has column</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#hasColumn" title="https://w3id.org/BIGOWLData/hasColumn">has column</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Csv">
+ <div class="entity" id="Csv">
   <h3>CSV<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Csv</p>
   <dl class="description">
@@ -684,11 +653,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>, <a href="#/Text" title="https://w3id.org/BIGOWLData/Text">Text</a> <sup class="type-c" title="class">c</sup>
+    <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>, <a href="#Text" title="https://w3id.org/BIGOWLData/Text">Text</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Data">
+ <div class="entity" id="Data">
   <h3>Data<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Data</p>
   <dl class="description">
@@ -696,35 +665,29 @@ This section provides details for each class and property defined by BIGOWLData 
     has sub-classes
    </dt>
    <dd>
-    <a href="#/Bin" title="https://w3id.org/BIGOWLData/Bin">BIN</a> <sup class="type-c" title="class">c</sup>, <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass">Data Set Class</a> <sup class="type-c" title="class">c</sup>, <a href="#/Fastq" title="https://w3id.org/BIGOWLData/Fastq">Fastq</a> <sup class="type-c" title="class">c</sup>, <a href="#/Image" title="https://w3id.org/BIGOWLData/Image">Image</a> <sup class="type-c" title="class">c</sup>, <a href="#/Map" title="https://w3id.org/BIGOWLData/Map">Map</a> <sup class="type-c" title="class">c</sup>, <a href="#/Pdf" title="https://w3id.org/BIGOWLData/Pdf">PDF</a> <sup class="type-c" title="class">c</sup>, <a href="#/Rar" title="https://w3id.org/BIGOWLData/Rar">RAR</a> <sup class="type-c" title="class">c</sup>, <a href="#/TempFile" title="https://w3id.org/BIGOWLData/TempFile">Temp File</a> <sup class="type-c" title="class">c</sup>, <a href="#/Text" title="https://w3id.org/BIGOWLData/Text">Text</a> <sup class="type-c" title="class">c</sup>, <a href="#/Docx" title="https://w3id.org/BIGOWLData/Docx">Word document</a> <sup class="type-c" title="class">c</sup>, <a href="#/Zip" title="https://w3id.org/BIGOWLData/Zip">ZIP</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Bin" title="https://w3id.org/BIGOWLData/Bin">BIN</a> <sup class="type-c" title="class">c</sup>, <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass">Dataset</a> <sup class="type-c" title="class">c</sup>, <a href="#Fastq" title="https://w3id.org/BIGOWLData/Fastq">Fastq</a> <sup class="type-c" title="class">c</sup>, <a href="#Image" title="https://w3id.org/BIGOWLData/Image">Image</a> <sup class="type-c" title="class">c</sup>, <a href="#Map" title="https://w3id.org/BIGOWLData/Map">Map</a> <sup class="type-c" title="class">c</sup>, <a href="#Pdf" title="https://w3id.org/BIGOWLData/Pdf">PDF</a> <sup class="type-c" title="class">c</sup>, <a href="#Rar" title="https://w3id.org/BIGOWLData/Rar">RAR</a> <sup class="type-c" title="class">c</sup>, <a href="#TempFile" title="https://w3id.org/BIGOWLData/TempFile">Temp File</a> <sup class="type-c" title="class">c</sup>, <a href="#Text" title="https://w3id.org/BIGOWLData/Text">Text</a> <sup class="type-c" title="class">c</sup>, <a href="#Docx" title="https://w3id.org/BIGOWLData/Docx">Word document</a> <sup class="type-c" title="class">c</sup>, <a href="#Zip" title="https://w3id.org/BIGOWLData/Zip">ZIP</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     is in domain of
    </dt>
    <dd>
-    <a href="#/fileFormat" title="https://w3id.org/BIGOWLData/fileFormat">file format</a> <sup class="type-dp" title="data property">dp</sup>
+    <a href="#fileFormat" title="https://w3id.org/BIGOWLData/fileFormat">file format</a> <sup class="type-dp" title="data property">dp</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass">
-  <h3>Data Set Class<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass</p>
+ <div class="entity" id="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model">
+  <h3>Data Mining Model<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model</p>
   <dl class="description">
-   <dt>
-    has super-classes
-   </dt>
-   <dd>
-    <a href="#/Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
-   </dd>
    <dt>
     has sub-classes
    </dt>
    <dd>
-    <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel">Predictive Model</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/DataType">
+ <div class="entity" id="DataType">
   <h3>Data Type<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/DataType</p>
   <dl class="description">
@@ -732,7 +695,25 @@ This section provides details for each class and property defined by BIGOWLData 
     has sub-classes
    </dt>
    <dd>
-    <a href="#/PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>, <a href="#/StructuredType" title="https://w3id.org/BIGOWLData/StructuredType">Structured Type</a> <sup class="type-c" title="class">c</sup>
+    <a href="#PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>, <a href="#StructuredType" title="https://w3id.org/BIGOWLData/StructuredType">Structured Type</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass">
+  <h3>Dataset<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass</p>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -768,11 +749,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has sub-classes
    </dt>
    <dd>
-    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K-Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Xlsx">
+ <div class="entity" id="Xlsx">
   <h3>Excel workbook<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Xlsx</p>
   <dl class="description">
@@ -780,11 +761,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+    <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Fastq">
+ <div class="entity" id="Fastq">
   <h3>Fastq<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Fastq</p>
   <dl class="description">
@@ -792,11 +773,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/GeoJson">
+ <div class="entity" id="GeoJson">
   <h3>GeoJSON<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/GeoJson</p>
   <dl class="description">
@@ -804,11 +785,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Json" title="https://w3id.org/BIGOWLData/Json">JSON</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Json" title="https://w3id.org/BIGOWLData/Json">JSON</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/GeoRaster">
+ <div class="entity" id="GeoRaster">
   <h3>Georeferenced raster<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/GeoRaster</p>
   <dl class="description">
@@ -816,11 +797,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Image" title="https://w3id.org/BIGOWLData/Image">Image</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Image" title="https://w3id.org/BIGOWLData/Image">Image</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Hdf5">
+ <div class="entity" id="Hdf5">
   <h3>HDF5 model<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Hdf5</p>
   <dl class="description">
@@ -828,11 +809,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/ModelFile" title="https://w3id.org/BIGOWLData/ModelFile">Trained model file</a> <sup class="type-c" title="class">c</sup>
+    <a href="#ModelFile" title="https://w3id.org/BIGOWLData/ModelFile">Trained model file</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/HTML">
+ <div class="entity" id="HTML">
   <h3>HTML<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/HTML</p>
   <dl class="description">
@@ -840,11 +821,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Text" title="https://w3id.org/BIGOWLData/Text">Text</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Text" title="https://w3id.org/BIGOWLData/Text">Text</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Image">
+ <div class="entity" id="Image">
   <h3>Image<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Image</p>
   <dl class="description">
@@ -852,17 +833,17 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has sub-classes
    </dt>
    <dd>
-    <a href="#/GeoRaster" title="https://w3id.org/BIGOWLData/GeoRaster">Georeferenced raster</a> <sup class="type-c" title="class">c</sup>, <a href="#/Png" title="https://w3id.org/BIGOWLData/Png">PNG image</a> <sup class="type-c" title="class">c</sup>, <a href="#/Svg" title="https://w3id.org/BIGOWLData/Svg">SVG image</a> <sup class="type-c" title="class">c</sup>
+    <a href="#GeoRaster" title="https://w3id.org/BIGOWLData/GeoRaster">Georeferenced raster</a> <sup class="type-c" title="class">c</sup>, <a href="#Png" title="https://w3id.org/BIGOWLData/Png">PNG image</a> <sup class="type-c" title="class">c</sup>, <a href="#Svg" title="https://w3id.org/BIGOWLData/Svg">SVG image</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Json">
+ <div class="entity" id="Json">
   <h3>JSON<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Json</p>
   <dl class="description">
@@ -870,18 +851,18 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Text" title="https://w3id.org/BIGOWLData/Text">Text</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Text" title="https://w3id.org/BIGOWLData/Text">Text</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has sub-classes
    </dt>
    <dd>
-    <a href="#/GeoJson" title="https://w3id.org/BIGOWLData/GeoJson">GeoJSON</a> <sup class="type-c" title="class">c</sup>
+    <a href="#GeoJson" title="https://w3id.org/BIGOWLData/GeoJson">GeoJSON</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
  <div class="entity" id="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">
-  <h3>K Nearest Neighbor Model<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <h3>K-Nearest Neighbor Model<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel</p>
   <dl class="description">
    <dt>
@@ -894,11 +875,11 @@ This section provides details for each class and property defined by BIGOWLData 
     is in domain of
    </dt>
    <dd>
-    <a href="#/algorithm" title="https://w3id.org/BIGOWLData/algorithm">algorithm</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/label" title="https://w3id.org/BIGOWLData/label">label</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/leaf_size" title="https://w3id.org/BIGOWLData/leaf_size">leaf size</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/metric" title="https://w3id.org/BIGOWLData/metric">metric</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/metric_params" title="https://w3id.org/BIGOWLData/metric_params">metric params</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/n_jobs" title="https://w3id.org/BIGOWLData/n_jobs">n jobs</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/n_neighbors" title="https://w3id.org/BIGOWLData/n_neighbors">n neighbors</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/p" title="https://w3id.org/BIGOWLData/p">p</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/resource" title="https://w3id.org/BIGOWLData/resource">resource</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/weights" title="https://w3id.org/BIGOWLData/weights">weights</a> <sup class="type-dp" title="data property">dp</sup>
+    <a href="#algorithm" title="https://w3id.org/BIGOWLData/algorithm">algorithm</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#label" title="https://w3id.org/BIGOWLData/label">label</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#leaf_size" title="https://w3id.org/BIGOWLData/leaf_size">leaf size</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#metric" title="https://w3id.org/BIGOWLData/metric">metric</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#metric_params" title="https://w3id.org/BIGOWLData/metric_params">metric params</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#n_jobs" title="https://w3id.org/BIGOWLData/n_jobs">n jobs</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#n_neighbors" title="https://w3id.org/BIGOWLData/n_neighbors">n neighbors</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#p" title="https://w3id.org/BIGOWLData/p">p</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#resource" title="https://w3id.org/BIGOWLData/resource">resource</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#weights" title="https://w3id.org/BIGOWLData/weights">weights</a> <sup class="type-dp" title="data property">dp</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Map">
+ <div class="entity" id="Map">
   <h3>Map<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Map</p>
   <dl class="description">
@@ -906,7 +887,7 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -922,7 +903,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dd>
   </dl>
  </div>
- <div class="entity" id="/NumpyArray">
+ <div class="entity" id="NumpyArray">
   <h3>NumPy array<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/NumpyArray</p>
   <dl class="description">
@@ -930,11 +911,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Bin" title="https://w3id.org/BIGOWLData/Bin">BIN</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Bin" title="https://w3id.org/BIGOWLData/Bin">BIN</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Onnx">
+ <div class="entity" id="Onnx">
   <h3>ONNX model<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Onnx</p>
   <dl class="description">
@@ -942,11 +923,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/ModelFile" title="https://w3id.org/BIGOWLData/ModelFile">Trained model file</a> <sup class="type-c" title="class">c</sup>
+    <a href="#ModelFile" title="https://w3id.org/BIGOWLData/ModelFile">Trained model file</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Owl">
+ <div class="entity" id="Owl">
   <h3>OWL ontology file<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Owl</p>
   <dl class="description">
@@ -954,11 +935,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/RDF" title="https://w3id.org/BIGOWLData/RDF">RDF</a> <sup class="type-c" title="class">c</sup>
+    <a href="#RDF" title="https://w3id.org/BIGOWLData/RDF">RDF</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Pdf">
+ <div class="entity" id="Pdf">
   <h3>PDF<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Pdf</p>
   <dl class="description">
@@ -966,11 +947,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Pickle">
+ <div class="entity" id="Pickle">
   <h3>Pickled model<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Pickle</p>
   <dl class="description">
@@ -978,11 +959,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/ModelFile" title="https://w3id.org/BIGOWLData/ModelFile">Trained model file</a> <sup class="type-c" title="class">c</sup>
+    <a href="#ModelFile" title="https://w3id.org/BIGOWLData/ModelFile">Trained model file</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Png">
+ <div class="entity" id="Png">
   <h3>PNG image<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Png</p>
   <dl class="description">
@@ -990,7 +971,7 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Image" title="https://w3id.org/BIGOWLData/Image">Image</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Image" title="https://w3id.org/BIGOWLData/Image">Image</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -1002,7 +983,7 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model" target="_blank" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model">D M Model</a> <sup class="type-c" title="class">c</sup>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model">Data Mining Model</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has sub-classes
@@ -1012,7 +993,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dd>
   </dl>
  </div>
- <div class="entity" id="/PrimitiveType">
+ <div class="entity" id="PrimitiveType">
   <h3>Primitive Type<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/PrimitiveType</p>
   <dl class="description">
@@ -1020,23 +1001,23 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/DataType" title="https://w3id.org/BIGOWLData/DataType">Data Type</a> <sup class="type-c" title="class">c</sup>
+    <a href="#DataType" title="https://w3id.org/BIGOWLData/DataType">Data Type</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     is in range of
    </dt>
    <dd>
-    <a href="#/hasDataPrimitiveTypeColumn" title="https://w3id.org/BIGOWLData/hasDataPrimitiveTypeColumn">has data primitive type column</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#hasDataPrimitiveTypeColumn" title="https://w3id.org/BIGOWLData/hasDataPrimitiveTypeColumn">has data primitive type column</a> <sup class="type-op" title="object property">op</sup>
    </dd>
    <dt>
     has members
    </dt>
    <dd>
-    <a href="#/Boolean" title="https://w3id.org/BIGOWLData/Boolean">Boolean</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#/Date" title="https://w3id.org/BIGOWLData/Date">Date</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#/Double" title="https://w3id.org/BIGOWLData/Double">Double</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#/Float" title="https://w3id.org/BIGOWLData/Float">Float</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#/Integer" title="https://w3id.org/BIGOWLData/Integer">Integer</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#/String" title="https://w3id.org/BIGOWLData/String">String</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#/Timestamp" title="https://w3id.org/BIGOWLData/Timestamp">Timestamp</a> <sup class="type-ni" title="named individual">ni</sup>
+    <a href="#Boolean" title="https://w3id.org/BIGOWLData/Boolean">Boolean</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Date" title="https://w3id.org/BIGOWLData/Date">Date</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Double" title="https://w3id.org/BIGOWLData/Double">Double</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Float" title="https://w3id.org/BIGOWLData/Float">Float</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Integer" title="https://w3id.org/BIGOWLData/Integer">Integer</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#String" title="https://w3id.org/BIGOWLData/String">String</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Timestamp" title="https://w3id.org/BIGOWLData/Timestamp">Timestamp</a> <sup class="type-ni" title="named individual">ni</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Rar">
+ <div class="entity" id="Rar">
   <h3>RAR<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Rar</p>
   <dl class="description">
@@ -1044,11 +1025,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/RDF">
+ <div class="entity" id="RDF">
   <h3>RDF<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/RDF</p>
   <dl class="description">
@@ -1056,17 +1037,17 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Text" title="https://w3id.org/BIGOWLData/Text">Text</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Text" title="https://w3id.org/BIGOWLData/Text">Text</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has sub-classes
    </dt>
    <dd>
-    <a href="#/Owl" title="https://w3id.org/BIGOWLData/Owl">OWL ontology file</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Owl" title="https://w3id.org/BIGOWLData/Owl">OWL ontology file</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Row">
+ <div class="entity" id="Row">
   <h3>Row<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Row</p>
   <dl class="description">
@@ -1074,17 +1055,17 @@ This section provides details for each class and property defined by BIGOWLData 
     is in domain of
    </dt>
    <dd>
-    <a href="#/hasCellInRow" title="https://w3id.org/BIGOWLData/hasCellInRow">has cell in row</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#hasCellInRow" title="https://w3id.org/BIGOWLData/hasCellInRow">has cell in row</a> <sup class="type-op" title="object property">op</sup>
    </dd>
    <dt>
     is in range of
    </dt>
    <dd>
-    <a href="#/hasRow" title="https://w3id.org/BIGOWLData/hasRow">has row</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#hasRow" title="https://w3id.org/BIGOWLData/hasRow">has row</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/SecurityModel">
+ <div class="entity" id="SecurityModel">
   <h3>Security model<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/SecurityModel</p>
   <dl class="description">
@@ -1092,11 +1073,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Xml" title="https://w3id.org/BIGOWLData/Xml">XML</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Xml" title="https://w3id.org/BIGOWLData/Xml">XML</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Spss">
+ <div class="entity" id="Spss">
   <h3>SPSS data file<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Spss</p>
   <dl class="description">
@@ -1104,11 +1085,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+    <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/StructuredType">
+ <div class="entity" id="StructuredType">
   <h3>Structured Type<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/StructuredType</p>
   <dl class="description">
@@ -1116,17 +1097,17 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/DataType" title="https://w3id.org/BIGOWLData/DataType">Data Type</a> <sup class="type-c" title="class">c</sup>
+    <a href="#DataType" title="https://w3id.org/BIGOWLData/DataType">Data Type</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has members
    </dt>
    <dd>
-    <a href="#/File" title="https://w3id.org/BIGOWLData/File">File</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#/Folder" title="https://w3id.org/BIGOWLData/Folder">Folder</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#/InputColumn" title="https://w3id.org/BIGOWLData/InputColumn">Input Column</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#/List" title="https://w3id.org/BIGOWLData/List">List</a> <sup class="type-ni" title="named individual">ni</sup>
+    <a href="#File" title="https://w3id.org/BIGOWLData/File">File</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Folder" title="https://w3id.org/BIGOWLData/Folder">Folder</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#InputColumn" title="https://w3id.org/BIGOWLData/InputColumn">Input Column</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#List" title="https://w3id.org/BIGOWLData/List">List</a> <sup class="type-ni" title="named individual">ni</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Svg">
+ <div class="entity" id="Svg">
   <h3>SVG image<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Svg</p>
   <dl class="description">
@@ -1134,11 +1115,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Image" title="https://w3id.org/BIGOWLData/Image">Image</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Image" title="https://w3id.org/BIGOWLData/Image">Image</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/TabularDataSet">
+ <div class="entity" id="TabularDataSet">
   <h3>Tabular Dataset<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/TabularDataSet</p>
   <dl class="description">
@@ -1146,23 +1127,23 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass">Data Set Class</a> <sup class="type-c" title="class">c</sup>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass">Dataset</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has sub-classes
    </dt>
    <dd>
-    <a href="#/Csv" title="https://w3id.org/BIGOWLData/Csv">CSV</a> <sup class="type-c" title="class">c</sup>, <a href="#/ClassificationMetric" title="https://w3id.org/BIGOWLData/ClassificationMetric">Classification Metric</a> <sup class="type-c" title="class">c</sup>, <a href="#/Xlsx" title="https://w3id.org/BIGOWLData/Xlsx">Excel workbook</a> <sup class="type-c" title="class">c</sup>, <a href="#/Spss" title="https://w3id.org/BIGOWLData/Spss">SPSS data file</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Csv" title="https://w3id.org/BIGOWLData/Csv">CSV</a> <sup class="type-c" title="class">c</sup>, <a href="#ClassificationMetric" title="https://w3id.org/BIGOWLData/ClassificationMetric">Classification Metric</a> <sup class="type-c" title="class">c</sup>, <a href="#Xlsx" title="https://w3id.org/BIGOWLData/Xlsx">Excel workbook</a> <sup class="type-c" title="class">c</sup>, <a href="#Spss" title="https://w3id.org/BIGOWLData/Spss">SPSS data file</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     is in domain of
    </dt>
    <dd>
-    <a href="#/commentChar" title="https://w3id.org/BIGOWLData/commentChar">comment char</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/delimiter" title="https://w3id.org/BIGOWLData/delimiter">delimiter</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/doubleQuote" title="https://w3id.org/BIGOWLData/doubleQuote">double quote</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/encoding" title="https://w3id.org/BIGOWLData/encoding">encoding</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/escapeChar" title="https://w3id.org/BIGOWLData/escapeChar">escape char</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/hasColumn" title="https://w3id.org/BIGOWLData/hasColumn">has column</a> <sup class="type-op" title="object property">op</sup>, <a href="#/hasHeader" title="https://w3id.org/BIGOWLData/hasHeader">has header</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/hasRow" title="https://w3id.org/BIGOWLData/hasRow">has row</a> <sup class="type-op" title="object property">op</sup>, <a href="#/lineDelimiter" title="https://w3id.org/BIGOWLData/lineDelimiter">line delimiter</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/mapping" title="https://w3id.org/BIGOWLData/mapping">mapping</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/numberOfColumns" title="https://w3id.org/BIGOWLData/numberOfColumns">number of columns</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/numberOfLines" title="https://w3id.org/BIGOWLData/numberOfLines">number of lines</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/pathTabularDataSet" title="https://w3id.org/BIGOWLData/pathTabularDataSet">path tabular data set</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/quoteChar" title="https://w3id.org/BIGOWLData/quoteChar">quote char</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/quoting" title="https://w3id.org/BIGOWLData/quoting">quoting</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/skipInitialSpace" title="https://w3id.org/BIGOWLData/skipInitialSpace">skip initial space</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/skiprows" title="https://w3id.org/BIGOWLData/skiprows">skiprows</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#/strict" title="https://w3id.org/BIGOWLData/strict">strict</a> <sup class="type-dp" title="data property">dp</sup>
+    <a href="#commentChar" title="https://w3id.org/BIGOWLData/commentChar">comment char</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#delimiter" title="https://w3id.org/BIGOWLData/delimiter">delimiter</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#doubleQuote" title="https://w3id.org/BIGOWLData/doubleQuote">double quote</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#encoding" title="https://w3id.org/BIGOWLData/encoding">encoding</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#escapeChar" title="https://w3id.org/BIGOWLData/escapeChar">escape char</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#hasColumn" title="https://w3id.org/BIGOWLData/hasColumn">has column</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasHeader" title="https://w3id.org/BIGOWLData/hasHeader">has header</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#hasRow" title="https://w3id.org/BIGOWLData/hasRow">has row</a> <sup class="type-op" title="object property">op</sup>, <a href="#lineDelimiter" title="https://w3id.org/BIGOWLData/lineDelimiter">line delimiter</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#mapping" title="https://w3id.org/BIGOWLData/mapping">mapping</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#numberOfColumns" title="https://w3id.org/BIGOWLData/numberOfColumns">number of columns</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#numberOfLines" title="https://w3id.org/BIGOWLData/numberOfLines">number of lines</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#pathTabularDataSet" title="https://w3id.org/BIGOWLData/pathTabularDataSet">path tabular data set</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#quoteChar" title="https://w3id.org/BIGOWLData/quoteChar">quote char</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#quoting" title="https://w3id.org/BIGOWLData/quoting">quoting</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#skipInitialSpace" title="https://w3id.org/BIGOWLData/skipInitialSpace">skip initial space</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#skiprows" title="https://w3id.org/BIGOWLData/skiprows">skiprows</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#strict" title="https://w3id.org/BIGOWLData/strict">strict</a> <sup class="type-dp" title="data property">dp</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/TempFile">
+ <div class="entity" id="TempFile">
   <h3>Temp File<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/TempFile</p>
   <dl class="description">
@@ -1170,11 +1151,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Text">
+ <div class="entity" id="Text">
   <h3>Text<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Text</p>
   <dl class="description">
@@ -1182,17 +1163,17 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has sub-classes
    </dt>
    <dd>
-    <a href="#/Csv" title="https://w3id.org/BIGOWLData/Csv">CSV</a> <sup class="type-c" title="class">c</sup>, <a href="#/HTML" title="https://w3id.org/BIGOWLData/HTML">HTML</a> <sup class="type-c" title="class">c</sup>, <a href="#/Json" title="https://w3id.org/BIGOWLData/Json">JSON</a> <sup class="type-c" title="class">c</sup>, <a href="#/RDF" title="https://w3id.org/BIGOWLData/RDF">RDF</a> <sup class="type-c" title="class">c</sup>, <a href="#/Xml" title="https://w3id.org/BIGOWLData/Xml">XML</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Csv" title="https://w3id.org/BIGOWLData/Csv">CSV</a> <sup class="type-c" title="class">c</sup>, <a href="#HTML" title="https://w3id.org/BIGOWLData/HTML">HTML</a> <sup class="type-c" title="class">c</sup>, <a href="#Json" title="https://w3id.org/BIGOWLData/Json">JSON</a> <sup class="type-c" title="class">c</sup>, <a href="#RDF" title="https://w3id.org/BIGOWLData/RDF">RDF</a> <sup class="type-c" title="class">c</sup>, <a href="#Xml" title="https://w3id.org/BIGOWLData/Xml">XML</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/ModelFile">
+ <div class="entity" id="ModelFile">
   <h3>Trained model file<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/ModelFile</p>
   <dl class="description">
@@ -1200,17 +1181,17 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Bin" title="https://w3id.org/BIGOWLData/Bin">BIN</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Bin" title="https://w3id.org/BIGOWLData/Bin">BIN</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has sub-classes
    </dt>
    <dd>
-    <a href="#/Hdf5" title="https://w3id.org/BIGOWLData/Hdf5">HDF5 model</a> <sup class="type-c" title="class">c</sup>, <a href="#/Onnx" title="https://w3id.org/BIGOWLData/Onnx">ONNX model</a> <sup class="type-c" title="class">c</sup>, <a href="#/Pickle" title="https://w3id.org/BIGOWLData/Pickle">Pickled model</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Hdf5" title="https://w3id.org/BIGOWLData/Hdf5">HDF5 model</a> <sup class="type-c" title="class">c</sup>, <a href="#Onnx" title="https://w3id.org/BIGOWLData/Onnx">ONNX model</a> <sup class="type-c" title="class">c</sup>, <a href="#Pickle" title="https://w3id.org/BIGOWLData/Pickle">Pickled model</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Docx">
+ <div class="entity" id="Docx">
   <h3>Word document<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Docx</p>
   <dl class="description">
@@ -1218,11 +1199,11 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Xml">
+ <div class="entity" id="Xml">
   <h3>XML<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Xml</p>
   <dl class="description">
@@ -1230,17 +1211,17 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Text" title="https://w3id.org/BIGOWLData/Text">Text</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Text" title="https://w3id.org/BIGOWLData/Text">Text</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has sub-classes
    </dt>
    <dd>
-    <a href="#/SecurityModel" title="https://w3id.org/BIGOWLData/SecurityModel">Security model</a> <sup class="type-c" title="class">c</sup>
+    <a href="#SecurityModel" title="https://w3id.org/BIGOWLData/SecurityModel">Security model</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Zip">
+ <div class="entity" id="Zip">
   <h3>ZIP<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Zip</p>
   <dl class="description">
@@ -1248,17 +1229,17 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has sub-classes
    </dt>
    <dd>
-    <a href="#/ShapefileZip" title="https://w3id.org/BIGOWLData/ShapefileZip">Zipped shapefile</a> <sup class="type-c" title="class">c</sup>
+    <a href="#ShapefileZip" title="https://w3id.org/BIGOWLData/ShapefileZip">Zipped shapefile</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/ShapefileZip">
+ <div class="entity" id="ShapefileZip">
   <h3>Zipped shapefile<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/ShapefileZip</p>
   <dl class="description">
@@ -1266,20 +1247,20 @@ This section provides details for each class and property defined by BIGOWLData 
     has super-classes
    </dt>
    <dd>
-    <a href="#/Zip" title="https://w3id.org/BIGOWLData/Zip">ZIP</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Zip" title="https://w3id.org/BIGOWLData/Zip">ZIP</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
 </div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="objectproperties">
  <h3 id="properties" class="list">Object Properties</h3>
  <ul class="hlist">
-  <li><a href="#/hasCellInColumn" title="https://w3id.org/BIGOWLData/hasCellInColumn">has cell in column</a></li>
-  <li><a href="#/hasCellInRow" title="https://w3id.org/BIGOWLData/hasCellInRow">has cell in row</a></li>
-  <li><a href="#/hasColumn" title="https://w3id.org/BIGOWLData/hasColumn">has column</a></li>
-  <li><a href="#/hasDataPrimitiveTypeColumn" title="https://w3id.org/BIGOWLData/hasDataPrimitiveTypeColumn">has data primitive type column</a></li>
-  <li><a href="#/hasRow" title="https://w3id.org/BIGOWLData/hasRow">has row</a></li>
+  <li><a href="#hasCellInColumn" title="https://w3id.org/BIGOWLData/hasCellInColumn">has cell in column</a></li>
+  <li><a href="#hasCellInRow" title="https://w3id.org/BIGOWLData/hasCellInRow">has cell in row</a></li>
+  <li><a href="#hasColumn" title="https://w3id.org/BIGOWLData/hasColumn">has column</a></li>
+  <li><a href="#hasDataPrimitiveTypeColumn" title="https://w3id.org/BIGOWLData/hasDataPrimitiveTypeColumn">has data primitive type column</a></li>
+  <li><a href="#hasRow" title="https://w3id.org/BIGOWLData/hasRow">has row</a></li>
  </ul>
- <div class="entity" id="/hasCellInColumn">
+ <div class="entity" id="hasCellInColumn">
   <h3>has cell in column<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/hasCellInColumn</p>
   <div class="description">
@@ -1288,18 +1269,18 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/Column" title="https://w3id.org/BIGOWLData/Column">Column</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Column" title="https://w3id.org/BIGOWLData/Column">Column</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/Cell" title="https://w3id.org/BIGOWLData/Cell">Cell</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Cell" title="https://w3id.org/BIGOWLData/Cell">Cell</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasCellInRow">
+ <div class="entity" id="hasCellInRow">
   <h3>has cell in row<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/hasCellInRow</p>
   <div class="description">
@@ -1308,18 +1289,18 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/Row" title="https://w3id.org/BIGOWLData/Row">Row</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Row" title="https://w3id.org/BIGOWLData/Row">Row</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/Cell" title="https://w3id.org/BIGOWLData/Cell">Cell</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Cell" title="https://w3id.org/BIGOWLData/Cell">Cell</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasColumn">
+ <div class="entity" id="hasColumn">
   <h3>has column<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/hasColumn</p>
   <div class="description">
@@ -1328,18 +1309,18 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/Column" title="https://w3id.org/BIGOWLData/Column">Column</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Column" title="https://w3id.org/BIGOWLData/Column">Column</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasDataPrimitiveTypeColumn">
+ <div class="entity" id="hasDataPrimitiveTypeColumn">
   <h3>has data primitive type column<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/hasDataPrimitiveTypeColumn</p>
   <div class="description">
@@ -1348,18 +1329,18 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/Column" title="https://w3id.org/BIGOWLData/Column">Column</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Column" title="https://w3id.org/BIGOWLData/Column">Column</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>
+     <a href="#PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasRow">
+ <div class="entity" id="hasRow">
   <h3>has row<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/hasRow</p>
   <div class="description">
@@ -1368,13 +1349,13 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#/Row" title="https://w3id.org/BIGOWLData/Row">Row</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Row" title="https://w3id.org/BIGOWLData/Row">Row</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
@@ -1382,41 +1363,41 @@ This section provides details for each class and property defined by BIGOWLData 
 </div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="dataproperties">
  <h3 id="dataproperties-headline" class="list">Data Properties</h3>
  <ul class="hlist">
-  <li><a href="#/algorithm" title="https://w3id.org/BIGOWLData/algorithm">algorithm</a></li>
-  <li><a href="#/commentChar" title="https://w3id.org/BIGOWLData/commentChar">comment char</a></li>
-  <li><a href="#/delimiter" title="https://w3id.org/BIGOWLData/delimiter">delimiter</a></li>
-  <li><a href="#/doubleQuote" title="https://w3id.org/BIGOWLData/doubleQuote">double quote</a></li>
-  <li><a href="#/encoding" title="https://w3id.org/BIGOWLData/encoding">encoding</a></li>
-  <li><a href="#/escapeChar" title="https://w3id.org/BIGOWLData/escapeChar">escape char</a></li>
-  <li><a href="#/fileFormat" title="https://w3id.org/BIGOWLData/fileFormat">file format</a></li>
-  <li><a href="#/hasColumnName" title="https://w3id.org/BIGOWLData/hasColumnName">has column name</a></li>
-  <li><a href="#/hasColumnPosition" title="https://w3id.org/BIGOWLData/hasColumnPosition">has column position</a></li>
-  <li><a href="#/hasHeader" title="https://w3id.org/BIGOWLData/hasHeader">has header</a></li>
-  <li><a href="#/hasPosition" title="https://w3id.org/BIGOWLData/hasPosition">has position</a></li>
-  <li><a href="#/hasRowPosition" title="https://w3id.org/BIGOWLData/hasRowPosition">has row position</a></li>
-  <li><a href="#/isLabel" title="https://w3id.org/BIGOWLData/isLabel">is label</a></li>
-  <li><a href="#/label" title="https://w3id.org/BIGOWLData/label">label</a></li>
-  <li><a href="#/leaf_size" title="https://w3id.org/BIGOWLData/leaf_size">leaf size</a></li>
-  <li><a href="#/lineDelimiter" title="https://w3id.org/BIGOWLData/lineDelimiter">line delimiter</a></li>
-  <li><a href="#/mapping" title="https://w3id.org/BIGOWLData/mapping">mapping</a></li>
-  <li><a href="#/metric" title="https://w3id.org/BIGOWLData/metric">metric</a></li>
-  <li><a href="#/metric_params" title="https://w3id.org/BIGOWLData/metric_params">metric params</a></li>
-  <li><a href="#/n_jobs" title="https://w3id.org/BIGOWLData/n_jobs">n jobs</a></li>
-  <li><a href="#/n_neighbors" title="https://w3id.org/BIGOWLData/n_neighbors">n neighbors</a></li>
-  <li><a href="#/numberOfColumns" title="https://w3id.org/BIGOWLData/numberOfColumns">number of columns</a></li>
-  <li><a href="#/numberOfLines" title="https://w3id.org/BIGOWLData/numberOfLines">number of lines</a></li>
-  <li><a href="#/p" title="https://w3id.org/BIGOWLData/p">p</a></li>
-  <li><a href="#/pathTabularDataSet" title="https://w3id.org/BIGOWLData/pathTabularDataSet">path tabular data set</a></li>
-  <li><a href="#/quoteChar" title="https://w3id.org/BIGOWLData/quoteChar">quote char</a></li>
-  <li><a href="#/quoting" title="https://w3id.org/BIGOWLData/quoting">quoting</a></li>
-  <li><a href="#/represents" title="https://w3id.org/BIGOWLData/represents">represents</a></li>
-  <li><a href="#/resource" title="https://w3id.org/BIGOWLData/resource">resource</a></li>
-  <li><a href="#/skipInitialSpace" title="https://w3id.org/BIGOWLData/skipInitialSpace">skip initial space</a></li>
-  <li><a href="#/skiprows" title="https://w3id.org/BIGOWLData/skiprows">skiprows</a></li>
-  <li><a href="#/strict" title="https://w3id.org/BIGOWLData/strict">strict</a></li>
-  <li><a href="#/weights" title="https://w3id.org/BIGOWLData/weights">weights</a></li>
+  <li><a href="#algorithm" title="https://w3id.org/BIGOWLData/algorithm">algorithm</a></li>
+  <li><a href="#commentChar" title="https://w3id.org/BIGOWLData/commentChar">comment char</a></li>
+  <li><a href="#delimiter" title="https://w3id.org/BIGOWLData/delimiter">delimiter</a></li>
+  <li><a href="#doubleQuote" title="https://w3id.org/BIGOWLData/doubleQuote">double quote</a></li>
+  <li><a href="#encoding" title="https://w3id.org/BIGOWLData/encoding">encoding</a></li>
+  <li><a href="#escapeChar" title="https://w3id.org/BIGOWLData/escapeChar">escape char</a></li>
+  <li><a href="#fileFormat" title="https://w3id.org/BIGOWLData/fileFormat">file format</a></li>
+  <li><a href="#hasColumnName" title="https://w3id.org/BIGOWLData/hasColumnName">has column name</a></li>
+  <li><a href="#hasColumnPosition" title="https://w3id.org/BIGOWLData/hasColumnPosition">has column position</a></li>
+  <li><a href="#hasHeader" title="https://w3id.org/BIGOWLData/hasHeader">has header</a></li>
+  <li><a href="#hasPosition" title="https://w3id.org/BIGOWLData/hasPosition">has position</a></li>
+  <li><a href="#hasRowPosition" title="https://w3id.org/BIGOWLData/hasRowPosition">has row position</a></li>
+  <li><a href="#isLabel" title="https://w3id.org/BIGOWLData/isLabel">is label</a></li>
+  <li><a href="#label" title="https://w3id.org/BIGOWLData/label">label</a></li>
+  <li><a href="#leaf_size" title="https://w3id.org/BIGOWLData/leaf_size">leaf size</a></li>
+  <li><a href="#lineDelimiter" title="https://w3id.org/BIGOWLData/lineDelimiter">line delimiter</a></li>
+  <li><a href="#mapping" title="https://w3id.org/BIGOWLData/mapping">mapping</a></li>
+  <li><a href="#metric" title="https://w3id.org/BIGOWLData/metric">metric</a></li>
+  <li><a href="#metric_params" title="https://w3id.org/BIGOWLData/metric_params">metric params</a></li>
+  <li><a href="#n_jobs" title="https://w3id.org/BIGOWLData/n_jobs">n jobs</a></li>
+  <li><a href="#n_neighbors" title="https://w3id.org/BIGOWLData/n_neighbors">n neighbors</a></li>
+  <li><a href="#numberOfColumns" title="https://w3id.org/BIGOWLData/numberOfColumns">number of columns</a></li>
+  <li><a href="#numberOfLines" title="https://w3id.org/BIGOWLData/numberOfLines">number of lines</a></li>
+  <li><a href="#p" title="https://w3id.org/BIGOWLData/p">p</a></li>
+  <li><a href="#pathTabularDataSet" title="https://w3id.org/BIGOWLData/pathTabularDataSet">path tabular data set</a></li>
+  <li><a href="#quoteChar" title="https://w3id.org/BIGOWLData/quoteChar">quote char</a></li>
+  <li><a href="#quoting" title="https://w3id.org/BIGOWLData/quoting">quoting</a></li>
+  <li><a href="#represents" title="https://w3id.org/BIGOWLData/represents">represents</a></li>
+  <li><a href="#resource" title="https://w3id.org/BIGOWLData/resource">resource</a></li>
+  <li><a href="#skipInitialSpace" title="https://w3id.org/BIGOWLData/skipInitialSpace">skip initial space</a></li>
+  <li><a href="#skiprows" title="https://w3id.org/BIGOWLData/skiprows">skiprows</a></li>
+  <li><a href="#strict" title="https://w3id.org/BIGOWLData/strict">strict</a></li>
+  <li><a href="#weights" title="https://w3id.org/BIGOWLData/weights">weights</a></li>
  </ul>
- <div class="entity" id="/algorithm">
+ <div class="entity" id="algorithm">
   <h3>algorithm<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/algorithm</p>
   <div class="description">
@@ -1425,7 +1406,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K-Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1436,7 +1417,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/commentChar">
+ <div class="entity" id="commentChar">
   <h3>comment char<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/commentChar</p>
   <div class="description">
@@ -1445,7 +1426,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1456,7 +1437,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/delimiter">
+ <div class="entity" id="delimiter">
   <h3>delimiter<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/delimiter</p>
   <div class="description">
@@ -1465,7 +1446,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1476,7 +1457,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/doubleQuote">
+ <div class="entity" id="doubleQuote">
   <h3>double quote<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/doubleQuote</p>
   <div class="description">
@@ -1485,7 +1466,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1496,7 +1477,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/encoding">
+ <div class="entity" id="encoding">
   <h3>encoding<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/encoding</p>
   <div class="description">
@@ -1505,7 +1486,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1516,7 +1497,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/escapeChar">
+ <div class="entity" id="escapeChar">
   <h3>escape char<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/escapeChar</p>
   <div class="description">
@@ -1525,7 +1506,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1536,7 +1517,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/fileFormat">
+ <div class="entity" id="fileFormat">
   <h3>file format<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/fileFormat</p>
   <div class="description">
@@ -1545,7 +1526,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Data" title="https://w3id.org/BIGOWLData/Data">Data</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1556,7 +1537,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasColumnName">
+ <div class="entity" id="hasColumnName">
   <h3>has column name<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/hasColumnName</p>
   <div class="description">
@@ -1565,7 +1546,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/Column" title="https://w3id.org/BIGOWLData/Column">Column</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Column" title="https://w3id.org/BIGOWLData/Column">Column</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1576,7 +1557,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasColumnPosition">
+ <div class="entity" id="hasColumnPosition">
   <h3>has column position<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/hasColumnPosition</p>
   <div class="description">
@@ -1585,7 +1566,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/Cell" title="https://w3id.org/BIGOWLData/Cell">Cell</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Cell" title="https://w3id.org/BIGOWLData/Cell">Cell</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1596,7 +1577,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasHeader">
+ <div class="entity" id="hasHeader">
   <h3>has header<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/hasHeader</p>
   <div class="description">
@@ -1605,7 +1586,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1616,7 +1597,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasPosition">
+ <div class="entity" id="hasPosition">
   <h3>has position<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/hasPosition</p>
   <div class="description">
@@ -1625,7 +1606,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/Column" title="https://w3id.org/BIGOWLData/Column">Column</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Column" title="https://w3id.org/BIGOWLData/Column">Column</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1636,7 +1617,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/hasRowPosition">
+ <div class="entity" id="hasRowPosition">
   <h3>has row position<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/hasRowPosition</p>
   <div class="description">
@@ -1645,7 +1626,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/Cell" title="https://w3id.org/BIGOWLData/Cell">Cell</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Cell" title="https://w3id.org/BIGOWLData/Cell">Cell</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1656,7 +1637,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/isLabel">
+ <div class="entity" id="isLabel">
   <h3>is label<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/isLabel</p>
   <div class="description">
@@ -1665,7 +1646,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/Column" title="https://w3id.org/BIGOWLData/Column">Column</a> <sup class="type-c" title="class">c</sup>
+     <a href="#Column" title="https://w3id.org/BIGOWLData/Column">Column</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1676,7 +1657,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/label">
+ <div class="entity" id="label">
   <h3>label<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/label</p>
   <div class="description">
@@ -1685,7 +1666,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K-Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1696,7 +1677,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/leaf_size">
+ <div class="entity" id="leaf_size">
   <h3>leaf size<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/leaf_size</p>
   <div class="description">
@@ -1705,7 +1686,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K-Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1716,7 +1697,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/lineDelimiter">
+ <div class="entity" id="lineDelimiter">
   <h3>line delimiter<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/lineDelimiter</p>
   <div class="description">
@@ -1725,7 +1706,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1736,7 +1717,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/mapping">
+ <div class="entity" id="mapping">
   <h3>mapping<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/mapping</p>
   <div class="description">
@@ -1745,7 +1726,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1756,7 +1737,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/metric">
+ <div class="entity" id="metric">
   <h3>metric<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/metric</p>
   <div class="description">
@@ -1765,7 +1746,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K-Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1776,7 +1757,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/metric_params">
+ <div class="entity" id="metric_params">
   <h3>metric params<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/metric_params</p>
   <div class="description">
@@ -1785,7 +1766,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K-Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1796,7 +1777,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/n_jobs">
+ <div class="entity" id="n_jobs">
   <h3>n jobs<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/n_jobs</p>
   <div class="description">
@@ -1805,7 +1786,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K-Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1816,7 +1797,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/n_neighbors">
+ <div class="entity" id="n_neighbors">
   <h3>n neighbors<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/n_neighbors</p>
   <div class="description">
@@ -1825,7 +1806,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K-Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1836,7 +1817,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/numberOfColumns">
+ <div class="entity" id="numberOfColumns">
   <h3>number of columns<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/numberOfColumns</p>
   <div class="description">
@@ -1845,7 +1826,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1856,7 +1837,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/numberOfLines">
+ <div class="entity" id="numberOfLines">
   <h3>number of lines<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/numberOfLines</p>
   <div class="description">
@@ -1865,7 +1846,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1876,7 +1857,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/p">
+ <div class="entity" id="p">
   <h3>p<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/p</p>
   <div class="description">
@@ -1885,7 +1866,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K-Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1896,7 +1877,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/pathTabularDataSet">
+ <div class="entity" id="pathTabularDataSet">
   <h3>path tabular data set<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/pathTabularDataSet</p>
   <div class="description">
@@ -1905,7 +1886,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1916,7 +1897,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/quoteChar">
+ <div class="entity" id="quoteChar">
   <h3>quote char<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/quoteChar</p>
   <div class="description">
@@ -1925,7 +1906,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1936,7 +1917,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/quoting">
+ <div class="entity" id="quoting">
   <h3>quoting<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/quoting</p>
   <div class="description">
@@ -1945,7 +1926,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1956,7 +1937,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/represents">
+ <div class="entity" id="represents">
   <h3>represents<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/represents</p>
   <div class="description">
@@ -1976,7 +1957,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/resource">
+ <div class="entity" id="resource">
   <h3>resource<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/resource</p>
   <div class="description">
@@ -1985,7 +1966,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K-Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -1996,7 +1977,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/skipInitialSpace">
+ <div class="entity" id="skipInitialSpace">
   <h3>skip initial space<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/skipInitialSpace</p>
   <div class="description">
@@ -2005,7 +1986,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -2016,7 +1997,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/skiprows">
+ <div class="entity" id="skiprows">
   <h3>skiprows<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/skiprows</p>
   <div class="description">
@@ -2025,7 +2006,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -2036,7 +2017,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/strict">
+ <div class="entity" id="strict">
   <h3>strict<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/strict</p>
   <div class="description">
@@ -2045,7 +2026,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#/TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
+     <a href="#TabularDataSet" title="https://w3id.org/BIGOWLData/TabularDataSet">Tabular Dataset</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -2056,7 +2037,7 @@ This section provides details for each class and property defined by BIGOWLData 
    </dl>
   </div>
  </div>
- <div class="entity" id="/weights">
+ <div class="entity" id="weights">
   <h3>weights<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/weights</p>
   <div class="description">
@@ -2065,7 +2046,7 @@ This section provides details for each class and property defined by BIGOWLData 
      has domain
     </dt>
     <dd>
-     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">K-Nearest Neighbor Model</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
@@ -2083,15 +2064,15 @@ This section provides details for each class and property defined by BIGOWLData 
   <li><a href="#http://purl.org/dc/terms/creator" title="http://purl.org/dc/terms/creator"> <span>creator</span> </a></li>
   <li><a href="#http://purl.org/dc/terms/description" title="http://purl.org/dc/terms/description"> <span>description</span> </a></li>
   <li><a href="#http://purl.org/dc/terms/license" title="http://purl.org/dc/terms/license"> <span>license</span> </a></li>
-  <li><a href="#/mayBeReadAs" title="https://w3id.org/BIGOWLData/mayBeReadAs">may be read as</a></li>
+  <li><a href="#mayBeReadAs" title="https://w3id.org/BIGOWLData/mayBeReadAs">may be read as</a></li>
   <li><a href="#http://purl.org/dc/terms/modified" title="http://purl.org/dc/terms/modified"> <span>modified</span> </a></li>
   <li><a href="#http://purl.org/vocab/vann/preferredNamespacePrefix" title="http://purl.org/vocab/vann/preferredNamespacePrefix"> <span>preferred Namespace Prefix</span> </a></li>
   <li><a href="#http://purl.org/vocab/vann/preferredNamespaceUri" title="http://purl.org/vocab/vann/preferredNamespaceUri"> <span>preferred Namespace Uri</span> </a></li>
   <li><a href="#http://purl.org/dc/terms/publisher" title="http://purl.org/dc/terms/publisher"> <span>publisher</span> </a></li>
   <li><a href="#http://purl.org/dc/terms/rights" title="http://purl.org/dc/terms/rights"> <span>rights</span> </a></li>
   <li><a href="#http://purl.org/dc/terms/title" title="http://purl.org/dc/terms/title"> <span>title</span> </a></li>
-  <li><a href="#/typicalFileExtension" title="https://w3id.org/BIGOWLData/typicalFileExtension">Typical file extension</a></li>
-  <li><a href="#/typicalMediaType" title="https://w3id.org/BIGOWLData/typicalMediaType">Typical media type</a></li>
+  <li><a href="#typicalFileExtension" title="https://w3id.org/BIGOWLData/typicalFileExtension">Typical file extension</a></li>
+  <li><a href="#typicalMediaType" title="https://w3id.org/BIGOWLData/typicalMediaType">Typical media type</a></li>
  </ul>
  <div class="entity" id="http://purl.org/dc/terms/created">
   <h3>created<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
@@ -2109,7 +2090,7 @@ This section provides details for each class and property defined by BIGOWLData 
   <h3>license<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://purl.org/dc/terms/license</p>
  </div>
- <div class="entity" id="/mayBeReadAs">
+ <div class="entity" id="mayBeReadAs">
   <h3>may be read as<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/mayBeReadAs</p>
  </div>
@@ -2137,30 +2118,30 @@ This section provides details for each class and property defined by BIGOWLData 
   <h3>title<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://purl.org/dc/terms/title</p>
  </div>
- <div class="entity" id="/typicalFileExtension">
+ <div class="entity" id="typicalFileExtension">
   <h3>Typical file extension<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/typicalFileExtension</p>
  </div>
- <div class="entity" id="/typicalMediaType">
+ <div class="entity" id="typicalMediaType">
   <h3>Typical media type<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/typicalMediaType</p>
  </div>
 </div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="namedindividuals">
  <h3 id="namedindividuals" class="list">Named Individuals</h3>
  <ul class="hlist">
-  <li><a href="#/Boolean" title="https://w3id.org/BIGOWLData/Boolean"> <span>Boolean</span> </a></li>
-  <li><a href="#/Date" title="https://w3id.org/BIGOWLData/Date"> <span>Date</span> </a></li>
-  <li><a href="#/Double" title="https://w3id.org/BIGOWLData/Double"> <span>Double</span> </a></li>
-  <li><a href="#/File" title="https://w3id.org/BIGOWLData/File"> <span>File</span> </a></li>
-  <li><a href="#/Float" title="https://w3id.org/BIGOWLData/Float"> <span>Float</span> </a></li>
-  <li><a href="#/Folder" title="https://w3id.org/BIGOWLData/Folder"> <span>Folder</span> </a></li>
-  <li><a href="#/InputColumn" title="https://w3id.org/BIGOWLData/InputColumn"> <span>Input Column</span> </a></li>
-  <li><a href="#/Integer" title="https://w3id.org/BIGOWLData/Integer"> <span>Integer</span> </a></li>
-  <li><a href="#/List" title="https://w3id.org/BIGOWLData/List"> <span>List</span> </a></li>
-  <li><a href="#/String" title="https://w3id.org/BIGOWLData/String"> <span>String</span> </a></li>
-  <li><a href="#/Timestamp" title="https://w3id.org/BIGOWLData/Timestamp"> <span>Timestamp</span> </a></li>
+  <li><a href="#Boolean" title="https://w3id.org/BIGOWLData/Boolean">Boolean</a></li>
+  <li><a href="#Date" title="https://w3id.org/BIGOWLData/Date">Date</a></li>
+  <li><a href="#Double" title="https://w3id.org/BIGOWLData/Double">Double</a></li>
+  <li><a href="#File" title="https://w3id.org/BIGOWLData/File">File</a></li>
+  <li><a href="#Float" title="https://w3id.org/BIGOWLData/Float">Float</a></li>
+  <li><a href="#Folder" title="https://w3id.org/BIGOWLData/Folder">Folder</a></li>
+  <li><a href="#InputColumn" title="https://w3id.org/BIGOWLData/InputColumn">Input Column</a></li>
+  <li><a href="#Integer" title="https://w3id.org/BIGOWLData/Integer">Integer</a></li>
+  <li><a href="#List" title="https://w3id.org/BIGOWLData/List">List</a></li>
+  <li><a href="#String" title="https://w3id.org/BIGOWLData/String">String</a></li>
+  <li><a href="#Timestamp" title="https://w3id.org/BIGOWLData/Timestamp">Timestamp</a></li>
  </ul>
- <div class="entity" id="/Boolean">
+ <div class="entity" id="Boolean">
   <h3>Boolean<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Boolean</p>
   <dl class="description">
@@ -2168,11 +2149,17 @@ This section provides details for each class and property defined by BIGOWLData 
     belongs to
    </dt>
    <dd>
-    <a href="#/PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>
+    <a href="#PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://purl.org/dc/terms/description" target="_blank" title="http://purl.org/dc/terms/description">description</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"True or false."@en</span>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Date">
+ <div class="entity" id="Date">
   <h3>Date<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Date</p>
   <dl class="description">
@@ -2180,11 +2167,17 @@ This section provides details for each class and property defined by BIGOWLData 
     belongs to
    </dt>
    <dd>
-    <a href="#/PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>
+    <a href="#PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://purl.org/dc/terms/description" target="_blank" title="http://purl.org/dc/terms/description">description</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Calendar date without the time."@en</span>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Double">
+ <div class="entity" id="Double">
   <h3>Double<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Double</p>
   <dl class="description">
@@ -2192,11 +2185,17 @@ This section provides details for each class and property defined by BIGOWLData 
     belongs to
    </dt>
    <dd>
-    <a href="#/PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>
+    <a href="#PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://purl.org/dc/terms/description" target="_blank" title="http://purl.org/dc/terms/description">description</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Double-precision floating-point number."@en</span>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/File">
+ <div class="entity" id="File">
   <h3>File<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/File</p>
   <dl class="description">
@@ -2204,11 +2203,17 @@ This section provides details for each class and property defined by BIGOWLData 
     belongs to
    </dt>
    <dd>
-    <a href="#/StructuredType" title="https://w3id.org/BIGOWLData/StructuredType">Structured Type</a> <sup class="type-c" title="class">c</sup>
+    <a href="#StructuredType" title="https://w3id.org/BIGOWLData/StructuredType">Structured Type</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://purl.org/dc/terms/description" target="_blank" title="http://purl.org/dc/terms/description">description</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"A file."@en</span>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Float">
+ <div class="entity" id="Float">
   <h3>Float<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Float</p>
   <dl class="description">
@@ -2216,11 +2221,17 @@ This section provides details for each class and property defined by BIGOWLData 
     belongs to
    </dt>
    <dd>
-    <a href="#/PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>
+    <a href="#PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://purl.org/dc/terms/description" target="_blank" title="http://purl.org/dc/terms/description">description</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Single-precision floating-point number."@en</span>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Folder">
+ <div class="entity" id="Folder">
   <h3>Folder<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Folder</p>
   <dl class="description">
@@ -2228,11 +2239,17 @@ This section provides details for each class and property defined by BIGOWLData 
     belongs to
    </dt>
    <dd>
-    <a href="#/StructuredType" title="https://w3id.org/BIGOWLData/StructuredType">Structured Type</a> <sup class="type-c" title="class">c</sup>
+    <a href="#StructuredType" title="https://w3id.org/BIGOWLData/StructuredType">Structured Type</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://purl.org/dc/terms/description" target="_blank" title="http://purl.org/dc/terms/description">description</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"A folder that contains files."@en</span>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/InputColumn">
+ <div class="entity" id="InputColumn">
   <h3>Input Column<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/InputColumn</p>
   <dl class="description">
@@ -2240,11 +2257,17 @@ This section provides details for each class and property defined by BIGOWLData 
     belongs to
    </dt>
    <dd>
-    <a href="#/StructuredType" title="https://w3id.org/BIGOWLData/StructuredType">Structured Type</a> <sup class="type-c" title="class">c</sup>
+    <a href="#StructuredType" title="https://w3id.org/BIGOWLData/StructuredType">Structured Type</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://purl.org/dc/terms/description" target="_blank" title="http://purl.org/dc/terms/description">description</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"A column of an input table."@en</span>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Integer">
+ <div class="entity" id="Integer">
   <h3>Integer<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Integer</p>
   <dl class="description">
@@ -2252,11 +2275,17 @@ This section provides details for each class and property defined by BIGOWLData 
     belongs to
    </dt>
    <dd>
-    <a href="#/PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>
+    <a href="#PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://purl.org/dc/terms/description" target="_blank" title="http://purl.org/dc/terms/description">description</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Whole number."@en</span>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/List">
+ <div class="entity" id="List">
   <h3>List<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/List</p>
   <dl class="description">
@@ -2264,11 +2293,17 @@ This section provides details for each class and property defined by BIGOWLData 
     belongs to
    </dt>
    <dd>
-    <a href="#/StructuredType" title="https://w3id.org/BIGOWLData/StructuredType">Structured Type</a> <sup class="type-c" title="class">c</sup>
+    <a href="#StructuredType" title="https://w3id.org/BIGOWLData/StructuredType">Structured Type</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://purl.org/dc/terms/description" target="_blank" title="http://purl.org/dc/terms/description">description</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Ordered collection of values."@en</span>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/String">
+ <div class="entity" id="String">
   <h3>String<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/String</p>
   <dl class="description">
@@ -2276,11 +2311,17 @@ This section provides details for each class and property defined by BIGOWLData 
     belongs to
    </dt>
    <dd>
-    <a href="#/PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>
+    <a href="#PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://purl.org/dc/terms/description" target="_blank" title="http://purl.org/dc/terms/description">description</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Text."@en</span>
    </dd>
   </dl>
  </div>
- <div class="entity" id="/Timestamp">
+ <div class="entity" id="Timestamp">
   <h3>Timestamp<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Timestamp</p>
   <dl class="description">
@@ -2288,7 +2329,13 @@ This section provides details for each class and property defined by BIGOWLData 
     belongs to
    </dt>
    <dd>
-    <a href="#/PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>
+    <a href="#PrimitiveType" title="https://w3id.org/BIGOWLData/PrimitiveType">Primitive Type</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="http://purl.org/dc/terms/description" target="_blank" title="http://purl.org/dc/terms/description">description</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Date and time."@en</span>
    </dd>
   </dl>
  </div>

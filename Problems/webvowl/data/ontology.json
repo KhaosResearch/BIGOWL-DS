@@ -7,6 +7,7 @@
       "undefined" : "BIGOWLProblems"
     },
     "iri" : "https://w3id.org/BIGOWLProblems",
+    "version" : "1.2.0",
     "author" : [ "Khaos Research" ],
     "description" : {
       "undefined" : "This ontology is used to represent the problem class and its properties. Problem is oriented to the specific problem domain (Smart Cities, Biology, etc.)."
@@ -19,7 +20,7 @@
         "identifier" : "license",
         "language" : "undefined",
         "value" : "https://opensource.org/licenses/MIT",
-        "type" : "label"
+        "type" : "iri"
       } ],
       "creator" : [ {
         "identifier" : "creator",
@@ -33,22 +34,22 @@
         "value" : "2022-07-14T09:00:00",
         "type" : "label"
       } ],
-      "preferredNamespacePrefix" : [ {
-        "identifier" : "preferredNamespacePrefix",
-        "language" : "undefined",
-        "value" : "BIGOWLProblems",
-        "type" : "label"
-      } ],
       "rights" : [ {
         "identifier" : "rights",
         "language" : "undefined",
         "value" : "(c) Khaos Research",
         "type" : "label"
       } ],
+      "preferredNamespacePrefix" : [ {
+        "identifier" : "preferredNamespacePrefix",
+        "language" : "undefined",
+        "value" : "BIGOWLProblems",
+        "type" : "label"
+      } ],
       "modified" : [ {
         "identifier" : "modified",
         "language" : "undefined",
-        "value" : "2025-10-16T13:00:00",
+        "value" : "2026-12-23T23:00:00",
         "type" : "label"
       } ],
       "publisher" : [ {
@@ -57,10 +58,16 @@
         "value" : "Khaos Research",
         "type" : "label"
       } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "1.2.0",
+        "type" : "label"
+      } ],
       "preferredNamespaceUri" : [ {
         "identifier" : "preferredNamespaceUri",
         "language" : "undefined",
-        "value" : "https://w3id.org/BIGOWLProblems",
+        "value" : "https://w3id.org/BIGOWLProblems/",
         "type" : "label"
       } ],
       "title" : [ {
@@ -90,6 +97,9 @@
     "iri" : "https://w3id.org/BIGOWLProblems/Problem",
     "baseIri" : "https://w3id.org/BIGOWLProblems",
     "instances" : 0,
+    "description" : {
+      "en" : "Problem that an algorithm solves."
+    },
     "label" : {
       "IRI-based" : "Problem",
       "en" : "Problem"
@@ -105,11 +115,15 @@
     "iri" : "https://w3id.org/BIGOWLProblems/hasFeature",
     "baseIri" : "https://w3id.org/BIGOWLProblems",
     "range" : "0",
+    "description" : {
+      "en" : "Characteristic of the problem, such as continuous, constrained or separable. It helps to choose a suitable algorithm."
+    },
     "label" : {
-      "IRI-based" : "hasFeature"
+      "IRI-based" : "hasFeature",
+      "en" : "has feature"
     },
     "domain" : "2",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "1"
   } ]
 }
