@@ -38,10 +38,12 @@ for m in "${MODULES[@]}"; do
     widoco -outFolder metadata -saveConfig "$PWD/widoco.conf"
     # -noPlaceHolderText would remove that table too, so fill in the abstract and the introduction instead.
     value() { sed -n "s/^$1=//p" widoco.conf; }
-    grep -vE '^(latestVersionURI|dateIssued|abstract|introduction)=' widoco.conf > final.conf
+    grep -vE '^(latestVersionURI|dateIssued|abstract|introduction|licenseIconURL)=' widoco.conf > final.conf
     {
       echo "latestVersionURI=$uri"
+      # Empty, because Widoco would write a placeholder or "null".
       echo "dateIssued="
+      echo "licenseIconURL="
       echo "abstract=$(value description)"
       echo "introduction=This page lists the classes, properties and individuals of $(value ontologyTitle), one of the BIGOWL-DS ontologies."
     } >> final.conf

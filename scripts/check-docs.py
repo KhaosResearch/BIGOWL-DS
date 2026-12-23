@@ -35,6 +35,8 @@ for folder in sorted(p.parent for p in SITE.glob("*/ontology.owl")):
             errors.append(f"{name}: the page has no '{text}'")
     if re.search("place ?holder text|Date issued", page):
         errors.append(f"{name}: the page has placeholder text")
+    if re.search(r'(src|href)="(null)?"', page):
+        errors.append(f"{name}: the page has an empty link or image")
     if not (folder / "webvowl/data/ontology.json").is_file():
         errors.append(f"{name}: no WebVOWL data")
     print(f"{name}: {len(terms)} terms")
