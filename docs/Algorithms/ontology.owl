@@ -10,18 +10,19 @@
      xmlns:terms="http://purl.org/dc/terms/">
     <owl:Ontology rdf:about="https://w3id.org/BIGOWLAlgorithms">
         <owl:versionIRI rdf:resource="https://w3id.org/BIGOWLAlgorithms"/>
+        <owl:imports rdf:resource="https://w3id.org/BIGOWLProblems"/>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-07-14T09:00:00</terms:created>
         <terms:creator>Khaos Research</terms:creator>
-        <terms:description>This ontology covers all possible kinds. It has two main subclasses: DataMiningAlgorithm and OptimizationAlgorithm, which are used to distinguish between these two families of algorithms. The former is included in the form of equivalence with the class DM-Algorithm, which is linked from DMOP.</terms:description>
-        <terms:license rdf:datatype="http://www.w3.org/2000/01/rdf-schema#Literal">https://opensource.org/licenses/MIT</terms:license>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-23T12:00:00</terms:modified>
+        <terms:description>This ontology classifies the algorithms that the components of a workflow run. It has five main subclasses, one for each kind of component: data collection, data processing, data analysis, data flow and data sink. Data analysis includes the machine learning algorithms that train, test and apply classifiers, some of which come from DMOP. The property solves links an algorithm with a problem of BIGOWLProblems.</terms:description>
+        <terms:license rdf:resource="https://opensource.org/licenses/MIT"/>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-23T23:00:00</terms:modified>
         <terms:publisher>Khaos Research</terms:publisher>
         <terms:rights>(c) Khaos Research</terms:rights>
         <terms:title>BIGOWLAlgorithms</terms:title>
         <vann:preferredNamespacePrefix>BIGOWLAlgorithms</vann:preferredNamespacePrefix>
-        <vann:preferredNamespaceUri>https://w3id.org/BIGOWLAlgorithms</vann:preferredNamespaceUri>
+        <vann:preferredNamespaceUri>https://w3id.org/BIGOWLAlgorithms/</vann:preferredNamespaceUri>
         <rdfs:label>BIGOWLAlgorithms Ontology</rdfs:label>
-        <owl:versionInfo>1.1.0</owl:versionInfo>
+        <owl:versionInfo>1.2.0</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -113,6 +114,7 @@
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLAlgorithms/solves">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLAlgorithms/Algorithm"/>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLProblems/Problem"/>
+        <terms:description xml:lang="en">Problem that the algorithm solves.</terms:description>
         <rdfs:label xml:lang="en">solves</rdfs:label>
     </owl:ObjectProperty>
     
@@ -133,6 +135,8 @@
 
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm"/>
+        <terms:description xml:lang="en">Trains a classifier with labelled data.</terms:description>
+        <rdfs:label xml:lang="en">Classification Modeling Algorithm</rdfs:label>
     </owl:Class>
     
 
@@ -141,6 +145,8 @@
 
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm"/>
+        <terms:description xml:lang="en">Trains, tests or applies a machine learning model.</terms:description>
+        <rdfs:label xml:lang="en">Machine Learning Algorithm</rdfs:label>
     </owl:Class>
     
 
@@ -149,6 +155,8 @@
 
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm"/>
+        <terms:description xml:lang="en">Learns a model from the data.</terms:description>
+        <rdfs:label xml:lang="en">Modeling Algorithm</rdfs:label>
     </owl:Class>
     
 
@@ -156,7 +164,7 @@
     <!-- https://w3id.org/BIGOWLAlgorithms/Algorithm -->
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/Algorithm">
-        <terms:description xml:lang="en">Covers algorithms used to solve Problems</terms:description>
+        <terms:description xml:lang="en">Algorithm that solves a problem.</terms:description>
         <rdfs:label xml:lang="en">Algorithm</rdfs:label>
     </owl:Class>
     
@@ -197,7 +205,7 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm"/>
         <terms:description xml:lang="en">Predicts with a network that combines convolutional and LSTM layers.</terms:description>
-        <rdfs:label xml:lang="en">Conv Net LSTMPredict</rdfs:label>
+        <rdfs:label xml:lang="en">Conv Net LSTM Predict</rdfs:label>
     </owl:Class>
     
 
@@ -207,7 +215,7 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"/>
         <terms:description xml:lang="en">Tests a network that combines convolutional and LSTM layers.</terms:description>
-        <rdfs:label xml:lang="en">Conv Net LSTMTesting</rdfs:label>
+        <rdfs:label xml:lang="en">Conv Net LSTM Testing</rdfs:label>
     </owl:Class>
     
 
@@ -227,7 +235,7 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DTCPredict">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm"/>
         <terms:description xml:lang="en">Predicts with a decision tree classifier.</terms:description>
-        <rdfs:label xml:lang="en">DTCPredict</rdfs:label>
+        <rdfs:label xml:lang="en">DTC Predict</rdfs:label>
     </owl:Class>
     
 
@@ -237,7 +245,7 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DTCTesting">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"/>
         <terms:description xml:lang="en">Tests a decision tree classifier.</terms:description>
-        <rdfs:label xml:lang="en">DTCTesting</rdfs:label>
+        <rdfs:label xml:lang="en">DTC Testing</rdfs:label>
     </owl:Class>
     
 
@@ -307,7 +315,7 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/KNNPredict">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm"/>
         <terms:description xml:lang="en">Predicts with a k-nearest neighbours classifier.</terms:description>
-        <rdfs:label xml:lang="en">KNNPredict</rdfs:label>
+        <rdfs:label xml:lang="en">KNN Predict</rdfs:label>
     </owl:Class>
     
 
@@ -317,7 +325,7 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/KNNTesting">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"/>
         <terms:description xml:lang="en">Tests a k-nearest neighbours classifier.</terms:description>
-        <rdfs:label xml:lang="en">KNNTesting</rdfs:label>
+        <rdfs:label xml:lang="en">KNN Testing</rdfs:label>
     </owl:Class>
     
 
@@ -347,7 +355,7 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/RFPredict">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm"/>
         <terms:description xml:lang="en">Predicts with a random forest classifier.</terms:description>
-        <rdfs:label xml:lang="en">RFPredict</rdfs:label>
+        <rdfs:label xml:lang="en">RF Predict</rdfs:label>
     </owl:Class>
     
 
@@ -357,7 +365,7 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/RFTesting">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"/>
         <terms:description xml:lang="en">Tests a random forest classifier.</terms:description>
-        <rdfs:label xml:lang="en">RFTesting</rdfs:label>
+        <rdfs:label xml:lang="en">RF Testing</rdfs:label>
     </owl:Class>
     
 
@@ -377,7 +385,7 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/SVMPredict">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm"/>
         <terms:description xml:lang="en">Predicts with a support vector machine classifier.</terms:description>
-        <rdfs:label xml:lang="en">SVMPredict</rdfs:label>
+        <rdfs:label xml:lang="en">SVM Predict</rdfs:label>
     </owl:Class>
     
 
@@ -387,7 +395,7 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/SVMTesting">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"/>
         <terms:description xml:lang="en">Tests a support vector machine classifier.</terms:description>
-        <rdfs:label xml:lang="en">SVMTesting</rdfs:label>
+        <rdfs:label xml:lang="en">SVM Testing</rdfs:label>
     </owl:Class>
     
 

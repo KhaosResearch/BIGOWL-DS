@@ -1,5 +1,434 @@
 [
   {
+    "@id": "_:cb145b5bc6b6431528c36a2f72b7c1f77b53b8f1f34a1aa2ee061f5b831aeb8dc40",
+    "@type": [
+      "http://www.w3.org/2000/01/rdf-schema#Datatype"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "http://www.w3.org/2001/XMLSchema#dateTime"
+          },
+          {
+            "@id": "http://www.w3.org/2001/XMLSchema#string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:cb176e89d8432c9e9183bddba71dbb4c0b090cf4832a1113cf42825105607eac6ec",
+    "@type": [
+      "http://www.w3.org/2000/01/rdf-schema#Datatype"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "http://www.w3.org/2001/XMLSchema#dateTime"
+          },
+          {
+            "@id": "http://www.w3.org/2001/XMLSchema#string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:cb179b2b06009fcf67967969f643eeef2dc2c4bd320ff7f412e824dcd92fa4026d5",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://w3id.org/BIGOWLWorkflows/Component"
+          },
+          {
+            "@id": "https://w3id.org/BIGOWLWorkflows/Task"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1be258bd96ea5195c58728671516b05b386d4ae316e9b6d9f98cf7cf1c528d973",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://w3id.org/BIGOWLWorkflows/Component"
+          },
+          {
+            "@id": "https://w3id.org/BIGOWLWorkflows/Implementation"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1c73d48dae28114b22c814b3e5e4b34024667f75a4065fa47245b6d612482b992",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://w3id.org/BIGOWLWorkflows/Component"
+          },
+          {
+            "@id": "https://w3id.org/BIGOWLWorkflows/Task"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1df9907dca6fb62d85a251d9db32b938a812dd8c9f92527280bc09f189b95beda",
+    "@type": [
+      "http://www.w3.org/2000/01/rdf-schema#Datatype"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "http://www.w3.org/2001/XMLSchema#anyURI"
+          },
+          {
+            "@id": "http://www.w3.org/2001/XMLSchema#string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:cb1e1555e648b117bf216592fa71da9f32018f6e14aca249d19d247820919b66792",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://w3id.org/BIGOWLWorkflows/Component"
+          },
+          {
+            "@id": "https://w3id.org/BIGOWLWorkflows/Task"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:cb207f1ff3196c10a431ed5a2b484ae4588808102d7bcffefa12c7ca8f9ad92e478",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://w3id.org/BIGOWLWorkflows/Component"
+          },
+          {
+            "@id": "https://w3id.org/BIGOWLWorkflows/Task"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:cbdc9b9740720f5e62ba8b18895098f8bbddab0ea6894f82d608f6fde54e76d34c",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://w3id.org/BIGOWLWorkflows/Component"
+          },
+          {
+            "@id": "https://w3id.org/BIGOWLWorkflows/Task"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/created",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/creator",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/description",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/license",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/modified",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/publisher",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/rights",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/dc/terms/title",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/net/opmv/ns#Agent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Person, organisation or software that launches a workflow."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Agent"
+      }
+    ]
+  },
+  {
+    "@id": "http://purl.org/vocab/vann/preferredNamespacePrefix",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://purl.org/vocab/vann/preferredNamespaceUri",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+    ]
+  },
+  {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Setting that changes how a component runs. Each task can give it a value."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Parameter"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Data analysis job made of connected tasks. It guides their correct orchestration."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Workflow"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.opmw.org/ontology/WorkflowTemplate",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "General design that one or more workflows follow."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Workflow Template"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/Algorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Algorithm that solves a problem."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Algorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/Data",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Annotates the data flowing through the workflow."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Data"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/DataType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Type of the data that is used or produced. It is either primitive or structured."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Data Type"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Ontology"
+    ],
+    "http://purl.org/dc/terms/created": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
+        "@value": "2022-07-14T09:00:00"
+      }
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@value": "Khaos Research"
+      }
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@value": "This ontology is used to guide the correct orchestration of a workflow, including elements like tasks, components, parameters, etc. This ontology imports BIGOWLData and BIGOWLAlgorithms to define all the pieces in a workflow."
+      }
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "http://purl.org/dc/terms/modified": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
+        "@value": "2026-12-23T23:00:00"
+      }
+    ],
+    "http://purl.org/dc/terms/publisher": [
+      {
+        "@value": "Khaos Research"
+      }
+    ],
+    "http://purl.org/dc/terms/rights": [
+      {
+        "@value": "(c) Khaos Research"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "BIGOWLWorkflows"
+      }
+    ],
+    "http://purl.org/vocab/vann/preferredNamespacePrefix": [
+      {
+        "@value": "BIGOWLWorkflows"
+      }
+    ],
+    "http://purl.org/vocab/vann/preferredNamespaceUri": [
+      {
+        "@value": "https://w3id.org/BIGOWLWorkflows/"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "BIGOWLWorkflows Ontology"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#imports": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms"
+      },
+      {
+        "@id": "https://w3id.org/BIGOWLData"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionIRI": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionInfo": [
+      {
+        "@value": "1.2.0"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLWorkflows/Channel",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
@@ -12,6 +441,7 @@
     ],
     "http://www.w3.org/2000/01/rdf-schema#comment": [
       {
+        "@language": "en",
         "@value": "Represents a topic when a workflow is executed, this class is used for annotating the process of execution"
       }
     ],
@@ -20,92 +450,6 @@
         "@language": "en",
         "@value": "Channel"
       }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/WebService",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Calls a remote service through its API."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Web Service"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/DataProcessing"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/DataIngestion",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Loads data from an external source into the workflow."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Data Ingestion"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/DataCollection"
-      }
-    ]
-  },
-  {
-    "@id": "http://purl.org/net/opmv/ns#Agent",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/isObligatory",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Whether the parameter needs a value to run the component."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "is obligatory"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "http://www.w3.org/2001/XMLSchema#boolean"
-      }
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/terms/license",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
     ]
   },
   {
@@ -127,252 +471,66 @@
     ]
   },
   {
-    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter",
+    "@id": "https://w3id.org/BIGOWLWorkflows/Connection",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLAlgorithms/Algorithm",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Algorithm"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/implementationLanguage",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Implementation"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "implementation language"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "http://www.w3.org/2001/XMLSchema#string"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/toPort",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty",
-      "http://www.w3.org/2002/07/owl#FunctionalProperty"
     ],
     "http://purl.org/dc/terms/description": [
       {
         "@language": "en",
-        "@value": "Input port that receives the data."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Connection"
+        "@value": "Link from an output port of a task to an input port of another task."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "to port"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/InputPort"
+        "@value": "Connection"
       }
     ]
   },
   {
-    "@id": "https://w3id.org/BIGOWLWorkflows/hasDefaultValue",
+    "@id": "https://w3id.org/BIGOWLWorkflows/DataAnalysing",
     "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+      "http://www.w3.org/2002/07/owl#Class"
     ],
     "http://purl.org/dc/terms/description": [
       {
         "@language": "en",
-        "@value": "Value used when the task gives none."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
+        "@value": "Performs the main algorithmic function of the data analysis."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "has default value"
+        "@value": "Data Analysing"
       }
     ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "http://www.w3.org/2001/XMLSchema#string"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/hasImplementation",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "https://w3id.org/BIGOWLWorkflows/Component"
       }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "has implementation"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Implementation"
-      }
     ]
   },
   {
-    "@id": "http://purl.org/dc/terms/creator",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/hasDocumentation",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#comment": [
-      {
-        "@value": "Property that binds a workflow template to its documentation.\n\nhttp://www.opmw.org/ontology/hasDocumentation"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "http://www.opmw.org/ontology/WorkflowTemplate"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "has documentation"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "_:n37f9026748f3470aa4fdc8969bc65816b13"
-      }
-    ]
-  },
-  {
-    "@id": "_:n37f9026748f3470aa4fdc8969bc65816b13",
-    "@type": [
-      "http://www.w3.org/2000/01/rdf-schema#Datatype"
-    ],
-    "http://www.w3.org/2002/07/owl#unionOf": [
-      {
-        "@list": [
-          {
-            "@id": "http://www.w3.org/2001/XMLSchema#anyURI"
-          },
-          {
-            "@id": "http://www.w3.org/2001/XMLSchema#string"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/numberOfOutputs",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "_:n37f9026748f3470aa4fdc8969bc65816b19"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "number of outputs"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "http://www.w3.org/2001/XMLSchema#int"
-      }
-    ]
-  },
-  {
-    "@id": "_:n37f9026748f3470aa4fdc8969bc65816b19",
+    "@id": "https://w3id.org/BIGOWLWorkflows/DataCollection",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
     ],
-    "http://www.w3.org/2002/07/owl#unionOf": [
+    "http://purl.org/dc/terms/description": [
       {
-        "@list": [
-          {
-            "@id": "https://w3id.org/BIGOWLWorkflows/Component"
-          },
-          {
-            "@id": "https://w3id.org/BIGOWLWorkflows/Task"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/terms/rights",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/terms/modified",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/terms/description",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/order",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Task"
+        "@language": "en",
+        "@value": "Connects to data sources and gathers the data required for analysis."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "order"
+        "@value": "Data Collection"
       }
     ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
-        "@id": "http://www.w3.org/2001/XMLSchema#int"
+        "@id": "https://w3id.org/BIGOWLWorkflows/Component"
       }
     ]
   },
@@ -400,42 +558,209 @@
     ]
   },
   {
-    "@id": "https://w3id.org/BIGOWLWorkflows/numberOfInputs",
+    "@id": "https://w3id.org/BIGOWLWorkflows/DataIngestion",
     "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+      "http://www.w3.org/2002/07/owl#Class"
     ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
+    "http://purl.org/dc/terms/description": [
       {
-        "@id": "_:n37f9026748f3470aa4fdc8969bc65816b16"
+        "@language": "en",
+        "@value": "Loads data from an external source into the workflow."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "number of inputs"
+        "@value": "Data Ingestion"
       }
     ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
-        "@id": "http://www.w3.org/2001/XMLSchema#int"
+        "@id": "https://w3id.org/BIGOWLWorkflows/DataCollection"
       }
     ]
   },
   {
-    "@id": "_:n37f9026748f3470aa4fdc8969bc65816b16",
+    "@id": "https://w3id.org/BIGOWLWorkflows/DataMining",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
     ],
-    "http://www.w3.org/2002/07/owl#unionOf": [
+    "http://purl.org/dc/terms/description": [
       {
-        "@list": [
-          {
-            "@id": "https://w3id.org/BIGOWLWorkflows/Component"
-          },
-          {
-            "@id": "https://w3id.org/BIGOWLWorkflows/Task"
-          }
-        ]
+        "@language": "en",
+        "@value": "Extracts patterns from the data."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Data Mining"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/MachineLearning"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/DataProcessing",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Cleans, curates, fuses, and consolidates data prior to the analytic stage."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Data Processing"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Component"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/DataSink",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Final step in the data flow; stores and/or visualizes analysis results."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Data Sink"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Component"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/DataTransform",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Changes the structure or the format of the data."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Data Transform"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/DataProcessing"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/Implementation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Software that implements a component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Implementation"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/InputPort",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Input of a component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Input port"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Port"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#disjointWith": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/OutputPort"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/MachineLearning",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Trains, tests or applies a machine learning model."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Machine Learning"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/DataAnalysing"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/OutputPort",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Output of a component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Output port"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Port"
       }
     ]
   },
@@ -458,65 +783,124 @@
     ]
   },
   {
-    "@id": "https://w3id.org/BIGOWLWorkflows/correspondsToTemplate",
+    "@id": "https://w3id.org/BIGOWLWorkflows/RemoveOutlier",
     "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
+      "http://www.w3.org/2002/07/owl#Class"
     ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
+    "http://purl.org/dc/terms/description": [
       {
-        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"
+        "@language": "en",
+        "@value": "Removes outliers from a dataset."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "corresponds to template"
+        "@value": "Remove Outlier"
       }
     ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
-        "@id": "http://www.opmw.org/ontology/WorkflowTemplate"
+        "@id": "https://w3id.org/BIGOWLWorkflows/DataProcessing"
       }
     ]
   },
   {
-    "@id": "https://w3id.org/BIGOWLWorkflows/hasConnection",
+    "@id": "https://w3id.org/BIGOWLWorkflows/Split",
     "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
+      "http://www.w3.org/2002/07/owl#Class"
     ],
     "http://purl.org/dc/terms/description": [
       {
         "@language": "en",
-        "@value": "Connection that belongs to the workflow."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"
+        "@value": "Splits a dataset into parts."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "has connection"
+        "@value": "Split"
       }
     ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Connection"
+        "@id": "https://w3id.org/BIGOWLWorkflows/DataProcessing"
       }
     ]
   },
   {
-    "@id": "https://w3id.org/BIGOWLWorkflows/minimumValue",
+    "@id": "https://w3id.org/BIGOWLWorkflows/SplitShuffle",
     "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty",
-      "http://www.w3.org/2002/07/owl#FunctionalProperty"
+      "http://www.w3.org/2002/07/owl#Class"
     ],
     "http://purl.org/dc/terms/description": [
       {
         "@language": "en",
-        "@value": "Lowest number that the parameter admits."
+        "@value": "Splits a dataset into parts after shuffling it."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Split Shuffle"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Split"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/Task",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Executable instance of a Component within a workflow; includes execution order and compatibility between connected tasks."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Task"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/WebService",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Calls a remote service through its API."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Web Service"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/DataProcessing"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/allowedValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Value that the parameter admits. When there is at least one, no other value is valid."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -527,35 +911,7 @@
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "minimum value"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/namesColumnOf",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "The value of the parameter is the name of a column of the table received in that input."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "names column of"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/InputPort"
+        "@value": "allowed value"
       }
     ]
   },
@@ -588,431 +944,15 @@
     ]
   },
   {
-    "@id": "https://w3id.org/BIGOWLWorkflows/endedAt",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#comment": [
-      {
-        "@value": "The time at which an activity ended. See also prov:startedAtTime.\nhttp://www.w3.org/ns/prov#endedAtTime"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Task"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "ended at"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "_:n37f9026748f3470aa4fdc8969bc65816b10"
-      }
-    ]
-  },
-  {
-    "@id": "_:n37f9026748f3470aa4fdc8969bc65816b10",
-    "@type": [
-      "http://www.w3.org/2000/01/rdf-schema#Datatype"
-    ],
-    "http://www.w3.org/2002/07/owl#unionOf": [
-      {
-        "@list": [
-          {
-            "@id": "http://www.w3.org/2001/XMLSchema#dateTime"
-          },
-          {
-            "@id": "http://www.w3.org/2001/XMLSchema#string"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/DataMining",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Extracts patterns from the data."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Data Mining"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/MachineLearning"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/hasInputPort",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Input of the component."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Component"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "has input port"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/InputPort"
-      }
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/terms/created",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/classNameSerialized",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Channel"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "class name serialized"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "http://www.w3.org/2001/XMLSchema#string"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/isRequiredPort",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty",
-      "http://www.w3.org/2002/07/owl#FunctionalProperty"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Whether the task needs data in this port to run."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Port"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "is required port"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "http://www.w3.org/2001/XMLSchema#boolean"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/version",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "_:n37f9026748f3470aa4fdc8969bc65816b25"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "version"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "http://www.w3.org/2001/XMLSchema#string"
-      }
-    ]
-  },
-  {
-    "@id": "_:n37f9026748f3470aa4fdc8969bc65816b25",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2002/07/owl#unionOf": [
-      {
-        "@list": [
-          {
-            "@id": "https://w3id.org/BIGOWLWorkflows/Component"
-          },
-          {
-            "@id": "https://w3id.org/BIGOWLWorkflows/Implementation"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLData/DataType",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Data Type"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/portDataClass",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Subclass of BIGOWLData/Data that the port accepts or produces. The value is the class itself, not an instance."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Port"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "port data class"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/MachineLearning",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Trains, tests or applies a machine learning model."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Machine Learning"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/DataAnalysing"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/allowedValue",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Value that the parameter admits. When there is at least one, no other value is valid."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "allowed value"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/toTask",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty",
-      "http://www.w3.org/2002/07/owl#FunctionalProperty"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Task that receives the data."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Connection"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "to task"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Task"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/numTask",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "num task"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "http://www.w3.org/2001/XMLSchema#int"
-      }
-    ]
-  },
-  {
-    "@id": "http://purl.org/vocab/vann/preferredNamespacePrefix",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/hasAlgorithm",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Component"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "has algorithm"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "https://w3id.org/BIGOWLAlgorithms/Algorithm"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/SplitShuffle",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Splits a dataset into parts after shuffling it."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Split Shuffle"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Split"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/module",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Implementation"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "module"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "http://www.w3.org/2001/XMLSchema#string"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/maximumValue",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty",
-      "http://www.w3.org/2002/07/owl#FunctionalProperty"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Highest number that the parameter admits."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "maximum value"
-      }
-    ]
-  },
-  {
     "@id": "https://w3id.org/BIGOWLWorkflows/className",
     "@type": [
       "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Name of the class that contains the implementation."
+      }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
       {
@@ -1023,6 +963,34 @@
       {
         "@language": "en",
         "@value": "class name"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/classNameSerialized",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Name of the class of the data that the channel carries in serialised form."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Channel"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "class name serialized"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1060,126 +1028,42 @@
     ]
   },
   {
-    "@id": "https://w3id.org/BIGOWLWorkflows/hasParameter",
+    "@id": "https://w3id.org/BIGOWLWorkflows/correspondsToTemplate",
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "_:n37f9026748f3470aa4fdc8969bc65816b1"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "has parameter"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
-      }
-    ]
-  },
-  {
-    "@id": "_:n37f9026748f3470aa4fdc8969bc65816b1",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2002/07/owl#unionOf": [
-      {
-        "@list": [
-          {
-            "@id": "https://w3id.org/BIGOWLWorkflows/Component"
-          },
-          {
-            "@id": "https://w3id.org/BIGOWLWorkflows/Task"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/instanceParameterOf",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "instance parameter of"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/DataAnalysing",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
     ],
     "http://purl.org/dc/terms/description": [
       {
         "@language": "en",
-        "@value": "Performs the main algorithmic function of the data analysis."
+        "@value": "Template that the workflow follows."
       }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Data Analysing"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Component"
-      }
-    ]
-  },
-  {
-    "@id": "http://purl.org/dc/terms/title",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/hasDataType",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
       {
-        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "has data type"
+        "@value": "corresponds to template"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
       {
-        "@id": "https://w3id.org/BIGOWLData/DataType"
+        "@id": "http://www.opmw.org/ontology/WorkflowTemplate"
       }
     ]
   },
   {
-    "@id": "https://w3id.org/BIGOWLWorkflows/startedAt",
+    "@id": "https://w3id.org/BIGOWLWorkflows/endedAt",
     "@type": [
       "http://www.w3.org/2002/07/owl#DatatypeProperty"
     ],
-    "http://www.w3.org/2000/01/rdf-schema#comment": [
+    "http://purl.org/dc/terms/description": [
       {
-        "@value": "The time at which an activity started. See also prov:endedAtTime.\n\nhttp://www.w3.org/ns/prov#startedAtTime"
+        "@language": "en",
+        "@value": "Time at which the task ended."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1190,75 +1074,103 @@
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "started at"
+        "@value": "ended at"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
       {
-        "@id": "_:n37f9026748f3470aa4fdc8969bc65816b22"
+        "@id": "_:cb176e89d8432c9e9183bddba71dbb4c0b090cf4832a1113cf42825105607eac6ec"
       }
-    ]
-  },
-  {
-    "@id": "_:n37f9026748f3470aa4fdc8969bc65816b22",
-    "@type": [
-      "http://www.w3.org/2000/01/rdf-schema#Datatype"
     ],
-    "http://www.w3.org/2002/07/owl#unionOf": [
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
       {
-        "@list": [
-          {
-            "@id": "http://www.w3.org/2001/XMLSchema#dateTime"
-          },
-          {
-            "@id": "http://www.w3.org/2001/XMLSchema#string"
-          }
-        ]
+        "@id": "http://www.w3.org/ns/prov#endedAtTime"
       }
     ]
   },
   {
-    "@id": "https://w3id.org/BIGOWLWorkflows/RemoveOutlier",
+    "@id": "https://w3id.org/BIGOWLWorkflows/fromPort",
     "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
+      "http://www.w3.org/2002/07/owl#FunctionalProperty",
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
     ],
     "http://purl.org/dc/terms/description": [
       {
         "@language": "en",
-        "@value": "Removes outliers from a dataset."
+        "@value": "Output port that produces the data."
       }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Remove Outlier"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/DataProcessing"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/range",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
       {
-        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
+        "@id": "https://w3id.org/BIGOWLWorkflows/Connection"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "range"
+        "@value": "from port"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
       {
-        "@id": "http://www.w3.org/2001/XMLSchema#string"
+        "@id": "https://w3id.org/BIGOWLWorkflows/OutputPort"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/fromTask",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#FunctionalProperty",
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Task that produces the data."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Connection"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "from task"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Task"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/hasAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Algorithm that the component runs."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Component"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has algorithm"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/Algorithm"
       }
     ]
   },
@@ -1266,6 +1178,12 @@
     "@id": "https://w3id.org/BIGOWLWorkflows/hasChannelOutput",
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Channel through which the task delivers its output."
+      }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
       {
@@ -1285,9 +1203,71 @@
     ]
   },
   {
-    "@id": "https://w3id.org/BIGOWLWorkflows/private",
+    "@id": "https://w3id.org/BIGOWLWorkflows/hasComponent",
     "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Component that the task runs."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Task"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has component"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Component"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/hasConnection",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Connection that belongs to the workflow."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has connection"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Connection"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/hasDataType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Type of the values that the parameter takes."
+      }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
       {
@@ -1297,160 +1277,12 @@
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "private"
+        "@value": "has data type"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
       {
-        "@id": "http://www.w3.org/2001/XMLSchema#boolean"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Ontology"
-    ],
-    "http://purl.org/dc/terms/created": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2022-07-14T09:00:00"
-      }
-    ],
-    "http://purl.org/dc/terms/creator": [
-      {
-        "@value": "Khaos Research"
-      }
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@value": "This ontology is used to guide the correct orchestration of a workflow, including elements like tasks, components, parameters, etc. This ontology imports BIGOWLData and BIGOWLAlgorithms to define all the pieces in a workflow."
-      }
-    ],
-    "http://purl.org/dc/terms/license": [
-      {
-        "@type": "http://www.w3.org/2000/01/rdf-schema#Literal",
-        "@value": "https://opensource.org/licenses/MIT"
-      }
-    ],
-    "http://purl.org/dc/terms/modified": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-23T12:00:00"
-      }
-    ],
-    "http://purl.org/dc/terms/publisher": [
-      {
-        "@value": "Khaos Research"
-      }
-    ],
-    "http://purl.org/dc/terms/rights": [
-      {
-        "@value": "(c) Khaos Research"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@value": "BIGOWLWorkflows"
-      }
-    ],
-    "http://purl.org/vocab/vann/preferredNamespacePrefix": [
-      {
-        "@value": "BIGOWLWorkflows"
-      }
-    ],
-    "http://purl.org/vocab/vann/preferredNamespaceUri": [
-      {
-        "@value": "https://w3id.org/BIGOWLWorkflows"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "BIGOWLWorkflows Ontology"
-      }
-    ],
-    "http://www.w3.org/2002/07/owl#versionIRI": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows"
-      }
-    ],
-    "http://www.w3.org/2002/07/owl#versionInfo": [
-      {
-        "@value": "1.1.0"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/DataCollection",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Connects to data sources and gathers the data required for analysis."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Data Collection"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Component"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/InputPort",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Input of a component."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Input port"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Port"
-      }
-    ],
-    "http://www.w3.org/2002/07/owl#disjointWith": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/OutputPort"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/OutputPort",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Output of a component."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Output port"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Port"
+        "@id": "https://w3id.org/BIGOWLData/DataType"
       }
     ]
   },
@@ -1483,19 +1315,25 @@
     ]
   },
   {
-    "@id": "https://w3id.org/BIGOWLWorkflows/workflow",
+    "@id": "https://w3id.org/BIGOWLWorkflows/hasDefaultValue",
     "@type": [
       "http://www.w3.org/2002/07/owl#DatatypeProperty"
     ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Value used when the task gives none."
+      }
+    ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
       {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Component"
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "workflow"
+        "@value": "has default value"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1505,301 +1343,147 @@
     ]
   },
   {
-    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow",
+    "@id": "https://w3id.org/BIGOWLWorkflows/hasDocumentation",
     "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/Task",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
     ],
     "http://purl.org/dc/terms/description": [
       {
         "@language": "en",
-        "@value": "Executable instance of a Component within a workflow; includes execution order and compatibility between connected tasks."
+        "@value": "Documentation of the workflow template."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.opmw.org/ontology/WorkflowTemplate"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Task"
+        "@value": "has documentation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "_:cb1df9907dca6fb62d85a251d9db32b938a812dd8c9f92527280bc09f189b95beda"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "http://www.opmw.org/ontology/hasDocumentation"
       }
     ]
   },
   {
-    "@id": "https://w3id.org/BIGOWLWorkflows/Implementation",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Software that implements a component."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Implementation"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/specifiesOutputClass",
+    "@id": "https://w3id.org/BIGOWLWorkflows/hasImplementation",
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty"
     ],
     "http://purl.org/dc/terms/description": [
       {
         "@language": "en",
-        "@value": "Data that the component or task produces. It does not tell outputs apart: use hasOutputPort when there are several."
+        "@value": "Software that implements the component."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "_:n37f9026748f3470aa4fdc8969bc65816b7"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "specifies output class"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "https://w3id.org/BIGOWLData/Data"
-      }
-    ]
-  },
-  {
-    "@id": "_:n37f9026748f3470aa4fdc8969bc65816b7",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2002/07/owl#unionOf": [
-      {
-        "@list": [
-          {
-            "@id": "https://w3id.org/BIGOWLWorkflows/Component"
-          },
-          {
-            "@id": "https://w3id.org/BIGOWLWorkflows/Task"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/fromPort",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty",
-      "http://www.w3.org/2002/07/owl#FunctionalProperty"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Output port that produces the data."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Connection"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "from port"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/OutputPort"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/hasTask",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Task that belongs to the workflow."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "has task"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Task"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/Split",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Splits a dataset into parts."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Split"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/DataProcessing"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/wasLaunchedBy",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "was launched by"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "http://purl.org/net/opmv/ns#Agent"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/DataTransform",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Changes the structure or the format of the data."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Data Transform"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/DataProcessing"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/fromTask",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty",
-      "http://www.w3.org/2002/07/owl#FunctionalProperty"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Task that produces the data."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Connection"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "from task"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Task"
-      }
-    ]
-  },
-  {
-    "@id": "http://www.opmw.org/ontology/WorkflowTemplate",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/hasComponent",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#ObjectProperty"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Component that the task runs."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#domain": [
-      {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Task"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "has component"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#range": [
       {
         "@id": "https://w3id.org/BIGOWLWorkflows/Component"
       }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has implementation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Implementation"
+      }
     ]
   },
   {
-    "@id": "https://w3id.org/BIGOWLWorkflows/DataSink",
+    "@id": "https://w3id.org/BIGOWLWorkflows/hasInputPort",
     "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
     ],
     "http://purl.org/dc/terms/description": [
       {
         "@language": "en",
-        "@value": "Final step in the data flow; stores and/or visualizes analysis results."
+        "@value": "Input of the component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Component"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Data Sink"
+        "@value": "has input port"
       }
     ],
-    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+    "http://www.w3.org/2000/01/rdf-schema#range": [
       {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Component"
+        "@id": "https://w3id.org/BIGOWLWorkflows/InputPort"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/hasListValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Value given to a parameter that takes a list, as text."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has list value"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/hasName",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Name of the element. The name of a parameter is the one that the software expects."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.w3.org/2002/07/owl#Thing"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has name"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
       }
     ]
   },
@@ -1832,96 +1516,115 @@
     ]
   },
   {
-    "@id": "https://w3id.org/BIGOWLWorkflows/Connection",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Link from an output port of a task to an input port of another task."
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Connection"
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/specifiesInputClass",
+    "@id": "https://w3id.org/BIGOWLWorkflows/hasParameter",
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty"
     ],
     "http://purl.org/dc/terms/description": [
       {
         "@language": "en",
-        "@value": "Data that the component or task takes as input. It does not tell inputs apart: use hasInputPort when there are several."
+        "@value": "Parameter of the component or task."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
       {
-        "@id": "_:n37f9026748f3470aa4fdc8969bc65816b4"
+        "@id": "_:cb207f1ff3196c10a431ed5a2b484ae4588808102d7bcffefa12c7ca8f9ad92e478"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "specifies input class"
+        "@value": "has parameter"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
       {
-        "@id": "https://w3id.org/BIGOWLData/Data"
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
       }
     ]
   },
   {
-    "@id": "_:n37f9026748f3470aa4fdc8969bc65816b4",
+    "@id": "https://w3id.org/BIGOWLWorkflows/hasTask",
     "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
-    ],
-    "http://www.w3.org/2002/07/owl#unionOf": [
-      {
-        "@list": [
-          {
-            "@id": "https://w3id.org/BIGOWLWorkflows/Component"
-          },
-          {
-            "@id": "https://w3id.org/BIGOWLWorkflows/Task"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@id": "https://w3id.org/BIGOWLWorkflows/DataProcessing",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
     ],
     "http://purl.org/dc/terms/description": [
       {
         "@language": "en",
-        "@value": "Cleans, curates, fuses, and consolidates data prior to the analytic stage."
+        "@value": "Task that belongs to the workflow."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Data Processing"
+        "@value": "has task"
       }
     ],
-    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+    "http://www.w3.org/2000/01/rdf-schema#range": [
       {
-        "@id": "https://w3id.org/BIGOWLWorkflows/Component"
+        "@id": "https://w3id.org/BIGOWLWorkflows/Task"
       }
     ]
   },
   {
-    "@id": "http://purl.org/dc/terms/publisher",
+    "@id": "https://w3id.org/BIGOWLWorkflows/implementationLanguage",
     "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Programming language of the implementation."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Implementation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "implementation language"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/instanceParameterOf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Parameter of which this one is an instance, such as the parameter of the component when this one belongs to a task."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "instance parameter of"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
+      }
     ]
   },
   {
@@ -1929,6 +1632,12 @@
     "@type": [
       "http://www.w3.org/2002/07/owl#ObjectProperty"
     ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Component of which this one is a version."
+      }
+    ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
       {
         "@id": "https://w3id.org/BIGOWLWorkflows/Component"
@@ -1937,19 +1646,13 @@
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "is aversion of"
+        "@value": "is a version of"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
       {
         "@id": "https://w3id.org/BIGOWLWorkflows/Component"
       }
-    ]
-  },
-  {
-    "@id": "http://purl.org/vocab/vann/preferredNamespaceUri",
-    "@type": [
-      "http://www.w3.org/2002/07/owl#AnnotationProperty"
     ]
   },
   {
@@ -1981,9 +1684,15 @@
     ]
   },
   {
-    "@id": "https://w3id.org/BIGOWLWorkflows/hasListValue",
+    "@id": "https://w3id.org/BIGOWLWorkflows/isObligatory",
     "@type": [
       "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Whether the parameter needs a value to run the component."
+      }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
       {
@@ -1993,29 +1702,112 @@
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "has list value"
+        "@value": "is obligatory"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
       {
-        "@id": "http://www.w3.org/2001/XMLSchema#string"
+        "@id": "http://www.w3.org/2001/XMLSchema#boolean"
       }
     ]
   },
   {
-    "@id": "https://w3id.org/BIGOWLWorkflows/hasName",
+    "@id": "https://w3id.org/BIGOWLWorkflows/isRequiredPort",
     "@type": [
-      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+      "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "http://www.w3.org/2002/07/owl#FunctionalProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Whether the task needs data in this port to run."
+      }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
       {
-        "@id": "http://www.w3.org/2002/07/owl#Thing"
+        "@id": "https://w3id.org/BIGOWLWorkflows/Port"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "has name"
+        "@value": "is required port"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/maximumValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "http://www.w3.org/2002/07/owl#FunctionalProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Highest number that the parameter admits."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "maximum value"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/minimumValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "http://www.w3.org/2002/07/owl#FunctionalProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Lowest number that the parameter admits."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "minimum value"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/module",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Module or package that contains the implementation."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Implementation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "module"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2025,14 +1817,452 @@
     ]
   },
   {
-    "@id": "https://w3id.org/BIGOWLData/Data",
+    "@id": "https://w3id.org/BIGOWLWorkflows/namesColumnOf",
     "@type": [
-      "http://www.w3.org/2002/07/owl#Class"
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "The value of the parameter is the name of a column of the table received in that input."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
+      }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Data"
+        "@value": "names column of"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/InputPort"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/numTask",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Number of tasks of the workflow. It is used to validate the workflow."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "num task"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#int"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/numberOfInputs",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Number of inputs of the component or task."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "_:cb179b2b06009fcf67967969f643eeef2dc2c4bd320ff7f412e824dcd92fa4026d5"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "number of inputs"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#int"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/numberOfOutputs",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Number of outputs of the component or task."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "_:cb1e1555e648b117bf216592fa71da9f32018f6e14aca249d19d247820919b66792"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "number of outputs"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#int"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/order",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Step of the execution in which the task is scheduled within the workflow."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Task"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "order"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#int"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/portDataClass",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Subclass of BIGOWLData/Data that the port accepts or produces. The value is the class itself, not an instance."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Port"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "port data class"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/private",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Whether the value of the parameter must not be shown, for example because it is a password."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "private"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/range",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Values that the parameter admits, as free text. A validator can only check allowedValue, minimumValue and maximumValue."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "range"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/specifiesInputClass",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Data that the component or task takes as input. It does not tell inputs apart: use hasInputPort when there are several."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "_:cb1c73d48dae28114b22c814b3e5e4b34024667f75a4065fa47245b6d612482b992"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "specifies input class"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Data"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/specifiesOutputClass",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Data that the component or task produces. It does not tell outputs apart: use hasOutputPort when there are several."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "_:cbdc9b9740720f5e62ba8b18895098f8bbddab0ea6894f82d608f6fde54e76d34c"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "specifies output class"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Data"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/startedAt",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Time at which the task started."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Task"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "started at"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "_:cb145b5bc6b6431528c36a2f72b7c1f77b53b8f1f34a1aa2ee061f5b831aeb8dc40"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "http://www.w3.org/ns/prov#startedAtTime"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/toPort",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#FunctionalProperty",
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Input port that receives the data."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Connection"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "to port"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/InputPort"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/toTask",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#FunctionalProperty",
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Task that receives the data."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Connection"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "to task"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Task"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/version",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Version of the component or implementation."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "_:cb1be258bd96ea5195c58728671516b05b386d4ae316e9b6d9f98cf7cf1c528d973"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "version"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/wasLaunchedBy",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Agent that launched the workflow."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "was launched by"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://purl.org/net/opmv/ns#Agent"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/workflow",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Workflow related to the component, as text."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/Component"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "workflow"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
       }
     ]
   }

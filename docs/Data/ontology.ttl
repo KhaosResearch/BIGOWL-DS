@@ -1,25 +1,25 @@
-@prefix : <https://w3id.org/BIGOWLData#> .
+@prefix : <https://w3id.org/BIGOWLData/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@base <https://w3id.org/BIGOWLData#> .
+@base <https://w3id.org/BIGOWLData/> .
 
 <https://w3id.org/BIGOWLData> rdf:type owl:Ontology ;
                                owl:versionIRI <https://w3id.org/BIGOWLData> ;
                                <http://purl.org/dc/terms/created> "2022-07-14T09:00:00"^^xsd:dateTime ;
                                <http://purl.org/dc/terms/creator> "Khaos Research" ;
-                               <http://purl.org/dc/terms/description> "This ontology contains all the classes and properties related to data. Data is devoted to annotating all the data flowing throughout the analytic workflow. It is declared as EquivalentTo IO-Class of DMOP. This aligning enables datatypes defined by third parties’ ontologies to be contextualised in the analysis. BIGOWLData contains the main data properties defined for this class, namely: path, to annotate the origin of data; and hasDataType, which establishes the relationship with class DataType. This last is used to define the data type, i.e. PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (Graph, Tree, Matrix, Vector, Tuple, etc.)." ;
-                               <http://purl.org/dc/terms/license> "https://opensource.org/licenses/MIT"^^rdfs:Literal ;
-                               <http://purl.org/dc/terms/modified> "2026-12-23T12:00:00"^^xsd:dateTime ;
+                               <http://purl.org/dc/terms/description> "This ontology contains the classes and properties related to data. Data annotates all the data flowing throughout the analytic workflow, and its subclasses are the formats that the components exchange. The columns, rows and cells of a TabularDataSet can also be described, and pathTabularDataSet records the origin of the table. DataType defines the type of a value: PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (File, Folder, List, etc.)." ;
+                               <http://purl.org/dc/terms/license> <https://opensource.org/licenses/MIT> ;
+                               <http://purl.org/dc/terms/modified> "2026-12-23T23:00:00"^^xsd:dateTime ;
                                <http://purl.org/dc/terms/publisher> "Khaos Research" ;
                                <http://purl.org/dc/terms/rights> "(c) Khaos Research" ;
                                <http://purl.org/dc/terms/title> "BIGOWLData" ;
                                <http://purl.org/vocab/vann/preferredNamespacePrefix> "BIGOWLData" ;
-                               <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/BIGOWLData" ;
+                               <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/BIGOWLData/" ;
                                rdfs:label "BIGOWLData Ontology" ;
-                               owl:versionInfo "1.1.0" .
+                               owl:versionInfo "1.2.0" .
 
 #################################################################
 #    Annotation properties
@@ -91,6 +91,7 @@
 <https://w3id.org/BIGOWLData/hasCellInColumn> rdf:type owl:ObjectProperty ;
                                               rdfs:domain <https://w3id.org/BIGOWLData/Column> ;
                                               rdfs:range <https://w3id.org/BIGOWLData/Cell> ;
+                                              <http://purl.org/dc/terms/description> "Cell that belongs to the column."@en ;
                                               rdfs:label "has cell in column"@en .
 
 
@@ -98,6 +99,7 @@
 <https://w3id.org/BIGOWLData/hasCellInRow> rdf:type owl:ObjectProperty ;
                                            rdfs:domain <https://w3id.org/BIGOWLData/Row> ;
                                            rdfs:range <https://w3id.org/BIGOWLData/Cell> ;
+                                           <http://purl.org/dc/terms/description> "Cell that belongs to the row."@en ;
                                            rdfs:label "has cell in row"@en .
 
 
@@ -105,6 +107,7 @@
 <https://w3id.org/BIGOWLData/hasColumn> rdf:type owl:ObjectProperty ;
                                         rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                         rdfs:range <https://w3id.org/BIGOWLData/Column> ;
+                                        <http://purl.org/dc/terms/description> "Column of the dataset."@en ;
                                         rdfs:label "has column"@en .
 
 
@@ -112,6 +115,7 @@
 <https://w3id.org/BIGOWLData/hasDataPrimitiveTypeColumn> rdf:type owl:ObjectProperty ;
                                                          rdfs:domain <https://w3id.org/BIGOWLData/Column> ;
                                                          rdfs:range <https://w3id.org/BIGOWLData/PrimitiveType> ;
+                                                         <http://purl.org/dc/terms/description> "Primitive type of the values in the column."@en ;
                                                          rdfs:label "has data primitive type column"@en .
 
 
@@ -119,6 +123,7 @@
 <https://w3id.org/BIGOWLData/hasRow> rdf:type owl:ObjectProperty ;
                                      rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                      rdfs:range <https://w3id.org/BIGOWLData/Row> ;
+                                     <http://purl.org/dc/terms/description> "Row of the dataset."@en ;
                                      rdfs:label "has row"@en .
 
 
@@ -130,6 +135,7 @@
 <https://w3id.org/BIGOWLData/algorithm> rdf:type owl:DatatypeProperty ;
                                         rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> ;
                                         rdfs:range xsd:string ;
+                                        <http://purl.org/dc/terms/description> "Method used to find the nearest neighbours: auto, ball_tree, kd_tree or brute."@en ;
                                         rdfs:label "algorithm"@en .
 
 
@@ -137,6 +143,7 @@
 <https://w3id.org/BIGOWLData/commentChar> rdf:type owl:DatatypeProperty ;
                                           rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                           rdfs:range xsd:string ;
+                                          <http://purl.org/dc/terms/description> "Character that starts a comment. The rest of the line is ignored."@en ;
                                           rdfs:label "comment char"@en .
 
 
@@ -144,6 +151,7 @@
 <https://w3id.org/BIGOWLData/delimiter> rdf:type owl:DatatypeProperty ;
                                         rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                         rdfs:range xsd:string ;
+                                        <http://purl.org/dc/terms/description> "Character that separates the columns."@en ;
                                         rdfs:label "delimiter"@en .
 
 
@@ -151,6 +159,7 @@
 <https://w3id.org/BIGOWLData/doubleQuote> rdf:type owl:DatatypeProperty ;
                                           rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                           rdfs:range xsd:string ;
+                                          <http://purl.org/dc/terms/description> "How a quote character is written inside a quoted field: twice, or after the escape character."@en ;
                                           rdfs:label "double quote"@en .
 
 
@@ -158,6 +167,7 @@
 <https://w3id.org/BIGOWLData/encoding> rdf:type owl:DatatypeProperty ;
                                        rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                        rdfs:range xsd:string ;
+                                       <http://purl.org/dc/terms/description> "Character encoding of the file, such as UTF-8."@en ;
                                        rdfs:label "encoding"@en .
 
 
@@ -165,6 +175,7 @@
 <https://w3id.org/BIGOWLData/escapeChar> rdf:type owl:DatatypeProperty ;
                                          rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                          rdfs:range xsd:string ;
+                                         <http://purl.org/dc/terms/description> "Character that removes any special meaning from the one that follows it."@en ;
                                          rdfs:label "escape char"@en .
 
 
@@ -180,6 +191,7 @@
 <https://w3id.org/BIGOWLData/hasColumnName> rdf:type owl:DatatypeProperty ;
                                             rdfs:domain <https://w3id.org/BIGOWLData/Column> ;
                                             rdfs:range xsd:string ;
+                                            <http://purl.org/dc/terms/description> "Name of the column."@en ;
                                             rdfs:label "has column name"@en .
 
 
@@ -187,6 +199,7 @@
 <https://w3id.org/BIGOWLData/hasColumnPosition> rdf:type owl:DatatypeProperty ;
                                                 rdfs:domain <https://w3id.org/BIGOWLData/Cell> ;
                                                 rdfs:range xsd:int ;
+                                                <http://purl.org/dc/terms/description> "Position of the column to which the cell belongs."@en ;
                                                 rdfs:label "has column position"@en .
 
 
@@ -194,6 +207,7 @@
 <https://w3id.org/BIGOWLData/hasHeader> rdf:type owl:DatatypeProperty ;
                                         rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                         rdfs:range xsd:boolean ;
+                                        <http://purl.org/dc/terms/description> "Whether the first line holds the names of the columns."@en ;
                                         rdfs:label "has header"@en .
 
 
@@ -201,6 +215,7 @@
 <https://w3id.org/BIGOWLData/hasPosition> rdf:type owl:DatatypeProperty ;
                                           rdfs:domain <https://w3id.org/BIGOWLData/Column> ;
                                           rdfs:range xsd:int ;
+                                          <http://purl.org/dc/terms/description> "Position of the column in the dataset."@en ;
                                           rdfs:label "has position"@en .
 
 
@@ -208,6 +223,7 @@
 <https://w3id.org/BIGOWLData/hasRowPosition> rdf:type owl:DatatypeProperty ;
                                              rdfs:domain <https://w3id.org/BIGOWLData/Cell> ;
                                              rdfs:range xsd:int ;
+                                             <http://purl.org/dc/terms/description> "Position of the row to which the cell belongs."@en ;
                                              rdfs:label "has row position"@en .
 
 
@@ -215,6 +231,7 @@
 <https://w3id.org/BIGOWLData/isLabel> rdf:type owl:DatatypeProperty ;
                                       rdfs:domain <https://w3id.org/BIGOWLData/Column> ;
                                       rdfs:range xsd:boolean ;
+                                      <http://purl.org/dc/terms/description> "Whether the column holds the value to predict, called the label in supervised learning."@en ;
                                       rdfs:label "is label"@en .
 
 
@@ -222,6 +239,7 @@
 <https://w3id.org/BIGOWLData/label> rdf:type owl:DatatypeProperty ;
                                     rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> ;
                                     rdfs:range xsd:string ;
+                                    <http://purl.org/dc/terms/description> "Column that holds the class to predict."@en ;
                                     rdfs:label "label"@en .
 
 
@@ -229,6 +247,7 @@
 <https://w3id.org/BIGOWLData/leaf_size> rdf:type owl:DatatypeProperty ;
                                         rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> ;
                                         rdfs:range xsd:int ;
+                                        <http://purl.org/dc/terms/description> "Leaf size of the tree used to find the neighbours. It affects speed and memory."@en ;
                                         rdfs:label "leaf size"@en .
 
 
@@ -236,6 +255,7 @@
 <https://w3id.org/BIGOWLData/lineDelimiter> rdf:type owl:DatatypeProperty ;
                                             rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                             rdfs:range xsd:string ;
+                                            <http://purl.org/dc/terms/description> "Character or characters that end each line."@en ;
                                             rdfs:label "line delimiter"@en .
 
 
@@ -243,6 +263,7 @@
 <https://w3id.org/BIGOWLData/mapping> rdf:type owl:DatatypeProperty ;
                                       rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                       rdfs:range xsd:string ;
+                                      <http://purl.org/dc/terms/description> "Correspondence between the columns of the dataset and other names, as text."@en ;
                                       rdfs:label "mapping"@en .
 
 
@@ -250,6 +271,7 @@
 <https://w3id.org/BIGOWLData/metric> rdf:type owl:DatatypeProperty ;
                                      rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> ;
                                      rdfs:range xsd:string ;
+                                     <http://purl.org/dc/terms/description> "Distance used to compare examples, such as minkowski or euclidean."@en ;
                                      rdfs:label "metric"@en .
 
 
@@ -257,6 +279,7 @@
 <https://w3id.org/BIGOWLData/metric_params> rdf:type owl:DatatypeProperty ;
                                             rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> ;
                                             rdfs:range xsd:string ;
+                                            <http://purl.org/dc/terms/description> "Additional arguments of the distance, as text."@en ;
                                             rdfs:label "metric params"@en .
 
 
@@ -264,6 +287,7 @@
 <https://w3id.org/BIGOWLData/n_jobs> rdf:type owl:DatatypeProperty ;
                                      rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> ;
                                      rdfs:range xsd:string ;
+                                     <http://purl.org/dc/terms/description> "Number of parallel jobs used to find the neighbours, as text. The value -1 uses all the processors."@en ;
                                      rdfs:label "n jobs"@en .
 
 
@@ -271,6 +295,7 @@
 <https://w3id.org/BIGOWLData/n_neighbors> rdf:type owl:DatatypeProperty ;
                                           rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> ;
                                           rdfs:range xsd:int ;
+                                          <http://purl.org/dc/terms/description> "Number of neighbours (k) that decide the class."@en ;
                                           rdfs:label "n neighbors"@en .
 
 
@@ -278,6 +303,7 @@
 <https://w3id.org/BIGOWLData/numberOfColumns> rdf:type owl:DatatypeProperty ;
                                               rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                               rdfs:range xsd:int ;
+                                              <http://purl.org/dc/terms/description> "Number of columns of the dataset."@en ;
                                               rdfs:label "number of columns"@en .
 
 
@@ -285,6 +311,7 @@
 <https://w3id.org/BIGOWLData/numberOfLines> rdf:type owl:DatatypeProperty ;
                                             rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                             rdfs:range xsd:int ;
+                                            <http://purl.org/dc/terms/description> "Number of lines of the dataset."@en ;
                                             rdfs:label "number of lines"@en .
 
 
@@ -292,6 +319,7 @@
 <https://w3id.org/BIGOWLData/p> rdf:type owl:DatatypeProperty ;
                                 rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> ;
                                 rdfs:range xsd:int ;
+                                <http://purl.org/dc/terms/description> "Power of the Minkowski distance: 1 is the Manhattan distance and 2 is the Euclidean distance."@en ;
                                 rdfs:label "p"@en .
 
 
@@ -299,6 +327,7 @@
 <https://w3id.org/BIGOWLData/pathTabularDataSet> rdf:type owl:DatatypeProperty ;
                                                  rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                                  rdfs:range xsd:string ;
+                                                 <http://purl.org/dc/terms/description> "Location of the dataset. It records where the data come from."@en ;
                                                  rdfs:label "path tabular data set"@en .
 
 
@@ -306,6 +335,7 @@
 <https://w3id.org/BIGOWLData/quoteChar> rdf:type owl:DatatypeProperty ;
                                         rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                         rdfs:range xsd:string ;
+                                        <http://purl.org/dc/terms/description> "Character that encloses the fields that contain special characters."@en ;
                                         rdfs:label "quote char"@en .
 
 
@@ -313,6 +343,7 @@
 <https://w3id.org/BIGOWLData/quoting> rdf:type owl:DatatypeProperty ;
                                       rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                       rdfs:range xsd:string ;
+                                      <http://purl.org/dc/terms/description> "Which fields are enclosed in quotes, for example all of them or only those that need it."@en ;
                                       rdfs:label "quoting"@en .
 
 
@@ -320,6 +351,7 @@
 <https://w3id.org/BIGOWLData/represents> rdf:type owl:DatatypeProperty ;
                                          rdfs:domain owl:Thing ;
                                          rdfs:range xsd:string ;
+                                         <http://purl.org/dc/terms/description> "What the element stands for, as free text."@en ;
                                          rdfs:label "represents"@en .
 
 
@@ -327,6 +359,7 @@
 <https://w3id.org/BIGOWLData/resource> rdf:type owl:DatatypeProperty ;
                                        rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> ;
                                        rdfs:range xsd:string ;
+                                       <http://purl.org/dc/terms/description> "Resource associated with the model, such as the file that contains it."@en ;
                                        rdfs:label "resource"@en .
 
 
@@ -334,6 +367,7 @@
 <https://w3id.org/BIGOWLData/skipInitialSpace> rdf:type owl:DatatypeProperty ;
                                                rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                                rdfs:range xsd:boolean ;
+                                               <http://purl.org/dc/terms/description> "Whether the spaces that follow the delimiter are ignored."@en ;
                                                rdfs:label "skip initial space"@en .
 
 
@@ -341,6 +375,7 @@
 <https://w3id.org/BIGOWLData/skiprows> rdf:type owl:DatatypeProperty ;
                                        rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                        rdfs:range xsd:int ;
+                                       <http://purl.org/dc/terms/description> "Number of lines to skip at the start of the file."@en ;
                                        rdfs:label "skiprows"@en .
 
 
@@ -348,6 +383,7 @@
 <https://w3id.org/BIGOWLData/strict> rdf:type owl:DatatypeProperty ;
                                      rdfs:domain <https://w3id.org/BIGOWLData/TabularDataSet> ;
                                      rdfs:range xsd:boolean ;
+                                     <http://purl.org/dc/terms/description> "Whether malformed input causes an error."@en ;
                                      rdfs:label "strict"@en .
 
 
@@ -355,6 +391,7 @@
 <https://w3id.org/BIGOWLData/weights> rdf:type owl:DatatypeProperty ;
                                       rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> ;
                                       rdfs:range xsd:string ;
+                                      <http://purl.org/dc/terms/description> "Weight of each neighbour in the decision: uniform, or distance to give more weight to the closest ones."@en ;
                                       rdfs:label "weights"@en .
 
 
@@ -364,48 +401,64 @@
 
 ###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel
 <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel> rdf:type owl:Class ;
-                                                                        rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel> .
+                                                                        rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel> ;
+                                                                        <http://purl.org/dc/terms/description> "Predictive model whose target is one of a finite set of classes."@en ;
+                                                                        rdfs:label "Classification Model"@en .
 
 
 ###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model
-<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model> rdf:type owl:Class .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model> rdf:type owl:Class ;
+                                                             <http://purl.org/dc/terms/description> "Model obtained by applying a modelling algorithm to a dataset."@en ;
+                                                             rdfs:label "Data Mining Model"@en .
 
 
 ###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass
 <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass> rdf:type owl:Class ;
-                                                                 rdfs:subClassOf <https://w3id.org/BIGOWLData/Data> .
+                                                                 rdfs:subClassOf <https://w3id.org/BIGOWLData/Data> ;
+                                                                 <http://purl.org/dc/terms/description> "Collection of data that is handled as a unit."@en ;
+                                                                 rdfs:label "Dataset"@en .
 
 
 ###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel
 <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel> rdf:type owl:Class ;
-                                                                              rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel> .
+                                                                              rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel> ;
+                                                                              <http://purl.org/dc/terms/description> "Classification model that maps each input directly to a class, without estimating probabilities."@en ;
+                                                                              rdfs:label "Discriminant Function Model"@en .
 
 
 ###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel
 <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel> rdf:type owl:Class ;
-                                                                        rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel> .
+                                                                        rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel> ;
+                                                                        <http://purl.org/dc/terms/description> "Classification model that learns how the class depends on the input, without modelling how the inputs are distributed."@en ;
+                                                                        rdfs:label "Discriminative Model"@en .
 
 
 ###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel
 <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> rdf:type owl:Class ;
-                                                                          rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel> .
+                                                                          rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel> ;
+                                                                          <http://purl.org/dc/terms/description> "Classification model that decides the class of new data from the k closest training examples. Its properties match the parameters of KNeighborsClassifier in scikit-learn."@en ;
+                                                                          rdfs:label "K-Nearest Neighbor Model"@en .
 
 
 ###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NeuralNetworkModel
 <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NeuralNetworkModel> rdf:type owl:Class ;
-                                                                       rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel> .
+                                                                       rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel> ;
+                                                                       <http://purl.org/dc/terms/description> "Model made of layers of connected units whose weights are learned from the data."@en ;
+                                                                       rdfs:label "Neural Network Model"@en .
 
 
 ###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel
 <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel> rdf:type owl:Class ;
-                                                                    rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model> .
+                                                                    rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model> ;
+                                                                    <http://purl.org/dc/terms/description> "Model that predicts the value of a target variable for new data."@en ;
+                                                                    rdfs:label "Predictive Model"@en .
 
 
 ###  https://w3id.org/BIGOWLData/Bin
 <https://w3id.org/BIGOWLData/Bin> rdf:type owl:Class ;
                                   rdfs:subClassOf <https://w3id.org/BIGOWLData/Data> ;
                                   <http://purl.org/dc/terms/description> "Binary file with no more specific class."@en ;
-                                  rdfs:label "BIN" ;
+                                  rdfs:label "BIN"@en ;
                                   <https://w3id.org/BIGOWLData/typicalFileExtension> "bin" ;
                                   <https://w3id.org/BIGOWLData/typicalMediaType> "application/octet-stream" .
 
@@ -448,7 +501,7 @@
 
 ###  https://w3id.org/BIGOWLData/DataType
 <https://w3id.org/BIGOWLData/DataType> rdf:type owl:Class ;
-                                       <http://purl.org/dc/terms/description> "Classify the data used/produced; distinguish between Primitive data types and Structured data types."@en ;
+                                       <http://purl.org/dc/terms/description> "Type of the data that is used or produced. It is either primitive or structured."@en ;
                                        rdfs:label "Data Type"@en .
 
 
@@ -465,7 +518,7 @@
 <https://w3id.org/BIGOWLData/Fastq> rdf:type owl:Class ;
                                     rdfs:subClassOf <https://w3id.org/BIGOWLData/Data> ;
                                     <http://purl.org/dc/terms/description> "Nucleotide sequences with their quality scores."@en ;
-                                    rdfs:label "Fastq" ;
+                                    rdfs:label "Fastq"@en ;
                                     <https://w3id.org/BIGOWLData/typicalFileExtension> "fastq" ,
                                                                                        "fq" ;
                                     <https://w3id.org/BIGOWLData/typicalMediaType> "text/plain" .
@@ -495,7 +548,7 @@
 <https://w3id.org/BIGOWLData/HTML> rdf:type owl:Class ;
                                    rdfs:subClassOf <https://w3id.org/BIGOWLData/Text> ;
                                    <http://purl.org/dc/terms/description> "Web page."@en ;
-                                   rdfs:label "HTML" ;
+                                   rdfs:label "HTML"@en ;
                                    <https://w3id.org/BIGOWLData/typicalFileExtension> "html" ;
                                    <https://w3id.org/BIGOWLData/typicalMediaType> "text/html" .
 
@@ -521,7 +574,7 @@
 <https://w3id.org/BIGOWLData/Json> rdf:type owl:Class ;
                                    rdfs:subClassOf <https://w3id.org/BIGOWLData/Text> ;
                                    <http://purl.org/dc/terms/description> "Document encoded in JSON."@en ;
-                                   rdfs:label "JSON" ;
+                                   rdfs:label "JSON"@en ;
                                    <https://w3id.org/BIGOWLData/typicalFileExtension> "json" ;
                                    <https://w3id.org/BIGOWLData/typicalMediaType> "application/json" .
 
@@ -530,7 +583,7 @@
 <https://w3id.org/BIGOWLData/Map> rdf:type owl:Class ;
                                   rdfs:subClassOf <https://w3id.org/BIGOWLData/Data> ;
                                   <http://purl.org/dc/terms/description> "Cartographic representation of an area."@en ;
-                                  rdfs:label "Map" .
+                                  rdfs:label "Map"@en .
 
 
 ###  https://w3id.org/BIGOWLData/ModelFile
@@ -572,7 +625,7 @@
 <https://w3id.org/BIGOWLData/Pdf> rdf:type owl:Class ;
                                   rdfs:subClassOf <https://w3id.org/BIGOWLData/Data> ;
                                   <http://purl.org/dc/terms/description> "Document in PDF format."@en ;
-                                  rdfs:label "PDF" ;
+                                  rdfs:label "PDF"@en ;
                                   <https://w3id.org/BIGOWLData/typicalFileExtension> "pdf" ;
                                   <https://w3id.org/BIGOWLData/typicalMediaType> "application/pdf" .
 
@@ -607,7 +660,7 @@
 <https://w3id.org/BIGOWLData/RDF> rdf:type owl:Class ;
                                   rdfs:subClassOf <https://w3id.org/BIGOWLData/Text> ;
                                   <http://purl.org/dc/terms/description> "RDF graph serialised in any syntax (Turtle, RDF/XML, JSON-LD...)."@en ;
-                                  rdfs:label "RDF" ;
+                                  rdfs:label "RDF"@en ;
                                   <https://w3id.org/BIGOWLData/typicalFileExtension> "jsonld" ,
                                                                                      "nt" ,
                                                                                      "rdf" ,
@@ -619,7 +672,7 @@
 <https://w3id.org/BIGOWLData/Rar> rdf:type owl:Class ;
                                   rdfs:subClassOf <https://w3id.org/BIGOWLData/Data> ;
                                   <http://purl.org/dc/terms/description> "RAR compressed file."@en ;
-                                  rdfs:label "RAR" ;
+                                  rdfs:label "RAR"@en ;
                                   <https://w3id.org/BIGOWLData/typicalFileExtension> "rar" ;
                                   <https://w3id.org/BIGOWLData/typicalMediaType> "application/vnd.rar" .
 
@@ -677,14 +730,14 @@
 <https://w3id.org/BIGOWLData/TabularDataSet> rdf:type owl:Class ;
                                              rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass> ;
                                              <http://purl.org/dc/terms/description> "Data arranged in rows and columns, whatever its format. Use Csv, Xlsx or Spss when the format matters to the component that reads it."@en ;
-                                             rdfs:label "Tabular Dataset" .
+                                             rdfs:label "Tabular Dataset"@en .
 
 
 ###  https://w3id.org/BIGOWLData/TempFile
 <https://w3id.org/BIGOWLData/TempFile> rdf:type owl:Class ;
                                        rdfs:subClassOf <https://w3id.org/BIGOWLData/Data> ;
                                        <http://purl.org/dc/terms/description> "Intermediate file whose format is not declared. Avoid it: no compatibility can be checked against it."@en ;
-                                       rdfs:label "Temp File" .
+                                       rdfs:label "Temp File"@en .
 
 
 ###  https://w3id.org/BIGOWLData/Text
@@ -730,57 +783,79 @@
 
 ###  https://w3id.org/BIGOWLData/Boolean
 <https://w3id.org/BIGOWLData/Boolean> rdf:type owl:NamedIndividual ,
-                                               <https://w3id.org/BIGOWLData/PrimitiveType> .
+                                               <https://w3id.org/BIGOWLData/PrimitiveType> ;
+                                      <http://purl.org/dc/terms/description> "True or false."@en ;
+                                      rdfs:label "Boolean"@en .
 
 
 ###  https://w3id.org/BIGOWLData/Date
 <https://w3id.org/BIGOWLData/Date> rdf:type owl:NamedIndividual ,
-                                            <https://w3id.org/BIGOWLData/PrimitiveType> .
+                                            <https://w3id.org/BIGOWLData/PrimitiveType> ;
+                                   <http://purl.org/dc/terms/description> "Calendar date without the time."@en ;
+                                   rdfs:label "Date"@en .
 
 
 ###  https://w3id.org/BIGOWLData/Double
 <https://w3id.org/BIGOWLData/Double> rdf:type owl:NamedIndividual ,
-                                              <https://w3id.org/BIGOWLData/PrimitiveType> .
+                                              <https://w3id.org/BIGOWLData/PrimitiveType> ;
+                                     <http://purl.org/dc/terms/description> "Double-precision floating-point number."@en ;
+                                     rdfs:label "Double"@en .
 
 
 ###  https://w3id.org/BIGOWLData/File
 <https://w3id.org/BIGOWLData/File> rdf:type owl:NamedIndividual ,
-                                            <https://w3id.org/BIGOWLData/StructuredType> .
+                                            <https://w3id.org/BIGOWLData/StructuredType> ;
+                                   <http://purl.org/dc/terms/description> "A file."@en ;
+                                   rdfs:label "File"@en .
 
 
 ###  https://w3id.org/BIGOWLData/Float
 <https://w3id.org/BIGOWLData/Float> rdf:type owl:NamedIndividual ,
-                                             <https://w3id.org/BIGOWLData/PrimitiveType> .
+                                             <https://w3id.org/BIGOWLData/PrimitiveType> ;
+                                    <http://purl.org/dc/terms/description> "Single-precision floating-point number."@en ;
+                                    rdfs:label "Float"@en .
 
 
 ###  https://w3id.org/BIGOWLData/Folder
 <https://w3id.org/BIGOWLData/Folder> rdf:type owl:NamedIndividual ,
-                                              <https://w3id.org/BIGOWLData/StructuredType> .
+                                              <https://w3id.org/BIGOWLData/StructuredType> ;
+                                     <http://purl.org/dc/terms/description> "A folder that contains files."@en ;
+                                     rdfs:label "Folder"@en .
 
 
 ###  https://w3id.org/BIGOWLData/InputColumn
 <https://w3id.org/BIGOWLData/InputColumn> rdf:type owl:NamedIndividual ,
-                                                   <https://w3id.org/BIGOWLData/StructuredType> .
+                                                   <https://w3id.org/BIGOWLData/StructuredType> ;
+                                          <http://purl.org/dc/terms/description> "A column of an input table."@en ;
+                                          rdfs:label "Input Column"@en .
 
 
 ###  https://w3id.org/BIGOWLData/Integer
 <https://w3id.org/BIGOWLData/Integer> rdf:type owl:NamedIndividual ,
-                                               <https://w3id.org/BIGOWLData/PrimitiveType> .
+                                               <https://w3id.org/BIGOWLData/PrimitiveType> ;
+                                      <http://purl.org/dc/terms/description> "Whole number."@en ;
+                                      rdfs:label "Integer"@en .
 
 
 ###  https://w3id.org/BIGOWLData/List
 <https://w3id.org/BIGOWLData/List> rdf:type owl:NamedIndividual ,
-                                            <https://w3id.org/BIGOWLData/StructuredType> .
+                                            <https://w3id.org/BIGOWLData/StructuredType> ;
+                                   <http://purl.org/dc/terms/description> "Ordered collection of values."@en ;
+                                   rdfs:label "List"@en .
 
 
 ###  https://w3id.org/BIGOWLData/String
 <https://w3id.org/BIGOWLData/String> rdf:type owl:NamedIndividual ,
-                                              <https://w3id.org/BIGOWLData/PrimitiveType> .
+                                              <https://w3id.org/BIGOWLData/PrimitiveType> ;
+                                     <http://purl.org/dc/terms/description> "Text."@en ;
+                                     rdfs:label "String"@en .
 
 
 ###  https://w3id.org/BIGOWLData/Timestamp
 <https://w3id.org/BIGOWLData/Timestamp> rdf:type owl:NamedIndividual ,
-                                                 <https://w3id.org/BIGOWLData/PrimitiveType> .
+                                                 <https://w3id.org/BIGOWLData/PrimitiveType> ;
+                                        <http://purl.org/dc/terms/description> "Date and time."@en ;
+                                        rdfs:label "Timestamp"@en .
 
 
 ###  Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi

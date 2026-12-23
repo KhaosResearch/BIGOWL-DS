@@ -40,6 +40,9 @@ jobs:
 
       - run: pip install --quiet rdflib==7.1.4
 
+      - name: Check that every term is described and the generated files are up to date
+        run: python scripts/build-ontologies.py --check
+
       - name: Generate the documentation with Widoco
         run: scripts/generate-docs.sh build/site
 

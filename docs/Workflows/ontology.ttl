@@ -1,25 +1,27 @@
-@prefix : <https://w3id.org/BIGOWLWorkflows#> .
+@prefix : <https://w3id.org/BIGOWLWorkflows/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@base <https://w3id.org/BIGOWLWorkflows#> .
+@base <https://w3id.org/BIGOWLWorkflows/> .
 
 <https://w3id.org/BIGOWLWorkflows> rdf:type owl:Ontology ;
                                     owl:versionIRI <https://w3id.org/BIGOWLWorkflows> ;
+                                    owl:imports <https://w3id.org/BIGOWLAlgorithms> ,
+                                                <https://w3id.org/BIGOWLData> ;
                                     <http://purl.org/dc/terms/created> "2022-07-14T09:00:00"^^xsd:dateTime ;
                                     <http://purl.org/dc/terms/creator> "Khaos Research" ;
                                     <http://purl.org/dc/terms/description> "This ontology is used to guide the correct orchestration of a workflow, including elements like tasks, components, parameters, etc. This ontology imports BIGOWLData and BIGOWLAlgorithms to define all the pieces in a workflow." ;
-                                    <http://purl.org/dc/terms/license> "https://opensource.org/licenses/MIT"^^rdfs:Literal ;
-                                    <http://purl.org/dc/terms/modified> "2026-12-23T12:00:00"^^xsd:dateTime ;
+                                    <http://purl.org/dc/terms/license> <https://opensource.org/licenses/MIT> ;
+                                    <http://purl.org/dc/terms/modified> "2026-12-23T23:00:00"^^xsd:dateTime ;
                                     <http://purl.org/dc/terms/publisher> "Khaos Research" ;
                                     <http://purl.org/dc/terms/rights> "(c) Khaos Research" ;
                                     <http://purl.org/dc/terms/title> "BIGOWLWorkflows" ;
                                     <http://purl.org/vocab/vann/preferredNamespacePrefix> "BIGOWLWorkflows" ;
-                                    <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/BIGOWLWorkflows" ;
+                                    <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/BIGOWLWorkflows/" ;
                                     rdfs:label "BIGOWLWorkflows Ontology" ;
-                                    owl:versionInfo "1.1.0" .
+                                    owl:versionInfo "1.2.0" .
 
 #################################################################
 #    Annotation properties
@@ -89,6 +91,7 @@
 <https://w3id.org/BIGOWLWorkflows/correspondsToTemplate> rdf:type owl:ObjectProperty ;
                                                          rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow> ;
                                                          rdfs:range <http://www.opmw.org/ontology/WorkflowTemplate> ;
+                                                         <http://purl.org/dc/terms/description> "Template that the workflow follows."@en ;
                                                          rdfs:label "corresponds to template"@en .
 
 
@@ -114,6 +117,7 @@
 <https://w3id.org/BIGOWLWorkflows/hasAlgorithm> rdf:type owl:ObjectProperty ;
                                                 rdfs:domain <https://w3id.org/BIGOWLWorkflows/Component> ;
                                                 rdfs:range <https://w3id.org/BIGOWLAlgorithms/Algorithm> ;
+                                                <http://purl.org/dc/terms/description> "Algorithm that the component runs."@en ;
                                                 rdfs:label "has algorithm"@en .
 
 
@@ -121,6 +125,7 @@
 <https://w3id.org/BIGOWLWorkflows/hasChannelOutput> rdf:type owl:ObjectProperty ;
                                                     rdfs:domain <https://w3id.org/BIGOWLWorkflows/Task> ;
                                                     rdfs:range <https://w3id.org/BIGOWLWorkflows/Channel> ;
+                                                    <http://purl.org/dc/terms/description> "Channel through which the task delivers its output."@en ;
                                                     rdfs:label "has channel output"@en .
 
 
@@ -144,6 +149,7 @@
 <https://w3id.org/BIGOWLWorkflows/hasDataType> rdf:type owl:ObjectProperty ;
                                                rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> ;
                                                rdfs:range <https://w3id.org/BIGOWLData/DataType> ;
+                                               <http://purl.org/dc/terms/description> "Type of the values that the parameter takes."@en ;
                                                rdfs:label "has data type"@en .
 
 
@@ -151,6 +157,7 @@
 <https://w3id.org/BIGOWLWorkflows/hasImplementation> rdf:type owl:ObjectProperty ;
                                                      rdfs:domain <https://w3id.org/BIGOWLWorkflows/Component> ;
                                                      rdfs:range <https://w3id.org/BIGOWLWorkflows/Implementation> ;
+                                                     <http://purl.org/dc/terms/description> "Software that implements the component."@en ;
                                                      rdfs:label "has implementation"@en .
 
 
@@ -178,6 +185,7 @@
                                                                           )
                                                             ] ;
                                                 rdfs:range <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> ;
+                                                <http://purl.org/dc/terms/description> "Parameter of the component or task."@en ;
                                                 rdfs:label "has parameter"@en .
 
 
@@ -193,6 +201,7 @@
 <https://w3id.org/BIGOWLWorkflows/instanceParameterOf> rdf:type owl:ObjectProperty ;
                                                        rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> ;
                                                        rdfs:range <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> ;
+                                                       <http://purl.org/dc/terms/description> "Parameter of which this one is an instance, such as the parameter of the component when this one belongs to a task."@en ;
                                                        rdfs:label "instance parameter of"@en .
 
 
@@ -200,7 +209,8 @@
 <https://w3id.org/BIGOWLWorkflows/isAVersionOf> rdf:type owl:ObjectProperty ;
                                                 rdfs:domain <https://w3id.org/BIGOWLWorkflows/Component> ;
                                                 rdfs:range <https://w3id.org/BIGOWLWorkflows/Component> ;
-                                                rdfs:label "is aversion of"@en .
+                                                <http://purl.org/dc/terms/description> "Component of which this one is a version."@en ;
+                                                rdfs:label "is a version of"@en .
 
 
 ###  https://w3id.org/BIGOWLWorkflows/namesColumnOf
@@ -264,6 +274,7 @@
 <https://w3id.org/BIGOWLWorkflows/wasLaunchedBy> rdf:type owl:ObjectProperty ;
                                                  rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow> ;
                                                  rdfs:range <http://purl.org/net/opmv/ns#Agent> ;
+                                                 <http://purl.org/dc/terms/description> "Agent that launched the workflow."@en ;
                                                  rdfs:label "was launched by"@en .
 
 
@@ -282,6 +293,7 @@
 <https://w3id.org/BIGOWLWorkflows/className> rdf:type owl:DatatypeProperty ;
                                              rdfs:domain <https://w3id.org/BIGOWLWorkflows/Implementation> ;
                                              rdfs:range xsd:string ;
+                                             <http://purl.org/dc/terms/description> "Name of the class that contains the implementation."@en ;
                                              rdfs:label "class name"@en .
 
 
@@ -289,6 +301,7 @@
 <https://w3id.org/BIGOWLWorkflows/classNameSerialized> rdf:type owl:DatatypeProperty ;
                                                        rdfs:domain <https://w3id.org/BIGOWLWorkflows/Channel> ;
                                                        rdfs:range xsd:string ;
+                                                       <http://purl.org/dc/terms/description> "Name of the class of the data that the channel carries in serialised form."@en ;
                                                        rdfs:label "class name serialized"@en .
 
 
@@ -300,9 +313,9 @@
                                                                       xsd:string
                                                                     )
                                                       ] ;
-                                           rdfs:comment """The time at which an activity ended. See also prov:startedAtTime.
-http://www.w3.org/ns/prov#endedAtTime""" ;
-                                           rdfs:label "ended at"@en .
+                                           <http://purl.org/dc/terms/description> "Time at which the task ended."@en ;
+                                           rdfs:label "ended at"@en ;
+                                           rdfs:seeAlso <http://www.w3.org/ns/prov#endedAtTime> .
 
 
 ###  https://w3id.org/BIGOWLWorkflows/hasDataValue
@@ -329,16 +342,16 @@ http://www.w3.org/ns/prov#endedAtTime""" ;
                                                                                xsd:string
                                                                              )
                                                                ] ;
-                                                    rdfs:comment """Property that binds a workflow template to its documentation.
-
-http://www.opmw.org/ontology/hasDocumentation""" ;
-                                                    rdfs:label "has documentation"@en .
+                                                    <http://purl.org/dc/terms/description> "Documentation of the workflow template."@en ;
+                                                    rdfs:label "has documentation"@en ;
+                                                    rdfs:seeAlso <http://www.opmw.org/ontology/hasDocumentation> .
 
 
 ###  https://w3id.org/BIGOWLWorkflows/hasListValue
 <https://w3id.org/BIGOWLWorkflows/hasListValue> rdf:type owl:DatatypeProperty ;
                                                 rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> ;
                                                 rdfs:range xsd:string ;
+                                                <http://purl.org/dc/terms/description> "Value given to a parameter that takes a list, as text."@en ;
                                                 rdfs:label "has list value"@en .
 
 
@@ -346,6 +359,7 @@ http://www.opmw.org/ontology/hasDocumentation""" ;
 <https://w3id.org/BIGOWLWorkflows/hasName> rdf:type owl:DatatypeProperty ;
                                            rdfs:domain owl:Thing ;
                                            rdfs:range xsd:string ;
+                                           <http://purl.org/dc/terms/description> "Name of the element. The name of a parameter is the one that the software expects."@en ;
                                            rdfs:label "has name"@en .
 
 
@@ -353,6 +367,7 @@ http://www.opmw.org/ontology/hasDocumentation""" ;
 <https://w3id.org/BIGOWLWorkflows/implementationLanguage> rdf:type owl:DatatypeProperty ;
                                                           rdfs:domain <https://w3id.org/BIGOWLWorkflows/Implementation> ;
                                                           rdfs:range xsd:string ;
+                                                          <http://purl.org/dc/terms/description> "Programming language of the implementation."@en ;
                                                           rdfs:label "implementation language"@en .
 
 
@@ -401,6 +416,7 @@ http://www.opmw.org/ontology/hasDocumentation""" ;
 <https://w3id.org/BIGOWLWorkflows/module> rdf:type owl:DatatypeProperty ;
                                           rdfs:domain <https://w3id.org/BIGOWLWorkflows/Implementation> ;
                                           rdfs:range xsd:string ;
+                                          <http://purl.org/dc/terms/description> "Module or package that contains the implementation."@en ;
                                           rdfs:label "module"@en .
 
 
@@ -408,6 +424,7 @@ http://www.opmw.org/ontology/hasDocumentation""" ;
 <https://w3id.org/BIGOWLWorkflows/numTask> rdf:type owl:DatatypeProperty ;
                                            rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow> ;
                                            rdfs:range xsd:int ;
+                                           <http://purl.org/dc/terms/description> "Number of tasks of the workflow. It is used to validate the workflow."@en ;
                                            rdfs:label "num task"@en .
 
 
@@ -419,6 +436,7 @@ http://www.opmw.org/ontology/hasDocumentation""" ;
                                                                             )
                                                               ] ;
                                                   rdfs:range xsd:int ;
+                                                  <http://purl.org/dc/terms/description> "Number of inputs of the component or task."@en ;
                                                   rdfs:label "number of inputs"@en .
 
 
@@ -430,6 +448,7 @@ http://www.opmw.org/ontology/hasDocumentation""" ;
                                                                              )
                                                                ] ;
                                                    rdfs:range xsd:int ;
+                                                   <http://purl.org/dc/terms/description> "Number of outputs of the component or task."@en ;
                                                    rdfs:label "number of outputs"@en .
 
 
@@ -437,6 +456,7 @@ http://www.opmw.org/ontology/hasDocumentation""" ;
 <https://w3id.org/BIGOWLWorkflows/order> rdf:type owl:DatatypeProperty ;
                                          rdfs:domain <https://w3id.org/BIGOWLWorkflows/Task> ;
                                          rdfs:range xsd:int ;
+                                         <http://purl.org/dc/terms/description> "Step of the execution in which the task is scheduled within the workflow."@en ;
                                          rdfs:label "order"@en .
 
 
@@ -444,6 +464,7 @@ http://www.opmw.org/ontology/hasDocumentation""" ;
 <https://w3id.org/BIGOWLWorkflows/private> rdf:type owl:DatatypeProperty ;
                                            rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> ;
                                            rdfs:range xsd:boolean ;
+                                           <http://purl.org/dc/terms/description> "Whether the value of the parameter must not be shown, for example because it is a password."@en ;
                                            rdfs:label "private"@en .
 
 
@@ -451,6 +472,7 @@ http://www.opmw.org/ontology/hasDocumentation""" ;
 <https://w3id.org/BIGOWLWorkflows/range> rdf:type owl:DatatypeProperty ;
                                          rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> ;
                                          rdfs:range xsd:string ;
+                                         <http://purl.org/dc/terms/description> "Values that the parameter admits, as free text. A validator can only check allowedValue, minimumValue and maximumValue."@en ;
                                          rdfs:label "range"@en .
 
 
@@ -462,10 +484,9 @@ http://www.opmw.org/ontology/hasDocumentation""" ;
                                                                         xsd:string
                                                                       )
                                                         ] ;
-                                             rdfs:comment """The time at which an activity started. See also prov:endedAtTime.
-
-http://www.w3.org/ns/prov#startedAtTime""" ;
-                                             rdfs:label "started at"@en .
+                                             <http://purl.org/dc/terms/description> "Time at which the task started."@en ;
+                                             rdfs:label "started at"@en ;
+                                             rdfs:seeAlso <http://www.w3.org/ns/prov#startedAtTime> .
 
 
 ###  https://w3id.org/BIGOWLWorkflows/version
@@ -476,6 +497,7 @@ http://www.w3.org/ns/prov#startedAtTime""" ;
                                                                      )
                                                        ] ;
                                            rdfs:range xsd:string ;
+                                           <http://purl.org/dc/terms/description> "Version of the component or implementation."@en ;
                                            rdfs:label "version"@en .
 
 
@@ -483,6 +505,7 @@ http://www.w3.org/ns/prov#startedAtTime""" ;
 <https://w3id.org/BIGOWLWorkflows/workflow> rdf:type owl:DatatypeProperty ;
                                             rdfs:domain <https://w3id.org/BIGOWLWorkflows/Component> ;
                                             rdfs:range xsd:string ;
+                                            <http://purl.org/dc/terms/description> "Workflow related to the component, as text."@en ;
                                             rdfs:label "workflow"@en .
 
 
@@ -491,40 +514,51 @@ http://www.w3.org/ns/prov#startedAtTime""" ;
 #################################################################
 
 ###  http://purl.org/net/opmv/ns#Agent
-<http://purl.org/net/opmv/ns#Agent> rdf:type owl:Class .
+<http://purl.org/net/opmv/ns#Agent> rdf:type owl:Class ;
+                                    <http://purl.org/dc/terms/description> "Person, organisation or software that launches a workflow."@en ;
+                                    rdfs:label "Agent"@en .
 
 
 ###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter
-<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> rdf:type owl:Class .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> rdf:type owl:Class ;
+                                                              <http://purl.org/dc/terms/description> "Setting that changes how a component runs. Each task can give it a value."@en ;
+                                                              rdfs:label "Parameter"@en .
 
 
 ###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow
-<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow> rdf:type owl:Class .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow> rdf:type owl:Class ;
+                                                             <http://purl.org/dc/terms/description> "Data analysis job made of connected tasks. It guides their correct orchestration."@en ;
+                                                             rdfs:label "Workflow"@en .
 
 
 ###  http://www.opmw.org/ontology/WorkflowTemplate
-<http://www.opmw.org/ontology/WorkflowTemplate> rdf:type owl:Class .
+<http://www.opmw.org/ontology/WorkflowTemplate> rdf:type owl:Class ;
+                                                <http://purl.org/dc/terms/description> "General design that one or more workflows follow."@en ;
+                                                rdfs:label "Workflow Template"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/Algorithm
 <https://w3id.org/BIGOWLAlgorithms/Algorithm> rdf:type owl:Class ;
+                                              <http://purl.org/dc/terms/description> "Algorithm that solves a problem."@en ;
                                               rdfs:label "Algorithm"@en .
 
 
 ###  https://w3id.org/BIGOWLData/Data
 <https://w3id.org/BIGOWLData/Data> rdf:type owl:Class ;
+                                   <http://purl.org/dc/terms/description> "Annotates the data flowing through the workflow."@en ;
                                    rdfs:label "Data"@en .
 
 
 ###  https://w3id.org/BIGOWLData/DataType
 <https://w3id.org/BIGOWLData/DataType> rdf:type owl:Class ;
+                                       <http://purl.org/dc/terms/description> "Type of the data that is used or produced. It is either primitive or structured."@en ;
                                        rdfs:label "Data Type"@en .
 
 
 ###  https://w3id.org/BIGOWLWorkflows/Channel
 <https://w3id.org/BIGOWLWorkflows/Channel> rdf:type owl:Class ;
                                            <http://purl.org/dc/terms/description> "Means by which a task delivers its output."@en ;
-                                           rdfs:comment "Represents a topic when a workflow is executed, this class is used for annotating the process of execution" ;
+                                           rdfs:comment "Represents a topic when a workflow is executed, this class is used for annotating the process of execution"@en ;
                                            rdfs:label "Channel"@en .
 
 
