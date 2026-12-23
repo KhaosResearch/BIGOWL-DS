@@ -10,7 +10,7 @@
     "version" : "1.1.0",
     "author" : [ "Khaos Research" ],
     "description" : {
-      "undefined" : "This ontology is used tto guide the correct orchestration of a workflow, including elements like tasks, components, parameters, etc. This ontology imports BIGOWLData and BIGOWLAlgorithms to define all the pieces in a workflow."
+      "undefined" : "This ontology is used to guide the correct orchestration of a workflow, including elements like tasks, components, parameters, etc. This ontology imports BIGOWLData and BIGOWLAlgorithms to define all the pieces in a workflow."
     },
     "labels" : {
       "undefined" : "BIGOWLWorkflows Ontology"
@@ -34,22 +34,16 @@
         "value" : "2022-07-14T09:00:00",
         "type" : "label"
       } ],
-      "rights" : [ {
-        "identifier" : "rights",
-        "language" : "undefined",
-        "value" : "(c) Khaos Research",
-        "type" : "label"
-      } ],
       "preferredNamespacePrefix" : [ {
         "identifier" : "preferredNamespacePrefix",
         "language" : "undefined",
         "value" : "BIGOWLWorkflows",
         "type" : "label"
       } ],
-      "modified" : [ {
-        "identifier" : "modified",
+      "rights" : [ {
+        "identifier" : "rights",
         "language" : "undefined",
-        "value" : "2026-12-23T12:00:00",
+        "value" : "(c) Khaos Research",
         "type" : "label"
       } ],
       "publisher" : [ {
@@ -58,16 +52,22 @@
         "value" : "Khaos Research",
         "type" : "label"
       } ],
-      "versionInfo" : [ {
-        "identifier" : "versionInfo",
+      "modified" : [ {
+        "identifier" : "modified",
         "language" : "undefined",
-        "value" : "1.1.0",
+        "value" : "2026-12-23T12:00:00",
         "type" : "label"
       } ],
       "preferredNamespaceUri" : [ {
         "identifier" : "preferredNamespaceUri",
         "language" : "undefined",
         "value" : "https://w3id.org/BIGOWLWorkflows",
+        "type" : "label"
+      } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "1.1.0",
         "type" : "label"
       } ],
       "title" : [ {
@@ -179,7 +179,7 @@
     "id" : "46",
     "type" : "owl:Class"
   }, {
-    "id" : "63",
+    "id" : "62",
     "type" : "owl:Class"
   }, {
     "id" : "51",
@@ -245,7 +245,7 @@
     "id" : "29",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "80",
+    "id" : "81",
     "type" : "owl:unionOf"
   }, {
     "id" : "20",
@@ -374,7 +374,7 @@
   }, {
     "instances" : 0,
     "union" : [ "20", "4" ],
-    "attributes" : [ "union", "anonymous" ],
+    "attributes" : [ "anonymous", "union" ],
     "id" : "19"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
@@ -447,7 +447,7 @@
   }, {
     "instances" : 0,
     "union" : [ "4", "2" ],
-    "attributes" : [ "union", "anonymous" ],
+    "attributes" : [ "anonymous", "union" ],
     "id" : "38"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#int",
@@ -480,7 +480,7 @@
   }, {
     "instances" : 0,
     "union" : [ "4", "2" ],
-    "attributes" : [ "union", "anonymous" ],
+    "attributes" : [ "anonymous", "union" ],
     "id" : "43"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#int",
@@ -575,7 +575,7 @@
       "IRI-based" : "WorkflowTemplate"
     },
     "attributes" : [ "external" ],
-    "id" : "63"
+    "id" : "62"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/DataSink",
     "baseIri" : "https://w3id.org/BIGOWLWorkflows",
@@ -729,12 +729,12 @@
   }, {
     "instances" : 0,
     "union" : [ "4", "2" ],
-    "attributes" : [ "union", "anonymous" ],
+    "attributes" : [ "anonymous", "union" ],
     "id" : "112"
   }, {
     "instances" : 0,
     "union" : [ "4", "2" ],
-    "attributes" : [ "union", "anonymous" ],
+    "attributes" : [ "anonymous", "union" ],
     "id" : "113"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
@@ -781,8 +781,8 @@
   }, {
     "instances" : 0,
     "union" : [ "4", "2" ],
-    "attributes" : [ "union", "anonymous" ],
-    "id" : "80"
+    "attributes" : [ "anonymous", "union" ],
+    "id" : "81"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/Implementation",
     "baseIri" : "https://w3id.org/BIGOWLWorkflows",
@@ -890,7 +890,7 @@
     "id" : "56",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "62",
+    "id" : "63",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "64",
@@ -932,7 +932,7 @@
     "id" : "79",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "81",
+    "id" : "80",
     "type" : "owl:objectProperty"
   }, {
     "id" : "82",
@@ -1055,7 +1055,7 @@
       "en" : "connected to"
     },
     "domain" : "2",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "1"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/workflow",
@@ -1066,7 +1066,7 @@
       "en" : "workflow"
     },
     "domain" : "4",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "5"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/fromTask",
@@ -1080,7 +1080,7 @@
       "en" : "from task"
     },
     "domain" : "10",
-    "attributes" : [ "external", "object", "functional" ],
+    "attributes" : [ "object", "external", "functional" ],
     "id" : "9"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/hasImplementation",
@@ -1091,7 +1091,7 @@
       "en" : "has implementation"
     },
     "domain" : "4",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "22"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/startedAt",
@@ -1105,7 +1105,7 @@
     "comment" : {
       "undefined" : "The time at which an activity started. See also prov:endedAtTime.\n\nhttp://www.w3.org/ns/prov#startedAtTime"
     },
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "23"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/hasTask",
@@ -1119,7 +1119,7 @@
       "en" : "has task"
     },
     "domain" : "27",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "26"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/hasName",
@@ -1130,7 +1130,7 @@
       "en" : "has name"
     },
     "domain" : "8",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "28"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/toTask",
@@ -1144,7 +1144,7 @@
       "en" : "to task"
     },
     "domain" : "10",
-    "attributes" : [ "external", "object", "functional" ],
+    "attributes" : [ "object", "external", "functional" ],
     "id" : "31"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/hasComponent",
@@ -1158,7 +1158,7 @@
       "en" : "has component"
     },
     "domain" : "2",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "32"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/toPort",
@@ -1172,7 +1172,7 @@
       "en" : "to port"
     },
     "domain" : "10",
-    "attributes" : [ "external", "object", "functional" ],
+    "attributes" : [ "object", "external", "functional" ],
     "id" : "33"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/hasDataType",
@@ -1183,7 +1183,7 @@
       "en" : "has data type"
     },
     "domain" : "36",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "35"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/classNameSerialized",
@@ -1194,7 +1194,7 @@
       "en" : "class name serialized"
     },
     "domain" : "11",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "53"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/hasChannelOutput",
@@ -1205,7 +1205,7 @@
       "en" : "has channel output"
     },
     "domain" : "2",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "55"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/hasDefaultValue",
@@ -1219,7 +1219,7 @@
       "en" : "has default value"
     },
     "domain" : "36",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "56"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/numTask",
@@ -1230,17 +1230,17 @@
       "en" : "num task"
     },
     "domain" : "27",
-    "attributes" : [ "external", "datatype" ],
-    "id" : "62"
+    "attributes" : [ "datatype", "external" ],
+    "id" : "63"
   }, {
     "range" : "58",
     "domain" : "65",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "64"
   }, {
     "range" : "50",
     "domain" : "61",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "66"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/implementationLanguage",
@@ -1251,32 +1251,32 @@
       "en" : "implementation language"
     },
     "domain" : "20",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "67"
   }, {
     "range" : "52",
     "domain" : "69",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "68"
   }, {
     "range" : "50",
     "domain" : "58",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "70"
   }, {
     "range" : "4",
     "domain" : "52",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "71"
   }, {
     "range" : "50",
     "domain" : "60",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "72"
   }, {
     "range" : "50",
     "domain" : "59",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "73"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/portDataClass",
@@ -1290,17 +1290,17 @@
       "en" : "port data class"
     },
     "domain" : "45",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "74"
   }, {
     "range" : "4",
     "domain" : "15",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "75"
   }, {
     "range" : "4",
     "domain" : "3",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "76"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/minimumValue",
@@ -1314,19 +1314,8 @@
       "en" : "minimum value"
     },
     "domain" : "36",
-    "attributes" : [ "external", "functional", "datatype" ],
+    "attributes" : [ "datatype", "external", "functional" ],
     "id" : "77"
-  }, {
-    "iri" : "https://w3id.org/BIGOWLWorkflows/hasParameter",
-    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
-    "range" : "36",
-    "label" : {
-      "IRI-based" : "hasParameter",
-      "en" : "has parameter"
-    },
-    "domain" : "80",
-    "attributes" : [ "external", "object" ],
-    "id" : "79"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/fromPort",
     "baseIri" : "https://w3id.org/BIGOWLWorkflows",
@@ -1339,8 +1328,19 @@
       "en" : "from port"
     },
     "domain" : "10",
-    "attributes" : [ "external", "object", "functional" ],
-    "id" : "81"
+    "attributes" : [ "object", "external", "functional" ],
+    "id" : "79"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/hasParameter",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "36",
+    "label" : {
+      "IRI-based" : "hasParameter",
+      "en" : "has parameter"
+    },
+    "domain" : "81",
+    "attributes" : [ "object", "external" ],
+    "id" : "80"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/hasInputPort",
     "baseIri" : "https://w3id.org/BIGOWLWorkflows",
@@ -1353,7 +1353,7 @@
       "en" : "has input port"
     },
     "domain" : "4",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "82"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/hasConnection",
@@ -1367,7 +1367,7 @@
       "en" : "has connection"
     },
     "domain" : "27",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "83"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/numberOfOutputs",
@@ -1378,7 +1378,7 @@
       "en" : "number of outputs"
     },
     "domain" : "38",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "84"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/isAVersionOf",
@@ -1389,7 +1389,7 @@
       "en" : "is aversion of"
     },
     "domain" : "4",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "85"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/maximumValue",
@@ -1403,48 +1403,48 @@
       "en" : "maximum value"
     },
     "domain" : "36",
-    "attributes" : [ "external", "functional", "datatype" ],
+    "attributes" : [ "datatype", "external", "functional" ],
     "id" : "86"
   }, {
     "range" : "4",
     "domain" : "51",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "88"
   }, {
     "range" : "45",
     "domain" : "34",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "89"
   }, {
     "range" : "16",
     "domain" : "25",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "90"
   }, {
     "range" : "4",
     "domain" : "50",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "91"
   }, {
     "range" : "45",
     "domain" : "46",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "92"
   }, {
     "range" : "15",
     "domain" : "16",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "93"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/correspondsToTemplate",
     "baseIri" : "https://w3id.org/BIGOWLWorkflows",
-    "range" : "63",
+    "range" : "62",
     "label" : {
       "IRI-based" : "correspondsToTemplate",
       "en" : "corresponds to template"
     },
     "domain" : "27",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "95"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/module",
@@ -1455,7 +1455,7 @@
       "en" : "module"
     },
     "domain" : "20",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "96"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/numberOfInputs",
@@ -1466,7 +1466,7 @@
       "en" : "number of inputs"
     },
     "domain" : "43",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "97"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/isObligatory",
@@ -1480,7 +1480,7 @@
       "en" : "is obligatory"
     },
     "domain" : "36",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "98"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/allowedValue",
@@ -1494,7 +1494,7 @@
       "en" : "allowed value"
     },
     "domain" : "36",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "99"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/order",
@@ -1505,7 +1505,7 @@
       "en" : "order"
     },
     "domain" : "2",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "100"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/hasListValue",
@@ -1516,7 +1516,7 @@
       "en" : "has list value"
     },
     "domain" : "36",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "101"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/wasLaunchedBy",
@@ -1527,7 +1527,7 @@
       "en" : "was launched by"
     },
     "domain" : "27",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "104"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/version",
@@ -1538,7 +1538,7 @@
       "en" : "version"
     },
     "domain" : "19",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "105"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/endedAt",
@@ -1552,7 +1552,7 @@
     "comment" : {
       "undefined" : "The time at which an activity ended. See also prov:startedAtTime.\nhttp://www.w3.org/ns/prov#endedAtTime"
     },
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "106"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/private",
@@ -1563,7 +1563,7 @@
       "en" : "private"
     },
     "domain" : "36",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "107"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/instanceParameterOf",
@@ -1574,7 +1574,7 @@
       "en" : "instance parameter of"
     },
     "domain" : "36",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "108"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/hasDataValue",
@@ -1588,7 +1588,7 @@
       "en" : "has data value"
     },
     "domain" : "36",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "109"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/namesColumnOf",
@@ -1602,7 +1602,7 @@
       "en" : "names column of"
     },
     "domain" : "36",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "111"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/isCorrectWorkflow",
@@ -1616,7 +1616,7 @@
       "en" : "is correct workflow"
     },
     "domain" : "27",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "115"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/range",
@@ -1627,12 +1627,12 @@
       "en" : "range"
     },
     "domain" : "36",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "116"
   }, {
     "range" : "46",
     "domain" : "34",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "117"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/hasAlgorithm",
@@ -1643,7 +1643,7 @@
       "en" : "has algorithm"
     },
     "domain" : "4",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "118"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/specifiesOutputClass",
@@ -1657,7 +1657,7 @@
       "en" : "specifies output class"
     },
     "domain" : "113",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "119"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/className",
@@ -1668,7 +1668,7 @@
       "en" : "class name"
     },
     "domain" : "20",
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "120"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/isRequiredPort",
@@ -1682,7 +1682,7 @@
       "en" : "is required port"
     },
     "domain" : "45",
-    "attributes" : [ "external", "functional", "datatype" ],
+    "attributes" : [ "datatype", "external", "functional" ],
     "id" : "121"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/specifiesInputClass",
@@ -1696,7 +1696,7 @@
       "en" : "specifies input class"
     },
     "domain" : "112",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "122"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/hasOutputPort",
@@ -1710,7 +1710,7 @@
       "en" : "has output port"
     },
     "domain" : "4",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "123"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/carriesData",
@@ -1724,7 +1724,7 @@
       "en" : "carries data"
     },
     "domain" : "10",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "124"
   }, {
     "iri" : "https://w3id.org/BIGOWLWorkflows/hasDocumentation",
@@ -1734,11 +1734,11 @@
       "IRI-based" : "hasDocumentation",
       "en" : "has documentation"
     },
-    "domain" : "63",
+    "domain" : "62",
     "comment" : {
       "undefined" : "Property that binds a workflow template to its documentation.\n\nhttp://www.opmw.org/ontology/hasDocumentation"
     },
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "125"
   } ]
 }

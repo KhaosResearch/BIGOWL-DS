@@ -107,13 +107,13 @@
     "id" : "27",
     "type" : "owl:Class"
   }, {
-    "id" : "11",
+    "id" : "16",
     "type" : "owl:Class"
   }, {
     "id" : "18",
     "type" : "owl:Class"
   }, {
-    "id" : "16",
+    "id" : "11",
     "type" : "owl:Class"
   }, {
     "id" : "33",
@@ -296,18 +296,18 @@
     "attributes" : [ "external" ],
     "id" : "27"
   }, {
-    "iri" : "https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM",
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/RF",
     "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
     "instances" : 0,
     "description" : {
-      "en" : "Trains a network that combines convolutional and LSTM layers."
+      "en" : "Trains a random forest classifier."
     },
     "label" : {
-      "IRI-based" : "ConvNetLSTM",
-      "en" : "Conv Net LSTM"
+      "IRI-based" : "RF",
+      "en" : "RF"
     },
     "attributes" : [ "external" ],
-    "id" : "11",
+    "id" : "16",
     "superClasses" : [ "12" ]
   }, {
     "iri" : "https://w3id.org/BIGOWLAlgorithms/DTC",
@@ -324,18 +324,18 @@
     "id" : "18",
     "superClasses" : [ "12" ]
   }, {
-    "iri" : "https://w3id.org/BIGOWLAlgorithms/RF",
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM",
     "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
     "instances" : 0,
     "description" : {
-      "en" : "Trains a random forest classifier."
+      "en" : "Trains a network that combines convolutional and LSTM layers."
     },
     "label" : {
-      "IRI-based" : "RF",
-      "en" : "RF"
+      "IRI-based" : "ConvNetLSTM",
+      "en" : "Conv Net LSTM"
     },
     "attributes" : [ "external" ],
-    "id" : "16",
+    "id" : "11",
     "superClasses" : [ "12" ]
   }, {
     "iri" : "https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm",
