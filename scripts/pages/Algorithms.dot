@@ -1,6 +1,7 @@
 // Diagram of the introduction. After a change: scripts/pages/render.sh
+// White background: the pages and GitHub have a dark theme.
 digraph {
-  rankdir=RL; bgcolor="transparent"; nodesep=0.15; ranksep=0.45;
+  rankdir=RL; bgcolor="white"; nodesep=0.15; ranksep=0.45;
   node [shape=box style="rounded,filled" fillcolor="#e8f1fb" color="#2f6fab" fontname="Arial" fontsize=13 margin="0.14,0.07" target="_self"];
   edge [color="#555555" fontname="Arial" fontsize=11 fontcolor="#333333" arrowsize=0.8 target="_self"];
   al [label="Algorithm" URL="#Algorithm"];
