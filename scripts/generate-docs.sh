@@ -25,10 +25,12 @@ for m in "${MODULES[@]}"; do
   echo "--- $m ---"
   mkdir "$WORK/$m"
   for i in "${MODULES[@]}"; do cp "docs/$i/ontology.owl" "$WORK/$m/$i.owl"; done
-  # BIGOWL imports the other modules. Take them from this commit: w3id.org serves main, and GitHub
-  # caches it for some minutes after a merge.
+  # Take the imported modules from this commit: w3id.org serves main, and GitHub caches it for some
+  # minutes after a merge.
   IMPORTS=()
-  if [ "$m" = BIGOWL ]; then for i in "${MODULES[@]:1}"; do IMPORTS+=(-import "$i.owl"); done; fi
+  if grep -q 'owl:imports' "docs/$m/ontology.owl"; then
+    for i in "${MODULES[@]:1}"; do [ "$i" = "$m" ] || IMPORTS+=(-import "$i.owl"); done
+  fi
   uri=https://w3id.org/BIGOWL && [ "$m" = BIGOWL ] || uri+=$m
   # Widoco copies its templates to the current folder, so each ontology runs in its own.
   (
