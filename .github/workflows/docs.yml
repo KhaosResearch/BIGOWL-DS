@@ -38,7 +38,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install --quiet rdflib==7.1.4
+      - run: pip install --quiet rdflib==7.1.4 pyshacl==0.30.1
 
       - name: Check that every term is described and the generated files are up to date
         run: python scripts/build-ontologies.py --check

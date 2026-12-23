@@ -6,3 +6,14 @@ BIGOWL-DS adapts BIGOWL to describe and operate Data Space resources aligned wit
 To view BIGOWL's original documentation, please refer to the official repository:
 [KhaosResearch/BIGOWL](https://github.com/KhaosResearch/BIGOWL).
 
+## Ontologies
+
+| Ontology | What it describes |
+|---|---|
+| [BIGOWL](BIGOWL/index-en.html) | All of the following together |
+| [BIGOWLWorkflows](Workflows/index-en.html) | Workflows, tasks, components, parameters and connections |
+| [BIGOWLData](Data/index-en.html) | File formats, tables and data types |
+| [BIGOWLAlgorithms](Algorithms/index-en.html) | Algorithms that the components run |
+| [BIGOWLProblems](Problems/index-en.html) | Problems that the algorithms solve |
+
+There is also a [complete example](examples/workflow.ttl), a set of [SHACL shapes](shapes/workflow-shapes.ttl) that check a workflow before it runs, and a list of the [changes in each version](CHANGELOG.md).

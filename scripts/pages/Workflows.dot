@@ -1,0 +1,30 @@
+// Diagram of the introduction. After a change: scripts/pages/render.sh
+digraph {
+  rankdir=TB; bgcolor="transparent"; nodesep=0.7; ranksep=0.55;
+  node [shape=box style="rounded,filled" fillcolor="#e8f1fb" color="#2f6fab" fontname="Arial" fontsize=13 margin="0.14,0.07" target="_self"];
+  edge [color="#555555" fontname="Arial" fontsize=11 fontcolor="#333333" arrowsize=0.8 target="_self"];
+  wf [label="Workflow" URL="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow"];
+  co [label="Connection" URL="#Connection"];
+  ta [label="Task" URL="#Task"];
+  cp [label="Component" URL="#Component"];
+  pa [label="Parameter" URL="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter"];
+  ou [label="OutputPort" URL="#OutputPort"];
+  inp [label="InputPort" URL="#InputPort"];
+  po [label="Port" URL="#Port"];
+  al [label="Algorithm" URL="../Algorithms/index-en.html#Algorithm" style="rounded,filled,dashed" fillcolor="#f5f5f5" color="#888888"];
+  da [label="Data" URL="../Data/index-en.html#Data" style="rounded,filled,dashed" fillcolor="#f5f5f5" color="#888888"];
+  wf -> ta [label=" hasTask " URL="#hasTask"];
+  wf -> co [label=" hasConnection " URL="#hasConnection"];
+  co -> ta [label=" fromTask " URL="#fromTask"];
+  co -> ta [label=" toTask " URL="#toTask"];
+  ta -> cp [label=" hasComponent " URL="#hasComponent"];
+  ta -> pa [label=" hasParameter " URL="#hasParameter"];
+  cp -> ou [label=" hasOutputPort " URL="#hasOutputPort"];
+  cp -> inp [label=" hasInputPort " URL="#hasInputPort"];
+  co -> ou [label=" fromPort " URL="#fromPort"];
+  co -> inp [label=" toPort " URL="#toPort"];
+  ou -> po [arrowhead=empty];
+  inp -> po [arrowhead=empty];
+  cp -> al [label=" hasAlgorithm " URL="#hasAlgorithm"];
+  po -> da [label=" portDataClass " URL="#portDataClass"];
+}

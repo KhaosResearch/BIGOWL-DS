@@ -1,12 +1,13 @@
-"""Checks the generated site: the serializations of each ontology agree and its page is complete.
+"""Checks the generated site: the serializations of each ontology agree, its page is complete and the example is valid.
 
-Usage: python scripts/check-docs.py [site folder]   (default: build/site). Needs rdflib.
+Usage: python scripts/check-docs.py [site folder]   (default: build/site). Needs rdflib and pyshacl.
 """
 import html
 import re
 import sys
 from pathlib import Path
 
+from pyshacl import validate
 from rdflib import OWL, RDF, Graph, URIRef
 from rdflib.compare import isomorphic
 
@@ -29,19 +30,33 @@ for folder in sorted(p.parent for p in SITE.glob("*/ontology.owl")):
     errors += [f"{name}: the page does not list {t}" for t in sorted(terms) if t not in page]
     ontology = next(main.subjects(RDF.type, OWL.Ontology))
     for predicate in (OWL.versionInfo, URIRef("http://purl.org/dc/terms/modified")):
-        errors += [f"{name}: the page does not show {v}" for v in main.objects(ontology, predicate) if str(v) not in page]
-    for text in ("Namespaces used", "Latest version"):
+        errors += [f"{name}: the page does not show {v}" for v in main.objects(ontology, predicate) if str(v).split("T")[0] not in page]
+    for text in ("Namespaces used", "Latest version", "doi:10.1016/j.eswa.2018.08.026"):
         if text not in page:
             errors.append(f"{name}: the page has no '{text}'")
-    if re.search("place ?holder text|Date issued", page):
+    if re.search("place ?holder text|Add your references|{{", page):
         errors.append(f"{name}: the page has placeholder text")
     if re.search(r'(src|href)="(null)?"', page):
         errors.append(f"{name}: the page has an empty link or image")
+    # The links of our own texts and diagrams. Jekyll turns the .md files into .html.
+    for link in sorted(set(re.findall(r'href="((?:#|\.\./)[^"]*)"', page))):
+        file, _, anchor = link.partition("#")
+        target = folder / file if file else folder / "index-en.html"
+        if not target.is_file() and not target.with_suffix(".md").is_file():
+            errors.append(f"{name}: broken link {link}")
+        elif anchor and f'id="{anchor}"' not in html.unescape(target.read_text(encoding="utf-8")):
+            errors.append(f"{name}: broken link {link}")
     if not (folder / "webvowl/data/ontology.json").is_file():
         errors.append(f"{name}: no WebVOWL data")
     print(f"{name}: {len(terms)} terms")
 
-Graph().parse(SITE / "shapes/workflow-shapes.ttl")
+bigowl = Graph().parse(SITE / "BIGOWL/ontology.ttl")
+example = Graph().parse(SITE / "examples/workflow.ttl")
+unknown = {x for t in example for x in t if "w3id.org/BIGOWL" in x or "DMOP.owl#" in x} - set(bigowl.subjects())
+errors += [f"The example uses {x}, which does not exist" for x in sorted(unknown)]
+conforms, _, report = validate(example + bigowl, shacl_graph=Graph().parse(SITE / "shapes/workflow-shapes.ttl"), advanced=True)
+if not conforms:
+    errors.append(f"The example does not follow the shapes:\n{report}")
 if errors:
     sys.exit("\n".join(["", *errors]))
 print("Everything is in order")

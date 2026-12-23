@@ -1,0 +1,90 @@
+@prefix ex: <https://example.org/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix data: <https://w3id.org/BIGOWLData/> .
+@prefix wf: <https://w3id.org/BIGOWLWorkflows/> .
+@prefix alg: <https://w3id.org/BIGOWLAlgorithms/> .
+@prefix prob: <https://w3id.org/BIGOWLProblems/> .
+@prefix dmop: <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#> .
+
+# A workflow that reads a table of flowers and trains a classifier with it.
+
+# --- Data
+ex:flowers a data:Csv ;
+    rdfs:label "Flower measurements"@en ;
+    data:pathTabularDataSet "https://example.org/flowers.csv" ;
+    data:delimiter "," ;
+    data:hasHeader true ;
+    data:hasColumn ex:petalLength, ex:species .
+
+ex:petalLength a data:Column ;
+    data:hasColumnName "petal_length" ;
+    data:hasDataPrimitiveTypeColumn data:Double .
+
+ex:species a data:Column ;
+    data:hasColumnName "species" ;
+    data:hasDataPrimitiveTypeColumn data:String ;
+    data:isLabel true .
+
+# --- Problems
+ex:flowerClassification a prob:Problem ;
+    rdfs:label "Find the species of a flower from its measurements"@en ;
+    prob:hasFeature "supervised", "multiclass" .
+
+# --- Algorithms
+ex:nearestNeighbours a alg:KNN ;
+    rdfs:label "k-nearest neighbours"@en ;
+    alg:solves ex:flowerClassification .
+
+# --- Components
+ex:readTable a wf:DataIngestion ;
+    rdfs:label "Read a table"@en ;
+    wf:hasOutputPort ex:tableRead .
+
+ex:trainClassifier a wf:MachineLearning ;
+    rdfs:label "Train a classifier"@en ;
+    wf:hasAlgorithm ex:nearestNeighbours ;
+    wf:hasInputPort ex:trainingTable ;
+    wf:hasOutputPort ex:trainedModel .
+
+ex:tableRead a wf:OutputPort ;
+    wf:portDataClass data:Csv .
+
+ex:trainingTable a wf:InputPort ;
+    wf:isRequiredPort true ;
+    wf:portDataClass data:TabularDataSet .
+
+ex:trainedModel a wf:OutputPort ;
+    wf:portDataClass data:Pickle .
+
+# --- Workflow
+ex:flowerWorkflow a dmop:Workflow ;
+    wf:hasTask ex:readFlowers, ex:trainFlowers ;
+    wf:hasConnection ex:flowersToTraining .
+
+ex:readFlowers a wf:Task ;
+    wf:hasComponent ex:readTable ;
+    wf:order 1 .
+
+ex:trainFlowers a wf:Task ;
+    wf:hasComponent ex:trainClassifier ;
+    wf:order 2 ;
+    wf:hasParameter ex:neighbours, ex:target .
+
+ex:flowersToTraining a wf:Connection ;
+    wf:fromTask ex:readFlowers ;
+    wf:fromPort ex:tableRead ;
+    wf:toTask ex:trainFlowers ;
+    wf:toPort ex:trainingTable ;
+    wf:carriesData ex:flowers .
+
+ex:neighbours a dmop:Parameter ;
+    wf:hasName "n_neighbors" ;
+    wf:hasDataType data:Integer ;
+    wf:minimumValue 1 ;
+    wf:hasDataValue "5" .
+
+ex:target a dmop:Parameter ;
+    wf:hasName "target" ;
+    wf:hasDataType data:String ;
+    wf:namesColumnOf ex:trainingTable ;
+    wf:hasDataValue "species" .
