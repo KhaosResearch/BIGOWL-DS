@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/BIGOWLProblems/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/BIGOWLProblems/","name":"BIGOWLProblems", "headline":"This ontology is used to represent the problem class and its properties. Problem is oriented to the specific problem domain (Smart Cities, Biology, etc.).", "dateReleased":"2022-07-14T09:00:00", "dateModified":"2026-12-23T23:00:00", "version":"1.2.0", "license":"https://opensource.org/licenses/MIT", "author":[{"@type":"Person","name":"Khaos Research"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/BIGOWLProblems/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/BIGOWLProblems/","name":"BIGOWLProblems", "headline":"This ontology is used to represent the problem class and its properties. Problem is oriented to the specific problem domain (Smart Cities, Biology, etc.).", "dateReleased":"Wed Dec 23 23:06:50 UTC 2026", "dateModified":"2026-12-23", "version":"1.2.0", "license":"https://opensource.org/licenses/MIT", "author":[{"@type":"Person","name":"Khaos Research","url":"https://khaos.uma.es/"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -66,23 +66,24 @@ $(function(){
 <div class="head">
 <div style="float:right">language <a href="index-en.html"><b>en</b></a> </div>
 <h1>BIGOWLProblems</h1>
-<h2>Release: 2022-07-14T09:00:00</h2>
 
 
 <dl>
-<dt>Modified on: 2026-12-23T23:00:00</dt>
+<dt>Modified on: 2026-12-23</dt>
 <dt>This version:</dt>
 <dd><a href="https://w3id.org/BIGOWLProblems">https://w3id.org/BIGOWLProblems</a></dd>
 <dt>Latest version:</dt>
 <dd><a href="https://w3id.org/BIGOWLProblems">https://w3id.org/BIGOWLProblems</a></dd>
 <dt>Revision:</dt>
 <dd>1.2.0</dd>
+<dt>Issued on:</dt>
+<dd>2026-12-23</dd>
 <dt>Authors:</dt>
-<dd>Khaos Research</dd>
+<dd><a href="https://khaos.uma.es/">Khaos Research</a></dd>
 
 <dt>Publisher:</dt>
 <dd>Khaos Research</dd>
-<dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/badge/License-https://opensource.org/licenses/MIT-blue.svg" alt="https://opensource.org/licenses/MIT" /></a>
+<dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="https://opensource.org/licenses/MIT" /></a>
 </dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
 <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd><dt>Cite as:</dt>
 <dd>Khaos Research. BIGOWLProblems. Revision: 1.2.0. Retrieved from: https://w3id.org/BIGOWLProblems</dd>
@@ -92,7 +93,7 @@ $(function(){
 </div>
 <div class="status">
 <div>
-<span>Ontology Specification Draft</span>
+<span>Ontology Specification</span>
 </div>
 </div>     <div id="abstract"><h2>Abstract</h2><span class="markdown">
 This ontology is used to represent the problem class and its properties. Problem is oriented to the specific problem domain (Smart Cities, Biology, etc.).</span>
@@ -101,25 +102,81 @@ This ontology is used to represent the problem class and its properties. Problem
 
 <!--INTRODUCTION SECTION-->
     <div id="introduction"><h2 id="intro" class="list">Introduction <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
-<span class="markdown">This page lists the classes, properties and individuals of BIGOWLProblems, one of the BIGOWL-DS ontologies.</span>
-<div id="namespacedeclarations">
-<h3 id="ns" class="list">Namespace declarations</h3>
-<div id="ns" align="center">
-<table>
-<caption> <a href="#ns"> Table 1</a>: Namespaces used in the document </caption>
+<p>This module describes the problems that the algorithms of <a href="../Algorithms/index-en.html">BIGOWLAlgorithms</a> solve. The features of a problem, as free text, help to find a suitable algorithm. The dashed boxes do not belong to this module.</p>
+<div style="overflow-x:auto;margin:1em 0"><svg width="393pt" height="44pt"
+ viewBox="0.00 0.00 393.00 44.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 40)">
+<!-- al -->
+<g id="node1" class="node">
+<title>al</title>
+<g id="a_node1"><a xlink:href="../Algorithms/index-en.html#Algorithm" xlink:title="Algorithm" target="_self">
+<path fill="#f5f5f5" stroke="#888888" stroke-dasharray="5,2" d="M63.07,-36C63.07,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 63.07,0 63.07,0 69.07,0 75.07,-6 75.07,-12 75.07,-12 75.07,-24 75.07,-24 75.07,-30 69.07,-36 63.07,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="37.53" y="-14.1" font-family="Arial" font-size="13.00">Algorithm</text>
+</a>
+</g>
+</g>
+<!-- pb -->
+<g id="node2" class="node">
+<title>pb</title>
+<g id="a_node2"><a xlink:href="#Problem" xlink:title="Problem" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M212.93,-36C212.93,-36 168.36,-36 168.36,-36 162.36,-36 156.36,-30 156.36,-24 156.36,-24 156.36,-12 156.36,-12 156.36,-6 162.36,0 168.36,0 168.36,0 212.93,0 212.93,0 218.93,0 224.93,-6 224.93,-12 224.93,-12 224.93,-24 224.93,-24 224.93,-30 218.93,-36 212.93,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="190.64" y="-14.1" font-family="Arial" font-size="13.00">Problem</text>
+</a>
+</g>
+</g>
+<!-- al&#45;&gt;pb -->
+<g id="edge1" class="edge">
+<title>al&#45;&gt;pb</title>
+<g id="a_edge1"><a xlink:href="../Algorithms/index-en.html#solves" xlink:title=" solves " target="_self">
+<path fill="none" stroke="#555555" d="M75.5,-18C96.98,-18 124.15,-18 146.6,-18"/>
+<polygon fill="#555555" stroke="#555555" points="146.38,-20.8 154.38,-18 146.38,-15.2 146.38,-20.8"/>
+</a>
+</g>
+<g id="a_edge1&#45;label"><a xlink:href="../Algorithms/index-en.html#solves" xlink:title=" solves " target="_self">
+<text xml:space="preserve" text-anchor="middle" x="115.71" y="-21.3" font-family="Arial" font-size="11.00" fill="#333333"> solves </text>
+</a>
+</g>
+</g>
+<!-- tx -->
+<g id="node3" class="node">
+<title>tx</title>
+<path fill="none" stroke="#888888" stroke-dasharray="5,2" d="M372.68,-36C372.68,-36 342.68,-36 342.68,-36 336.68,-36 330.68,-30 330.68,-24 330.68,-24 330.68,-12 330.68,-12 330.68,-6 336.68,0 342.68,0 342.68,0 372.68,0 372.68,0 378.68,0 384.68,-6 384.68,-12 384.68,-12 384.68,-24 384.68,-24 384.68,-30 378.68,-36 372.68,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="357.68" y="-14.1" font-family="Arial" font-size="13.00">text</text>
+</g>
+<!-- pb&#45;&gt;tx -->
+<g id="edge2" class="edge">
+<title>pb&#45;&gt;tx</title>
+<g id="a_edge2"><a xlink:href="#hasFeature" xlink:title=" hasFeature " target="_self">
+<path fill="none" stroke="#555555" d="M225.04,-18C252.97,-18 292.69,-18 321.19,-18"/>
+<polygon fill="#555555" stroke="#555555" points="320.88,-20.8 328.88,-18 320.88,-15.2 320.88,-20.8"/>
+</a>
+</g>
+<g id="a_edge2&#45;label"><a xlink:href="#hasFeature" xlink:title=" hasFeature " target="_self">
+<text xml:space="preserve" text-anchor="middle" x="277.8" y="-21.3" font-family="Arial" font-size="11.00" fill="#333333"> hasFeature </text>
+</a>
+</g>
+</g>
+</g>
+</svg>
+
+</div>
+<h3>Example</h3>
+<p>A classification problem with two features.</p>
+<pre>ex:flowerClassification a prob:Problem ;
+    rdfs:label "Find the species of a flower from its measurements"@en ;
+    prob:hasFeature "supervised", "multiclass" .</pre>
+
+<div id="namespacedeclarations"><h3 id="ns" class="list">Namespace declarations</h3>
+<div align="center"><table><caption>Namespaces used in the document</caption>
 <tbody>
-<tr><td><b>BIGOWLProblems</b></td><td>&lt;https://w3id.org/BIGOWLProblems/&gt;</td></tr>
+<tr><td><b>prob</b></td><td>&lt;https://w3id.org/BIGOWLProblems/&gt;</td></tr>
+<tr><td><b>dcterms</b></td><td>&lt;http://purl.org/dc/terms/&gt;</td></tr>
+<tr><td><b>vann</b></td><td>&lt;http://purl.org/vocab/vann/&gt;</td></tr>
 <tr><td><b>owl</b></td><td>&lt;http://www.w3.org/2002/07/owl#&gt;</td></tr>
 <tr><td><b>rdf</b></td><td>&lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt;</td></tr>
 <tr><td><b>rdfs</b></td><td>&lt;http://www.w3.org/2000/01/rdf-schema#&gt;</td></tr>
-<tr><td><b>terms</b></td><td>&lt;http://purl.org/dc/terms/&gt;</td></tr>
-<tr><td><b>vann</b></td><td>&lt;http://purl.org/vocab/vann/&gt;</td></tr>
-<tr><td><b>xml</b></td><td>&lt;http://www.w3.org/XML/1998/namespace&gt;</td></tr>
 <tr><td><b>xsd</b></td><td>&lt;http://www.w3.org/2001/XMLSchema#&gt;</td></tr>
-</tbody>
-</table>
-</div>
-</div>
+</tbody></table></div></div>
 </div>
   
 
@@ -314,11 +371,18 @@ This section provides details for each class and property defined by BIGOWLProbl
     
 
 <!--REFERENCES SECTION-->
-  <div id="references">
-<h2 id="ref" class="list">References <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
-<span class="markdown">
-Add your references here. It is recommended to have them as a list.</span>
-
+  <div id="references"><h2 id="ref" class="list">References <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<p>If you use BIGOWL, please cite:</p>
+<ul>
+<li>C. Barba-González, J. García-Nieto, M. del M. Roldán-García, I. Navas-Delgado, A. J. Nebro and J. F. Aldana-Montes. "BIGOWL: Knowledge centered Big Data analytics". <i>Expert Systems with Applications</i> 115 (2019), 543–556. <a href="https://doi.org/10.1016/j.eswa.2018.08.026">doi:10.1016/j.eswa.2018.08.026</a></li>
+</ul>
+<p>BIGOWL uses terms from these ontologies:</p>
+<ul>
+<li>DMOP, the Data Mining Optimization Ontology: data mining models and algorithms, parameters and workflows.</li>
+<li><a href="https://www.opmw.org/model/OPMW/">OPMW</a>, Open Provenance Model for Workflows: workflow templates.</li>
+<li>OPMV, Open Provenance Model Vocabulary: the agent that launches a workflow.</li>
+</ul>
+<p>The original ontology is in <a href="https://github.com/KhaosResearch/BIGOWL">KhaosResearch/BIGOWL</a>, and the source of this one in <a href="https://github.com/KhaosResearch/BIGOWL-DS">KhaosResearch/BIGOWL-DS</a>. See also the <a href="../CHANGELOG.html">changes in each version</a>.</p>
 </div>
 <div id="acknowledgments">
 <h2 id="ack" class="list">Acknowledgments <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>

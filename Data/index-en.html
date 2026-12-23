@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/BIGOWLData/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/BIGOWLData/","name":"BIGOWLData", "headline":"This ontology contains the classes and properties related to data. Data annotates all the data flowing throughout the analytic workflow, and its subclasses are the formats that the components exchange. The columns, rows and cells of a TabularDataSet can also be described, and pathTabularDataSet records the origin of the table. DataType defines the type of a value: PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (File, Folder, List, etc.).", "dateReleased":"2022-07-14T09:00:00", "dateModified":"2026-12-23T23:00:00", "version":"1.2.0", "license":"https://opensource.org/licenses/MIT", "author":[{"@type":"Person","name":"Khaos Research"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/BIGOWLData/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/BIGOWLData/","name":"BIGOWLData", "headline":"This ontology contains the classes and properties related to data. Data annotates all the data flowing throughout the analytic workflow, and its subclasses are the formats that the components exchange. The columns, rows and cells of a TabularDataSet can also be described, and pathTabularDataSet records the origin of the table. DataType defines the type of a value: PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (File, Folder, List, etc.).", "dateReleased":"Wed Dec 23 23:06:53 UTC 2026", "dateModified":"2026-12-23", "version":"1.2.0", "license":"https://opensource.org/licenses/MIT", "author":[{"@type":"Person","name":"Khaos Research","url":"https://khaos.uma.es/"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -66,23 +66,24 @@ $(function(){
 <div class="head">
 <div style="float:right">language <a href="index-en.html"><b>en</b></a> </div>
 <h1>BIGOWLData</h1>
-<h2>Release: 2022-07-14T09:00:00</h2>
 
 
 <dl>
-<dt>Modified on: 2026-12-23T23:00:00</dt>
+<dt>Modified on: 2026-12-23</dt>
 <dt>This version:</dt>
 <dd><a href="https://w3id.org/BIGOWLData">https://w3id.org/BIGOWLData</a></dd>
 <dt>Latest version:</dt>
 <dd><a href="https://w3id.org/BIGOWLData">https://w3id.org/BIGOWLData</a></dd>
 <dt>Revision:</dt>
 <dd>1.2.0</dd>
+<dt>Issued on:</dt>
+<dd>2026-12-23</dd>
 <dt>Authors:</dt>
-<dd>Khaos Research</dd>
+<dd><a href="https://khaos.uma.es/">Khaos Research</a></dd>
 
 <dt>Publisher:</dt>
 <dd>Khaos Research</dd>
-<dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/badge/License-https://opensource.org/licenses/MIT-blue.svg" alt="https://opensource.org/licenses/MIT" /></a>
+<dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="https://opensource.org/licenses/MIT" /></a>
 </dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
 <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd><dt>Cite as:</dt>
 <dd>Khaos Research. BIGOWLData. Revision: 1.2.0. Retrieved from: https://w3id.org/BIGOWLData</dd>
@@ -92,7 +93,7 @@ $(function(){
 </div>
 <div class="status">
 <div>
-<span>Ontology Specification Draft</span>
+<span>Ontology Specification</span>
 </div>
 </div>     <div id="abstract"><h2>Abstract</h2><span class="markdown">
 This ontology contains the classes and properties related to data. Data annotates all the data flowing throughout the analytic workflow, and its subclasses are the formats that the components exchange. The columns, rows and cells of a TabularDataSet can also be described, and pathTabularDataSet records the origin of the table. DataType defines the type of a value: PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (File, Folder, List, etc.).</span>
@@ -101,26 +102,281 @@ This ontology contains the classes and properties related to data. Data annotate
 
 <!--INTRODUCTION SECTION-->
     <div id="introduction"><h2 id="intro" class="list">Introduction <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
-<span class="markdown">This page lists the classes, properties and individuals of BIGOWLData, one of the BIGOWL-DS ontologies.</span>
-<div id="namespacedeclarations">
-<h3 id="ns" class="list">Namespace declarations</h3>
-<div id="ns" align="center">
-<table>
-<caption> <a href="#ns"> Table 1</a>: Namespaces used in the document </caption>
+<p>This module describes the data that a workflow reads and produces. Each subclass of <a href="#Data">Data</a> is a format, so a component can ask for any table (<a href="#TabularDataSet">TabularDataSet</a>) or only for a CSV file (<a href="#Csv">Csv</a>). The diagram shows the main classes. An empty arrowhead goes from a class to its more general class.</p>
+<div style="overflow-x:auto;margin:1em 0"><svg width="673pt" height="383pt"
+ viewBox="0.00 0.00 673.00 383.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 379.2)">
+<!-- da -->
+<g id="node1" class="node">
+<title>da</title>
+<g id="a_node1"><a xlink:href="#Data" xlink:title="Data" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M479.45,-302.2C479.45,-302.2 449.45,-302.2 449.45,-302.2 443.45,-302.2 437.45,-296.2 437.45,-290.2 437.45,-290.2 437.45,-278.2 437.45,-278.2 437.45,-272.2 443.45,-266.2 449.45,-266.2 449.45,-266.2 479.45,-266.2 479.45,-266.2 485.45,-266.2 491.45,-272.2 491.45,-278.2 491.45,-278.2 491.45,-290.2 491.45,-290.2 491.45,-296.2 485.45,-302.2 479.45,-302.2"/>
+<text xml:space="preserve" text-anchor="middle" x="464.45" y="-280.3" font-family="Arial" font-size="13.00">Data</text>
+</a>
+</g>
+</g>
+<!-- ds -->
+<g id="node2" class="node">
+<title>ds</title>
+<g id="a_node2"><a xlink:href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass" xlink:title="Dataset" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M397.93,-217C397.93,-217 356.97,-217 356.97,-217 350.97,-217 344.97,-211 344.97,-205 344.97,-205 344.97,-193 344.97,-193 344.97,-187 350.97,-181 356.97,-181 356.97,-181 397.93,-181 397.93,-181 403.93,-181 409.93,-187 409.93,-193 409.93,-193 409.93,-205 409.93,-205 409.93,-211 403.93,-217 397.93,-217"/>
+<text xml:space="preserve" text-anchor="middle" x="377.45" y="-195.1" font-family="Arial" font-size="13.00">Dataset</text>
+</a>
+</g>
+</g>
+<!-- ds&#45;&gt;da -->
+<g id="edge1" class="edge">
+<title>ds&#45;&gt;da</title>
+<path fill="none" stroke="#555555" d="M395.47,-217.24C408.31,-229.51 425.7,-246.15 439.82,-259.64"/>
+<polygon fill="none" stroke="#555555" points="437.63,-261.43 445.35,-264.94 441.5,-257.38 437.63,-261.43"/>
+</g>
+<!-- ta -->
+<g id="node3" class="node">
+<title>ta</title>
+<g id="a_node3"><a xlink:href="#TabularDataSet" xlink:title="TabularDataSet" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M361.05,-109C361.05,-109 273.84,-109 273.84,-109 267.84,-109 261.84,-103 261.84,-97 261.84,-97 261.84,-85 261.84,-85 261.84,-79 267.84,-73 273.84,-73 273.84,-73 361.05,-73 361.05,-73 367.05,-73 373.05,-79 373.05,-85 373.05,-85 373.05,-97 373.05,-97 373.05,-103 367.05,-109 361.05,-109"/>
+<text xml:space="preserve" text-anchor="middle" x="317.45" y="-87.1" font-family="Arial" font-size="13.00">TabularDataSet</text>
+</a>
+</g>
+</g>
+<!-- ta&#45;&gt;ds -->
+<g id="edge5" class="edge">
+<title>ta&#45;&gt;ds</title>
+<path fill="none" stroke="#555555" d="M337.03,-109.28C342.23,-114.58 347.48,-120.69 351.45,-127 360.07,-140.73 366.43,-157.73 370.69,-171.66"/>
+<polygon fill="none" stroke="#555555" points="367.98,-172.37 372.9,-179.28 373.36,-170.82 367.98,-172.37"/>
+</g>
+<!-- co -->
+<g id="node8" class="node">
+<title>co</title>
+<g id="a_node8"><a xlink:href="#Column" xlink:title="Column" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M207.93,-217C207.93,-217 166.97,-217 166.97,-217 160.97,-217 154.97,-211 154.97,-205 154.97,-205 154.97,-193 154.97,-193 154.97,-187 160.97,-181 166.97,-181 166.97,-181 207.93,-181 207.93,-181 213.93,-181 219.93,-187 219.93,-193 219.93,-193 219.93,-205 219.93,-205 219.93,-211 213.93,-217 207.93,-217"/>
+<text xml:space="preserve" text-anchor="middle" x="187.45" y="-195.1" font-family="Arial" font-size="13.00">Column</text>
+</a>
+</g>
+</g>
+<!-- ta&#45;&gt;co -->
+<g id="edge8" class="edge">
+<title>ta&#45;&gt;co</title>
+<g id="a_edge8"><a xlink:href="#hasColumn" xlink:title=" hasColumn " target="_self">
+<path fill="none" stroke="#555555" d="M261.48,-103.55C246.56,-108.76 231.37,-116.26 219.7,-127 206.83,-138.85 198.74,-156.82 193.88,-171.71"/>
+<polygon fill="#555555" stroke="#555555" points="191.29,-170.59 191.69,-179.06 196.66,-172.19 191.29,-170.59"/>
+</a>
+</g>
+<g id="a_edge8&#45;label"><a xlink:href="#hasColumn" xlink:title=" hasColumn " target="_self">
+<text xml:space="preserve" text-anchor="middle" x="250.57" y="-141.7" font-family="Arial" font-size="11.00" fill="#333333"> hasColumn </text>
+</a>
+</g>
+</g>
+<!-- ro -->
+<g id="node9" class="node">
+<title>ro</title>
+<g id="a_node9"><a xlink:href="#Row" xlink:title="Row" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M297.45,-217C297.45,-217 267.45,-217 267.45,-217 261.45,-217 255.45,-211 255.45,-205 255.45,-205 255.45,-193 255.45,-193 255.45,-187 261.45,-181 267.45,-181 267.45,-181 297.45,-181 297.45,-181 303.45,-181 309.45,-187 309.45,-193 309.45,-193 309.45,-205 309.45,-205 309.45,-211 303.45,-217 297.45,-217"/>
+<text xml:space="preserve" text-anchor="middle" x="282.45" y="-195.1" font-family="Arial" font-size="13.00">Row</text>
+</a>
+</g>
+</g>
+<!-- ta&#45;&gt;ro -->
+<g id="edge9" class="edge">
+<title>ta&#45;&gt;ro</title>
+<g id="a_edge9"><a xlink:href="#hasRow" xlink:title=" hasRow " target="_self">
+<path fill="none" stroke="#555555" d="M308.35,-109.15C305.61,-114.74 302.77,-121.04 300.6,-127 295.34,-141.43 291,-158.03 287.89,-171.56"/>
+<polygon fill="#555555" stroke="#555555" points="285.17,-170.89 286.17,-179.31 290.64,-172.1 285.17,-170.89"/>
+</a>
+</g>
+<g id="a_edge9&#45;label"><a xlink:href="#hasRow" xlink:title=" hasRow " target="_self">
+<text xml:space="preserve" text-anchor="middle" x="323.52" y="-141.7" font-family="Arial" font-size="11.00" fill="#333333"> hasRow </text>
+</a>
+</g>
+</g>
+<!-- te -->
+<g id="node4" class="node">
+<title>te</title>
+<g id="a_node4"><a xlink:href="#Text" xlink:title="Text" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M459.45,-163C459.45,-163 429.45,-163 429.45,-163 423.45,-163 417.45,-157 417.45,-151 417.45,-151 417.45,-139 417.45,-139 417.45,-133 423.45,-127 429.45,-127 429.45,-127 459.45,-127 459.45,-127 465.45,-127 471.45,-133 471.45,-139 471.45,-139 471.45,-151 471.45,-151 471.45,-157 465.45,-163 459.45,-163"/>
+<text xml:space="preserve" text-anchor="middle" x="444.45" y="-141.1" font-family="Arial" font-size="13.00">Text</text>
+</a>
+</g>
+</g>
+<!-- te&#45;&gt;da -->
+<g id="edge2" class="edge">
+<title>te&#45;&gt;da</title>
+<path fill="none" stroke="#555555" d="M446.98,-163.38C450.42,-186.98 456.6,-229.4 460.62,-256.91"/>
+<polygon fill="none" stroke="#555555" points="457.79,-256.95 461.72,-264.47 463.33,-256.15 457.79,-256.95"/>
+</g>
+<!-- im -->
+<g id="node5" class="node">
+<title>im</title>
+<g id="a_node5"><a xlink:href="#Image" xlink:title="Image" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M563.59,-217C563.59,-217 531.3,-217 531.3,-217 525.3,-217 519.3,-211 519.3,-205 519.3,-205 519.3,-193 519.3,-193 519.3,-187 525.3,-181 531.3,-181 531.3,-181 563.59,-181 563.59,-181 569.59,-181 575.59,-187 575.59,-193 575.59,-193 575.59,-205 575.59,-205 575.59,-211 569.59,-217 563.59,-217"/>
+<text xml:space="preserve" text-anchor="middle" x="547.45" y="-195.1" font-family="Arial" font-size="13.00">Image</text>
+</a>
+</g>
+</g>
+<!-- im&#45;&gt;da -->
+<g id="edge3" class="edge">
+<title>im&#45;&gt;da</title>
+<path fill="none" stroke="#555555" d="M530.25,-217.24C518.12,-229.4 501.71,-245.85 488.32,-259.27"/>
+<polygon fill="none" stroke="#555555" points="486.36,-257.27 482.69,-264.91 490.33,-261.23 486.36,-257.27"/>
+</g>
+<!-- bi -->
+<g id="node6" class="node">
+<title>bi</title>
+<g id="a_node6"><a xlink:href="#Bin" xlink:title="Bin" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M653.45,-217C653.45,-217 623.45,-217 623.45,-217 617.45,-217 611.45,-211 611.45,-205 611.45,-205 611.45,-193 611.45,-193 611.45,-187 617.45,-181 623.45,-181 623.45,-181 653.45,-181 653.45,-181 659.45,-181 665.45,-187 665.45,-193 665.45,-193 665.45,-205 665.45,-205 665.45,-211 659.45,-217 653.45,-217"/>
+<text xml:space="preserve" text-anchor="middle" x="638.45" y="-195.1" font-family="Arial" font-size="13.00">Bin</text>
+</a>
+</g>
+</g>
+<!-- bi&#45;&gt;da -->
+<g id="edge4" class="edge">
+<title>bi&#45;&gt;da</title>
+<path fill="none" stroke="#555555" d="M611.26,-213C581.34,-227.31 533.13,-250.36 500.18,-266.12"/>
+<polygon fill="none" stroke="#555555" points="499.11,-263.52 493.1,-269.5 501.52,-268.58 499.11,-263.52"/>
+</g>
+<!-- cs -->
+<g id="node7" class="node">
+<title>cs</title>
+<g id="a_node7"><a xlink:href="#Csv" xlink:title="Csv" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M391.45,-36C391.45,-36 361.45,-36 361.45,-36 355.45,-36 349.45,-30 349.45,-24 349.45,-24 349.45,-12 349.45,-12 349.45,-6 355.45,0 361.45,0 361.45,0 391.45,0 391.45,0 397.45,0 403.45,-6 403.45,-12 403.45,-12 403.45,-24 403.45,-24 403.45,-30 397.45,-36 391.45,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="376.45" y="-14.1" font-family="Arial" font-size="13.00">Csv</text>
+</a>
+</g>
+</g>
+<!-- cs&#45;&gt;ta -->
+<g id="edge6" class="edge">
+<title>cs&#45;&gt;ta</title>
+<path fill="none" stroke="#555555" d="M362.17,-36.19C354.77,-45.08 345.63,-56.09 337.53,-65.83"/>
+<polygon fill="none" stroke="#555555" points="335.53,-63.86 332.57,-71.81 339.83,-67.44 335.53,-63.86"/>
+</g>
+<!-- cs&#45;&gt;te -->
+<g id="edge7" class="edge">
+<title>cs&#45;&gt;te</title>
+<path fill="none" stroke="#555555" d="M385.9,-36.38C397.52,-57.74 417.34,-94.17 430.66,-118.65"/>
+<polygon fill="none" stroke="#555555" points="428.07,-119.75 434.35,-125.44 432.99,-117.07 428.07,-119.75"/>
+</g>
+<!-- ce -->
+<g id="node10" class="node">
+<title>ce</title>
+<g id="a_node10"><a xlink:href="#Cell" xlink:title="Cell" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M282.45,-302.2C282.45,-302.2 252.45,-302.2 252.45,-302.2 246.45,-302.2 240.45,-296.2 240.45,-290.2 240.45,-290.2 240.45,-278.2 240.45,-278.2 240.45,-272.2 246.45,-266.2 252.45,-266.2 252.45,-266.2 282.45,-266.2 282.45,-266.2 288.45,-266.2 294.45,-272.2 294.45,-278.2 294.45,-278.2 294.45,-290.2 294.45,-290.2 294.45,-296.2 288.45,-302.2 282.45,-302.2"/>
+<text xml:space="preserve" text-anchor="middle" x="267.45" y="-280.3" font-family="Arial" font-size="13.00">Cell</text>
+</a>
+</g>
+</g>
+<!-- co&#45;&gt;ce -->
+<g id="edge10" class="edge">
+<title>co&#45;&gt;ce</title>
+<g id="a_edge10"><a xlink:href="#hasCellInColumn" xlink:title=" hasCellInColumn " target="_self">
+<path fill="none" stroke="#555555" d="M180,-217.38C177.02,-227.2 175.55,-239.25 181.57,-248.2 192.66,-264.7 213.03,-273.42 231.15,-278.04"/>
+<polygon fill="#555555" stroke="#555555" points="230.47,-280.75 238.88,-279.76 231.69,-275.29 230.47,-280.75"/>
+</a>
+</g>
+<g id="a_edge10&#45;label"><a xlink:href="#hasCellInColumn" xlink:title=" hasCellInColumn " target="_self">
+<text xml:space="preserve" text-anchor="middle" x="226.51" y="-238.3" font-family="Arial" font-size="11.00" fill="#333333"> hasCellInColumn </text>
+</a>
+</g>
+</g>
+<!-- pt -->
+<g id="node11" class="node">
+<title>pt</title>
+<g id="a_node11"><a xlink:href="#PrimitiveType" xlink:title="PrimitiveType" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M86.9,-302.2C86.9,-302.2 12,-302.2 12,-302.2 6,-302.2 0,-296.2 0,-290.2 0,-290.2 0,-278.2 0,-278.2 0,-272.2 6,-266.2 12,-266.2 12,-266.2 86.9,-266.2 86.9,-266.2 92.9,-266.2 98.9,-272.2 98.9,-278.2 98.9,-278.2 98.9,-290.2 98.9,-290.2 98.9,-296.2 92.9,-302.2 86.9,-302.2"/>
+<text xml:space="preserve" text-anchor="middle" x="49.45" y="-280.3" font-family="Arial" font-size="13.00">PrimitiveType</text>
+</a>
+</g>
+</g>
+<!-- co&#45;&gt;pt -->
+<g id="edge12" class="edge">
+<title>co&#45;&gt;pt</title>
+<g id="a_edge12"><a xlink:href="#hasDataPrimitiveTypeColumn" xlink:title=" hasDataPrimitiveTypeColumn " target="_self">
+<path fill="none" stroke="#555555" d="M154.7,-201.93C110.11,-205.32 33.9,-214.09 16.84,-235 10.78,-242.43 13.69,-250.98 19.77,-258.8"/>
+<polygon fill="#555555" stroke="#555555" points="17.59,-260.56 25.04,-264.59 21.73,-256.79 17.59,-260.56"/>
+</a>
+</g>
+<g id="a_edge12&#45;label"><a xlink:href="#hasDataPrimitiveTypeColumn" xlink:title=" hasDataPrimitiveTypeColumn " target="_self">
+<text xml:space="preserve" text-anchor="middle" x="92.64" y="-238.3" font-family="Arial" font-size="11.00" fill="#333333"> hasDataPrimitiveTypeColumn </text>
+</a>
+</g>
+</g>
+<!-- ro&#45;&gt;ce -->
+<g id="edge11" class="edge">
+<title>ro&#45;&gt;ce</title>
+<g id="a_edge11"><a xlink:href="#hasCellInRow" xlink:title=" hasCellInRow " target="_self">
+<path fill="none" stroke="#555555" d="M283.04,-217.11C283.03,-226.39 282.5,-238.02 280.45,-248.2 279.88,-251.03 279.11,-253.94 278.24,-256.81"/>
+<polygon fill="#555555" stroke="#555555" points="275.62,-255.8 275.66,-264.28 280.92,-257.63 275.62,-255.8"/>
+</a>
+</g>
+<g id="a_edge11&#45;label"><a xlink:href="#hasCellInRow" xlink:title=" hasCellInRow " target="_self">
+<text xml:space="preserve" text-anchor="middle" x="319.27" y="-238.3" font-family="Arial" font-size="11.00" fill="#333333"> hasCellInRow </text>
+</a>
+</g>
+</g>
+<!-- dt -->
+<g id="node13" class="node">
+<title>dt</title>
+<g id="a_node13"><a xlink:href="#DataType" xlink:title="DataType" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M422.71,-375.2C422.71,-375.2 370.19,-375.2 370.19,-375.2 364.19,-375.2 358.19,-369.2 358.19,-363.2 358.19,-363.2 358.19,-351.2 358.19,-351.2 358.19,-345.2 364.19,-339.2 370.19,-339.2 370.19,-339.2 422.71,-339.2 422.71,-339.2 428.71,-339.2 434.71,-345.2 434.71,-351.2 434.71,-351.2 434.71,-363.2 434.71,-363.2 434.71,-369.2 428.71,-375.2 422.71,-375.2"/>
+<text xml:space="preserve" text-anchor="middle" x="396.45" y="-353.3" font-family="Arial" font-size="13.00">DataType</text>
+</a>
+</g>
+</g>
+<!-- pt&#45;&gt;dt -->
+<g id="edge13" class="edge">
+<title>pt&#45;&gt;dt</title>
+<path fill="none" stroke="#555555" d="M99.16,-295.37C165.7,-308.99 282.91,-332.97 348.52,-346.39"/>
+<polygon fill="none" stroke="#555555" points="347.93,-349.13 356.33,-347.99 349.05,-343.64 347.93,-349.13"/>
+</g>
+<!-- st -->
+<g id="node12" class="node">
+<title>st</title>
+<g id="a_node12"><a xlink:href="#StructuredType" xlink:title="StructuredType" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M624.96,-302.2C624.96,-302.2 539.93,-302.2 539.93,-302.2 533.93,-302.2 527.93,-296.2 527.93,-290.2 527.93,-290.2 527.93,-278.2 527.93,-278.2 527.93,-272.2 533.93,-266.2 539.93,-266.2 539.93,-266.2 624.96,-266.2 624.96,-266.2 630.96,-266.2 636.96,-272.2 636.96,-278.2 636.96,-278.2 636.96,-290.2 636.96,-290.2 636.96,-296.2 630.96,-302.2 624.96,-302.2"/>
+<text xml:space="preserve" text-anchor="middle" x="582.45" y="-280.3" font-family="Arial" font-size="13.00">StructuredType</text>
+</a>
+</g>
+</g>
+<!-- st&#45;&gt;dt -->
+<g id="edge14" class="edge">
+<title>st&#45;&gt;dt</title>
+<path fill="none" stroke="#555555" d="M536.95,-302.57C508.68,-313.36 472.42,-327.2 443.81,-338.12"/>
+<polygon fill="none" stroke="#555555" points="443.08,-335.4 436.61,-340.87 445.08,-340.63 443.08,-335.4"/>
+</g>
+</g>
+</svg>
+
+</div>
+<p><a href="#DataType">DataType</a> is a different thing: it is the type of a single value, such as the value of a parameter or of a column.</p>
+<h3>Example</h3>
+<p>A CSV file with a header and two columns. The column with the species is the one to predict.</p>
+<pre>ex:flowers a data:Csv ;
+    rdfs:label "Flower measurements"@en ;
+    data:pathTabularDataSet "https://example.org/flowers.csv" ;
+    data:delimiter "," ;
+    data:hasHeader true ;
+    data:hasColumn ex:petalLength, ex:species .
+
+ex:petalLength a data:Column ;
+    data:hasColumnName "petal_length" ;
+    data:hasDataPrimitiveTypeColumn data:Double .
+
+ex:species a data:Column ;
+    data:hasColumnName "species" ;
+    data:hasDataPrimitiveTypeColumn data:String ;
+    data:isLabel true .</pre>
+
+<div id="namespacedeclarations"><h3 id="ns" class="list">Namespace declarations</h3>
+<div align="center"><table><caption>Namespaces used in the document</caption>
 <tbody>
-<tr><td><b>BIGOWLData</b></td><td>&lt;https://w3id.org/BIGOWLData/&gt;</td></tr>
-<tr><td><b>DMOP</b></td><td>&lt;http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#&gt;</td></tr>
+<tr><td><b>data</b></td><td>&lt;https://w3id.org/BIGOWLData/&gt;</td></tr>
+<tr><td><b>dmop</b></td><td>&lt;http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#&gt;</td></tr>
+<tr><td><b>dcterms</b></td><td>&lt;http://purl.org/dc/terms/&gt;</td></tr>
+<tr><td><b>vann</b></td><td>&lt;http://purl.org/vocab/vann/&gt;</td></tr>
 <tr><td><b>owl</b></td><td>&lt;http://www.w3.org/2002/07/owl#&gt;</td></tr>
 <tr><td><b>rdf</b></td><td>&lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt;</td></tr>
 <tr><td><b>rdfs</b></td><td>&lt;http://www.w3.org/2000/01/rdf-schema#&gt;</td></tr>
-<tr><td><b>terms</b></td><td>&lt;http://purl.org/dc/terms/&gt;</td></tr>
-<tr><td><b>vann</b></td><td>&lt;http://purl.org/vocab/vann/&gt;</td></tr>
-<tr><td><b>xml</b></td><td>&lt;http://www.w3.org/XML/1998/namespace&gt;</td></tr>
 <tr><td><b>xsd</b></td><td>&lt;http://www.w3.org/2001/XMLSchema#&gt;</td></tr>
-</tbody>
-</table>
-</div>
-</div>
+</tbody></table></div></div>
 </div>
   
 
@@ -2352,11 +2608,18 @@ This section provides details for each class and property defined by BIGOWLData 
     
 
 <!--REFERENCES SECTION-->
-  <div id="references">
-<h2 id="ref" class="list">References <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
-<span class="markdown">
-Add your references here. It is recommended to have them as a list.</span>
-
+  <div id="references"><h2 id="ref" class="list">References <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<p>If you use BIGOWL, please cite:</p>
+<ul>
+<li>C. Barba-González, J. García-Nieto, M. del M. Roldán-García, I. Navas-Delgado, A. J. Nebro and J. F. Aldana-Montes. "BIGOWL: Knowledge centered Big Data analytics". <i>Expert Systems with Applications</i> 115 (2019), 543–556. <a href="https://doi.org/10.1016/j.eswa.2018.08.026">doi:10.1016/j.eswa.2018.08.026</a></li>
+</ul>
+<p>BIGOWL uses terms from these ontologies:</p>
+<ul>
+<li>DMOP, the Data Mining Optimization Ontology: data mining models and algorithms, parameters and workflows.</li>
+<li><a href="https://www.opmw.org/model/OPMW/">OPMW</a>, Open Provenance Model for Workflows: workflow templates.</li>
+<li>OPMV, Open Provenance Model Vocabulary: the agent that launches a workflow.</li>
+</ul>
+<p>The original ontology is in <a href="https://github.com/KhaosResearch/BIGOWL">KhaosResearch/BIGOWL</a>, and the source of this one in <a href="https://github.com/KhaosResearch/BIGOWL-DS">KhaosResearch/BIGOWL-DS</a>. See also the <a href="../CHANGELOG.html">changes in each version</a>.</p>
 </div>
 <div id="acknowledgments">
 <h2 id="ack" class="list">Acknowledgments <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
