@@ -1,0 +1,5219 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "en", "undefined" ],
+    "baseIris" : [ "https://w3id.org/BIGOWLData", "https://w3id.org/BIGOWLAlgorithms", "http://www.w3.org/1999/02/22-rdf-syntax-ns", "https://w3id.org/BIGOWLWorkflows", "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl", "http://www.w3.org/2000/01/rdf-schema", "http://purl.org/net/opmv/ns", "http://www.w3.org/2001/XMLSchema", "http://www.opmw.org/ontology", "https://w3id.org/BIGOWLProblems" ],
+    "title" : {
+      "undefined" : "BIGOWL"
+    },
+    "iri" : "https://w3id.org/BIGOWL",
+    "version" : "1.1.0",
+    "author" : [ "Khaos Research" ],
+    "description" : {
+      "undefined" : "BIGOWL (BIG data analytics OWL2 ontology) acts as a formal schema for representing and consolidating knowledge in Big Data analytics. Knowledge incorporation is, in turn, beneficial for efficient algorithmic performance by taking part in the operator’s design, parameter selection, and human interactive and decision-making strategies."
+    },
+    "labels" : {
+      "undefined" : "BIGOWL Ontology"
+    },
+    "other" : {
+      "license" : [ {
+        "identifier" : "license",
+        "language" : "undefined",
+        "value" : "https://opensource.org/licenses/MIT",
+        "type" : "label"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "Khaos Research",
+        "type" : "label"
+      } ],
+      "created" : [ {
+        "identifier" : "created",
+        "language" : "undefined",
+        "value" : "2022-07-14T09:00:00",
+        "type" : "label"
+      } ],
+      "rights" : [ {
+        "identifier" : "rights",
+        "language" : "undefined",
+        "value" : "(c) Khaos Research",
+        "type" : "label"
+      } ],
+      "preferredNamespacePrefix" : [ {
+        "identifier" : "preferredNamespacePrefix",
+        "language" : "undefined",
+        "value" : "BIGOWL",
+        "type" : "label"
+      } ],
+      "publisher" : [ {
+        "identifier" : "publisher",
+        "language" : "undefined",
+        "value" : "Khaos Research",
+        "type" : "label"
+      } ],
+      "modified" : [ {
+        "identifier" : "modified",
+        "language" : "undefined",
+        "value" : "2026-12-23T12:00:00",
+        "type" : "label"
+      } ],
+      "preferredNamespaceUri" : [ {
+        "identifier" : "preferredNamespaceUri",
+        "language" : "undefined",
+        "value" : "https://w3id.org/BIGOWL",
+        "type" : "label"
+      } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "1.1.0",
+        "type" : "label"
+      } ],
+      "title" : [ {
+        "identifier" : "title",
+        "language" : "undefined",
+        "value" : "BIGOWL",
+        "type" : "label"
+      } ]
+    }
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "11",
+    "type" : "owl:Class"
+  }, {
+    "id" : "23",
+    "type" : "owl:Class"
+  }, {
+    "id" : "52",
+    "type" : "owl:Class"
+  }, {
+    "id" : "39",
+    "type" : "owl:Class"
+  }, {
+    "id" : "55",
+    "type" : "owl:Class"
+  }, {
+    "id" : "68",
+    "type" : "owl:Class"
+  }, {
+    "id" : "75",
+    "type" : "owl:Class"
+  }, {
+    "id" : "79",
+    "type" : "owl:Class"
+  }, {
+    "id" : "85",
+    "type" : "owl:Class"
+  }, {
+    "id" : "87",
+    "type" : "owl:Class"
+  }, {
+    "id" : "89",
+    "type" : "owl:Class"
+  }, {
+    "id" : "63",
+    "type" : "owl:Class"
+  }, {
+    "id" : "80",
+    "type" : "owl:Class"
+  }, {
+    "id" : "98",
+    "type" : "owl:Class"
+  }, {
+    "id" : "51",
+    "type" : "owl:Class"
+  }, {
+    "id" : "59",
+    "type" : "owl:Class"
+  }, {
+    "id" : "67",
+    "type" : "owl:Class"
+  }, {
+    "id" : "117",
+    "type" : "owl:Class"
+  }, {
+    "id" : "121",
+    "type" : "owl:Class"
+  }, {
+    "id" : "131",
+    "type" : "owl:Class"
+  }, {
+    "id" : "65",
+    "type" : "owl:Class"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "138",
+    "type" : "owl:Class"
+  }, {
+    "id" : "141",
+    "type" : "owl:Class"
+  }, {
+    "id" : "114",
+    "type" : "owl:Class"
+  }, {
+    "id" : "94",
+    "type" : "owl:Class"
+  }, {
+    "id" : "149",
+    "type" : "owl:Class"
+  }, {
+    "id" : "156",
+    "type" : "owl:Class"
+  }, {
+    "id" : "163",
+    "type" : "owl:Class"
+  }, {
+    "id" : "167",
+    "type" : "owl:Class"
+  }, {
+    "id" : "171",
+    "type" : "owl:Class"
+  }, {
+    "id" : "92",
+    "type" : "owl:Class"
+  }, {
+    "id" : "174",
+    "type" : "owl:Class"
+  }, {
+    "id" : "15",
+    "type" : "owl:Class"
+  }, {
+    "id" : "173",
+    "type" : "owl:Class"
+  }, {
+    "id" : "182",
+    "type" : "owl:Class"
+  }, {
+    "id" : "111",
+    "type" : "owl:Class"
+  }, {
+    "id" : "113",
+    "type" : "owl:Class"
+  }, {
+    "id" : "61",
+    "type" : "owl:Class"
+  }, {
+    "id" : "88",
+    "type" : "owl:Class"
+  }, {
+    "id" : "194",
+    "type" : "owl:Class"
+  }, {
+    "id" : "116",
+    "type" : "owl:Class"
+  }, {
+    "id" : "42",
+    "type" : "owl:Class"
+  }, {
+    "id" : "112",
+    "type" : "owl:Class"
+  }, {
+    "id" : "126",
+    "type" : "owl:Class"
+  }, {
+    "id" : "172",
+    "type" : "owl:Class"
+  }, {
+    "id" : "225",
+    "type" : "owl:Class"
+  }, {
+    "id" : "25",
+    "type" : "owl:Class"
+  }, {
+    "id" : "229",
+    "type" : "owl:Class"
+  }, {
+    "id" : "76",
+    "type" : "owl:Class"
+  }, {
+    "id" : "84",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "208",
+    "type" : "owl:Class"
+  }, {
+    "id" : "129",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "202",
+    "type" : "owl:Class"
+  }, {
+    "id" : "169",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "115",
+    "type" : "owl:Class"
+  }, {
+    "id" : "74",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "137",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "166",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "133",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "13",
+    "type" : "owl:Class"
+  }, {
+    "id" : "242",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "22",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "123",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "244",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "45",
+    "type" : "owl:Class"
+  }, {
+    "id" : "217",
+    "type" : "owl:Class"
+  }, {
+    "id" : "109",
+    "type" : "owl:Class"
+  }, {
+    "id" : "53",
+    "type" : "owl:Class"
+  }, {
+    "id" : "31",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "253",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "34",
+    "type" : "owl:Class"
+  }, {
+    "id" : "256",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "222",
+    "type" : "owl:Class"
+  }, {
+    "id" : "252",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "37",
+    "type" : "owl:Class"
+  }, {
+    "id" : "200",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "28",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "140",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "2",
+    "type" : "owl:Class"
+  }, {
+    "id" : "261",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "262",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "260",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "147",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "180",
+    "type" : "owl:Class"
+  }, {
+    "id" : "264",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "148",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "108",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "212",
+    "type" : "owl:Class"
+  }, {
+    "id" : "6",
+    "type" : "owl:Class"
+  }, {
+    "id" : "4",
+    "type" : "owl:Class"
+  }, {
+    "id" : "135",
+    "type" : "owl:Class"
+  }, {
+    "id" : "227",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "269",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "107",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "143",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "86",
+    "type" : "owl:Class"
+  }, {
+    "id" : "246",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "272",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "198",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "271",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "103",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "273",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "47",
+    "type" : "owl:Class"
+  }, {
+    "id" : "9",
+    "type" : "owl:Class"
+  }, {
+    "id" : "26",
+    "type" : "owl:Class"
+  }, {
+    "id" : "223",
+    "type" : "owl:Class"
+  }, {
+    "id" : "100",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "258",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "275",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "287",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "127",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "154",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "158",
+    "type" : "owl:Class"
+  }, {
+    "id" : "71",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "248",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "268",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "191",
+    "type" : "owl:Class"
+  }, {
+    "id" : "205",
+    "type" : "owl:Class"
+  }, {
+    "id" : "215",
+    "type" : "owl:Class"
+  }, {
+    "id" : "118",
+    "type" : "owl:Class"
+  }, {
+    "id" : "178",
+    "type" : "owl:Class"
+  }, {
+    "id" : "21",
+    "type" : "owl:Class"
+  }, {
+    "id" : "49",
+    "type" : "owl:Class"
+  }, {
+    "id" : "278",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "120",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "234",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "286",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "40",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "151",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "176",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "160",
+    "type" : "owl:Class"
+  }, {
+    "id" : "17",
+    "type" : "owl:Class"
+  }, {
+    "id" : "70",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "102",
+    "type" : "owl:Class"
+  }, {
+    "id" : "97",
+    "type" : "owl:Class"
+  }, {
+    "id" : "187",
+    "type" : "owl:Class"
+  }, {
+    "id" : "236",
+    "type" : "owl:Class"
+  }, {
+    "id" : "235",
+    "type" : "owl:Class"
+  }, {
+    "id" : "302",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "30",
+    "type" : "owl:Class"
+  }, {
+    "id" : "301",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "19",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "36",
+    "type" : "owl:Class"
+  }, {
+    "id" : "298",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "284",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "305",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "220",
+    "type" : "owl:Class"
+  }, {
+    "id" : "186",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "317",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "210",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "82",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "105",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "318",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "145",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "304",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "255",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "96",
+    "type" : "owl:Class"
+  }, {
+    "id" : "280",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "66",
+    "type" : "owl:Class"
+  }, {
+    "id" : "33",
+    "type" : "owl:Class"
+  }, {
+    "id" : "110",
+    "type" : "owl:Class"
+  }, {
+    "id" : "78",
+    "type" : "owl:Class"
+  }, {
+    "id" : "184",
+    "type" : "owl:Class"
+  }, {
+    "id" : "44",
+    "type" : "owl:Class"
+  }, {
+    "id" : "57",
+    "type" : "owl:Class"
+  }, {
+    "id" : "231",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/DataFlow",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Controls how the data move through the workflow."
+    },
+    "label" : {
+      "IRI-based" : "DataFlow",
+      "en" : "Data Flow"
+    },
+    "attributes" : [ "external" ],
+    "id" : "11",
+    "superClasses" : [ "7" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/Channel",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Means by which a task delivers its output."
+    },
+    "label" : {
+      "IRI-based" : "Channel",
+      "en" : "Channel"
+    },
+    "comment" : {
+      "undefined" : "Represents a topic when a workflow is executed, this class is used for annotating the process of execution"
+    },
+    "attributes" : [ "external" ],
+    "id" : "23"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/MachineLearning",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Trains, tests or applies a machine learning model."
+    },
+    "label" : {
+      "IRI-based" : "MachineLearning",
+      "en" : "Machine Learning"
+    },
+    "subClasses" : [ "53" ],
+    "attributes" : [ "external" ],
+    "id" : "52",
+    "superClasses" : [ "13" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/Task",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Executable instance of a Component within a workflow; includes execution order and compatibility between connected tasks."
+    },
+    "label" : {
+      "IRI-based" : "Task",
+      "en" : "Task"
+    },
+    "attributes" : [ "external" ],
+    "id" : "39"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Bin",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Binary file with no more specific class."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "bin",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "bin",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/octet-stream",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/octet-stream",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Bin",
+      "en" : "Bin",
+      "undefined" : "BIN"
+    },
+    "subClasses" : [ "66", "67" ],
+    "attributes" : [ "external" ],
+    "id" : "55",
+    "superClasses" : [ "45" ]
+  }, {
+    "iri" : "http://purl.org/net/opmv/ns#Agent",
+    "baseIri" : "http://purl.org/net/opmv/ns",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Agent"
+    },
+    "attributes" : [ "external" ],
+    "id" : "68"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/DTC",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Trains a decision tree classifier."
+    },
+    "label" : {
+      "IRI-based" : "DTC",
+      "en" : "DTC"
+    },
+    "attributes" : [ "external" ],
+    "id" : "75",
+    "superClasses" : [ "76" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Runs in a remote service that is called through its API."
+    },
+    "label" : {
+      "IRI-based" : "WebServiceAlgorithm",
+      "en" : "Web Service Algorithm"
+    },
+    "attributes" : [ "external" ],
+    "id" : "79",
+    "superClasses" : [ "80" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Predicts with a trained model."
+    },
+    "label" : {
+      "IRI-based" : "PredictingAlgorithm",
+      "en" : "Predicting Algorithm"
+    },
+    "subClasses" : [ "86" ],
+    "attributes" : [ "external" ],
+    "id" : "85",
+    "superClasses" : [ "36" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/SecurityModel",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "System model exported as XML and used as the input of a security or risk analysis."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "xml",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "xml",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/xml",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/xml",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "SecurityModel",
+      "en" : "Security model"
+    },
+    "attributes" : [ "external" ],
+    "id" : "87",
+    "superClasses" : [ "88" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/KNNPredict",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Predicts with a k-nearest neighbours classifier."
+    },
+    "label" : {
+      "IRI-based" : "KNNPredict",
+      "en" : "KNNPredict"
+    },
+    "attributes" : [ "external" ],
+    "id" : "89",
+    "superClasses" : [ "86" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Pdf",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Document in PDF format."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "pdf",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "pdf",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/pdf",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/pdf",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Pdf",
+      "en" : "Pdf",
+      "undefined" : "PDF"
+    },
+    "attributes" : [ "external" ],
+    "id" : "63",
+    "superClasses" : [ "45" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Cleans, transforms or combines data."
+    },
+    "label" : {
+      "IRI-based" : "DataProcessingAlgorithm",
+      "en" : "Data Processing Algorithm"
+    },
+    "subClasses" : [ "79" ],
+    "attributes" : [ "external" ],
+    "id" : "80",
+    "superClasses" : [ "97" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Hdf5",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Trained model stored in HDF5, as Keras does."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "h5",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "hdf5",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "hdf5",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "h5",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/x-hdf5",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/x-hdf5",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Hdf5",
+      "en" : "HDF5 model"
+    },
+    "attributes" : [ "external" ],
+    "id" : "98",
+    "superClasses" : [ "67" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Text",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Plain text or a format based on it."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "txt",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "txt",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "text/plain",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "text/plain",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Text",
+      "en" : "Text"
+    },
+    "subClasses" : [ "108", "88", "109", "110", "111" ],
+    "attributes" : [ "external" ],
+    "id" : "51",
+    "superClasses" : [ "45" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Image",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Image. Use a subclass when the format matters to the component that reads it."
+    },
+    "label" : {
+      "IRI-based" : "Image",
+      "en" : "Image"
+    },
+    "subClasses" : [ "112", "113", "114" ],
+    "attributes" : [ "external" ],
+    "id" : "59",
+    "superClasses" : [ "45" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/ModelFile",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "File that holds a trained machine learning model."
+    },
+    "annotations" : {
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/octet-stream",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/octet-stream",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "ModelFile",
+      "en" : "Trained model file"
+    },
+    "subClasses" : [ "115", "98", "116" ],
+    "attributes" : [ "external" ],
+    "id" : "67",
+    "superClasses" : [ "55" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Tests a network that combines convolutional and LSTM layers."
+    },
+    "label" : {
+      "IRI-based" : "ConvNetLSTMTesting",
+      "en" : "Conv Net LSTMTesting"
+    },
+    "attributes" : [ "external" ],
+    "id" : "117",
+    "superClasses" : [ "118" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/SVMPredict",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Predicts with a support vector machine classifier."
+    },
+    "label" : {
+      "IRI-based" : "SVMPredict",
+      "en" : "SVMPredict"
+    },
+    "attributes" : [ "external" ],
+    "id" : "121",
+    "superClasses" : [ "86" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/ShapefileZip",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "ESRI shapefile (.shp, .shx, .dbf, .prj) packed in one ZIP file."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "zip",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "zip",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/zip",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/zip",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "ShapefileZip",
+      "en" : "Zipped shapefile"
+    },
+    "attributes" : [ "external" ],
+    "id" : "131",
+    "superClasses" : [ "96" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/TempFile",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Intermediate file whose format is not declared. Avoid it: no compatibility can be checked against it."
+    },
+    "label" : {
+      "IRI-based" : "TempFile",
+      "en" : "Temp File",
+      "undefined" : "Temp File"
+    },
+    "attributes" : [ "external" ],
+    "id" : "65",
+    "superClasses" : [ "45" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/InputPort",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Input of a component."
+    },
+    "label" : {
+      "IRI-based" : "InputPort",
+      "en" : "Input port"
+    },
+    "attributes" : [ "external" ],
+    "id" : "1",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/GeoJson",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Geographic features encoded in JSON (RFC 7946)."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "geojson",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "geojson",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/geo+json",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/geo+json",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "GeoJson",
+      "en" : "GeoJSON"
+    },
+    "attributes" : [ "external" ],
+    "id" : "138",
+    "superClasses" : [ "110" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/DataIngestion",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Loads data from an external source into the workflow."
+    },
+    "label" : {
+      "IRI-based" : "DataIngestion",
+      "en" : "Data Ingestion"
+    },
+    "attributes" : [ "external" ],
+    "id" : "141",
+    "superClasses" : [ "15" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Svg",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Vector image in SVG format."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "svg",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "svg",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "image/svg+xml",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "image/svg+xml",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Svg",
+      "en" : "SVG image"
+    },
+    "attributes" : [ "external" ],
+    "id" : "114",
+    "superClasses" : [ "59" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Docx",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Text document in Office Open XML format."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "docx",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "docx",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Docx",
+      "en" : "Word document"
+    },
+    "attributes" : [ "external" ],
+    "id" : "94",
+    "superClasses" : [ "45" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Tests a trained model."
+    },
+    "label" : {
+      "IRI-based" : "TestingAlgorithm",
+      "en" : "Testing Algorithm"
+    },
+    "subClasses" : [ "118" ],
+    "attributes" : [ "external" ],
+    "id" : "149",
+    "superClasses" : [ "36" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/RemoveOutlier",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Removes outliers from a dataset."
+    },
+    "label" : {
+      "IRI-based" : "RemoveOutlier",
+      "en" : "Remove Outlier"
+    },
+    "attributes" : [ "external" ],
+    "id" : "156",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/SVMTesting",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Tests a support vector machine classifier."
+    },
+    "label" : {
+      "IRI-based" : "SVMTesting",
+      "en" : "SVMTesting"
+    },
+    "attributes" : [ "external" ],
+    "id" : "163",
+    "superClasses" : [ "118" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Spss",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Table stored in the binary format of IBM SPSS Statistics."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "sav",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "sav",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/x-spss-sav",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/x-spss-sav",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Spss",
+      "en" : "SPSS data file"
+    },
+    "attributes" : [ "external" ],
+    "id" : "167",
+    "superClasses" : [ "21" ]
+  }, {
+    "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel",
+    "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassificationModel"
+    },
+    "subClasses" : [ "34", "173" ],
+    "attributes" : [ "external" ],
+    "id" : "171",
+    "superClasses" : [ "172" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/RF",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Trains a random forest classifier."
+    },
+    "label" : {
+      "IRI-based" : "RF",
+      "en" : "RF"
+    },
+    "attributes" : [ "external" ],
+    "id" : "92",
+    "superClasses" : [ "76" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/SVM",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Trains a support vector machine classifier."
+    },
+    "label" : {
+      "IRI-based" : "SVM",
+      "en" : "SVM"
+    },
+    "attributes" : [ "external" ],
+    "id" : "174",
+    "superClasses" : [ "76" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/DataCollection",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Connects to data sources and gathers the data required for analysis."
+    },
+    "label" : {
+      "IRI-based" : "DataCollection",
+      "en" : "Data Collection"
+    },
+    "subClasses" : [ "141" ],
+    "attributes" : [ "external" ],
+    "id" : "15",
+    "superClasses" : [ "7" ]
+  }, {
+    "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel",
+    "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DiscriminativeModel"
+    },
+    "subClasses" : [ "30" ],
+    "attributes" : [ "external" ],
+    "id" : "173",
+    "superClasses" : [ "171" ]
+  }, {
+    "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model",
+    "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DM-Model"
+    },
+    "subClasses" : [ "172" ],
+    "attributes" : [ "external" ],
+    "id" : "182"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/RDF",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "RDF graph serialised in any syntax (Turtle, RDF/XML, JSON-LD...)."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "nt",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "ttl",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "nt",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "rdf",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "jsonld",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "jsonld",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "ttl",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "rdf",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "text/turtle",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "text/turtle",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "RDF",
+      "en" : "RDF",
+      "undefined" : "RDF"
+    },
+    "subClasses" : [ "187" ],
+    "attributes" : [ "external" ],
+    "id" : "111",
+    "superClasses" : [ "51" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Png",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Raster image in PNG format."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "png",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "png",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "image/png",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "image/png",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Png",
+      "en" : "PNG image"
+    },
+    "attributes" : [ "external" ],
+    "id" : "113",
+    "superClasses" : [ "59" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Rar",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "RAR compressed file."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "rar",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "rar",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/vnd.rar",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/vnd.rar",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Rar",
+      "en" : "Rar",
+      "undefined" : "RAR"
+    },
+    "attributes" : [ "external" ],
+    "id" : "61",
+    "superClasses" : [ "45" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Xml",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Document encoded in XML."
+    },
+    "annotations" : {
+      "mayBeReadAs" : [ {
+        "identifier" : "mayBeReadAs",
+        "language" : "undefined",
+        "value" : "https://w3id.org/BIGOWLData/Owl",
+        "type" : "iri"
+      }, {
+        "identifier" : "mayBeReadAs",
+        "language" : "undefined",
+        "value" : "https://w3id.org/BIGOWLData/Owl",
+        "type" : "iri"
+      } ],
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "xml",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "xml",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/xml",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/xml",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Xml",
+      "en" : "XML"
+    },
+    "subClasses" : [ "87" ],
+    "attributes" : [ "external" ],
+    "id" : "88",
+    "superClasses" : [ "51" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/ClassificationMetric",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Table with the metrics of a classification model (accuracy, precision, recall, F1...)."
+    },
+    "label" : {
+      "IRI-based" : "ClassificationMetric",
+      "en" : "Classification Metric"
+    },
+    "attributes" : [ "external" ],
+    "id" : "194",
+    "superClasses" : [ "21" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Pickle",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Trained model serialised with Python pickle. Loading a pickle runs code: accept it only from a trusted source."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "pkl",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "pickle",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "pkl",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "pickle",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/octet-stream",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/octet-stream",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Pickle",
+      "en" : "Pickled model"
+    },
+    "attributes" : [ "external" ],
+    "id" : "116",
+    "superClasses" : [ "67" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/Implementation",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Software that implements a component."
+    },
+    "label" : {
+      "IRI-based" : "Implementation",
+      "en" : "Implementation"
+    },
+    "attributes" : [ "external" ],
+    "id" : "42"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/GeoRaster",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Raster with spatial reference, such as GeoTIFF or JPEG 2000."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "tiff",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "tiff",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "jp2",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "tif",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "tif",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "jp2",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "image/tiff",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "image/tiff",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "GeoRaster",
+      "en" : "Georeferenced raster"
+    },
+    "attributes" : [ "external" ],
+    "id" : "112",
+    "superClasses" : [ "59" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLProblems/Problem",
+    "baseIri" : "https://w3id.org/BIGOWLProblems",
+    "instances" : 0,
+    "description" : {
+      "en" : "Problem that an algorithm solves."
+    },
+    "label" : {
+      "IRI-based" : "Problem",
+      "en" : "Problem"
+    },
+    "attributes" : [ "external" ],
+    "id" : "126"
+  }, {
+    "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel",
+    "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "PredictiveModel"
+    },
+    "subClasses" : [ "171" ],
+    "attributes" : [ "external" ],
+    "id" : "172",
+    "superClasses" : [ "182" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/StructuredType",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Composite data types with internal structure (e.g., File, Folder, List...)."
+    },
+    "label" : {
+      "IRI-based" : "StructuredType",
+      "en" : "Structured Type"
+    },
+    "individuals" : [ {
+      "iri" : "https://w3id.org/BIGOWLData/Folder",
+      "baseIri" : "https://w3id.org/BIGOWLData",
+      "labels" : {
+        "IRI-based" : "Folder"
+      }
+    }, {
+      "iri" : "https://w3id.org/BIGOWLData/File",
+      "baseIri" : "https://w3id.org/BIGOWLData",
+      "labels" : {
+        "IRI-based" : "File"
+      }
+    }, {
+      "iri" : "https://w3id.org/BIGOWLData/List",
+      "baseIri" : "https://w3id.org/BIGOWLData",
+      "labels" : {
+        "IRI-based" : "List"
+      }
+    }, {
+      "iri" : "https://w3id.org/BIGOWLData/InputColumn",
+      "baseIri" : "https://w3id.org/BIGOWLData",
+      "labels" : {
+        "IRI-based" : "InputColumn"
+      }
+    } ],
+    "attributes" : [ "external" ],
+    "id" : "225",
+    "superClasses" : [ "223" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Column",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Column of a tabular dataset."
+    },
+    "label" : {
+      "IRI-based" : "Column",
+      "en" : "Column"
+    },
+    "attributes" : [ "external" ],
+    "id" : "25"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/WebService",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Calls a remote service through its API."
+    },
+    "label" : {
+      "IRI-based" : "WebService",
+      "en" : "Web Service"
+    },
+    "attributes" : [ "external" ],
+    "id" : "229",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm",
+    "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ClassificationModelingAlgorithm"
+    },
+    "subClasses" : [ "174", "235", "236", "75", "92" ],
+    "attributes" : [ "external" ],
+    "id" : "76",
+    "superClasses" : [ "160" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "84",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/KNNTesting",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Tests a k-nearest neighbours classifier."
+    },
+    "label" : {
+      "IRI-based" : "KNNTesting",
+      "en" : "KNNTesting"
+    },
+    "attributes" : [ "external" ],
+    "id" : "208",
+    "superClasses" : [ "118" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "129",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Row",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Row of a tabular dataset."
+    },
+    "label" : {
+      "IRI-based" : "Row",
+      "en" : "Row"
+    },
+    "attributes" : [ "external" ],
+    "id" : "202"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "169",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Onnx",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Trained model in the Open Neural Network Exchange format."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "onnx",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "onnx",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/octet-stream",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/octet-stream",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Onnx",
+      "en" : "ONNX model"
+    },
+    "attributes" : [ "external" ],
+    "id" : "115",
+    "superClasses" : [ "67" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#int",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "74",
+    "label" : {
+      "IRI-based" : "int"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#int",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "137",
+    "label" : {
+      "IRI-based" : "int"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#int",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "166",
+    "label" : {
+      "IRI-based" : "int"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#int",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "133",
+    "label" : {
+      "IRI-based" : "int"
+    }
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/DataAnalysing",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Performs the main algorithmic function of the data analysis."
+    },
+    "label" : {
+      "IRI-based" : "DataAnalysing",
+      "en" : "Data Analysing"
+    },
+    "subClasses" : [ "52" ],
+    "attributes" : [ "external" ],
+    "id" : "13",
+    "superClasses" : [ "7" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "242",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "22",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "123",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "244",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Data",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Annotates the data flowing through the workflow."
+    },
+    "label" : {
+      "IRI-based" : "Data",
+      "en" : "Data"
+    },
+    "subClasses" : [ "94", "96", "44", "47", "49", "51", "55", "59", "61", "63", "65" ],
+    "attributes" : [ "external" ],
+    "id" : "45"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Predicts with a network that combines convolutional and LSTM layers."
+    },
+    "label" : {
+      "IRI-based" : "ConvNetLSTMPredict",
+      "en" : "Conv Net LSTMPredict"
+    },
+    "attributes" : [ "external" ],
+    "id" : "217",
+    "superClasses" : [ "86" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Csv",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Table stored as delimiter-separated plain text."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "csv",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "csv",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "tsv",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "tsv",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "text/csv",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "text/csv",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Csv",
+      "en" : "CSV"
+    },
+    "attributes" : [ "external" ],
+    "id" : "109",
+    "superClasses" : [ "21", "51" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/DataMining",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Extracts patterns from the data."
+    },
+    "label" : {
+      "IRI-based" : "DataMining",
+      "en" : "Data Mining"
+    },
+    "attributes" : [ "external" ],
+    "id" : "53",
+    "superClasses" : [ "52" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#int",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "31",
+    "label" : {
+      "IRI-based" : "int"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "253",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel",
+    "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DiscriminantFunctionModel"
+    },
+    "subClasses" : [ "33" ],
+    "attributes" : [ "external" ],
+    "id" : "34",
+    "superClasses" : [ "171" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "256",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/PrimitiveType",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Basic atomic data types representing single values (e.g., Integer, Double, Boolean...)."
+    },
+    "label" : {
+      "IRI-based" : "PrimitiveType",
+      "en" : "Primitive Type"
+    },
+    "individuals" : [ {
+      "iri" : "https://w3id.org/BIGOWLData/Date",
+      "baseIri" : "https://w3id.org/BIGOWLData",
+      "labels" : {
+        "IRI-based" : "Date"
+      }
+    }, {
+      "iri" : "https://w3id.org/BIGOWLData/Float",
+      "baseIri" : "https://w3id.org/BIGOWLData",
+      "labels" : {
+        "IRI-based" : "Float"
+      }
+    }, {
+      "iri" : "https://w3id.org/BIGOWLData/Timestamp",
+      "baseIri" : "https://w3id.org/BIGOWLData",
+      "labels" : {
+        "IRI-based" : "Timestamp"
+      }
+    }, {
+      "iri" : "https://w3id.org/BIGOWLData/Integer",
+      "baseIri" : "https://w3id.org/BIGOWLData",
+      "labels" : {
+        "IRI-based" : "Integer"
+      }
+    }, {
+      "iri" : "https://w3id.org/BIGOWLData/Double",
+      "baseIri" : "https://w3id.org/BIGOWLData",
+      "labels" : {
+        "IRI-based" : "Double"
+      }
+    }, {
+      "iri" : "https://w3id.org/BIGOWLData/Boolean",
+      "baseIri" : "https://w3id.org/BIGOWLData",
+      "labels" : {
+        "IRI-based" : "Boolean"
+      }
+    }, {
+      "iri" : "https://w3id.org/BIGOWLData/String",
+      "baseIri" : "https://w3id.org/BIGOWLData",
+      "labels" : {
+        "IRI-based" : "String"
+      }
+    } ],
+    "attributes" : [ "external" ],
+    "id" : "222",
+    "superClasses" : [ "223" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#int",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "252",
+    "label" : {
+      "IRI-based" : "int"
+    }
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Analyses data."
+    },
+    "label" : {
+      "IRI-based" : "DataAnalysingAlgorithm",
+      "en" : "Data Analysing Algorithm"
+    },
+    "subClasses" : [ "36" ],
+    "attributes" : [ "external" ],
+    "id" : "37",
+    "superClasses" : [ "97" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "200",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "28",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#int",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "140",
+    "label" : {
+      "IRI-based" : "int"
+    }
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/Port",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Named input or output of a component."
+    },
+    "label" : {
+      "IRI-based" : "Port",
+      "en" : "Port"
+    },
+    "subClasses" : [ "1", "4" ],
+    "attributes" : [ "external" ],
+    "id" : "2"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "261",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#int",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "262",
+    "label" : {
+      "IRI-based" : "int"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "260",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "instances" : 0,
+    "union" : [ "7", "39" ],
+    "attributes" : [ "union", "anonymous" ],
+    "id" : "147"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/DataCollectionAlgorithm",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Obtains the data that the workflow uses."
+    },
+    "label" : {
+      "IRI-based" : "DataCollectionAlgorithm",
+      "en" : "Data Collection Algorithm"
+    },
+    "attributes" : [ "external" ],
+    "id" : "180",
+    "superClasses" : [ "97" ]
+  }, {
+    "instances" : 0,
+    "union" : [ "7", "39" ],
+    "attributes" : [ "union", "anonymous" ],
+    "id" : "264"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#int",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "148",
+    "label" : {
+      "IRI-based" : "int"
+    }
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/HTML",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Web page."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "html",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "html",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "text/html",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "text/html",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "HTML",
+      "en" : "HTML",
+      "undefined" : "HTML"
+    },
+    "attributes" : [ "external" ],
+    "id" : "108",
+    "superClasses" : [ "51" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/Component",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Represents each processing step in the analytic workflow; it encapsulates a concrete functionality with its parameters and I/O"
+    },
+    "label" : {
+      "IRI-based" : "Component",
+      "en" : "Component"
+    },
+    "subClasses" : [ "6", "9", "11", "13", "15" ],
+    "attributes" : [ "external" ],
+    "id" : "7"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/DTCTesting",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Tests a decision tree classifier."
+    },
+    "label" : {
+      "IRI-based" : "DTCTesting",
+      "en" : "DTCTesting"
+    },
+    "attributes" : [ "external" ],
+    "id" : "212",
+    "superClasses" : [ "118" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/DataProcessing",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Cleans, curates, fuses, and consolidates data prior to the analytic stage."
+    },
+    "label" : {
+      "IRI-based" : "DataProcessing",
+      "en" : "Data Processing"
+    },
+    "subClasses" : [ "17", "231", "156", "229" ],
+    "attributes" : [ "external" ],
+    "id" : "6",
+    "superClasses" : [ "7" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/OutputPort",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Output of a component."
+    },
+    "label" : {
+      "IRI-based" : "OutputPort",
+      "en" : "Output port"
+    },
+    "attributes" : [ "external" ],
+    "id" : "4",
+    "superClasses" : [ "2" ]
+  }, {
+    "iri" : "http://www.opmw.org/ontology/WorkflowTemplate",
+    "baseIri" : "http://www.opmw.org/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "WorkflowTemplate"
+    },
+    "attributes" : [ "external" ],
+    "id" : "135"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "227",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "269",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#int",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "107",
+    "label" : {
+      "IRI-based" : "int"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "143",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Predicts the class of new data with a trained classifier."
+    },
+    "label" : {
+      "IRI-based" : "ClassificationPredictingAlgorithm",
+      "en" : "Classification Predicting Algorithm"
+    },
+    "subClasses" : [ "121", "215", "217", "89", "220" ],
+    "attributes" : [ "external" ],
+    "id" : "86",
+    "superClasses" : [ "85" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "246",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "272",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "198",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "271",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "103",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "273",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Fastq",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Nucleotide sequences with their quality scores."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "fq",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "fq",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "fastq",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "fastq",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "text/plain",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "text/plain",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Fastq",
+      "en" : "Fastq",
+      "undefined" : "Fastq"
+    },
+    "attributes" : [ "external" ],
+    "id" : "47",
+    "superClasses" : [ "45" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/DataSink",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Final step in the data flow; stores and/or visualizes analysis results."
+    },
+    "label" : {
+      "IRI-based" : "DataSink",
+      "en" : "Data Sink"
+    },
+    "attributes" : [ "external" ],
+    "id" : "9",
+    "superClasses" : [ "7" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Cell",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Cell of a tabular dataset, at the crossing of a row and a column."
+    },
+    "label" : {
+      "IRI-based" : "Cell",
+      "en" : "Cell"
+    },
+    "attributes" : [ "external" ],
+    "id" : "26"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/DataType",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Classify the data used/produced; distinguish between Primitive data types and Structured data types."
+    },
+    "label" : {
+      "IRI-based" : "DataType",
+      "en" : "Data Type"
+    },
+    "subClasses" : [ "222", "225" ],
+    "attributes" : [ "external" ],
+    "id" : "223"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "100",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "258",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "275",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "287",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "127",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "154",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/DataFlowAlgorithm",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Controls how the data move through the workflow."
+    },
+    "label" : {
+      "IRI-based" : "DataFlowAlgorithm",
+      "en" : "Data Flow Algorithm"
+    },
+    "attributes" : [ "external" ],
+    "id" : "158",
+    "superClasses" : [ "97" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "71",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#int",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "248",
+    "label" : {
+      "IRI-based" : "int"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "268",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Xlsx",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Table stored as an Office Open XML spreadsheet. It is not plain text: a component that parses CSV cannot read it."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "xlsx",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "xlsx",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Xlsx",
+      "en" : "Excel workbook"
+    },
+    "attributes" : [ "external" ],
+    "id" : "191",
+    "superClasses" : [ "21" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/RFTesting",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Tests a random forest classifier."
+    },
+    "label" : {
+      "IRI-based" : "RFTesting",
+      "en" : "RFTesting"
+    },
+    "attributes" : [ "external" ],
+    "id" : "205",
+    "superClasses" : [ "118" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/RFPredict",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Predicts with a random forest classifier."
+    },
+    "label" : {
+      "IRI-based" : "RFPredict",
+      "en" : "RFPredict"
+    },
+    "attributes" : [ "external" ],
+    "id" : "215",
+    "superClasses" : [ "86" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Measures how well a classifier works."
+    },
+    "label" : {
+      "IRI-based" : "ClassificationTestingAlgorithm",
+      "en" : "Classification Testing Algorithm"
+    },
+    "subClasses" : [ "205", "163", "208", "212", "117" ],
+    "attributes" : [ "external" ],
+    "id" : "118",
+    "superClasses" : [ "149" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/SplitShuffle",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Splits a dataset into parts after shuffling it."
+    },
+    "label" : {
+      "IRI-based" : "SplitShuffle",
+      "en" : "Split Shuffle"
+    },
+    "attributes" : [ "external" ],
+    "id" : "178",
+    "superClasses" : [ "17" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/TabularDataSet",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Data arranged in rows and columns, whatever its format. Use Csv, Xlsx or Spss when the format matters to the component that reads it."
+    },
+    "label" : {
+      "IRI-based" : "TabularDataSet",
+      "en" : "Tabular Data Set",
+      "undefined" : "Tabular Dataset"
+    },
+    "subClasses" : [ "191", "167", "194", "109" ],
+    "attributes" : [ "external" ],
+    "id" : "21",
+    "superClasses" : [ "44" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Map",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Cartographic representation of an area."
+    },
+    "label" : {
+      "IRI-based" : "Map",
+      "en" : "Map",
+      "undefined" : "Map"
+    },
+    "attributes" : [ "external" ],
+    "id" : "49",
+    "superClasses" : [ "45" ]
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "278",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "120",
+    "label" : {
+      "undefined" : "Thing"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "234",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "286",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "40",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "151",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "176",
+    "label" : {
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm",
+    "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ModelingAlgorithm"
+    },
+    "subClasses" : [ "76" ],
+    "attributes" : [ "external" ],
+    "id" : "160",
+    "superClasses" : [ "36" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/Split",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Splits a dataset into parts."
+    },
+    "label" : {
+      "IRI-based" : "Split",
+      "en" : "Split"
+    },
+    "subClasses" : [ "178" ],
+    "attributes" : [ "external" ],
+    "id" : "17",
+    "superClasses" : [ "6" ]
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "70",
+    "label" : {
+      "undefined" : "Thing"
+    }
+  }, {
+    "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter",
+    "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Parameter"
+    },
+    "attributes" : [ "external" ],
+    "id" : "102"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/Algorithm",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Covers algorithms used to solve Problems"
+    },
+    "label" : {
+      "IRI-based" : "Algorithm",
+      "en" : "Algorithm"
+    },
+    "subClasses" : [ "180", "80", "184", "37", "158" ],
+    "attributes" : [ "external" ],
+    "id" : "97"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Owl",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "OWL ontology serialised in any RDF syntax."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "owl",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "owl",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/rdf+xml",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/rdf+xml",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Owl",
+      "en" : "OWL ontology file"
+    },
+    "attributes" : [ "external" ],
+    "id" : "187",
+    "superClasses" : [ "111" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Trains a network that combines convolutional and LSTM layers."
+    },
+    "label" : {
+      "IRI-based" : "ConvNetLSTM",
+      "en" : "Conv Net LSTM"
+    },
+    "attributes" : [ "external" ],
+    "id" : "236",
+    "superClasses" : [ "76" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/KNN",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Trains a k-nearest neighbours classifier."
+    },
+    "label" : {
+      "IRI-based" : "KNN",
+      "en" : "KNN"
+    },
+    "attributes" : [ "external" ],
+    "id" : "235",
+    "superClasses" : [ "76" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "302",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel",
+    "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "KNearestNeighborModel"
+    },
+    "attributes" : [ "external" ],
+    "id" : "30",
+    "superClasses" : [ "173" ]
+  }, {
+    "instances" : 0,
+    "union" : [ "42", "7" ],
+    "attributes" : [ "union", "anonymous" ],
+    "id" : "301"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "19",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm",
+    "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "MachineLearningAlgorithm"
+    },
+    "subClasses" : [ "160", "85", "149" ],
+    "attributes" : [ "external" ],
+    "id" : "36",
+    "superClasses" : [ "37" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#int",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "298",
+    "label" : {
+      "IRI-based" : "int"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#int",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "284",
+    "label" : {
+      "IRI-based" : "int"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "305",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/DTCPredict",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Predicts with a decision tree classifier."
+    },
+    "label" : {
+      "IRI-based" : "DTCPredict",
+      "en" : "DTCPredict"
+    },
+    "attributes" : [ "external" ],
+    "id" : "220",
+    "superClasses" : [ "86" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "186",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "instances" : 0,
+    "union" : [ "7", "39" ],
+    "attributes" : [ "union", "anonymous" ],
+    "id" : "317"
+  }, {
+    "instances" : 0,
+    "union" : [ "7", "39" ],
+    "attributes" : [ "union", "anonymous" ],
+    "id" : "210"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "82",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "105",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "318",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "145",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "304",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "255",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Zip",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "ZIP compressed file."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "zip",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "zip",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/zip",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/zip",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Zip",
+      "en" : "Zip"
+    },
+    "subClasses" : [ "131" ],
+    "attributes" : [ "external" ],
+    "id" : "96",
+    "superClasses" : [ "45" ]
+  }, {
+    "instances" : 0,
+    "union" : [ "7", "39" ],
+    "attributes" : [ "union", "anonymous" ],
+    "id" : "280"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/NumpyArray",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Numeric array serialised by NumPy."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "npy",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "npy",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/octet-stream",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/octet-stream",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "NumpyArray",
+      "en" : "NumPy array"
+    },
+    "attributes" : [ "external" ],
+    "id" : "66",
+    "superClasses" : [ "55" ]
+  }, {
+    "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NeuralNetworkModel",
+    "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "NeuralNetworkModel"
+    },
+    "attributes" : [ "external" ],
+    "id" : "33",
+    "superClasses" : [ "34" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/Json",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "instances" : 0,
+    "description" : {
+      "en" : "Document encoded in JSON."
+    },
+    "annotations" : {
+      "typicalFileExtension" : [ {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "json",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalFileExtension",
+        "language" : "undefined",
+        "value" : "json",
+        "type" : "label"
+      } ],
+      "typicalMediaType" : [ {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/json",
+        "type" : "label"
+      }, {
+        "identifier" : "typicalMediaType",
+        "language" : "undefined",
+        "value" : "application/json",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Json",
+      "en" : "Json",
+      "undefined" : "JSON"
+    },
+    "subClasses" : [ "138" ],
+    "attributes" : [ "external" ],
+    "id" : "110",
+    "superClasses" : [ "51" ]
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/Connection",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Link from an output port of a task to an input port of another task."
+    },
+    "label" : {
+      "IRI-based" : "Connection",
+      "en" : "Connection"
+    },
+    "attributes" : [ "external" ],
+    "id" : "78"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/DataSinkAlgorithm",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "instances" : 0,
+    "description" : {
+      "en" : "Stores or displays the results."
+    },
+    "label" : {
+      "IRI-based" : "DataSinkAlgorithm",
+      "en" : "Data Sink Algorithm"
+    },
+    "attributes" : [ "external" ],
+    "id" : "184",
+    "superClasses" : [ "97" ]
+  }, {
+    "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass",
+    "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DataSetClass"
+    },
+    "subClasses" : [ "21" ],
+    "attributes" : [ "external" ],
+    "id" : "44",
+    "superClasses" : [ "45" ]
+  }, {
+    "iri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow",
+    "baseIri" : "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Workflow"
+    },
+    "attributes" : [ "external" ],
+    "id" : "57"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/DataTransform",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "instances" : 0,
+    "description" : {
+      "en" : "Changes the structure or the format of the data."
+    },
+    "label" : {
+      "IRI-based" : "DataTransform",
+      "en" : "Data Transform"
+    },
+    "attributes" : [ "external" ],
+    "id" : "231",
+    "superClasses" : [ "6" ]
+  } ],
+  "property" : [ {
+    "id" : "0",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "3",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "5",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "8",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "10",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "12",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "14",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "16",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "18",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "20",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "24",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "27",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "29",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "32",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "35",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "38",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "41",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "43",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "46",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "48",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "50",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "54",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "56",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "58",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "60",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "62",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "64",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "69",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "72",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "73",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "77",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "81",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "83",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "90",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "91",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "93",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "95",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "99",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "101",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "104",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "106",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "119",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "122",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "124",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "125",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "128",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "130",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "132",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "134",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "136",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "139",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "142",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "144",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "146",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "150",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "152",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "153",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "155",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "157",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "159",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "161",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "162",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "164",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "165",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "168",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "170",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "175",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "177",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "179",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "181",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "183",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "185",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "188",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "189",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "190",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "192",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "193",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "195",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "196",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "197",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "199",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "201",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "203",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "204",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "206",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "207",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "209",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "211",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "213",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "214",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "216",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "218",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "219",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "221",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "224",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "226",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "228",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "230",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "232",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "233",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "237",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "238",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "239",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "240",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "241",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "243",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "245",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "247",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "249",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "250",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "251",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "254",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "257",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "259",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "263",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "265",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "266",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "267",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "270",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "274",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "276",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "277",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "279",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "281",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "282",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "283",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "285",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "288",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "289",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "290",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "291",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "292",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "293",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "294",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "295",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "296",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "297",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "299",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "300",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "303",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "306",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "307",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "308",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "309",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "310",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "311",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "312",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "313",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "314",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "315",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "316",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "319",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "320",
+    "type" : "owl:disjointWith"
+  }, {
+    "id" : "321",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "322",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "323",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "324",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "325",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "326",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "327",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "328",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "329",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "330",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "331",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "332",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "333",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "334",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "335",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "336",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "337",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "338",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "339",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "340",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "341",
+    "type" : "rdfs:SubClassOf"
+  } ],
+  "propertyAttribute" : [ {
+    "range" : "2",
+    "domain" : "1",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "0"
+  }, {
+    "range" : "2",
+    "domain" : "4",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "3"
+  }, {
+    "range" : "7",
+    "domain" : "6",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "5"
+  }, {
+    "range" : "7",
+    "domain" : "9",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "8"
+  }, {
+    "range" : "7",
+    "domain" : "11",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "10"
+  }, {
+    "range" : "7",
+    "domain" : "13",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "12"
+  }, {
+    "range" : "7",
+    "domain" : "15",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "14"
+  }, {
+    "range" : "6",
+    "domain" : "17",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "16"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/workflow",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "19",
+    "label" : {
+      "IRI-based" : "workflow",
+      "en" : "workflow"
+    },
+    "domain" : "7",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "18"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/mapping",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "22",
+    "label" : {
+      "IRI-based" : "mapping",
+      "en" : "mapping"
+    },
+    "domain" : "21",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "20"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/hasCellInColumn",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "26",
+    "label" : {
+      "IRI-based" : "hasCellInColumn",
+      "en" : "has cell in column"
+    },
+    "domain" : "25",
+    "attributes" : [ "external", "object" ],
+    "id" : "24"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/isLabel",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "28",
+    "label" : {
+      "IRI-based" : "isLabel",
+      "en" : "is label"
+    },
+    "domain" : "25",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "27"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/leaf_size",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "31",
+    "label" : {
+      "IRI-based" : "leaf_size",
+      "en" : "leaf size"
+    },
+    "domain" : "30",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "29"
+  }, {
+    "range" : "34",
+    "domain" : "33",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "32"
+  }, {
+    "range" : "37",
+    "domain" : "36",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "35"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/startedAt",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "40",
+    "label" : {
+      "IRI-based" : "startedAt",
+      "en" : "started at"
+    },
+    "domain" : "39",
+    "comment" : {
+      "undefined" : "The time at which an activity started. See also prov:endedAtTime.\n\nhttp://www.w3.org/ns/prov#startedAtTime"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "38"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/hasImplementation",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "42",
+    "label" : {
+      "IRI-based" : "hasImplementation",
+      "en" : "has implementation"
+    },
+    "domain" : "7",
+    "attributes" : [ "external", "object" ],
+    "id" : "41"
+  }, {
+    "range" : "45",
+    "domain" : "44",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "43"
+  }, {
+    "range" : "45",
+    "domain" : "47",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "46"
+  }, {
+    "range" : "45",
+    "domain" : "49",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "48"
+  }, {
+    "range" : "45",
+    "domain" : "51",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "50"
+  }, {
+    "range" : "45",
+    "domain" : "55",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "54"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/hasTask",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "39",
+    "description" : {
+      "en" : "Task that belongs to the workflow."
+    },
+    "label" : {
+      "IRI-based" : "hasTask",
+      "en" : "has task"
+    },
+    "domain" : "57",
+    "attributes" : [ "external", "object" ],
+    "id" : "56"
+  }, {
+    "range" : "45",
+    "domain" : "59",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "58"
+  }, {
+    "range" : "45",
+    "domain" : "61",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "60"
+  }, {
+    "range" : "45",
+    "domain" : "63",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "62"
+  }, {
+    "range" : "45",
+    "domain" : "65",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "64"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/represents",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "71",
+    "label" : {
+      "IRI-based" : "represents",
+      "en" : "represents"
+    },
+    "domain" : "70",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "69"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/hasComponent",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "7",
+    "description" : {
+      "en" : "Component that the task runs."
+    },
+    "label" : {
+      "IRI-based" : "hasComponent",
+      "en" : "has component"
+    },
+    "domain" : "39",
+    "attributes" : [ "external", "object" ],
+    "id" : "72"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/numberOfColumns",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "74",
+    "label" : {
+      "IRI-based" : "numberOfColumns",
+      "en" : "number of columns"
+    },
+    "domain" : "21",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "73"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/toPort",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "1",
+    "description" : {
+      "en" : "Input port that receives the data."
+    },
+    "label" : {
+      "IRI-based" : "toPort",
+      "en" : "to port"
+    },
+    "domain" : "78",
+    "attributes" : [ "external", "functional", "object" ],
+    "id" : "77"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/algorithm",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "82",
+    "label" : {
+      "IRI-based" : "algorithm",
+      "en" : "algorithm"
+    },
+    "domain" : "30",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "81"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/quoting",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "84",
+    "label" : {
+      "IRI-based" : "quoting",
+      "en" : "quoting"
+    },
+    "domain" : "21",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "83"
+  }, {
+    "range" : "13",
+    "domain" : "52",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "90"
+  }, {
+    "range" : "76",
+    "domain" : "92",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "91"
+  }, {
+    "range" : "45",
+    "domain" : "94",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "93"
+  }, {
+    "range" : "45",
+    "domain" : "96",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "95"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/classNameSerialized",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "100",
+    "label" : {
+      "IRI-based" : "classNameSerialized",
+      "en" : "class name serialized"
+    },
+    "domain" : "23",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "99"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/hasDefaultValue",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "103",
+    "description" : {
+      "en" : "Value used when the task gives none."
+    },
+    "label" : {
+      "IRI-based" : "hasDefaultValue",
+      "en" : "has default value"
+    },
+    "domain" : "102",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "101"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/commentChar",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "105",
+    "label" : {
+      "IRI-based" : "commentChar",
+      "en" : "comment char"
+    },
+    "domain" : "21",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "104"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/numTask",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "107",
+    "label" : {
+      "IRI-based" : "numTask",
+      "en" : "num task"
+    },
+    "domain" : "57",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "106"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/portDataClass",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "120",
+    "description" : {
+      "en" : "Subclass of BIGOWLData/Data that the port accepts or produces. The value is the class itself, not an instance."
+    },
+    "label" : {
+      "IRI-based" : "portDataClass",
+      "en" : "port data class"
+    },
+    "domain" : "2",
+    "attributes" : [ "external", "object" ],
+    "id" : "119"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/n_jobs",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "123",
+    "label" : {
+      "IRI-based" : "n_jobs",
+      "en" : "n jobs"
+    },
+    "domain" : "30",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "122"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/fromPort",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "4",
+    "description" : {
+      "en" : "Output port that produces the data."
+    },
+    "label" : {
+      "IRI-based" : "fromPort",
+      "en" : "from port"
+    },
+    "domain" : "78",
+    "attributes" : [ "external", "functional", "object" ],
+    "id" : "124"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLProblems/hasFeature",
+    "baseIri" : "https://w3id.org/BIGOWLProblems",
+    "range" : "127",
+    "label" : {
+      "IRI-based" : "hasFeature",
+      "en" : "has feature"
+    },
+    "domain" : "126",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "125"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/quoteChar",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "129",
+    "label" : {
+      "IRI-based" : "quoteChar",
+      "en" : "quote char"
+    },
+    "domain" : "21",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "128"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/isAVersionOf",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "7",
+    "label" : {
+      "IRI-based" : "isAVersionOf",
+      "en" : "is aversion of"
+    },
+    "domain" : "7",
+    "attributes" : [ "external", "object" ],
+    "id" : "130"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/numberOfLines",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "133",
+    "label" : {
+      "IRI-based" : "numberOfLines",
+      "en" : "number of lines"
+    },
+    "domain" : "21",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "132"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/correspondsToTemplate",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "135",
+    "label" : {
+      "IRI-based" : "correspondsToTemplate",
+      "en" : "corresponds to template"
+    },
+    "domain" : "57",
+    "attributes" : [ "external", "object" ],
+    "id" : "134"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/n_neighbors",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "137",
+    "label" : {
+      "IRI-based" : "n_neighbors",
+      "en" : "n neighbors"
+    },
+    "domain" : "30",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "136"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/hasRowPosition",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "140",
+    "label" : {
+      "IRI-based" : "hasRowPosition",
+      "en" : "has row position"
+    },
+    "domain" : "26",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "139"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/module",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "143",
+    "label" : {
+      "IRI-based" : "module",
+      "en" : "module"
+    },
+    "domain" : "42",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "142"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/doubleQuote",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "145",
+    "label" : {
+      "IRI-based" : "doubleQuote",
+      "en" : "double quote"
+    },
+    "domain" : "21",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "144"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/numberOfInputs",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "148",
+    "label" : {
+      "IRI-based" : "numberOfInputs",
+      "en" : "number of inputs"
+    },
+    "domain" : "147",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "146"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/allowedValue",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "151",
+    "description" : {
+      "en" : "Value that the parameter admits. When there is at least one, no other value is valid."
+    },
+    "label" : {
+      "IRI-based" : "allowedValue",
+      "en" : "allowed value"
+    },
+    "domain" : "102",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "150"
+  }, {
+    "range" : "110",
+    "domain" : "138",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "152"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/resource",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "154",
+    "label" : {
+      "IRI-based" : "resource",
+      "en" : "resource"
+    },
+    "domain" : "30",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "153"
+  }, {
+    "range" : "44",
+    "domain" : "21",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "155"
+  }, {
+    "range" : "97",
+    "domain" : "158",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "157"
+  }, {
+    "range" : "36",
+    "domain" : "160",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "159"
+  }, {
+    "range" : "36",
+    "domain" : "85",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "161"
+  }, {
+    "range" : "36",
+    "domain" : "149",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "162"
+  }, {
+    "range" : "96",
+    "domain" : "131",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "164"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/p",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "166",
+    "label" : {
+      "IRI-based" : "p",
+      "en" : "p"
+    },
+    "domain" : "30",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "165"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/pathTabularDataSet",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "169",
+    "label" : {
+      "IRI-based" : "pathTabularDataSet",
+      "en" : "path tabular data set"
+    },
+    "domain" : "21",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "168"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/wasLaunchedBy",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "68",
+    "label" : {
+      "IRI-based" : "wasLaunchedBy",
+      "en" : "was launched by"
+    },
+    "domain" : "57",
+    "attributes" : [ "external", "object" ],
+    "id" : "170"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/endedAt",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "176",
+    "label" : {
+      "IRI-based" : "endedAt",
+      "en" : "ended at"
+    },
+    "domain" : "39",
+    "comment" : {
+      "undefined" : "The time at which an activity ended. See also prov:startedAtTime.\nhttp://www.w3.org/ns/prov#endedAtTime"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "175"
+  }, {
+    "range" : "17",
+    "domain" : "178",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "177"
+  }, {
+    "range" : "97",
+    "domain" : "180",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "179"
+  }, {
+    "range" : "97",
+    "domain" : "80",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "181"
+  }, {
+    "range" : "97",
+    "domain" : "184",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "183"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/private",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "186",
+    "label" : {
+      "IRI-based" : "private",
+      "en" : "private"
+    },
+    "domain" : "102",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "185"
+  }, {
+    "range" : "97",
+    "domain" : "37",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "188"
+  }, {
+    "range" : "118",
+    "domain" : "117",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "189"
+  }, {
+    "range" : "21",
+    "domain" : "191",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "190"
+  }, {
+    "range" : "21",
+    "domain" : "167",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "192"
+  }, {
+    "range" : "21",
+    "domain" : "194",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "193"
+  }, {
+    "range" : "21",
+    "domain" : "109",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "195"
+  }, {
+    "range" : "160",
+    "domain" : "76",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "196"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/isCorrectWorkflow",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "198",
+    "description" : {
+      "en" : "Result of validating the workflow, for example with the SHACL shapes in docs/shapes."
+    },
+    "label" : {
+      "IRI-based" : "isCorrectWorkflow",
+      "en" : "is correct workflow"
+    },
+    "domain" : "57",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "197"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/hasHeader",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "200",
+    "label" : {
+      "IRI-based" : "hasHeader",
+      "en" : "has header"
+    },
+    "domain" : "21",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "199"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/hasCellInRow",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "26",
+    "label" : {
+      "IRI-based" : "hasCellInRow",
+      "en" : "has cell in row"
+    },
+    "domain" : "202",
+    "attributes" : [ "external", "object" ],
+    "id" : "201"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLAlgorithms/solves",
+    "baseIri" : "https://w3id.org/BIGOWLAlgorithms",
+    "range" : "126",
+    "label" : {
+      "IRI-based" : "solves",
+      "en" : "solves"
+    },
+    "domain" : "97",
+    "attributes" : [ "external", "object" ],
+    "id" : "203"
+  }, {
+    "range" : "118",
+    "domain" : "205",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "204"
+  }, {
+    "range" : "118",
+    "domain" : "163",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "206"
+  }, {
+    "range" : "118",
+    "domain" : "208",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "207"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/specifiesOutputClass",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "45",
+    "description" : {
+      "en" : "Data that the component or task produces. It does not tell outputs apart: use hasOutputPort when there are several."
+    },
+    "label" : {
+      "IRI-based" : "specifiesOutputClass",
+      "en" : "specifies output class"
+    },
+    "domain" : "210",
+    "attributes" : [ "external", "object" ],
+    "id" : "209"
+  }, {
+    "range" : "118",
+    "domain" : "212",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "211"
+  }, {
+    "range" : "86",
+    "domain" : "121",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "213"
+  }, {
+    "range" : "86",
+    "domain" : "215",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "214"
+  }, {
+    "range" : "86",
+    "domain" : "217",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "216"
+  }, {
+    "range" : "86",
+    "domain" : "89",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "218"
+  }, {
+    "range" : "86",
+    "domain" : "220",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "219"
+  }, {
+    "range" : "223",
+    "domain" : "222",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "221"
+  }, {
+    "range" : "223",
+    "domain" : "225",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "224"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/isRequiredPort",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "227",
+    "description" : {
+      "en" : "Whether the task needs data in this port to run."
+    },
+    "label" : {
+      "IRI-based" : "isRequiredPort",
+      "en" : "is required port"
+    },
+    "domain" : "2",
+    "attributes" : [ "datatype", "external", "functional" ],
+    "id" : "226"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/hasOutputPort",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "4",
+    "description" : {
+      "en" : "Output of the component."
+    },
+    "label" : {
+      "IRI-based" : "hasOutputPort",
+      "en" : "has output port"
+    },
+    "domain" : "7",
+    "attributes" : [ "external", "object" ],
+    "id" : "228"
+  }, {
+    "range" : "6",
+    "domain" : "231",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "230"
+  }, {
+    "range" : "6",
+    "domain" : "156",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "232"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/hasDocumentation",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "234",
+    "label" : {
+      "IRI-based" : "hasDocumentation",
+      "en" : "has documentation"
+    },
+    "domain" : "135",
+    "comment" : {
+      "undefined" : "Property that binds a workflow template to its documentation.\n\nhttp://www.opmw.org/ontology/hasDocumentation"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "233"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/carriesData",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "45",
+    "description" : {
+      "en" : "Actual data that travels through the connection. It is known once the origin task has finished, or before running when the file already exists."
+    },
+    "label" : {
+      "IRI-based" : "carriesData",
+      "en" : "carries data"
+    },
+    "domain" : "78",
+    "attributes" : [ "external", "object" ],
+    "id" : "237"
+  }, {
+    "range" : "6",
+    "domain" : "229",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "238"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/connectedTo",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "39",
+    "description" : {
+      "en" : "The output of the first task feeds the second one. Use Connection when the port matters."
+    },
+    "label" : {
+      "IRI-based" : "connectedTo",
+      "en" : "connected to"
+    },
+    "domain" : "39",
+    "attributes" : [ "external", "object" ],
+    "id" : "239"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/hasRow",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "202",
+    "label" : {
+      "IRI-based" : "hasRow",
+      "en" : "has row"
+    },
+    "domain" : "21",
+    "attributes" : [ "external", "object" ],
+    "id" : "240"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/fromTask",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "39",
+    "description" : {
+      "en" : "Task that produces the data."
+    },
+    "label" : {
+      "IRI-based" : "fromTask",
+      "en" : "from task"
+    },
+    "domain" : "78",
+    "attributes" : [ "external", "functional", "object" ],
+    "id" : "241"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/metric",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "242",
+    "label" : {
+      "IRI-based" : "metric",
+      "en" : "metric"
+    },
+    "domain" : "30",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "243"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/hasName",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "246",
+    "label" : {
+      "IRI-based" : "hasName",
+      "en" : "has name"
+    },
+    "domain" : "70",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "245"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/skiprows",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "248",
+    "label" : {
+      "IRI-based" : "skiprows",
+      "en" : "skiprows"
+    },
+    "domain" : "21",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "247"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/toTask",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "39",
+    "description" : {
+      "en" : "Task that receives the data."
+    },
+    "label" : {
+      "IRI-based" : "toTask",
+      "en" : "to task"
+    },
+    "domain" : "78",
+    "attributes" : [ "external", "functional", "object" ],
+    "id" : "249"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/hasDataType",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "223",
+    "label" : {
+      "IRI-based" : "hasDataType",
+      "en" : "has data type"
+    },
+    "domain" : "102",
+    "attributes" : [ "external", "object" ],
+    "id" : "250"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/hasPosition",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "252",
+    "label" : {
+      "IRI-based" : "hasPosition",
+      "en" : "has position"
+    },
+    "domain" : "25",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "251"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/escapeChar",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "255",
+    "label" : {
+      "IRI-based" : "escapeChar",
+      "en" : "escape char"
+    },
+    "domain" : "21",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "254"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/weights",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "258",
+    "label" : {
+      "IRI-based" : "weights",
+      "en" : "weights"
+    },
+    "domain" : "30",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "257"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/hasColumnName",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "260",
+    "label" : {
+      "IRI-based" : "hasColumnName",
+      "en" : "has column name"
+    },
+    "domain" : "25",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "259"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/lineDelimiter",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "256",
+    "label" : {
+      "IRI-based" : "lineDelimiter",
+      "en" : "line delimiter"
+    },
+    "domain" : "21",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "263"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/hasChannelOutput",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "23",
+    "label" : {
+      "IRI-based" : "hasChannelOutput",
+      "en" : "has channel output"
+    },
+    "domain" : "39",
+    "attributes" : [ "external", "object" ],
+    "id" : "265"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/metric_params",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "244",
+    "label" : {
+      "IRI-based" : "metric_params",
+      "en" : "metric params"
+    },
+    "domain" : "30",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "266"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/skipInitialSpace",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "268",
+    "label" : {
+      "IRI-based" : "skipInitialSpace",
+      "en" : "skip initial space"
+    },
+    "domain" : "21",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "267"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/implementationLanguage",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "271",
+    "label" : {
+      "IRI-based" : "implementationLanguage",
+      "en" : "implementation language"
+    },
+    "domain" : "42",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "270"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/strict",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "275",
+    "label" : {
+      "IRI-based" : "strict",
+      "en" : "strict"
+    },
+    "domain" : "21",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "274"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/fileFormat",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "261",
+    "description" : {
+      "en" : "Format of a concrete file, as free text. To declare what a component accepts, use a subclass of Data instead."
+    },
+    "label" : {
+      "IRI-based" : "fileFormat",
+      "en" : "file format"
+    },
+    "domain" : "45",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "276"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/minimumValue",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "278",
+    "description" : {
+      "en" : "Lowest number that the parameter admits."
+    },
+    "label" : {
+      "IRI-based" : "minimumValue",
+      "en" : "minimum value"
+    },
+    "domain" : "102",
+    "attributes" : [ "datatype", "external", "functional" ],
+    "id" : "277"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/hasParameter",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "102",
+    "label" : {
+      "IRI-based" : "hasParameter",
+      "en" : "has parameter"
+    },
+    "domain" : "280",
+    "attributes" : [ "external", "object" ],
+    "id" : "279"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/hasInputPort",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "1",
+    "description" : {
+      "en" : "Input of the component."
+    },
+    "label" : {
+      "IRI-based" : "hasInputPort",
+      "en" : "has input port"
+    },
+    "domain" : "7",
+    "attributes" : [ "external", "object" ],
+    "id" : "281"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/hasConnection",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "78",
+    "description" : {
+      "en" : "Connection that belongs to the workflow."
+    },
+    "label" : {
+      "IRI-based" : "hasConnection",
+      "en" : "has connection"
+    },
+    "domain" : "57",
+    "attributes" : [ "external", "object" ],
+    "id" : "282"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/numberOfOutputs",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "284",
+    "label" : {
+      "IRI-based" : "numberOfOutputs",
+      "en" : "number of outputs"
+    },
+    "domain" : "264",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "283"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/maximumValue",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "286",
+    "description" : {
+      "en" : "Highest number that the parameter admits."
+    },
+    "label" : {
+      "IRI-based" : "maximumValue",
+      "en" : "maximum value"
+    },
+    "domain" : "102",
+    "attributes" : [ "datatype", "external", "functional" ],
+    "id" : "285"
+  }, {
+    "range" : "80",
+    "domain" : "79",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "288"
+  }, {
+    "range" : "85",
+    "domain" : "86",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "289"
+  }, {
+    "range" : "51",
+    "domain" : "88",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "290"
+  }, {
+    "range" : "51",
+    "domain" : "108",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "291"
+  }, {
+    "range" : "55",
+    "domain" : "67",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "292"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/isObligatory",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "269",
+    "description" : {
+      "en" : "Whether the parameter needs a value to run the component."
+    },
+    "label" : {
+      "IRI-based" : "isObligatory",
+      "en" : "is obligatory"
+    },
+    "domain" : "102",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "293"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/hasColumn",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "25",
+    "label" : {
+      "IRI-based" : "hasColumn",
+      "en" : "has column"
+    },
+    "domain" : "21",
+    "attributes" : [ "external", "object" ],
+    "id" : "294"
+  }, {
+    "range" : "55",
+    "domain" : "66",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "295"
+  }, {
+    "range" : "52",
+    "domain" : "53",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "296"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/order",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "298",
+    "label" : {
+      "IRI-based" : "order",
+      "en" : "order"
+    },
+    "domain" : "39",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "297"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/hasListValue",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "272",
+    "label" : {
+      "IRI-based" : "hasListValue",
+      "en" : "has list value"
+    },
+    "domain" : "102",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "299"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/version",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "302",
+    "label" : {
+      "IRI-based" : "version",
+      "en" : "version"
+    },
+    "domain" : "301",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "300"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/encoding",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "304",
+    "label" : {
+      "IRI-based" : "encoding",
+      "en" : "encoding"
+    },
+    "domain" : "21",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "303"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/instanceParameterOf",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "102",
+    "label" : {
+      "IRI-based" : "instanceParameterOf",
+      "en" : "instance parameter of"
+    },
+    "domain" : "102",
+    "attributes" : [ "external", "object" ],
+    "id" : "306"
+  }, {
+    "range" : "76",
+    "domain" : "235",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "307"
+  }, {
+    "range" : "76",
+    "domain" : "174",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "308"
+  }, {
+    "range" : "76",
+    "domain" : "75",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "309"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/hasDataValue",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "273",
+    "description" : {
+      "en" : "Value given to the parameter in this task. It takes precedence over the default value."
+    },
+    "label" : {
+      "IRI-based" : "hasDataValue",
+      "en" : "has data value"
+    },
+    "domain" : "102",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "310"
+  }, {
+    "range" : "76",
+    "domain" : "236",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "311"
+  }, {
+    "range" : "111",
+    "domain" : "187",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "312"
+  }, {
+    "range" : "172",
+    "domain" : "171",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "313"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/hasColumnPosition",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "262",
+    "label" : {
+      "IRI-based" : "hasColumnPosition",
+      "en" : "has column position"
+    },
+    "domain" : "26",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "314"
+  }, {
+    "range" : "88",
+    "domain" : "87",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "315"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/namesColumnOf",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "1",
+    "description" : {
+      "en" : "The value of the parameter is the name of a column of the table received in that input."
+    },
+    "label" : {
+      "IRI-based" : "namesColumnOf",
+      "en" : "names column of"
+    },
+    "domain" : "102",
+    "attributes" : [ "external", "object" ],
+    "id" : "316"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/range",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "305",
+    "label" : {
+      "IRI-based" : "range",
+      "en" : "range"
+    },
+    "domain" : "102",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "319"
+  }, {
+    "range" : "4",
+    "domain" : "1",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "320"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/hasAlgorithm",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "97",
+    "label" : {
+      "IRI-based" : "hasAlgorithm",
+      "en" : "has algorithm"
+    },
+    "domain" : "7",
+    "attributes" : [ "external", "object" ],
+    "id" : "321"
+  }, {
+    "range" : "15",
+    "domain" : "141",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "322"
+  }, {
+    "range" : "171",
+    "domain" : "173",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "323"
+  }, {
+    "range" : "182",
+    "domain" : "172",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "324"
+  }, {
+    "range" : "173",
+    "domain" : "30",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "325"
+  }, {
+    "range" : "67",
+    "domain" : "116",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "326"
+  }, {
+    "range" : "67",
+    "domain" : "98",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "327"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/hasDataPrimitiveTypeColumn",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "222",
+    "label" : {
+      "IRI-based" : "hasDataPrimitiveTypeColumn",
+      "en" : "has data primitive type column"
+    },
+    "domain" : "25",
+    "attributes" : [ "external", "object" ],
+    "id" : "328"
+  }, {
+    "range" : "171",
+    "domain" : "34",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "329"
+  }, {
+    "range" : "149",
+    "domain" : "118",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "330"
+  }, {
+    "range" : "67",
+    "domain" : "115",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "331"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/className",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "287",
+    "label" : {
+      "IRI-based" : "className",
+      "en" : "class name"
+    },
+    "domain" : "42",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "332"
+  }, {
+    "range" : "59",
+    "domain" : "114",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "333"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLWorkflows/specifiesInputClass",
+    "baseIri" : "https://w3id.org/BIGOWLWorkflows",
+    "range" : "45",
+    "description" : {
+      "en" : "Data that the component or task takes as input. It does not tell inputs apart: use hasInputPort when there are several."
+    },
+    "label" : {
+      "IRI-based" : "specifiesInputClass",
+      "en" : "specifies input class"
+    },
+    "domain" : "317",
+    "attributes" : [ "external", "object" ],
+    "id" : "334"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/delimiter",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "318",
+    "label" : {
+      "IRI-based" : "delimiter",
+      "en" : "delimiter"
+    },
+    "domain" : "21",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "335"
+  }, {
+    "iri" : "https://w3id.org/BIGOWLData/label",
+    "baseIri" : "https://w3id.org/BIGOWLData",
+    "range" : "253",
+    "label" : {
+      "IRI-based" : "label",
+      "en" : "label"
+    },
+    "domain" : "30",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "336"
+  }, {
+    "range" : "59",
+    "domain" : "113",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "337"
+  }, {
+    "range" : "51",
+    "domain" : "110",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "338"
+  }, {
+    "range" : "51",
+    "domain" : "109",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "339"
+  }, {
+    "range" : "59",
+    "domain" : "112",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "340"
+  }, {
+    "range" : "51",
+    "domain" : "111",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "341"
+  } ]
+}

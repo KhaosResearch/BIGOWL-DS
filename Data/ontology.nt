@@ -1,0 +1,432 @@
+<https://w3id.org/BIGOWLData> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://w3id.org/BIGOWLData> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/BIGOWLData> .
+<https://w3id.org/BIGOWLData> <http://purl.org/dc/terms/created> "2022-07-14T09:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/BIGOWLData> <http://purl.org/dc/terms/creator> "Khaos Research" .
+<https://w3id.org/BIGOWLData> <http://purl.org/dc/terms/description> "This ontology contains all the classes and properties related to data. Data is devoted to annotating all the data flowing throughout the analytic workflow. It is declared as EquivalentTo IO-Class of DMOP. This aligning enables datatypes defined by third parties’ ontologies to be contextualised in the analysis. BIGOWLData contains the main data properties defined for this class, namely: path, to annotate the origin of data; and hasDataType, which establishes the relationship with class DataType. This last is used to define the data type, i.e. PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (Graph, Tree, Matrix, Vector, Tuple, etc.)." .
+<https://w3id.org/BIGOWLData> <http://purl.org/dc/terms/license> "https://opensource.org/licenses/MIT"^^<http://www.w3.org/2000/01/rdf-schema#Literal> .
+<https://w3id.org/BIGOWLData> <http://purl.org/dc/terms/publisher> "Khaos Research" .
+<https://w3id.org/BIGOWLData> <http://purl.org/dc/terms/rights> "(c) Khaos Research" .
+<https://w3id.org/BIGOWLData> <http://purl.org/dc/terms/title> "BIGOWLData" .
+<https://w3id.org/BIGOWLData> <http://purl.org/vocab/vann/preferredNamespacePrefix> "BIGOWLData" .
+<https://w3id.org/BIGOWLData> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/BIGOWLData" .
+<https://w3id.org/BIGOWLData> <http://www.w3.org/2000/01/rdf-schema#label> "BIGOWLData Ontology" .
+<http://purl.org/dc/terms/created> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://purl.org/dc/terms/description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://purl.org/dc/terms/license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://purl.org/dc/terms/modified> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://purl.org/dc/terms/publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://purl.org/dc/terms/rights> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://purl.org/vocab/vann/preferredNamespacePrefix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<https://w3id.org/BIGOWLData/hasCellInColumn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/BIGOWLData/hasCellInColumn> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/Column> .
+<https://w3id.org/BIGOWLData/hasCellInColumn> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLData/Cell> .
+<https://w3id.org/BIGOWLData/hasCellInRow> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/BIGOWLData/hasCellInRow> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/Row> .
+<https://w3id.org/BIGOWLData/hasCellInRow> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLData/Cell> .
+<https://w3id.org/BIGOWLData/hasColumn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/BIGOWLData/hasColumn> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/hasColumn> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLData/Column> .
+<https://w3id.org/BIGOWLData/hasDataPrimitiveTypeColumn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/BIGOWLData/hasDataPrimitiveTypeColumn> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/Column> .
+<https://w3id.org/BIGOWLData/hasDataPrimitiveTypeColumn> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLData/PrimitiveType> .
+<https://w3id.org/BIGOWLData/hasRow> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/BIGOWLData/hasRow> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/hasRow> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLData/Row> .
+<https://w3id.org/BIGOWLData/algorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/algorithm> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> .
+<https://w3id.org/BIGOWLData/algorithm> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/commentChar> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/commentChar> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/commentChar> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/delimiter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/delimiter> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/delimiter> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/doubleQuote> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/doubleQuote> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/doubleQuote> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/encoding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/encoding> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/encoding> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/escapeChar> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/escapeChar> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/escapeChar> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/fileFormat> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/fileFormat> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/Data> .
+<https://w3id.org/BIGOWLData/fileFormat> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/hasColumnName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/hasColumnName> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/Column> .
+<https://w3id.org/BIGOWLData/hasColumnName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/hasColumnPosition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/hasColumnPosition> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/Cell> .
+<https://w3id.org/BIGOWLData/hasColumnPosition> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/BIGOWLData/hasHeader> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/hasHeader> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/hasHeader> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<https://w3id.org/BIGOWLData/hasPosition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/hasPosition> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/Column> .
+<https://w3id.org/BIGOWLData/hasPosition> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/BIGOWLData/hasRowPosition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/hasRowPosition> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/Cell> .
+<https://w3id.org/BIGOWLData/hasRowPosition> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/BIGOWLData/isLabel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/isLabel> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/Column> .
+<https://w3id.org/BIGOWLData/isLabel> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<https://w3id.org/BIGOWLData/label> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/label> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> .
+<https://w3id.org/BIGOWLData/label> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/leaf_size> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/leaf_size> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> .
+<https://w3id.org/BIGOWLData/leaf_size> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/BIGOWLData/lineDelimiter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/lineDelimiter> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/lineDelimiter> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/mapping> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/mapping> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/mapping> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/metric> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/metric> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> .
+<https://w3id.org/BIGOWLData/metric> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/metric_params> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/metric_params> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> .
+<https://w3id.org/BIGOWLData/metric_params> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/n_jobs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/n_jobs> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> .
+<https://w3id.org/BIGOWLData/n_jobs> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/n_neighbors> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/n_neighbors> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> .
+<https://w3id.org/BIGOWLData/n_neighbors> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/BIGOWLData/numberOfColumns> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/numberOfColumns> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/numberOfColumns> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/BIGOWLData/numberOfLines> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/numberOfLines> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/numberOfLines> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/BIGOWLData/p> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/p> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> .
+<https://w3id.org/BIGOWLData/p> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/BIGOWLData/pathTabularDataSet> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/pathTabularDataSet> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/pathTabularDataSet> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/quoteChar> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/quoteChar> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/quoteChar> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/quoting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/quoting> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/quoting> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/represents> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/represents> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.w3.org/2002/07/owl#Thing> .
+<https://w3id.org/BIGOWLData/represents> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/resource> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/resource> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> .
+<https://w3id.org/BIGOWLData/resource> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLData/skipInitialSpace> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/skipInitialSpace> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/skipInitialSpace> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<https://w3id.org/BIGOWLData/skiprows> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/skiprows> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/skiprows> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/BIGOWLData/strict> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/strict> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/strict> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<https://w3id.org/BIGOWLData/weights> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLData/weights> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> .
+<https://w3id.org/BIGOWLData/weights> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NeuralNetworkModel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NeuralNetworkModel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model> .
+<https://w3id.org/BIGOWLData/Bin> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Bin> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Data> .
+<https://w3id.org/BIGOWLData/Bin> <http://www.w3.org/2000/01/rdf-schema#label> "BIN" .
+<https://w3id.org/BIGOWLData/Cell> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Cell> <http://www.w3.org/2000/01/rdf-schema#label> "Cell"@en .
+<https://w3id.org/BIGOWLData/ClassificationMetric> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/ClassificationMetric> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/ClassificationMetric> <http://www.w3.org/2000/01/rdf-schema#label> "Classification Metric"@en .
+<https://w3id.org/BIGOWLData/Column> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Column> <http://www.w3.org/2000/01/rdf-schema#label> "Column"@en .
+<https://w3id.org/BIGOWLData/Data> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Data> <http://purl.org/dc/terms/description> "Annotates the data flowing through the workflow."@en .
+<https://w3id.org/BIGOWLData/Data> <http://www.w3.org/2000/01/rdf-schema#label> "Data"@en .
+<https://w3id.org/BIGOWLData/DataType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/DataType> <http://purl.org/dc/terms/description> "Classify the data used/produced; distinguish between Primitive data types and Structured data types."@en .
+<https://w3id.org/BIGOWLData/DataType> <http://www.w3.org/2000/01/rdf-schema#label> "Data Type"@en .
+<https://w3id.org/BIGOWLData/Fastq> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Fastq> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Data> .
+<https://w3id.org/BIGOWLData/Fastq> <http://www.w3.org/2000/01/rdf-schema#label> "Fastq" .
+<https://w3id.org/BIGOWLData/HTML> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/HTML> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Text> .
+<https://w3id.org/BIGOWLData/HTML> <http://www.w3.org/2000/01/rdf-schema#label> "HTML" .
+<https://w3id.org/BIGOWLData/Image> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Image> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Data> .
+<https://w3id.org/BIGOWLData/Image> <http://www.w3.org/2000/01/rdf-schema#label> "Image"@en .
+<https://w3id.org/BIGOWLData/Json> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Json> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Text> .
+<https://w3id.org/BIGOWLData/Json> <http://www.w3.org/2000/01/rdf-schema#label> "JSON" .
+<https://w3id.org/BIGOWLData/Map> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Map> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Data> .
+<https://w3id.org/BIGOWLData/Map> <http://www.w3.org/2000/01/rdf-schema#label> "Map" .
+<https://w3id.org/BIGOWLData/Pdf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Pdf> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Data> .
+<https://w3id.org/BIGOWLData/Pdf> <http://www.w3.org/2000/01/rdf-schema#label> "PDF" .
+<https://w3id.org/BIGOWLData/PrimitiveType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/PrimitiveType> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/DataType> .
+<https://w3id.org/BIGOWLData/PrimitiveType> <http://purl.org/dc/terms/description> "Basic atomic data types representing single values (e.g., Integer, Double, Boolean...)."@en .
+<https://w3id.org/BIGOWLData/PrimitiveType> <http://www.w3.org/2000/01/rdf-schema#label> "Primitive Type"@en .
+<https://w3id.org/BIGOWLData/RDF> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/RDF> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Text> .
+<https://w3id.org/BIGOWLData/RDF> <http://www.w3.org/2000/01/rdf-schema#label> "RDF" .
+<https://w3id.org/BIGOWLData/Rar> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Rar> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Data> .
+<https://w3id.org/BIGOWLData/Rar> <http://www.w3.org/2000/01/rdf-schema#label> "RAR" .
+<https://w3id.org/BIGOWLData/Row> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Row> <http://www.w3.org/2000/01/rdf-schema#label> "Row"@en .
+<https://w3id.org/BIGOWLData/StructuredType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/StructuredType> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/DataType> .
+<https://w3id.org/BIGOWLData/StructuredType> <http://purl.org/dc/terms/description> "Composite data types with internal structure (e.g., File, Folder, List...)."@en .
+<https://w3id.org/BIGOWLData/StructuredType> <http://www.w3.org/2000/01/rdf-schema#label> "Structured Type"@en .
+<https://w3id.org/BIGOWLData/TabularDataSet> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/TabularDataSet> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass> .
+<https://w3id.org/BIGOWLData/TabularDataSet> <http://www.w3.org/2000/01/rdf-schema#label> "Tabular Dataset" .
+<https://w3id.org/BIGOWLData/TempFile> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/TempFile> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Data> .
+<https://w3id.org/BIGOWLData/TempFile> <http://www.w3.org/2000/01/rdf-schema#label> "Temp File" .
+<https://w3id.org/BIGOWLData/Text> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Text> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Data> .
+<https://w3id.org/BIGOWLData/Text> <http://www.w3.org/2000/01/rdf-schema#label> "Text"@en .
+<https://w3id.org/BIGOWLData/Zip> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Zip> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Data> .
+<https://w3id.org/BIGOWLData/Zip> <http://www.w3.org/2000/01/rdf-schema#label> "ZIP"@en .
+<https://w3id.org/BIGOWLData/Boolean> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/BIGOWLData/Boolean> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/BIGOWLData/PrimitiveType> .
+<https://w3id.org/BIGOWLData/Date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/BIGOWLData/Date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/BIGOWLData/PrimitiveType> .
+<https://w3id.org/BIGOWLData/Double> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/BIGOWLData/Double> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/BIGOWLData/PrimitiveType> .
+<https://w3id.org/BIGOWLData/File> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/BIGOWLData/File> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/BIGOWLData/StructuredType> .
+<https://w3id.org/BIGOWLData/Float> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/BIGOWLData/Float> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/BIGOWLData/PrimitiveType> .
+<https://w3id.org/BIGOWLData/Folder> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/BIGOWLData/Folder> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/BIGOWLData/StructuredType> .
+<https://w3id.org/BIGOWLData/InputColumn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/BIGOWLData/InputColumn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/BIGOWLData/StructuredType> .
+<https://w3id.org/BIGOWLData/Integer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/BIGOWLData/Integer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/BIGOWLData/PrimitiveType> .
+<https://w3id.org/BIGOWLData/List> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/BIGOWLData/List> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/BIGOWLData/StructuredType> .
+<https://w3id.org/BIGOWLData/String> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/BIGOWLData/String> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/BIGOWLData/PrimitiveType> .
+<https://w3id.org/BIGOWLData/Timestamp> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/BIGOWLData/Timestamp> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/BIGOWLData/PrimitiveType> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Data> .
+<https://w3id.org/BIGOWLData/Bin> <http://purl.org/dc/terms/description> "Binary file with no more specific class."@en .
+<https://w3id.org/BIGOWLData/Bin> <https://w3id.org/BIGOWLData/typicalFileExtension> "bin" .
+<https://w3id.org/BIGOWLData/Bin> <https://w3id.org/BIGOWLData/typicalMediaType> "application/octet-stream" .
+<https://w3id.org/BIGOWLData/Cell> <http://purl.org/dc/terms/description> "Cell of a tabular dataset, at the crossing of a row and a column."@en .
+<https://w3id.org/BIGOWLData/ClassificationMetric> <http://purl.org/dc/terms/description> "Table with the metrics of a classification model (accuracy, precision, recall, F1...)."@en .
+<https://w3id.org/BIGOWLData/Column> <http://purl.org/dc/terms/description> "Column of a tabular dataset."@en .
+<https://w3id.org/BIGOWLData/Csv> <http://purl.org/dc/terms/description> "Table stored as delimiter-separated plain text."@en .
+<https://w3id.org/BIGOWLData/Csv> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Csv> <http://www.w3.org/2000/01/rdf-schema#label> "CSV"@en .
+<https://w3id.org/BIGOWLData/Csv> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/Csv> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Text> .
+<https://w3id.org/BIGOWLData/Csv> <https://w3id.org/BIGOWLData/typicalFileExtension> "csv" .
+<https://w3id.org/BIGOWLData/Csv> <https://w3id.org/BIGOWLData/typicalFileExtension> "tsv" .
+<https://w3id.org/BIGOWLData/Csv> <https://w3id.org/BIGOWLData/typicalMediaType> "text/csv" .
+<https://w3id.org/BIGOWLData/Docx> <http://purl.org/dc/terms/description> "Text document in Office Open XML format."@en .
+<https://w3id.org/BIGOWLData/Docx> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Docx> <http://www.w3.org/2000/01/rdf-schema#label> "Word document"@en .
+<https://w3id.org/BIGOWLData/Docx> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Data> .
+<https://w3id.org/BIGOWLData/Docx> <https://w3id.org/BIGOWLData/typicalFileExtension> "docx" .
+<https://w3id.org/BIGOWLData/Docx> <https://w3id.org/BIGOWLData/typicalMediaType> "application/vnd.openxmlformats-officedocument.wordprocessingml.document" .
+<https://w3id.org/BIGOWLData/Fastq> <http://purl.org/dc/terms/description> "Nucleotide sequences with their quality scores."@en .
+<https://w3id.org/BIGOWLData/Fastq> <https://w3id.org/BIGOWLData/typicalFileExtension> "fastq" .
+<https://w3id.org/BIGOWLData/Fastq> <https://w3id.org/BIGOWLData/typicalFileExtension> "fq" .
+<https://w3id.org/BIGOWLData/Fastq> <https://w3id.org/BIGOWLData/typicalMediaType> "text/plain" .
+<https://w3id.org/BIGOWLData/GeoJson> <http://purl.org/dc/terms/description> "Geographic features encoded in JSON (RFC 7946)."@en .
+<https://w3id.org/BIGOWLData/GeoJson> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/GeoJson> <http://www.w3.org/2000/01/rdf-schema#label> "GeoJSON"@en .
+<https://w3id.org/BIGOWLData/GeoJson> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Json> .
+<https://w3id.org/BIGOWLData/GeoJson> <https://w3id.org/BIGOWLData/typicalFileExtension> "geojson" .
+<https://w3id.org/BIGOWLData/GeoJson> <https://w3id.org/BIGOWLData/typicalMediaType> "application/geo+json" .
+<https://w3id.org/BIGOWLData/GeoRaster> <http://purl.org/dc/terms/description> "Raster with spatial reference, such as GeoTIFF or JPEG 2000."@en .
+<https://w3id.org/BIGOWLData/GeoRaster> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/GeoRaster> <http://www.w3.org/2000/01/rdf-schema#label> "Georeferenced raster"@en .
+<https://w3id.org/BIGOWLData/GeoRaster> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Image> .
+<https://w3id.org/BIGOWLData/GeoRaster> <https://w3id.org/BIGOWLData/typicalFileExtension> "jp2" .
+<https://w3id.org/BIGOWLData/GeoRaster> <https://w3id.org/BIGOWLData/typicalFileExtension> "tif" .
+<https://w3id.org/BIGOWLData/GeoRaster> <https://w3id.org/BIGOWLData/typicalFileExtension> "tiff" .
+<https://w3id.org/BIGOWLData/GeoRaster> <https://w3id.org/BIGOWLData/typicalMediaType> "image/tiff" .
+<https://w3id.org/BIGOWLData/HTML> <http://purl.org/dc/terms/description> "Web page."@en .
+<https://w3id.org/BIGOWLData/HTML> <https://w3id.org/BIGOWLData/typicalFileExtension> "html" .
+<https://w3id.org/BIGOWLData/HTML> <https://w3id.org/BIGOWLData/typicalMediaType> "text/html" .
+<https://w3id.org/BIGOWLData/Hdf5> <http://purl.org/dc/terms/description> "Trained model stored in HDF5, as Keras does."@en .
+<https://w3id.org/BIGOWLData/Hdf5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Hdf5> <http://www.w3.org/2000/01/rdf-schema#label> "HDF5 model"@en .
+<https://w3id.org/BIGOWLData/Hdf5> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/ModelFile> .
+<https://w3id.org/BIGOWLData/Hdf5> <https://w3id.org/BIGOWLData/typicalFileExtension> "h5" .
+<https://w3id.org/BIGOWLData/Hdf5> <https://w3id.org/BIGOWLData/typicalFileExtension> "hdf5" .
+<https://w3id.org/BIGOWLData/Hdf5> <https://w3id.org/BIGOWLData/typicalMediaType> "application/x-hdf5" .
+<https://w3id.org/BIGOWLData/Image> <http://purl.org/dc/terms/description> "Image. Use a subclass when the format matters to the component that reads it."@en .
+<https://w3id.org/BIGOWLData/Json> <http://purl.org/dc/terms/description> "Document encoded in JSON."@en .
+<https://w3id.org/BIGOWLData/Json> <https://w3id.org/BIGOWLData/typicalFileExtension> "json" .
+<https://w3id.org/BIGOWLData/Json> <https://w3id.org/BIGOWLData/typicalMediaType> "application/json" .
+<https://w3id.org/BIGOWLData/Map> <http://purl.org/dc/terms/description> "Cartographic representation of an area."@en .
+<https://w3id.org/BIGOWLData/ModelFile> <http://purl.org/dc/terms/description> "File that holds a trained machine learning model."@en .
+<https://w3id.org/BIGOWLData/ModelFile> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/ModelFile> <http://www.w3.org/2000/01/rdf-schema#label> "Trained model file"@en .
+<https://w3id.org/BIGOWLData/ModelFile> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Bin> .
+<https://w3id.org/BIGOWLData/ModelFile> <https://w3id.org/BIGOWLData/typicalMediaType> "application/octet-stream" .
+<https://w3id.org/BIGOWLData/NumpyArray> <http://purl.org/dc/terms/description> "Numeric array serialised by NumPy."@en .
+<https://w3id.org/BIGOWLData/NumpyArray> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/NumpyArray> <http://www.w3.org/2000/01/rdf-schema#label> "NumPy array"@en .
+<https://w3id.org/BIGOWLData/NumpyArray> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Bin> .
+<https://w3id.org/BIGOWLData/NumpyArray> <https://w3id.org/BIGOWLData/typicalFileExtension> "npy" .
+<https://w3id.org/BIGOWLData/NumpyArray> <https://w3id.org/BIGOWLData/typicalMediaType> "application/octet-stream" .
+<https://w3id.org/BIGOWLData/Onnx> <http://purl.org/dc/terms/description> "Trained model in the Open Neural Network Exchange format."@en .
+<https://w3id.org/BIGOWLData/Onnx> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Onnx> <http://www.w3.org/2000/01/rdf-schema#label> "ONNX model"@en .
+<https://w3id.org/BIGOWLData/Onnx> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/ModelFile> .
+<https://w3id.org/BIGOWLData/Onnx> <https://w3id.org/BIGOWLData/typicalFileExtension> "onnx" .
+<https://w3id.org/BIGOWLData/Onnx> <https://w3id.org/BIGOWLData/typicalMediaType> "application/octet-stream" .
+<https://w3id.org/BIGOWLData/Owl> <http://purl.org/dc/terms/description> "OWL ontology serialised in any RDF syntax."@en .
+<https://w3id.org/BIGOWLData/Owl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Owl> <http://www.w3.org/2000/01/rdf-schema#label> "OWL ontology file"@en .
+<https://w3id.org/BIGOWLData/Owl> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/RDF> .
+<https://w3id.org/BIGOWLData/Owl> <https://w3id.org/BIGOWLData/typicalFileExtension> "owl" .
+<https://w3id.org/BIGOWLData/Owl> <https://w3id.org/BIGOWLData/typicalMediaType> "application/rdf+xml" .
+<https://w3id.org/BIGOWLData/Pdf> <http://purl.org/dc/terms/description> "Document in PDF format."@en .
+<https://w3id.org/BIGOWLData/Pdf> <https://w3id.org/BIGOWLData/typicalFileExtension> "pdf" .
+<https://w3id.org/BIGOWLData/Pdf> <https://w3id.org/BIGOWLData/typicalMediaType> "application/pdf" .
+<https://w3id.org/BIGOWLData/Pickle> <http://purl.org/dc/terms/description> "Trained model serialised with Python pickle. Loading a pickle runs code: accept it only from a trusted source."@en .
+<https://w3id.org/BIGOWLData/Pickle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Pickle> <http://www.w3.org/2000/01/rdf-schema#label> "Pickled model"@en .
+<https://w3id.org/BIGOWLData/Pickle> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/ModelFile> .
+<https://w3id.org/BIGOWLData/Pickle> <https://w3id.org/BIGOWLData/typicalFileExtension> "pickle" .
+<https://w3id.org/BIGOWLData/Pickle> <https://w3id.org/BIGOWLData/typicalFileExtension> "pkl" .
+<https://w3id.org/BIGOWLData/Pickle> <https://w3id.org/BIGOWLData/typicalMediaType> "application/octet-stream" .
+<https://w3id.org/BIGOWLData/Png> <http://purl.org/dc/terms/description> "Raster image in PNG format."@en .
+<https://w3id.org/BIGOWLData/Png> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Png> <http://www.w3.org/2000/01/rdf-schema#label> "PNG image"@en .
+<https://w3id.org/BIGOWLData/Png> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Image> .
+<https://w3id.org/BIGOWLData/Png> <https://w3id.org/BIGOWLData/typicalFileExtension> "png" .
+<https://w3id.org/BIGOWLData/Png> <https://w3id.org/BIGOWLData/typicalMediaType> "image/png" .
+<https://w3id.org/BIGOWLData/RDF> <http://purl.org/dc/terms/description> "RDF graph serialised in any syntax (Turtle, RDF/XML, JSON-LD...)."@en .
+<https://w3id.org/BIGOWLData/RDF> <https://w3id.org/BIGOWLData/typicalFileExtension> "jsonld" .
+<https://w3id.org/BIGOWLData/RDF> <https://w3id.org/BIGOWLData/typicalFileExtension> "nt" .
+<https://w3id.org/BIGOWLData/RDF> <https://w3id.org/BIGOWLData/typicalFileExtension> "rdf" .
+<https://w3id.org/BIGOWLData/RDF> <https://w3id.org/BIGOWLData/typicalFileExtension> "ttl" .
+<https://w3id.org/BIGOWLData/RDF> <https://w3id.org/BIGOWLData/typicalMediaType> "text/turtle" .
+<https://w3id.org/BIGOWLData/Rar> <http://purl.org/dc/terms/description> "RAR compressed file."@en .
+<https://w3id.org/BIGOWLData/Rar> <https://w3id.org/BIGOWLData/typicalFileExtension> "rar" .
+<https://w3id.org/BIGOWLData/Rar> <https://w3id.org/BIGOWLData/typicalMediaType> "application/vnd.rar" .
+<https://w3id.org/BIGOWLData/Row> <http://purl.org/dc/terms/description> "Row of a tabular dataset."@en .
+<https://w3id.org/BIGOWLData/SecurityModel> <http://purl.org/dc/terms/description> "System model exported as XML and used as the input of a security or risk analysis."@en .
+<https://w3id.org/BIGOWLData/SecurityModel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/SecurityModel> <http://www.w3.org/2000/01/rdf-schema#label> "Security model"@en .
+<https://w3id.org/BIGOWLData/SecurityModel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Xml> .
+<https://w3id.org/BIGOWLData/SecurityModel> <https://w3id.org/BIGOWLData/typicalFileExtension> "xml" .
+<https://w3id.org/BIGOWLData/SecurityModel> <https://w3id.org/BIGOWLData/typicalMediaType> "application/xml" .
+<https://w3id.org/BIGOWLData/ShapefileZip> <http://purl.org/dc/terms/description> "ESRI shapefile (.shp, .shx, .dbf, .prj) packed in one ZIP file."@en .
+<https://w3id.org/BIGOWLData/ShapefileZip> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/ShapefileZip> <http://www.w3.org/2000/01/rdf-schema#label> "Zipped shapefile"@en .
+<https://w3id.org/BIGOWLData/ShapefileZip> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Zip> .
+<https://w3id.org/BIGOWLData/ShapefileZip> <https://w3id.org/BIGOWLData/typicalFileExtension> "zip" .
+<https://w3id.org/BIGOWLData/ShapefileZip> <https://w3id.org/BIGOWLData/typicalMediaType> "application/zip" .
+<https://w3id.org/BIGOWLData/Spss> <http://purl.org/dc/terms/description> "Table stored in the binary format of IBM SPSS Statistics."@en .
+<https://w3id.org/BIGOWLData/Spss> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Spss> <http://www.w3.org/2000/01/rdf-schema#label> "SPSS data file"@en .
+<https://w3id.org/BIGOWLData/Spss> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/Spss> <https://w3id.org/BIGOWLData/typicalFileExtension> "sav" .
+<https://w3id.org/BIGOWLData/Spss> <https://w3id.org/BIGOWLData/typicalMediaType> "application/x-spss-sav" .
+<https://w3id.org/BIGOWLData/Svg> <http://purl.org/dc/terms/description> "Vector image in SVG format."@en .
+<https://w3id.org/BIGOWLData/Svg> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Svg> <http://www.w3.org/2000/01/rdf-schema#label> "SVG image"@en .
+<https://w3id.org/BIGOWLData/Svg> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Image> .
+<https://w3id.org/BIGOWLData/Svg> <https://w3id.org/BIGOWLData/typicalFileExtension> "svg" .
+<https://w3id.org/BIGOWLData/Svg> <https://w3id.org/BIGOWLData/typicalMediaType> "image/svg+xml" .
+<https://w3id.org/BIGOWLData/TabularDataSet> <http://purl.org/dc/terms/description> "Data arranged in rows and columns, whatever its format. Use Csv, Xlsx or Spss when the format matters to the component that reads it."@en .
+<https://w3id.org/BIGOWLData/TempFile> <http://purl.org/dc/terms/description> "Intermediate file whose format is not declared. Avoid it: no compatibility can be checked against it."@en .
+<https://w3id.org/BIGOWLData/Text> <http://purl.org/dc/terms/description> "Plain text or a format based on it."@en .
+<https://w3id.org/BIGOWLData/Text> <https://w3id.org/BIGOWLData/typicalFileExtension> "txt" .
+<https://w3id.org/BIGOWLData/Text> <https://w3id.org/BIGOWLData/typicalMediaType> "text/plain" .
+<https://w3id.org/BIGOWLData/Xlsx> <http://purl.org/dc/terms/description> "Table stored as an Office Open XML spreadsheet. It is not plain text: a component that parses CSV cannot read it."@en .
+<https://w3id.org/BIGOWLData/Xlsx> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Xlsx> <http://www.w3.org/2000/01/rdf-schema#label> "Excel workbook"@en .
+<https://w3id.org/BIGOWLData/Xlsx> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/TabularDataSet> .
+<https://w3id.org/BIGOWLData/Xlsx> <https://w3id.org/BIGOWLData/typicalFileExtension> "xlsx" .
+<https://w3id.org/BIGOWLData/Xlsx> <https://w3id.org/BIGOWLData/typicalMediaType> "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" .
+<https://w3id.org/BIGOWLData/Xml> <http://purl.org/dc/terms/description> "Document encoded in XML."@en .
+<https://w3id.org/BIGOWLData/Xml> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/Xml> <http://www.w3.org/2000/01/rdf-schema#label> "XML"@en .
+<https://w3id.org/BIGOWLData/Xml> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLData/Text> .
+<https://w3id.org/BIGOWLData/Xml> <https://w3id.org/BIGOWLData/mayBeReadAs> <https://w3id.org/BIGOWLData/Owl> .
+<https://w3id.org/BIGOWLData/Xml> <https://w3id.org/BIGOWLData/typicalFileExtension> "xml" .
+<https://w3id.org/BIGOWLData/Xml> <https://w3id.org/BIGOWLData/typicalMediaType> "application/xml" .
+<https://w3id.org/BIGOWLData/Zip> <http://purl.org/dc/terms/description> "ZIP compressed file."@en .
+<https://w3id.org/BIGOWLData/Zip> <https://w3id.org/BIGOWLData/typicalFileExtension> "zip" .
+<https://w3id.org/BIGOWLData/Zip> <https://w3id.org/BIGOWLData/typicalMediaType> "application/zip" .
+<https://w3id.org/BIGOWLData/algorithm> <http://www.w3.org/2000/01/rdf-schema#label> "algorithm"@en .
+<https://w3id.org/BIGOWLData/commentChar> <http://www.w3.org/2000/01/rdf-schema#label> "comment char"@en .
+<https://w3id.org/BIGOWLData/delimiter> <http://www.w3.org/2000/01/rdf-schema#label> "delimiter"@en .
+<https://w3id.org/BIGOWLData/doubleQuote> <http://www.w3.org/2000/01/rdf-schema#label> "double quote"@en .
+<https://w3id.org/BIGOWLData/encoding> <http://www.w3.org/2000/01/rdf-schema#label> "encoding"@en .
+<https://w3id.org/BIGOWLData/escapeChar> <http://www.w3.org/2000/01/rdf-schema#label> "escape char"@en .
+<https://w3id.org/BIGOWLData/fileFormat> <http://purl.org/dc/terms/description> "Format of a concrete file, as free text. To declare what a component accepts, use a subclass of Data instead."@en .
+<https://w3id.org/BIGOWLData/fileFormat> <http://www.w3.org/2000/01/rdf-schema#label> "file format"@en .
+<https://w3id.org/BIGOWLData/hasCellInColumn> <http://www.w3.org/2000/01/rdf-schema#label> "has cell in column"@en .
+<https://w3id.org/BIGOWLData/hasCellInRow> <http://www.w3.org/2000/01/rdf-schema#label> "has cell in row"@en .
+<https://w3id.org/BIGOWLData/hasColumn> <http://www.w3.org/2000/01/rdf-schema#label> "has column"@en .
+<https://w3id.org/BIGOWLData/hasColumnName> <http://www.w3.org/2000/01/rdf-schema#label> "has column name"@en .
+<https://w3id.org/BIGOWLData/hasColumnPosition> <http://www.w3.org/2000/01/rdf-schema#label> "has column position"@en .
+<https://w3id.org/BIGOWLData/hasDataPrimitiveTypeColumn> <http://www.w3.org/2000/01/rdf-schema#label> "has data primitive type column"@en .
+<https://w3id.org/BIGOWLData/hasHeader> <http://www.w3.org/2000/01/rdf-schema#label> "has header"@en .
+<https://w3id.org/BIGOWLData/hasPosition> <http://www.w3.org/2000/01/rdf-schema#label> "has position"@en .
+<https://w3id.org/BIGOWLData/hasRow> <http://www.w3.org/2000/01/rdf-schema#label> "has row"@en .
+<https://w3id.org/BIGOWLData/hasRowPosition> <http://www.w3.org/2000/01/rdf-schema#label> "has row position"@en .
+<https://w3id.org/BIGOWLData/isLabel> <http://www.w3.org/2000/01/rdf-schema#label> "is label"@en .
+<https://w3id.org/BIGOWLData/label> <http://www.w3.org/2000/01/rdf-schema#label> "label"@en .
+<https://w3id.org/BIGOWLData/leaf_size> <http://www.w3.org/2000/01/rdf-schema#label> "leaf size"@en .
+<https://w3id.org/BIGOWLData/lineDelimiter> <http://www.w3.org/2000/01/rdf-schema#label> "line delimiter"@en .
+<https://w3id.org/BIGOWLData/mapping> <http://www.w3.org/2000/01/rdf-schema#label> "mapping"@en .
+<https://w3id.org/BIGOWLData/mayBeReadAs> <http://purl.org/dc/terms/description> "Some files of the first class can also be read as the second one, but not all: the pair is accepted with a request to review it, never as equivalent."@en .
+<https://w3id.org/BIGOWLData/mayBeReadAs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<https://w3id.org/BIGOWLData/mayBeReadAs> <http://www.w3.org/2000/01/rdf-schema#label> "may be read as"@en .
+<https://w3id.org/BIGOWLData/metric> <http://www.w3.org/2000/01/rdf-schema#label> "metric"@en .
+<https://w3id.org/BIGOWLData/metric_params> <http://www.w3.org/2000/01/rdf-schema#label> "metric params"@en .
+<https://w3id.org/BIGOWLData/n_jobs> <http://www.w3.org/2000/01/rdf-schema#label> "n jobs"@en .
+<https://w3id.org/BIGOWLData/n_neighbors> <http://www.w3.org/2000/01/rdf-schema#label> "n neighbors"@en .
+<https://w3id.org/BIGOWLData/numberOfColumns> <http://www.w3.org/2000/01/rdf-schema#label> "number of columns"@en .
+<https://w3id.org/BIGOWLData/numberOfLines> <http://www.w3.org/2000/01/rdf-schema#label> "number of lines"@en .
+<https://w3id.org/BIGOWLData/p> <http://www.w3.org/2000/01/rdf-schema#label> "p"@en .
+<https://w3id.org/BIGOWLData/pathTabularDataSet> <http://www.w3.org/2000/01/rdf-schema#label> "path tabular data set"@en .
+<https://w3id.org/BIGOWLData/quoteChar> <http://www.w3.org/2000/01/rdf-schema#label> "quote char"@en .
+<https://w3id.org/BIGOWLData/quoting> <http://www.w3.org/2000/01/rdf-schema#label> "quoting"@en .
+<https://w3id.org/BIGOWLData/represents> <http://www.w3.org/2000/01/rdf-schema#label> "represents"@en .
+<https://w3id.org/BIGOWLData/resource> <http://www.w3.org/2000/01/rdf-schema#label> "resource"@en .
+<https://w3id.org/BIGOWLData/skipInitialSpace> <http://www.w3.org/2000/01/rdf-schema#label> "skip initial space"@en .
+<https://w3id.org/BIGOWLData/skiprows> <http://www.w3.org/2000/01/rdf-schema#label> "skiprows"@en .
+<https://w3id.org/BIGOWLData/strict> <http://www.w3.org/2000/01/rdf-schema#label> "strict"@en .
+<https://w3id.org/BIGOWLData/typicalFileExtension> <http://purl.org/dc/terms/description> "Usual extension of the files of this class, without the dot."@en .
+<https://w3id.org/BIGOWLData/typicalFileExtension> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<https://w3id.org/BIGOWLData/typicalFileExtension> <http://www.w3.org/2000/01/rdf-schema#label> "Typical file extension"@en .
+<https://w3id.org/BIGOWLData/typicalMediaType> <http://purl.org/dc/terms/description> "Usual media type of the files of this class."@en .
+<https://w3id.org/BIGOWLData/typicalMediaType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<https://w3id.org/BIGOWLData/typicalMediaType> <http://www.w3.org/2000/01/rdf-schema#label> "Typical media type"@en .
+<https://w3id.org/BIGOWLData/weights> <http://www.w3.org/2000/01/rdf-schema#label> "weights"@en .
+<https://w3id.org/BIGOWLData> <http://purl.org/dc/terms/modified> "2026-12-23T12:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/BIGOWLData> <http://www.w3.org/2002/07/owl#versionInfo> "1.1.0" .
