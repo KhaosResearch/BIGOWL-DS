@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/BIGOWLWorkflows/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/BIGOWLWorkflows/","name":"BIGOWLWorkflows", "headline":"This ontology is used to guide the correct orchestration of a workflow, including elements like tasks, components, parameters, etc. This ontology imports BIGOWLData and BIGOWLAlgorithms to define all the pieces in a workflow.", "dateReleased":"Wed Dec 23 23:15:57 UTC 2026", "dateModified":"2026-12-23", "version":"1.2.0", "license":"https://opensource.org/licenses/MIT", "author":[{"@type":"Person","name":"Khaos Research","url":"https://khaos.uma.es/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/BIGOWLWorkflows/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/BIGOWLWorkflows/","name":"BIGOWLWorkflows", "headline":"This ontology is used to guide the correct orchestration of a workflow, including elements like tasks, components, parameters, etc. This ontology imports BIGOWLData and BIGOWLAlgorithms to define all the pieces in a workflow.", "dateReleased":"Sat Dec 26 12:37:14 UTC 2026", "dateModified":"2026-12-26", "version":"1.3.0", "license":"https://opensource.org/licenses/MIT", "author":[{"@type":"Person","name":"Khaos Research","url":"https://khaos.uma.es/"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -69,15 +69,15 @@ $(function(){
 
 
 <dl>
-<dt>Modified on: 2026-12-23</dt>
+<dt>Modified on: 2026-12-26</dt>
 <dt>This version:</dt>
-<dd><a href="https://w3id.org/BIGOWLWorkflows">https://w3id.org/BIGOWLWorkflows</a></dd>
+<dd><a href="https://w3id.org/BIGOWLWorkflows/1.3.0">https://w3id.org/BIGOWLWorkflows/1.3.0</a></dd>
 <dt>Latest version:</dt>
 <dd><a href="https://w3id.org/BIGOWLWorkflows">https://w3id.org/BIGOWLWorkflows</a></dd>
 <dt>Revision:</dt>
-<dd>1.2.0</dd>
+<dd>1.3.0</dd>
 <dt>Issued on:</dt>
-<dd>2026-12-23</dd>
+<dd>2026-12-26</dd>
 <dt>Authors:</dt>
 <dd><a href="https://khaos.uma.es/">Khaos Research</a></dd>
 
@@ -89,7 +89,7 @@ $(function(){
 <dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="https://opensource.org/licenses/MIT" /></a>
 </dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
 <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd><dt>Cite as:</dt>
-<dd>Khaos Research. BIGOWLWorkflows. Revision: 1.2.0. Retrieved from: https://w3id.org/BIGOWLWorkflows</dd>
+<dd>Khaos Research. BIGOWLWorkflows. Revision: 1.3.0. Retrieved from: https://w3id.org/BIGOWLWorkflows/1.3.0</dd>
 </dl>
 
 <a href="provenance/provenance-en.html" target="_blank">Provenance of this page</a><hr/>
@@ -511,6 +511,9 @@ This ontology has the following classes and properties.</span>
          title="https://w3id.org/BIGOWLWorkflows/MachineLearning">Machine Learning</a>
    </li>
    <li>
+      <a href="#Optimization" title="https://w3id.org/BIGOWLWorkflows/Optimization">Optimization</a>
+   </li>
+   <li>
       <a href="#OutputPort" title="https://w3id.org/BIGOWLWorkflows/OutputPort">Output port</a>
    </li>
    <li>
@@ -531,6 +534,9 @@ This ontology has the following classes and properties.</span>
    </li>
    <li>
       <a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a>
+   </li>
+   <li>
+      <a href="#Visualization" title="https://w3id.org/BIGOWLWorkflows/Visualization">Visualization</a>
    </li>
    <li>
       <a href="#WebService" title="https://w3id.org/BIGOWLWorkflows/WebService">Web Service</a>
@@ -793,6 +799,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
   <li><a href="#Implementation" title="https://w3id.org/BIGOWLWorkflows/Implementation">Implementation</a></li>
   <li><a href="#InputPort" title="https://w3id.org/BIGOWLWorkflows/InputPort">Input port</a></li>
   <li><a href="#MachineLearning" title="https://w3id.org/BIGOWLWorkflows/MachineLearning">Machine Learning</a></li>
+  <li><a href="#Optimization" title="https://w3id.org/BIGOWLWorkflows/Optimization">Optimization</a></li>
   <li><a href="#OutputPort" title="https://w3id.org/BIGOWLWorkflows/OutputPort">Output port</a></li>
   <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">Parameter</a></li>
   <li><a href="#Port" title="https://w3id.org/BIGOWLWorkflows/Port">Port</a></li>
@@ -800,6 +807,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
   <li><a href="#Split" title="https://w3id.org/BIGOWLWorkflows/Split">Split</a></li>
   <li><a href="#SplitShuffle" title="https://w3id.org/BIGOWLWorkflows/SplitShuffle">Split Shuffle</a></li>
   <li><a href="#Task" title="https://w3id.org/BIGOWLWorkflows/Task">Task</a></li>
+  <li><a href="#Visualization" title="https://w3id.org/BIGOWLWorkflows/Visualization">Visualization</a></li>
   <li><a href="#WebService" title="https://w3id.org/BIGOWLWorkflows/WebService">Web Service</a></li>
   <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow">Workflow</a></li>
   <li><a href="#http://www.opmw.org/ontology/WorkflowTemplate" title="http://www.opmw.org/ontology/WorkflowTemplate">Workflow Template</a></li>
@@ -807,6 +815,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="http://purl.org/net/opmv/ns#Agent">
   <h3>Agent<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://purl.org/net/opmv/ns#Agent</p>
+  <div class="comment">
+   <span class="markdown">Person, organisation or software that launches a workflow.</span>
+  </div>
   <dl class="description">
    <dt>
     is in range of
@@ -819,6 +830,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="https://w3id.org/BIGOWLAlgorithms/Algorithm">
   <h3>Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/Algorithm</p>
+  <div class="comment">
+   <span class="markdown">Algorithm that solves a problem.</span>
+  </div>
   <dl class="description">
    <dt>
     is in range of
@@ -832,7 +846,7 @@ This section provides details for each class and property defined by BIGOWLWorkf
   <h3>Channel<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/Channel</p>
   <div class="comment">
-   <span class="markdown">Represents a topic when a workflow is executed, this class is used for annotating the process of execution</span>
+   <span class="markdown">Means by which a task delivers its output.</span>
   </div>
   <dl class="description">
    <dt>
@@ -852,6 +866,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="Component">
   <h3>Component<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/Component</p>
+  <div class="comment">
+   <span class="markdown">Represents each processing step in the analytic workflow; it encapsulates a concrete functionality with its parameters and I/O</span>
+  </div>
   <dl class="description">
    <dt>
     has sub-classes
@@ -876,6 +893,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="Connection">
   <h3>Connection<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/Connection</p>
+  <div class="comment">
+   <span class="markdown">Link from an output port of a task to an input port of another task.</span>
+  </div>
   <dl class="description">
    <dt>
     is in domain of
@@ -894,6 +914,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="https://w3id.org/BIGOWLData/Data">
   <h3>Data<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/Data</p>
+  <div class="comment">
+   <span class="markdown">Annotates the data flowing through the workflow.</span>
+  </div>
   <dl class="description">
    <dt>
     is in range of
@@ -906,6 +929,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="DataAnalysing">
   <h3>Data Analysing<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/DataAnalysing</p>
+  <div class="comment">
+   <span class="markdown">Performs the main algorithmic function of the data analysis.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -917,13 +943,16 @@ This section provides details for each class and property defined by BIGOWLWorkf
     has sub-classes
    </dt>
    <dd>
-    <a href="#MachineLearning" title="https://w3id.org/BIGOWLWorkflows/MachineLearning">Machine Learning</a> <sup class="type-c" title="class">c</sup>
+    <a href="#MachineLearning" title="https://w3id.org/BIGOWLWorkflows/MachineLearning">Machine Learning</a> <sup class="type-c" title="class">c</sup>, <a href="#Optimization" title="https://w3id.org/BIGOWLWorkflows/Optimization">Optimization</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
  <div class="entity" id="DataCollection">
   <h3>Data Collection<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/DataCollection</p>
+  <div class="comment">
+   <span class="markdown">Connects to data sources and gathers the data required for analysis.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -942,6 +971,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="DataFlow">
   <h3>Data Flow<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/DataFlow</p>
+  <div class="comment">
+   <span class="markdown">Controls how the data move through the workflow.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -954,6 +986,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="DataIngestion">
   <h3>Data Ingestion<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/DataIngestion</p>
+  <div class="comment">
+   <span class="markdown">Loads data from an external source into the workflow.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -966,6 +1001,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="DataMining">
   <h3>Data Mining<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/DataMining</p>
+  <div class="comment">
+   <span class="markdown">Extracts patterns from the data.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -978,6 +1016,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="DataProcessing">
   <h3>Data Processing<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/DataProcessing</p>
+  <div class="comment">
+   <span class="markdown">Cleans, curates, fuses, and consolidates data prior to the analytic stage.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -996,6 +1037,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="DataSink">
   <h3>Data Sink<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/DataSink</p>
+  <div class="comment">
+   <span class="markdown">Final step in the data flow; stores and/or visualizes analysis results.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -1003,11 +1047,20 @@ This section provides details for each class and property defined by BIGOWLWorkf
    <dd>
     <a href="#Component" title="https://w3id.org/BIGOWLWorkflows/Component">Component</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#Visualization" title="https://w3id.org/BIGOWLWorkflows/Visualization">Visualization</a> <sup class="type-c" title="class">c</sup>
+   </dd>
   </dl>
  </div>
  <div class="entity" id="DataTransform">
   <h3>Data Transform<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/DataTransform</p>
+  <div class="comment">
+   <span class="markdown">Changes the structure or the format of the data.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -1020,6 +1073,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="https://w3id.org/BIGOWLData/DataType">
   <h3>Data Type<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/DataType</p>
+  <div class="comment">
+   <span class="markdown">Type of the data that is used or produced. It is either primitive or structured.</span>
+  </div>
   <dl class="description">
    <dt>
     is in range of
@@ -1032,6 +1088,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="Implementation">
   <h3>Implementation<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/Implementation</p>
+  <div class="comment">
+   <span class="markdown">Software that implements a component.</span>
+  </div>
   <dl class="description">
    <dt>
     is in domain of
@@ -1050,6 +1109,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="InputPort">
   <h3>Input port<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/InputPort</p>
+  <div class="comment">
+   <span class="markdown">Input of a component.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -1074,6 +1136,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="MachineLearning">
   <h3>Machine Learning<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/MachineLearning</p>
+  <div class="comment">
+   <span class="markdown">Trains, tests or applies a machine learning model.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -1089,9 +1154,27 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dd>
   </dl>
  </div>
+ <div class="entity" id="Optimization">
+  <h3>Optimization<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/Optimization</p>
+  <div class="comment">
+   <span class="markdown">Searches for the best solution of an optimization problem.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#DataAnalysing" title="https://w3id.org/BIGOWLWorkflows/DataAnalysing">Data Analysing</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="OutputPort">
   <h3>Output port<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/OutputPort</p>
+  <div class="comment">
+   <span class="markdown">Output of a component.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -1116,6 +1199,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter">
   <h3>Parameter<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter</p>
+  <div class="comment">
+   <span class="markdown">Setting that changes how a component runs. Each task can give it a value.</span>
+  </div>
   <dl class="description">
    <dt>
     is in domain of
@@ -1134,6 +1220,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="Port">
   <h3>Port<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/Port</p>
+  <div class="comment">
+   <span class="markdown">Named input or output of a component.</span>
+  </div>
   <dl class="description">
    <dt>
     has sub-classes
@@ -1152,6 +1241,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="RemoveOutlier">
   <h3>Remove Outlier<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/RemoveOutlier</p>
+  <div class="comment">
+   <span class="markdown">Removes outliers from a dataset.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -1164,6 +1256,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="Split">
   <h3>Split<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/Split</p>
+  <div class="comment">
+   <span class="markdown">Splits a dataset into parts.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -1182,6 +1277,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="SplitShuffle">
   <h3>Split Shuffle<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/SplitShuffle</p>
+  <div class="comment">
+   <span class="markdown">Splits a dataset into parts after shuffling it.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -1194,6 +1292,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="Task">
   <h3>Task<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/Task</p>
+  <div class="comment">
+   <span class="markdown">Executable instance of a Component within a workflow; includes execution order and compatibility between connected tasks.</span>
+  </div>
   <dl class="description">
    <dt>
     is in domain of
@@ -1209,9 +1310,27 @@ This section provides details for each class and property defined by BIGOWLWorkf
    </dd>
   </dl>
  </div>
+ <div class="entity" id="Visualization">
+  <h3>Visualization<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/Visualization</p>
+  <div class="comment">
+   <span class="markdown">Shows the results as a chart, a map or another image.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#DataSink" title="https://w3id.org/BIGOWLWorkflows/DataSink">Data Sink</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="WebService">
   <h3>Web Service<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/WebService</p>
+  <div class="comment">
+   <span class="markdown">Calls a remote service through its API.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -1224,6 +1343,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow">
   <h3>Workflow<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow</p>
+  <div class="comment">
+   <span class="markdown">Data analysis job made of connected tasks. It guides their correct orchestration.</span>
+  </div>
   <dl class="description">
    <dt>
     is in domain of
@@ -1236,6 +1358,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="http://www.opmw.org/ontology/WorkflowTemplate">
   <h3>Workflow Template<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.opmw.org/ontology/WorkflowTemplate</p>
+  <div class="comment">
+   <span class="markdown">General design that one or more workflows follow.</span>
+  </div>
   <dl class="description">
    <dt>
     is in domain of
@@ -1282,6 +1407,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="carriesData">
   <h3>carries data<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/carriesData</p>
+  <div class="comment">
+   <span class="markdown">Actual data that travels through the connection. It is known once the origin task has finished, or before running when the file already exists.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1302,6 +1430,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="connectedTo">
   <h3>connected to<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/connectedTo</p>
+  <div class="comment">
+   <span class="markdown">The output of the first task feeds the second one. Use Connection when the port matters.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1322,6 +1453,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="correspondsToTemplate">
   <h3>corresponds to template<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/correspondsToTemplate</p>
+  <div class="comment">
+   <span class="markdown">Template that the workflow follows.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1342,6 +1476,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="fromPort">
   <h3>from port<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/fromPort</p>
+  <div class="comment">
+   <span class="markdown">Output port that produces the data.</span>
+  </div>
   <div class="description">
    <p><strong>has characteristics: </strong> functional</p>
    <dl>
@@ -1363,6 +1500,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="fromTask">
   <h3>from task<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/fromTask</p>
+  <div class="comment">
+   <span class="markdown">Task that produces the data.</span>
+  </div>
   <div class="description">
    <p><strong>has characteristics: </strong> functional</p>
    <dl>
@@ -1384,6 +1524,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="hasAlgorithm">
   <h3>has algorithm<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Algorithm that the component runs.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1404,6 +1547,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="hasChannelOutput">
   <h3>has channel output<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasChannelOutput</p>
+  <div class="comment">
+   <span class="markdown">Channel through which the task delivers its output.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1424,6 +1570,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="hasComponent">
   <h3>has component<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasComponent</p>
+  <div class="comment">
+   <span class="markdown">Component that the task runs.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1444,6 +1593,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="hasConnection">
   <h3>has connection<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasConnection</p>
+  <div class="comment">
+   <span class="markdown">Connection that belongs to the workflow.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1464,6 +1616,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="hasDataType">
   <h3>has data type<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasDataType</p>
+  <div class="comment">
+   <span class="markdown">Type of the values that the parameter takes.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1484,6 +1639,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="hasImplementation">
   <h3>has implementation<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasImplementation</p>
+  <div class="comment">
+   <span class="markdown">Software that implements the component.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1504,6 +1662,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="hasInputPort">
   <h3>has input port<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasInputPort</p>
+  <div class="comment">
+   <span class="markdown">Input of the component.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1524,6 +1685,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="hasOutputPort">
   <h3>has output port<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasOutputPort</p>
+  <div class="comment">
+   <span class="markdown">Output of the component.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1544,6 +1708,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="hasParameter">
   <h3>has parameter<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasParameter</p>
+  <div class="comment">
+   <span class="markdown">Parameter of the component or task.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1564,6 +1731,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="hasTask">
   <h3>has task<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasTask</p>
+  <div class="comment">
+   <span class="markdown">Task that belongs to the workflow.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1584,6 +1754,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="instanceParameterOf">
   <h3>instance parameter of<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/instanceParameterOf</p>
+  <div class="comment">
+   <span class="markdown">Parameter of which this one is an instance, such as the parameter of the component when this one belongs to a task.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1604,6 +1777,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="isAVersionOf">
   <h3>is a version of<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/isAVersionOf</p>
+  <div class="comment">
+   <span class="markdown">Component of which this one is a version.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1624,6 +1800,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="namesColumnOf">
   <h3>names column of<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/namesColumnOf</p>
+  <div class="comment">
+   <span class="markdown">The value of the parameter is the name of a column of the table received in that input.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1644,6 +1823,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="portDataClass">
   <h3>port data class<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/portDataClass</p>
+  <div class="comment">
+   <span class="markdown">Subclass of BIGOWLData/Data that the port accepts or produces. The value is the class itself, not an instance.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1658,6 +1840,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="specifiesInputClass">
   <h3>specifies input class<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/specifiesInputClass</p>
+  <div class="comment">
+   <span class="markdown">Data that the component or task takes as input. It does not tell inputs apart: use hasInputPort when there are several.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1678,6 +1863,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="specifiesOutputClass">
   <h3>specifies output class<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/specifiesOutputClass</p>
+  <div class="comment">
+   <span class="markdown">Data that the component or task produces. It does not tell outputs apart: use hasOutputPort when there are several.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1698,6 +1886,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="toPort">
   <h3>to port<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/toPort</p>
+  <div class="comment">
+   <span class="markdown">Input port that receives the data.</span>
+  </div>
   <div class="description">
    <p><strong>has characteristics: </strong> functional</p>
    <dl>
@@ -1719,6 +1910,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="toTask">
   <h3>to task<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/toTask</p>
+  <div class="comment">
+   <span class="markdown">Task that receives the data.</span>
+  </div>
   <div class="description">
    <p><strong>has characteristics: </strong> functional</p>
    <dl>
@@ -1740,6 +1934,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="wasLaunchedBy">
   <h3>was launched by<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/wasLaunchedBy</p>
+  <div class="comment">
+   <span class="markdown">Agent that launched the workflow.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1789,6 +1986,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="allowedValue">
   <h3>allowed value<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/allowedValue</p>
+  <div class="comment">
+   <span class="markdown">Value that the parameter admits. When there is at least one, no other value is valid.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1803,6 +2003,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="className">
   <h3>class name<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/className</p>
+  <div class="comment">
+   <span class="markdown">Name of the class that contains the implementation.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1823,6 +2026,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="classNameSerialized">
   <h3>class name serialized<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/classNameSerialized</p>
+  <div class="comment">
+   <span class="markdown">Name of the class of the data that the channel carries in serialised form.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1843,6 +2049,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="endedAt">
   <h3>ended at<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/endedAt</p>
+  <div class="comment">
+   <span class="markdown">Time at which the task ended.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1863,6 +2072,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="hasDataValue">
   <h3>has data value<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasDataValue</p>
+  <div class="comment">
+   <span class="markdown">Value given to the parameter in this task. It takes precedence over the default value.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1883,6 +2095,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="hasDefaultValue">
   <h3>has default value<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasDefaultValue</p>
+  <div class="comment">
+   <span class="markdown">Value used when the task gives none.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1903,6 +2118,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="hasDocumentation">
   <h3>has documentation<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasDocumentation</p>
+  <div class="comment">
+   <span class="markdown">Documentation of the workflow template.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1923,6 +2141,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="hasListValue">
   <h3>has list value<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasListValue</p>
+  <div class="comment">
+   <span class="markdown">Value given to a parameter that takes a list, as text.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1943,6 +2164,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="hasName">
   <h3>has name<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/hasName</p>
+  <div class="comment">
+   <span class="markdown">Name of the element. The name of a parameter is the one that the software expects.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1963,6 +2187,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="implementationLanguage">
   <h3>implementation language<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/implementationLanguage</p>
+  <div class="comment">
+   <span class="markdown">Programming language of the implementation.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1983,6 +2210,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="isCorrectWorkflow">
   <h3>is correct workflow<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/isCorrectWorkflow</p>
+  <div class="comment">
+   <span class="markdown">Result of validating the workflow, for example with the SHACL shapes in docs/shapes.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2003,6 +2233,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="isObligatory">
   <h3>is obligatory<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/isObligatory</p>
+  <div class="comment">
+   <span class="markdown">Whether the parameter needs a value to run the component.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2023,6 +2256,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="isRequiredPort">
   <h3>is required port<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/isRequiredPort</p>
+  <div class="comment">
+   <span class="markdown">Whether the task needs data in this port to run.</span>
+  </div>
   <div class="description">
    <p><strong>has characteristics: </strong> functional</p>
    <dl>
@@ -2044,6 +2280,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="maximumValue">
   <h3>maximum value<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/maximumValue</p>
+  <div class="comment">
+   <span class="markdown">Highest number that the parameter admits.</span>
+  </div>
   <div class="description">
    <p><strong>has characteristics: </strong> functional</p>
    <dl>
@@ -2059,6 +2298,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="minimumValue">
   <h3>minimum value<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/minimumValue</p>
+  <div class="comment">
+   <span class="markdown">Lowest number that the parameter admits.</span>
+  </div>
   <div class="description">
    <p><strong>has characteristics: </strong> functional</p>
    <dl>
@@ -2074,6 +2316,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="module">
   <h3>module<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/module</p>
+  <div class="comment">
+   <span class="markdown">Module or package that contains the implementation.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2094,6 +2339,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="numTask">
   <h3>num task<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/numTask</p>
+  <div class="comment">
+   <span class="markdown">Number of tasks of the workflow. It is used to validate the workflow.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2114,6 +2362,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="numberOfInputs">
   <h3>number of inputs<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/numberOfInputs</p>
+  <div class="comment">
+   <span class="markdown">Number of inputs of the component or task.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2134,6 +2385,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="numberOfOutputs">
   <h3>number of outputs<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/numberOfOutputs</p>
+  <div class="comment">
+   <span class="markdown">Number of outputs of the component or task.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2154,6 +2408,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="order">
   <h3>order<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/order</p>
+  <div class="comment">
+   <span class="markdown">Step of the execution in which the task is scheduled within the workflow.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2174,6 +2431,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="private">
   <h3>private<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/private</p>
+  <div class="comment">
+   <span class="markdown">Whether the value of the parameter must not be shown, for example because it is a password.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2194,6 +2454,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="range">
   <h3>range<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/range</p>
+  <div class="comment">
+   <span class="markdown">Values that the parameter admits, as free text. A validator can only check allowedValue, minimumValue and maximumValue.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2214,6 +2477,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="startedAt">
   <h3>started at<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/startedAt</p>
+  <div class="comment">
+   <span class="markdown">Time at which the task started.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2234,6 +2500,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="version">
   <h3>version<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/version</p>
+  <div class="comment">
+   <span class="markdown">Version of the component or implementation.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2254,6 +2523,9 @@ This section provides details for each class and property defined by BIGOWLWorkf
  <div class="entity" id="workflow">
   <h3>workflow<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLWorkflows/workflow</p>
+  <div class="comment">
+   <span class="markdown">Workflow related to the component, as text.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2358,5 +2630,6 @@ The authors would like to thank <a href="http://www.essepuntato.it/">Silvio Pero
 
 
 </div>
+<script>if (location.hash.startsWith("#/")) location.replace("#" + location.hash.slice(2));</script>
 </body>
 </html>

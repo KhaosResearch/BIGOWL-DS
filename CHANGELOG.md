@@ -1,5 +1,21 @@
 # Changes
 
+## 1.3.0
+
+- Every term has its label and description in Spanish too.
+- `Problems`: machine learning problems (`ClassificationProblem`, `RegressionProblem`, `ClusteringProblem`, `ForecastingProblem` and `DimensionalityReductionProblem`) and `OptimizationProblem`, with its number of objectives, variables and constraints.
+- `Algorithms`: optimization algorithms (exact, heuristic and metaheuristic), and algorithms of regression, clustering, forecasting, feature extraction and interpolation. New classifiers: `LogisticRegressionAlgorithm` and `NaiveBayesAlgorithm`.
+- `dealWith`, `manages` and `encodedBy`, from the original BIGOWL, compare an algorithm with a problem. The page of `Problems` lists recommended features, and there is an example with a query that recommends algorithms. `Algorithm` and `Problem` are disjoint, as in the original.
+- `Data`: `Jpeg`, `Video`, `Audio`, `Parquet`, `Xls`, `Ods`, `NetCdf`, `GeoPackage`, `Kml`, `Markdown`, `Yaml`, `Gzip` and `TimeSeries`; models and metrics of regression, clustering and forecasting; and `hasPrimitiveType`, with four types that encode the solutions of an optimization problem.
+- `Workflows`: the components `Visualization` and `Optimization`, from the original BIGOWL.
+- Two new SHACL checks compare an algorithm with the problem that it solves. They never block a workflow.
+- `Problems` and `Algorithms` import `Data`, because they use `DataType`.
+- The labels of the classifiers have the full name and not only an abbreviation, such as "Random Forest Training (RF)".
+- `versionIRI` includes the version number.
+- The pages show the description of each class and property, which was missing.
+- The links to a term, such as <https://w3id.org/BIGOWLData/Csv>, open the page at that term.
+- No IRI has been removed or renamed, and the only new axiom about an existing term is that `Algorithm` and `Problem` are disjoint.
+
 ## 1.2.0
 
 - Every class, property and individual has a label and a description in English. Version 1.1.0 said so, but 88 terms still had no description.

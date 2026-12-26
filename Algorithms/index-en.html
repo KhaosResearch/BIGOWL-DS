@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/BIGOWLAlgorithms/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/BIGOWLAlgorithms/","name":"BIGOWLAlgorithms", "headline":"This ontology classifies the algorithms that the components of a workflow run. It has five main subclasses, one for each kind of component: data collection, data processing, data analysis, data flow and data sink. Data analysis includes the machine learning algorithms that train, test and apply classifiers, some of which come from DMOP. The property solves links an algorithm with a problem of BIGOWLProblems.", "dateReleased":"Wed Dec 23 23:15:56 UTC 2026", "dateModified":"2026-12-23", "version":"1.2.0", "license":"https://opensource.org/licenses/MIT", "author":[{"@type":"Person","name":"Khaos Research","url":"https://khaos.uma.es/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/BIGOWLAlgorithms/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/BIGOWLAlgorithms/","name":"BIGOWLAlgorithms", "headline":"This ontology classifies the algorithms that the components of a workflow run. It has five main subclasses, one for each kind of component: data collection, data processing, data analysis, data flow and data sink. Data analysis includes the optimization algorithms and the machine learning algorithms that train, test and apply models of classification, regression, clustering and forecasting. Some classes come from DMOP. The property solves links an algorithm with a problem of BIGOWLProblems, and dealWith and manages help to choose an algorithm for a problem.", "dateReleased":"Sat Dec 26 12:37:12 UTC 2026", "dateModified":"2026-12-26", "version":"1.3.0", "license":"https://opensource.org/licenses/MIT", "author":[{"@type":"Person","name":"Khaos Research","url":"https://khaos.uma.es/"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -69,27 +69,27 @@ $(function(){
 
 
 <dl>
-<dt>Modified on: 2026-12-23</dt>
+<dt>Modified on: 2026-12-26</dt>
 <dt>This version:</dt>
-<dd><a href="https://w3id.org/BIGOWLAlgorithms">https://w3id.org/BIGOWLAlgorithms</a></dd>
+<dd><a href="https://w3id.org/BIGOWLAlgorithms/1.3.0">https://w3id.org/BIGOWLAlgorithms/1.3.0</a></dd>
 <dt>Latest version:</dt>
 <dd><a href="https://w3id.org/BIGOWLAlgorithms">https://w3id.org/BIGOWLAlgorithms</a></dd>
 <dt>Revision:</dt>
-<dd>1.2.0</dd>
+<dd>1.3.0</dd>
 <dt>Issued on:</dt>
-<dd>2026-12-23</dd>
+<dd>2026-12-26</dd>
 <dt>Authors:</dt>
 <dd><a href="https://khaos.uma.es/">Khaos Research</a></dd>
 
 <dt>Publisher:</dt>
 <dd>Khaos Research</dd>
 <dt>Imported Ontologies:</dt>
-<dd><a href="https://w3id.org/BIGOWLProblems">BIGOWLProblems</a></dd>
+<dd><a href="https://w3id.org/BIGOWLData">BIGOWLData</a></dd><dd><a href="https://w3id.org/BIGOWLProblems">BIGOWLProblems</a></dd>
 
 <dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="https://opensource.org/licenses/MIT" /></a>
 </dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
 <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd><dt>Cite as:</dt>
-<dd>Khaos Research. BIGOWLAlgorithms. Revision: 1.2.0. Retrieved from: https://w3id.org/BIGOWLAlgorithms</dd>
+<dd>Khaos Research. BIGOWLAlgorithms. Revision: 1.3.0. Retrieved from: https://w3id.org/BIGOWLAlgorithms/1.3.0</dd>
 </dl>
 
 <a href="provenance/provenance-en.html" target="_blank">Provenance of this page</a><hr/>
@@ -99,32 +99,32 @@ $(function(){
 <span>Ontology Specification</span>
 </div>
 </div>     <div id="abstract"><h2>Abstract</h2><span class="markdown">
-This ontology classifies the algorithms that the components of a workflow run. It has five main subclasses, one for each kind of component: data collection, data processing, data analysis, data flow and data sink. Data analysis includes the machine learning algorithms that train, test and apply classifiers, some of which come from DMOP. The property solves links an algorithm with a problem of BIGOWLProblems.</span>
+This ontology classifies the algorithms that the components of a workflow run. It has five main subclasses, one for each kind of component: data collection, data processing, data analysis, data flow and data sink. Data analysis includes the optimization algorithms and the machine learning algorithms that train, test and apply models of classification, regression, clustering and forecasting. Some classes come from DMOP. The property solves links an algorithm with a problem of BIGOWLProblems, and dealWith and manages help to choose an algorithm for a problem.</span>
 </div>
 <div id="toc"></div> 
 
 <!--INTRODUCTION SECTION-->
     <div id="introduction"><h2 id="intro" class="list">Introduction <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
-<p>This module classifies the algorithms that the components run. The first level matches the kinds of component of <a href="../Workflows/index-en.html">BIGOWLWorkflows</a>. Machine learning separates the algorithms that train a model, test it and predict with it. The diagram shows the main classes. An empty arrowhead goes from a class to its more general class, and the dashed box belongs to another module.</p>
-<div style="overflow-x:auto;margin:1em 0"><svg width="794pt" height="232pt"
- viewBox="0.00 0.00 794.00 232.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 228)">
-<polygon fill="white" stroke="none" points="-4,4 -4,-228 790.44,-228 790.44,4 -4,4"/>
+<p>This module classifies the algorithms that the components run. The first level matches the kinds of component of <a href="../Workflows/index-en.html">BIGOWLWorkflows</a>. Data analysis has two families. Machine learning separates the algorithms that train a model, test it and predict with it. Optimization separates the exact, heuristic and metaheuristic algorithms. The diagram shows the main classes. An empty arrowhead goes from a class to its more general class, and the dashed box belongs to another module.</p>
+<div style="overflow-x:auto;margin:1em 0"><svg width="971pt" height="349pt"
+ viewBox="0.00 0.00 971.00 349.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 345)">
+<polygon fill="white" stroke="none" points="-4,4 -4,-345 967.35,-345 967.35,4 -4,4"/>
 <!-- al -->
 <g id="node1" class="node">
 <title>al</title>
 <g id="a_node1"><a xlink:href="#Algorithm" xlink:title="Algorithm" target="_self">
-<path fill="#e8f1fb" stroke="#2f6fab" d="M200.93,-130C200.93,-130 149.86,-130 149.86,-130 143.86,-130 137.86,-124 137.86,-118 137.86,-118 137.86,-106 137.86,-106 137.86,-100 143.86,-94 149.86,-94 149.86,-94 200.93,-94 200.93,-94 206.93,-94 212.93,-100 212.93,-106 212.93,-106 212.93,-118 212.93,-118 212.93,-124 206.93,-130 200.93,-130"/>
-<text xml:space="preserve" text-anchor="middle" x="175.39" y="-108.1" font-family="Arial" font-size="13.00">Algorithm</text>
+<path fill="#e8f1fb" stroke="#2f6fab" d="M184.93,-134C184.93,-134 133.86,-134 133.86,-134 127.86,-134 121.86,-128 121.86,-122 121.86,-122 121.86,-110 121.86,-110 121.86,-104 127.86,-98 133.86,-98 133.86,-98 184.93,-98 184.93,-98 190.93,-98 196.93,-104 196.93,-110 196.93,-110 196.93,-122 196.93,-122 196.93,-128 190.93,-134 184.93,-134"/>
+<text xml:space="preserve" text-anchor="middle" x="159.39" y="-112.1" font-family="Arial" font-size="13.00">Algorithm</text>
 </a>
 </g>
 </g>
 <!-- pb -->
-<g id="node11" class="node">
+<g id="node19" class="node">
 <title>pb</title>
-<g id="a_node11"><a xlink:href="../Problems/index-en.html#Problem" xlink:title="Problem" target="_self">
-<path fill="#f5f5f5" stroke="#888888" stroke-dasharray="5,2" d="M56.57,-130C56.57,-130 12,-130 12,-130 6,-130 0,-124 0,-118 0,-118 0,-106 0,-106 0,-100 6,-94 12,-94 12,-94 56.57,-94 56.57,-94 62.57,-94 68.57,-100 68.57,-106 68.57,-106 68.57,-118 68.57,-118 68.57,-124 62.57,-130 56.57,-130"/>
-<text xml:space="preserve" text-anchor="middle" x="34.28" y="-108.1" font-family="Arial" font-size="13.00">Problem</text>
+<g id="a_node19"><a xlink:href="../Problems/index-en.html#Problem" xlink:title="Problem" target="_self">
+<path fill="#f5f5f5" stroke="#888888" stroke-dasharray="5,2" d="M56.57,-134C56.57,-134 12,-134 12,-134 6,-134 0,-128 0,-122 0,-122 0,-110 0,-110 0,-104 6,-98 12,-98 12,-98 56.57,-98 56.57,-98 62.57,-98 68.57,-104 68.57,-110 68.57,-110 68.57,-122 68.57,-122 68.57,-128 62.57,-134 56.57,-134"/>
+<text xml:space="preserve" text-anchor="middle" x="34.28" y="-112.1" font-family="Arial" font-size="13.00">Problem</text>
 </a>
 </g>
 </g>
@@ -132,12 +132,12 @@ This ontology classifies the algorithms that the components of a workflow run. I
 <g id="edge1" class="edge">
 <title>al&#45;&gt;pb</title>
 <g id="a_edge1"><a xlink:href="#solves" xlink:title=" solves " target="_self">
-<path fill="none" stroke="#555555" d="M137.48,-112C119.3,-112 97.27,-112 78.33,-112"/>
-<polygon fill="#555555" stroke="#555555" points="78.54,-109.2 70.54,-112 78.54,-114.8 78.54,-109.2"/>
+<path fill="none" stroke="#555555" d="M121.46,-116C107.87,-116 92.38,-116 78.31,-116"/>
+<polygon fill="#555555" stroke="#555555" points="78.35,-113.2 70.35,-116 78.35,-118.8 78.35,-113.2"/>
 </a>
 </g>
 <g id="a_edge1&#45;label"><a xlink:href="#solves" xlink:title=" solves " target="_self">
-<text xml:space="preserve" text-anchor="middle" x="103.21" y="-115.3" font-family="Arial" font-size="11.00" fill="#333333"> solves </text>
+<text xml:space="preserve" text-anchor="middle" x="95.21" y="-119.3" font-family="Arial" font-size="11.00" fill="#333333"> solves </text>
 </a>
 </g>
 </g>
@@ -145,151 +145,305 @@ This ontology classifies the algorithms that the components of a workflow run. I
 <g id="node2" class="node">
 <title>co</title>
 <g id="a_node2"><a xlink:href="#DataCollectionAlgorithm" xlink:title="DataCollectionAlgorithm" target="_self">
-<path fill="#e8f1fb" stroke="#2f6fab" d="M397.15,-224C397.15,-224 261.54,-224 261.54,-224 255.54,-224 249.54,-218 249.54,-212 249.54,-212 249.54,-200 249.54,-200 249.54,-194 255.54,-188 261.54,-188 261.54,-188 397.15,-188 397.15,-188 403.15,-188 409.15,-194 409.15,-200 409.15,-200 409.15,-212 409.15,-212 409.15,-218 403.15,-224 397.15,-224"/>
-<text xml:space="preserve" text-anchor="middle" x="329.34" y="-202.1" font-family="Arial" font-size="13.00">DataCollectionAlgorithm</text>
+<path fill="#e8f1fb" stroke="#2f6fab" d="M365.15,-228C365.15,-228 229.54,-228 229.54,-228 223.54,-228 217.54,-222 217.54,-216 217.54,-216 217.54,-204 217.54,-204 217.54,-198 223.54,-192 229.54,-192 229.54,-192 365.15,-192 365.15,-192 371.15,-192 377.15,-198 377.15,-204 377.15,-204 377.15,-216 377.15,-216 377.15,-222 371.15,-228 365.15,-228"/>
+<text xml:space="preserve" text-anchor="middle" x="297.34" y="-206.1" font-family="Arial" font-size="13.00">DataCollectionAlgorithm</text>
 </a>
 </g>
 </g>
 <!-- co&#45;&gt;al -->
 <g id="edge2" class="edge">
 <title>co&#45;&gt;al</title>
-<path fill="none" stroke="#555555" d="M254.7,-187.65C251.68,-186.21 248.74,-184.66 245.93,-183 226.27,-171.38 208.36,-152.8 195.63,-137.56"/>
-<polygon fill="none" stroke="#555555" points="197.99,-136.02 190.77,-131.57 193.64,-139.54 197.99,-136.02"/>
+<path fill="none" stroke="#555555" d="M221.61,-191.67C218.95,-190.23 216.38,-188.67 213.93,-187 197.35,-175.7 183.81,-157.58 174.5,-142.47"/>
+<polygon fill="none" stroke="#555555" points="177.01,-141.22 170.53,-135.76 172.19,-144.07 177.01,-141.22"/>
 </g>
 <!-- pr -->
 <g id="node3" class="node">
 <title>pr</title>
 <g id="a_node3"><a xlink:href="#DataProcessingAlgorithm" xlink:title="DataProcessingAlgorithm" target="_self">
-<path fill="#e8f1fb" stroke="#2f6fab" d="M400.76,-177C400.76,-177 257.93,-177 257.93,-177 251.93,-177 245.93,-171 245.93,-165 245.93,-165 245.93,-153 245.93,-153 245.93,-147 251.93,-141 257.93,-141 257.93,-141 400.76,-141 400.76,-141 406.76,-141 412.76,-147 412.76,-153 412.76,-153 412.76,-165 412.76,-165 412.76,-171 406.76,-177 400.76,-177"/>
-<text xml:space="preserve" text-anchor="middle" x="329.34" y="-155.1" font-family="Arial" font-size="13.00">DataProcessingAlgorithm</text>
+<path fill="#e8f1fb" stroke="#2f6fab" d="M368.76,-181C368.76,-181 225.93,-181 225.93,-181 219.93,-181 213.93,-175 213.93,-169 213.93,-169 213.93,-157 213.93,-157 213.93,-151 219.93,-145 225.93,-145 225.93,-145 368.76,-145 368.76,-145 374.76,-145 380.76,-151 380.76,-157 380.76,-157 380.76,-169 380.76,-169 380.76,-175 374.76,-181 368.76,-181"/>
+<text xml:space="preserve" text-anchor="middle" x="297.34" y="-159.1" font-family="Arial" font-size="13.00">DataProcessingAlgorithm</text>
 </a>
 </g>
 </g>
 <!-- pr&#45;&gt;al -->
 <g id="edge3" class="edge">
 <title>pr&#45;&gt;al</title>
-<path fill="none" stroke="#555555" d="M260.78,-140.5C255.74,-139.01 250.75,-137.5 245.93,-136 238.22,-133.6 230.08,-130.92 222.19,-128.24"/>
-<polygon fill="none" stroke="#555555" points="223.33,-125.68 214.86,-125.73 221.52,-130.97 223.33,-125.68"/>
+<path fill="none" stroke="#555555" d="M227.3,-144.56C222.75,-143.09 218.26,-141.57 213.93,-140 211.28,-139.04 208.58,-138.02 205.88,-136.94"/>
+<polygon fill="none" stroke="#555555" points="207.11,-134.42 198.65,-133.96 204.98,-139.6 207.11,-134.42"/>
 </g>
 <!-- an -->
 <g id="node4" class="node">
 <title>an</title>
 <g id="a_node4"><a xlink:href="#DataAnalysingAlgorithm" xlink:title="DataAnalysingAlgorithm" target="_self">
-<path fill="#e8f1fb" stroke="#2f6fab" d="M396.79,-130C396.79,-130 261.9,-130 261.9,-130 255.9,-130 249.9,-124 249.9,-118 249.9,-118 249.9,-106 249.9,-106 249.9,-100 255.9,-94 261.9,-94 261.9,-94 396.79,-94 396.79,-94 402.79,-94 408.79,-100 408.79,-106 408.79,-106 408.79,-118 408.79,-118 408.79,-124 402.79,-130 396.79,-130"/>
-<text xml:space="preserve" text-anchor="middle" x="329.34" y="-108.1" font-family="Arial" font-size="13.00">DataAnalysingAlgorithm</text>
+<path fill="#e8f1fb" stroke="#2f6fab" d="M364.79,-134C364.79,-134 229.9,-134 229.9,-134 223.9,-134 217.9,-128 217.9,-122 217.9,-122 217.9,-110 217.9,-110 217.9,-104 223.9,-98 229.9,-98 229.9,-98 364.79,-98 364.79,-98 370.79,-98 376.79,-104 376.79,-110 376.79,-110 376.79,-122 376.79,-122 376.79,-128 370.79,-134 364.79,-134"/>
+<text xml:space="preserve" text-anchor="middle" x="297.34" y="-112.1" font-family="Arial" font-size="13.00">DataAnalysingAlgorithm</text>
 </a>
 </g>
 </g>
 <!-- an&#45;&gt;al -->
 <g id="edge4" class="edge">
 <title>an&#45;&gt;al</title>
-<path fill="none" stroke="#555555" d="M249.7,-112C240.44,-112 231.23,-112 222.63,-112"/>
-<polygon fill="none" stroke="#555555" points="222.71,-109.2 214.71,-112 222.71,-114.8 222.71,-109.2"/>
+<path fill="none" stroke="#555555" d="M217.65,-116C213.91,-116 210.21,-116 206.6,-116"/>
+<polygon fill="none" stroke="#555555" points="206.81,-113.2 198.81,-116 206.81,-118.8 206.81,-113.2"/>
 </g>
 <!-- fl -->
 <g id="node5" class="node">
 <title>fl</title>
 <g id="a_node5"><a xlink:href="#DataFlowAlgorithm" xlink:title="DataFlowAlgorithm" target="_self">
-<path fill="#e8f1fb" stroke="#2f6fab" d="M382.33,-83C382.33,-83 276.36,-83 276.36,-83 270.36,-83 264.36,-77 264.36,-71 264.36,-71 264.36,-59 264.36,-59 264.36,-53 270.36,-47 276.36,-47 276.36,-47 382.33,-47 382.33,-47 388.33,-47 394.33,-53 394.33,-59 394.33,-59 394.33,-71 394.33,-71 394.33,-77 388.33,-83 382.33,-83"/>
-<text xml:space="preserve" text-anchor="middle" x="329.34" y="-61.1" font-family="Arial" font-size="13.00">DataFlowAlgorithm</text>
+<path fill="#e8f1fb" stroke="#2f6fab" d="M350.33,-87C350.33,-87 244.36,-87 244.36,-87 238.36,-87 232.36,-81 232.36,-75 232.36,-75 232.36,-63 232.36,-63 232.36,-57 238.36,-51 244.36,-51 244.36,-51 350.33,-51 350.33,-51 356.33,-51 362.33,-57 362.33,-63 362.33,-63 362.33,-75 362.33,-75 362.33,-81 356.33,-87 350.33,-87"/>
+<text xml:space="preserve" text-anchor="middle" x="297.34" y="-65.1" font-family="Arial" font-size="13.00">DataFlowAlgorithm</text>
 </a>
 </g>
 </g>
 <!-- fl&#45;&gt;al -->
 <g id="edge5" class="edge">
 <title>fl&#45;&gt;al</title>
-<path fill="none" stroke="#555555" d="M264.38,-83.38C258.14,-85.25 251.9,-87.14 245.93,-89 238.16,-91.41 229.94,-94.06 221.97,-96.66"/>
-<polygon fill="none" stroke="#555555" points="221.28,-93.94 214.56,-99.1 223.03,-99.26 221.28,-93.94"/>
+<path fill="none" stroke="#555555" d="M232.15,-85.9C225.95,-87.84 219.79,-89.88 213.93,-92 211.28,-92.96 208.58,-93.98 205.88,-95.06"/>
+<polygon fill="none" stroke="#555555" points="204.98,-92.4 198.65,-98.04 207.11,-97.58 204.98,-92.4"/>
 </g>
 <!-- si -->
 <g id="node6" class="node">
 <title>si</title>
 <g id="a_node6"><a xlink:href="#DataSinkAlgorithm" xlink:title="DataSinkAlgorithm" target="_self">
-<path fill="#e8f1fb" stroke="#2f6fab" d="M381.25,-36C381.25,-36 277.44,-36 277.44,-36 271.44,-36 265.44,-30 265.44,-24 265.44,-24 265.44,-12 265.44,-12 265.44,-6 271.44,0 277.44,0 277.44,0 381.25,0 381.25,0 387.25,0 393.25,-6 393.25,-12 393.25,-12 393.25,-24 393.25,-24 393.25,-30 387.25,-36 381.25,-36"/>
-<text xml:space="preserve" text-anchor="middle" x="329.34" y="-14.1" font-family="Arial" font-size="13.00">DataSinkAlgorithm</text>
+<path fill="#e8f1fb" stroke="#2f6fab" d="M349.25,-40C349.25,-40 245.44,-40 245.44,-40 239.44,-40 233.44,-34 233.44,-28 233.44,-28 233.44,-16 233.44,-16 233.44,-10 239.44,-4 245.44,-4 245.44,-4 349.25,-4 349.25,-4 355.25,-4 361.25,-10 361.25,-16 361.25,-16 361.25,-28 361.25,-28 361.25,-34 355.25,-40 349.25,-40"/>
+<text xml:space="preserve" text-anchor="middle" x="297.34" y="-18.1" font-family="Arial" font-size="13.00">DataSinkAlgorithm</text>
 </a>
 </g>
 </g>
 <!-- si&#45;&gt;al -->
 <g id="edge6" class="edge">
 <title>si&#45;&gt;al</title>
-<path fill="none" stroke="#555555" d="M265.28,-32.72C258.54,-35.35 251.95,-38.42 245.93,-42 226.56,-53.5 208.75,-71.66 196,-86.59"/>
-<polygon fill="none" stroke="#555555" points="194.08,-84.52 191.13,-92.46 198.39,-88.09 194.08,-84.52"/>
+<path fill="none" stroke="#555555" d="M233.2,-34.92C226.4,-37.66 219.82,-40.98 213.93,-45 197.35,-56.3 183.81,-74.42 174.5,-89.53"/>
+<polygon fill="none" stroke="#555555" points="172.19,-87.93 170.53,-96.24 177.01,-90.78 172.19,-87.93"/>
 </g>
 <!-- ml -->
 <g id="node7" class="node">
 <title>ml</title>
 <g id="a_node7"><a xlink:href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm" xlink:title="MachineLearningAlgorithm" target="_self">
-<path fill="#e8f1fb" stroke="#2f6fab" d="M608.56,-130C608.56,-130 457.76,-130 457.76,-130 451.76,-130 445.76,-124 445.76,-118 445.76,-118 445.76,-106 445.76,-106 445.76,-100 451.76,-94 457.76,-94 457.76,-94 608.56,-94 608.56,-94 614.56,-94 620.56,-100 620.56,-106 620.56,-106 620.56,-118 620.56,-118 620.56,-124 614.56,-130 608.56,-130"/>
-<text xml:space="preserve" text-anchor="middle" x="533.16" y="-108.1" font-family="Arial" font-size="13.00">MachineLearningAlgorithm</text>
+<path fill="#e8f1fb" stroke="#2f6fab" d="M560.56,-200C560.56,-200 409.76,-200 409.76,-200 403.76,-200 397.76,-194 397.76,-188 397.76,-188 397.76,-176 397.76,-176 397.76,-170 403.76,-164 409.76,-164 409.76,-164 560.56,-164 560.56,-164 566.56,-164 572.56,-170 572.56,-176 572.56,-176 572.56,-188 572.56,-188 572.56,-194 566.56,-200 560.56,-200"/>
+<text xml:space="preserve" text-anchor="middle" x="485.16" y="-178.1" font-family="Arial" font-size="13.00">MachineLearningAlgorithm</text>
 </a>
 </g>
 </g>
 <!-- ml&#45;&gt;an -->
 <g id="edge7" class="edge">
 <title>ml&#45;&gt;an</title>
-<path fill="none" stroke="#555555" d="M445.4,-112C436.44,-112 427.33,-112 418.36,-112"/>
-<polygon fill="none" stroke="#555555" points="418.58,-109.2 410.58,-112 418.58,-114.8 418.58,-109.2"/>
+<path fill="none" stroke="#555555" d="M441.52,-163.53C423.01,-155.82 400.98,-147.03 380.76,-140 378.1,-139.08 375.39,-138.16 372.64,-137.25"/>
+<polygon fill="none" stroke="#555555" points="373.69,-134.64 365.21,-134.85 371.96,-139.97 373.69,-134.64"/>
 </g>
 <!-- mo -->
 <g id="node8" class="node">
 <title>mo</title>
 <g id="a_node8"><a xlink:href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm" xlink:title="ModelingAlgorithm" target="_self">
-<path fill="#e8f1fb" stroke="#2f6fab" d="M771.91,-177C771.91,-177 668.09,-177 668.09,-177 662.09,-177 656.09,-171 656.09,-165 656.09,-165 656.09,-153 656.09,-153 656.09,-147 662.09,-141 668.09,-141 668.09,-141 771.91,-141 771.91,-141 777.91,-141 783.91,-147 783.91,-153 783.91,-153 783.91,-165 783.91,-165 783.91,-171 777.91,-177 771.91,-177"/>
-<text xml:space="preserve" text-anchor="middle" x="720" y="-155.1" font-family="Arial" font-size="13.00">ModelingAlgorithm</text>
+<path fill="#e8f1fb" stroke="#2f6fab" d="M717.66,-271C717.66,-271 613.84,-271 613.84,-271 607.84,-271 601.84,-265 601.84,-259 601.84,-259 601.84,-247 601.84,-247 601.84,-241 607.84,-235 613.84,-235 613.84,-235 717.66,-235 717.66,-235 723.66,-235 729.66,-241 729.66,-247 729.66,-247 729.66,-259 729.66,-259 729.66,-265 723.66,-271 717.66,-271"/>
+<text xml:space="preserve" text-anchor="middle" x="665.75" y="-249.1" font-family="Arial" font-size="13.00">ModelingAlgorithm</text>
 </a>
 </g>
 </g>
 <!-- mo&#45;&gt;ml -->
 <g id="edge8" class="edge">
 <title>mo&#45;&gt;ml</title>
-<path fill="none" stroke="#555555" d="M655.65,-142.89C642.83,-139.63 629.17,-136.16 615.83,-132.76"/>
-<polygon fill="none" stroke="#555555" points="616.56,-130.06 608.11,-130.8 615.18,-135.49 616.56,-130.06"/>
+<path fill="none" stroke="#555555" d="M602.16,-234.58C597.88,-233.09 593.64,-231.56 589.56,-230 570.03,-222.52 548.99,-213.03 531.03,-204.47"/>
+<polygon fill="none" stroke="#555555" points="532.27,-201.96 523.85,-201.01 529.84,-207 532.27,-201.96"/>
 </g>
 <!-- te -->
 <g id="node9" class="node">
 <title>te</title>
 <g id="a_node9"><a xlink:href="#TestingAlgorithm" xlink:title="TestingAlgorithm" target="_self">
-<path fill="#e8f1fb" stroke="#2f6fab" d="M766.85,-130C766.85,-130 673.15,-130 673.15,-130 667.15,-130 661.15,-124 661.15,-118 661.15,-118 661.15,-106 661.15,-106 661.15,-100 667.15,-94 673.15,-94 673.15,-94 766.85,-94 766.85,-94 772.85,-94 778.85,-100 778.85,-106 778.85,-106 778.85,-118 778.85,-118 778.85,-124 772.85,-130 766.85,-130"/>
-<text xml:space="preserve" text-anchor="middle" x="720" y="-108.1" font-family="Arial" font-size="13.00">TestingAlgorithm</text>
+<path fill="#e8f1fb" stroke="#2f6fab" d="M712.6,-224C712.6,-224 618.9,-224 618.9,-224 612.9,-224 606.9,-218 606.9,-212 606.9,-212 606.9,-200 606.9,-200 606.9,-194 612.9,-188 618.9,-188 618.9,-188 712.6,-188 712.6,-188 718.6,-188 724.6,-194 724.6,-200 724.6,-200 724.6,-212 724.6,-212 724.6,-218 718.6,-224 712.6,-224"/>
+<text xml:space="preserve" text-anchor="middle" x="665.75" y="-202.1" font-family="Arial" font-size="13.00">TestingAlgorithm</text>
 </a>
 </g>
 </g>
 <!-- te&#45;&gt;ml -->
 <g id="edge9" class="edge">
 <title>te&#45;&gt;ml</title>
-<path fill="none" stroke="#555555" d="M660.77,-112C650.95,-112 640.53,-112 630.05,-112"/>
-<polygon fill="none" stroke="#555555" points="630.35,-109.2 622.35,-112 630.35,-114.8 630.35,-109.2"/>
+<path fill="none" stroke="#555555" d="M606.77,-198.21C598.92,-197.15 590.71,-196.05 582.42,-194.94"/>
+<polygon fill="none" stroke="#555555" points="582.84,-192.17 574.53,-193.88 582.09,-197.72 582.84,-192.17"/>
 </g>
 <!-- pd -->
 <g id="node10" class="node">
 <title>pd</title>
 <g id="a_node10"><a xlink:href="#PredictingAlgorithm" xlink:title="PredictingAlgorithm" target="_self">
-<path fill="#e8f1fb" stroke="#2f6fab" d="M774.44,-83C774.44,-83 665.56,-83 665.56,-83 659.56,-83 653.56,-77 653.56,-71 653.56,-71 653.56,-59 653.56,-59 653.56,-53 659.56,-47 665.56,-47 665.56,-47 774.44,-47 774.44,-47 780.44,-47 786.44,-53 786.44,-59 786.44,-59 786.44,-71 786.44,-71 786.44,-77 780.44,-83 774.44,-83"/>
-<text xml:space="preserve" text-anchor="middle" x="720" y="-61.1" font-family="Arial" font-size="13.00">PredictingAlgorithm</text>
+<path fill="#e8f1fb" stroke="#2f6fab" d="M720.19,-177C720.19,-177 611.31,-177 611.31,-177 605.31,-177 599.31,-171 599.31,-165 599.31,-165 599.31,-153 599.31,-153 599.31,-147 605.31,-141 611.31,-141 611.31,-141 720.19,-141 720.19,-141 726.19,-141 732.19,-147 732.19,-153 732.19,-153 732.19,-165 732.19,-165 732.19,-171 726.19,-177 720.19,-177"/>
+<text xml:space="preserve" text-anchor="middle" x="665.75" y="-155.1" font-family="Arial" font-size="13.00">PredictingAlgorithm</text>
 </a>
 </g>
 </g>
 <!-- pd&#45;&gt;ml -->
 <g id="edge10" class="edge">
 <title>pd&#45;&gt;ml</title>
-<path fill="none" stroke="#555555" d="M653.31,-81.7C641.21,-84.78 628.43,-88.03 615.92,-91.21"/>
-<polygon fill="none" stroke="#555555" points="615.39,-88.46 608.33,-93.14 616.78,-93.88 615.39,-88.46"/>
+<path fill="none" stroke="#555555" d="M599.01,-167.47C593.4,-168.19 587.65,-168.93 581.87,-169.67"/>
+<polygon fill="none" stroke="#555555" points="581.84,-166.85 574.27,-170.65 582.56,-172.41 581.84,-166.85"/>
+</g>
+<!-- re -->
+<g id="node11" class="node">
+<title>re</title>
+<g id="a_node11"><a xlink:href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm" xlink:title="RegressionModelingAlgorithm" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M945.93,-341C945.93,-341 776.35,-341 776.35,-341 770.35,-341 764.35,-335 764.35,-329 764.35,-329 764.35,-317 764.35,-317 764.35,-311 770.35,-305 776.35,-305 776.35,-305 945.93,-305 945.93,-305 951.93,-305 957.93,-311 957.93,-317 957.93,-317 957.93,-329 957.93,-329 957.93,-335 951.93,-341 945.93,-341"/>
+<text xml:space="preserve" text-anchor="middle" x="861.14" y="-319.1" font-family="Arial" font-size="13.00">RegressionModelingAlgorithm</text>
+</a>
+</g>
+</g>
+<!-- re&#45;&gt;mo -->
+<g id="edge12" class="edge">
+<title>re&#45;&gt;mo</title>
+<path fill="none" stroke="#555555" d="M772.52,-304.53C767.9,-303.1 763.34,-301.6 758.94,-300 740.96,-293.49 721.99,-284.27 705.97,-275.71"/>
+<polygon fill="none" stroke="#555555" points="707.57,-273.4 699.21,-272.04 704.9,-278.32 707.57,-273.4"/>
+</g>
+<!-- cm -->
+<g id="node12" class="node">
+<title>cm</title>
+<g id="a_node12"><a xlink:href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm" xlink:title="ClassificationModelingAlgorithm" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M951.35,-294C951.35,-294 770.94,-294 770.94,-294 764.94,-294 758.94,-288 758.94,-282 758.94,-282 758.94,-270 758.94,-270 758.94,-264 764.94,-258 770.94,-258 770.94,-258 951.35,-258 951.35,-258 957.35,-258 963.35,-264 963.35,-270 963.35,-270 963.35,-282 963.35,-282 963.35,-288 957.35,-294 951.35,-294"/>
+<text xml:space="preserve" text-anchor="middle" x="861.14" y="-272.1" font-family="Arial" font-size="13.00">ClassificationModelingAlgorithm</text>
+</a>
+</g>
+</g>
+<!-- cm&#45;&gt;mo -->
+<g id="edge11" class="edge">
+<title>cm&#45;&gt;mo</title>
+<path fill="none" stroke="#555555" d="M758.63,-263.93C752.08,-263.15 745.55,-262.37 739.17,-261.61"/>
+<polygon fill="none" stroke="#555555" points="739.73,-258.86 731.46,-260.7 739.07,-264.42 739.73,-258.86"/>
+</g>
+<!-- cl -->
+<g id="node13" class="node">
+<title>cl</title>
+<g id="a_node13"><a xlink:href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm" xlink:title="ClusteringAlgorithm" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M915.94,-247C915.94,-247 806.35,-247 806.35,-247 800.35,-247 794.35,-241 794.35,-235 794.35,-235 794.35,-223 794.35,-223 794.35,-217 800.35,-211 806.35,-211 806.35,-211 915.94,-211 915.94,-211 921.94,-211 927.94,-217 927.94,-223 927.94,-223 927.94,-235 927.94,-235 927.94,-241 921.94,-247 915.94,-247"/>
+<text xml:space="preserve" text-anchor="middle" x="861.14" y="-225.1" font-family="Arial" font-size="13.00">ClusteringAlgorithm</text>
+</a>
+</g>
+</g>
+<!-- cl&#45;&gt;mo -->
+<g id="edge13" class="edge">
+<title>cl&#45;&gt;mo</title>
+<path fill="none" stroke="#555555" d="M793.86,-237.23C776.26,-239.41 757.17,-241.78 739.25,-244"/>
+<polygon fill="none" stroke="#555555" points="739.11,-241.2 731.51,-244.96 739.8,-246.76 739.11,-241.2"/>
+</g>
+<!-- fo -->
+<g id="node14" class="node">
+<title>fo</title>
+<g id="a_node14"><a xlink:href="#ForecastingModelingAlgorithm" xlink:title="ForecastingModelingAlgorithm" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M947.01,-200C947.01,-200 775.27,-200 775.27,-200 769.27,-200 763.27,-194 763.27,-188 763.27,-188 763.27,-176 763.27,-176 763.27,-170 769.27,-164 775.27,-164 775.27,-164 947.01,-164 947.01,-164 953.01,-164 959.01,-170 959.01,-176 959.01,-176 959.01,-188 959.01,-188 959.01,-194 953.01,-200 947.01,-200"/>
+<text xml:space="preserve" text-anchor="middle" x="861.14" y="-178.1" font-family="Arial" font-size="13.00">ForecastingModelingAlgorithm</text>
+</a>
+</g>
+</g>
+<!-- fo&#45;&gt;mo -->
+<g id="edge14" class="edge">
+<title>fo&#45;&gt;mo</title>
+<path fill="none" stroke="#555555" d="M768.33,-200.43C765.08,-202.13 761.93,-203.98 758.94,-206 748.1,-213.31 752.53,-222.34 741.94,-230 740.65,-230.93 739.31,-231.83 737.95,-232.69"/>
+<polygon fill="none" stroke="#555555" points="736.76,-230.15 731.15,-236.5 739.49,-235.04 736.76,-230.15"/>
+</g>
+<!-- op -->
+<g id="node15" class="node">
+<title>op</title>
+<g id="a_node15"><a xlink:href="#OptimizationAlgorithm" xlink:title="OptimizationAlgorithm" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M546.82,-107C546.82,-107 423.5,-107 423.5,-107 417.5,-107 411.5,-101 411.5,-95 411.5,-95 411.5,-83 411.5,-83 411.5,-77 417.5,-71 423.5,-71 423.5,-71 546.82,-71 546.82,-71 552.82,-71 558.82,-77 558.82,-83 558.82,-83 558.82,-95 558.82,-95 558.82,-101 552.82,-107 546.82,-107"/>
+<text xml:space="preserve" text-anchor="middle" x="485.16" y="-85.1" font-family="Arial" font-size="13.00">OptimizationAlgorithm</text>
+</a>
+</g>
+</g>
+<!-- op&#45;&gt;an -->
+<g id="edge15" class="edge">
+<title>op&#45;&gt;an</title>
+<path fill="none" stroke="#555555" d="M411.26,-99.59C403.13,-100.77 394.79,-101.99 386.5,-103.19"/>
+<polygon fill="none" stroke="#555555" points="386.19,-100.41 378.67,-104.33 386.99,-105.95 386.19,-100.41"/>
+</g>
+<!-- ex -->
+<g id="node16" class="node">
+<title>ex</title>
+<g id="a_node16"><a xlink:href="#ExactAlgorithm" xlink:title="ExactAlgorithm" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M707.54,-130C707.54,-130 623.96,-130 623.96,-130 617.96,-130 611.96,-124 611.96,-118 611.96,-118 611.96,-106 611.96,-106 611.96,-100 617.96,-94 623.96,-94 623.96,-94 707.54,-94 707.54,-94 713.54,-94 719.54,-100 719.54,-106 719.54,-106 719.54,-118 719.54,-118 719.54,-124 713.54,-130 707.54,-130"/>
+<text xml:space="preserve" text-anchor="middle" x="665.75" y="-108.1" font-family="Arial" font-size="13.00">ExactAlgorithm</text>
+</a>
+</g>
+</g>
+<!-- ex&#45;&gt;op -->
+<g id="edge16" class="edge">
+<title>ex&#45;&gt;op</title>
+<path fill="none" stroke="#555555" d="M611.65,-105.16C598.03,-103.41 583.05,-101.48 568.33,-99.58"/>
+<polygon fill="none" stroke="#555555" points="569.01,-96.85 560.72,-98.6 568.3,-102.4 569.01,-96.85"/>
+</g>
+<!-- he -->
+<g id="node17" class="node">
+<title>he</title>
+<g id="a_node17"><a xlink:href="#HeuristicAlgorithm" xlink:title="HeuristicAlgorithm" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M716.57,-83C716.57,-83 614.93,-83 614.93,-83 608.93,-83 602.93,-77 602.93,-71 602.93,-71 602.93,-59 602.93,-59 602.93,-53 608.93,-47 614.93,-47 614.93,-47 716.57,-47 716.57,-47 722.57,-47 728.57,-53 728.57,-59 728.57,-59 728.57,-71 728.57,-71 728.57,-77 722.57,-83 716.57,-83"/>
+<text xml:space="preserve" text-anchor="middle" x="665.75" y="-61.1" font-family="Arial" font-size="13.00">HeuristicAlgorithm</text>
+</a>
+</g>
+</g>
+<!-- he&#45;&gt;op -->
+<g id="edge17" class="edge">
+<title>he&#45;&gt;op</title>
+<path fill="none" stroke="#555555" d="M602.54,-73.36C591.5,-74.84 579.85,-76.41 568.35,-77.95"/>
+<polygon fill="none" stroke="#555555" points="568.24,-75.14 560.69,-78.98 568.99,-80.69 568.24,-75.14"/>
+</g>
+<!-- me -->
+<g id="node18" class="node">
+<title>me</title>
+<g id="a_node18"><a xlink:href="#MetaheuristicAlgorithm" xlink:title="MetaheuristicAlgorithm" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M729.94,-36C729.94,-36 601.56,-36 601.56,-36 595.56,-36 589.56,-30 589.56,-24 589.56,-24 589.56,-12 589.56,-12 589.56,-6 595.56,0 601.56,0 601.56,0 729.94,0 729.94,0 735.94,0 741.94,-6 741.94,-12 741.94,-12 741.94,-24 741.94,-24 741.94,-30 735.94,-36 729.94,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="665.75" y="-14.1" font-family="Arial" font-size="13.00">MetaheuristicAlgorithm</text>
+</a>
+</g>
+</g>
+<!-- me&#45;&gt;op -->
+<g id="edge18" class="edge">
+<title>me&#45;&gt;op</title>
+<path fill="none" stroke="#555555" d="M602.16,-36.42C597.88,-37.91 593.64,-39.44 589.56,-41 570.03,-48.48 548.99,-57.97 531.03,-66.53"/>
+<polygon fill="none" stroke="#555555" points="529.84,-64 523.85,-69.99 532.27,-69.04 529.84,-64"/>
 </g>
 </g>
 </svg>
 
 </div>
-<p>The specific algorithms are classifiers: decision trees (<a href="#DTC">DTC</a>), nearest neighbours (<a href="#KNN">KNN</a>), random forests (<a href="#RF">RF</a>), support vector machines (<a href="#SVM">SVM</a>) and neural networks (<a href="#ConvNetLSTM">ConvNetLSTM</a>).</p>
-<h3>Example</h3>
+<p>The specific classifiers are decision trees (<a href="#DTC">DTC</a>), nearest neighbours (<a href="#KNN">KNN</a>), random forests (<a href="#RF">RF</a>), support vector machines (<a href="#SVM">SVM</a>), neural networks (<a href="#ConvNetLSTM">ConvNetLSTM</a>), <a href="#LogisticRegressionAlgorithm">logistic regression</a> and <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NaiveBayesAlgorithm">naive Bayes</a>. There are also algorithms of <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm">regression</a>, <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm">clustering</a> and <a href="#ForecastingModelingAlgorithm">forecasting</a>. If an algorithm has no class of its own, use the closest general class and give it a label.</p>
+<h3>Examples</h3>
 <p>An algorithm and the problem that it solves.</p>
 <pre>ex:nearestNeighbours a alg:KNN ;
     rdfs:label "k-nearest neighbours"@en ;
+    alg:dealWith "supervised", "binary", "multiclass" ;
     alg:solves ex:flowerClassification .</pre>
+<p>Three optimization algorithms. <a href="#manages">manages</a> is the type of the solutions that they work with, and <a href="#dealWith">dealWith</a> lists the features of a problem that they can handle.</p>
+<pre>ex:nsga2 a alg:GeneticAlgorithm ;
+    rdfs:label "NSGA-II for permutations"@en ;
+    alg:manages data:Permutation ;
+    alg:dealWith "combinatorial", "constrained", "multiobjective" .
+
+ex:antColony a alg:SwarmIntelligenceAlgorithm ;
+    rdfs:label "Ant colony optimization"@en ;
+    alg:manages data:Permutation ;
+    alg:dealWith "combinatorial" .
+
+ex:particleSwarm a alg:SwarmIntelligenceAlgorithm ;
+    rdfs:label "Particle swarm optimization"@en ;
+    alg:manages data:RealVector ;
+    alg:dealWith "continuous", "multiobjective" .</pre>
+<h3>Choose an algorithm for a problem</h3>
+<p>This query compares each algorithm with the <a href="../Problems/index-en.html#encodedBy">encoding</a> and the <a href="../Problems/index-en.html#hasFeature">features</a> of the problem, as the original BIGOWL proposed.</p>
+<pre># Algorithms for a problem. First, the ones that deal with more of its features. If the problem says how its solutions
+# are encoded, the algorithm must manage that type of data.
+# In optimization.ttl: ex:nsga2 (3 features) and ex:antColony (1). ex:particleSwarm manages another type of data.
+PREFIX ex: &lt;https://example.org/&gt;
+PREFIX alg: &lt;https://w3id.org/BIGOWLAlgorithms/&gt;
+PREFIX prob: &lt;https://w3id.org/BIGOWLProblems/&gt;
+
+SELECT ?algorithm (COUNT(DISTINCT ?feature) AS ?features) WHERE {
+    VALUES ?problem { ex:deliveryRoute }
+    ?problem prob:hasFeature ?feature .
+    ?algorithm alg:dealWith ?feature .
+    FILTER NOT EXISTS { ?problem prob:encodedBy ?type . FILTER NOT EXISTS { ?algorithm alg:manages ?type } }
+}
+GROUP BY ?algorithm
+ORDER BY DESC(?features) ?algorithm</pre>
 
 <div id="namespacedeclarations"><h3 id="ns" class="list">Namespace declarations</h3>
 <div align="center"><table><caption>Namespaces used in the document</caption>
 <tbody>
+<tr><td><b>data</b></td><td>&lt;https://w3id.org/BIGOWLData/&gt;</td></tr>
 <tr><td><b>alg</b></td><td>&lt;https://w3id.org/BIGOWLAlgorithms/&gt;</td></tr>
 <tr><td><b>prob</b></td><td>&lt;https://w3id.org/BIGOWLProblems/&gt;</td></tr>
 <tr><td><b>dmop</b></td><td>&lt;http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#&gt;</td></tr>
@@ -315,6 +469,9 @@ This ontology has the following classes and properties.</span>
       <a href="#Algorithm" title="https://w3id.org/BIGOWLAlgorithms/Algorithm">Algorithm</a>
    </li>
    <li>
+      <a href="#ARIMAAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ARIMAAlgorithm">ARIMA Algorithm</a>
+   </li>
+   <li>
       <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm"
          title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm">Classification Modeling Algorithm</a>
    </li>
@@ -327,15 +484,27 @@ This ontology has the following classes and properties.</span>
          title="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm">Classification Testing Algorithm</a>
    </li>
    <li>
-      <a href="#ConvNetLSTM" title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM">Conv Net LSTM</a>
+      <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm"
+         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm">Clustering Algorithm</a>
+   </li>
+   <li>
+      <a href="#ClusteringPredictingAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/ClusteringPredictingAlgorithm">Clustering Predicting Algorithm</a>
+   </li>
+   <li>
+      <a href="#ClusteringTestingAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/ClusteringTestingAlgorithm">Clustering Testing Algorithm</a>
    </li>
    <li>
       <a href="#ConvNetLSTMPredict"
-         title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict">Conv Net LSTM Predict</a>
+         title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict">Convolutional LSTM Network Prediction (ConvNetLSTM)</a>
    </li>
    <li>
       <a href="#ConvNetLSTMTesting"
-         title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting">Conv Net LSTM Testing</a>
+         title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting">Convolutional LSTM Network Testing (ConvNetLSTM)</a>
+   </li>
+   <li>
+      <a href="#ConvNetLSTM" title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM">Convolutional LSTM Network Training (ConvNetLSTM)</a>
    </li>
    <li>
       <a href="#DataAnalysingAlgorithm"
@@ -358,59 +527,169 @@ This ontology has the following classes and properties.</span>
          title="https://w3id.org/BIGOWLAlgorithms/DataSinkAlgorithm">Data Sink Algorithm</a>
    </li>
    <li>
-      <a href="#DTC" title="https://w3id.org/BIGOWLAlgorithms/DTC">DTC</a>
+      <a href="#https://w3id.org/BIGOWLData/DataType" title="https://w3id.org/BIGOWLData/DataType">Data Type</a>
    </li>
    <li>
-      <a href="#DTCPredict" title="https://w3id.org/BIGOWLAlgorithms/DTCPredict">DTC Predict</a>
+      <a href="#DTCPredict" title="https://w3id.org/BIGOWLAlgorithms/DTCPredict">Decision Tree Prediction (DTC)</a>
    </li>
    <li>
-      <a href="#DTCTesting" title="https://w3id.org/BIGOWLAlgorithms/DTCTesting">DTC Testing</a>
+      <a href="#DTCTesting" title="https://w3id.org/BIGOWLAlgorithms/DTCTesting">Decision Tree Testing (DTC)</a>
    </li>
    <li>
-      <a href="#KNN" title="https://w3id.org/BIGOWLAlgorithms/KNN">KNN</a>
+      <a href="#DTC" title="https://w3id.org/BIGOWLAlgorithms/DTC">Decision Tree Training (DTC)</a>
    </li>
    <li>
-      <a href="#KNNPredict" title="https://w3id.org/BIGOWLAlgorithms/KNNPredict">KNN Predict</a>
+      <a href="#EvolutionStrategyAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/EvolutionStrategyAlgorithm">Evolution Strategy Algorithm</a>
    </li>
    <li>
-      <a href="#KNNTesting" title="https://w3id.org/BIGOWLAlgorithms/KNNTesting">KNN Testing</a>
+      <a href="#EvolutionaryAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm">Evolutionary Algorithm</a>
+   </li>
+   <li>
+      <a href="#ExactAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ExactAlgorithm">Exact Algorithm</a>
+   </li>
+   <li>
+      <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm"
+         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm">Feature Extraction Algorithm</a>
+   </li>
+   <li>
+      <a href="#ForecastingModelingAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm">Forecasting Modeling Algorithm</a>
+   </li>
+   <li>
+      <a href="#ForecastingPredictingAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/ForecastingPredictingAlgorithm">Forecasting Predicting Algorithm</a>
+   </li>
+   <li>
+      <a href="#ForecastingTestingAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/ForecastingTestingAlgorithm">Forecasting Testing Algorithm</a>
+   </li>
+   <li>
+      <a href="#GaussianMixtureAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/GaussianMixtureAlgorithm">Gaussian Mixture Algorithm</a>
+   </li>
+   <li>
+      <a href="#GeneticAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/GeneticAlgorithm">Genetic Algorithm</a>
+   </li>
+   <li>
+      <a href="#HeuristicAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/HeuristicAlgorithm">Heuristic Algorithm</a>
+   </li>
+   <li>
+      <a href="#HierarchicalClusteringAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/HierarchicalClusteringAlgorithm">Hierarchical Clustering Algorithm</a>
+   </li>
+   <li>
+      <a href="#InterpolationAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/InterpolationAlgorithm">Interpolation Algorithm</a>
+   </li>
+   <li>
+      <a href="#KMeansAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/KMeansAlgorithm">K-Means Algorithm</a>
+   </li>
+   <li>
+      <a href="#KNNPredict" title="https://w3id.org/BIGOWLAlgorithms/KNNPredict">K-Nearest Neighbors Prediction (KNN)</a>
+   </li>
+   <li>
+      <a href="#KNNTesting" title="https://w3id.org/BIGOWLAlgorithms/KNNTesting">K-Nearest Neighbors Testing (KNN)</a>
+   </li>
+   <li>
+      <a href="#KNN" title="https://w3id.org/BIGOWLAlgorithms/KNN">K-Nearest Neighbors Training (KNN)</a>
+   </li>
+   <li>
+      <a href="#LinearRegressionAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/LinearRegressionAlgorithm">Linear Regression Algorithm</a>
+   </li>
+   <li>
+      <a href="#LogisticRegressionAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/LogisticRegressionAlgorithm">Logistic Regression Algorithm</a>
+   </li>
+   <li>
+      <a href="#LSTMForecastingAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/LSTMForecastingAlgorithm">LSTM Forecasting Algorithm</a>
    </li>
    <li>
       <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm"
          title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm">Machine Learning Algorithm</a>
    </li>
    <li>
+      <a href="#MetaheuristicAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm">Metaheuristic Algorithm</a>
+   </li>
+   <li>
       <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm"
          title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm">Modeling Algorithm</a>
+   </li>
+   <li>
+      <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NaiveBayesAlgorithm"
+         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NaiveBayesAlgorithm">Naive Bayes Algorithm</a>
+   </li>
+   <li>
+      <a href="#OptimizationAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm">Optimization Algorithm</a>
+   </li>
+   <li>
+      <a href="#PopulationBasedAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm">Population-Based Algorithm</a>
    </li>
    <li>
       <a href="#PredictingAlgorithm"
          title="https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm">Predicting Algorithm</a>
    </li>
    <li>
+      <a href="#PrincipalComponentAnalysisAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/PrincipalComponentAnalysisAlgorithm">Principal Component Analysis Algorithm</a>
+   </li>
+   <li>
       <a href="#https://w3id.org/BIGOWLProblems/Problem" title="https://w3id.org/BIGOWLProblems/Problem">Problem</a>
    </li>
    <li>
-      <a href="#RF" title="https://w3id.org/BIGOWLAlgorithms/RF">RF</a>
+      <a href="#RFPredict" title="https://w3id.org/BIGOWLAlgorithms/RFPredict">Random Forest Prediction (RF)</a>
    </li>
    <li>
-      <a href="#RFPredict" title="https://w3id.org/BIGOWLAlgorithms/RFPredict">RF Predict</a>
+      <a href="#RandomForestRegressionAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/RandomForestRegressionAlgorithm">Random Forest Regression Algorithm</a>
    </li>
    <li>
-      <a href="#RFTesting" title="https://w3id.org/BIGOWLAlgorithms/RFTesting">RF Testing</a>
+      <a href="#RFTesting" title="https://w3id.org/BIGOWLAlgorithms/RFTesting">Random Forest Testing (RF)</a>
    </li>
    <li>
-      <a href="#SVM" title="https://w3id.org/BIGOWLAlgorithms/SVM">SVM</a>
+      <a href="#RF" title="https://w3id.org/BIGOWLAlgorithms/RF">Random Forest Training (RF)</a>
    </li>
    <li>
-      <a href="#SVMPredict" title="https://w3id.org/BIGOWLAlgorithms/SVMPredict">SVM Predict</a>
+      <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm"
+         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm">Regression Modeling Algorithm</a>
    </li>
    <li>
-      <a href="#SVMTesting" title="https://w3id.org/BIGOWLAlgorithms/SVMTesting">SVM Testing</a>
+      <a href="#RegressionPredictingAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/RegressionPredictingAlgorithm">Regression Predicting Algorithm</a>
+   </li>
+   <li>
+      <a href="#RegressionTestingAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/RegressionTestingAlgorithm">Regression Testing Algorithm</a>
+   </li>
+   <li>
+      <a href="#SVMPredict" title="https://w3id.org/BIGOWLAlgorithms/SVMPredict">Support Vector Machine Prediction (SVM)</a>
+   </li>
+   <li>
+      <a href="#SVMTesting" title="https://w3id.org/BIGOWLAlgorithms/SVMTesting">Support Vector Machine Testing (SVM)</a>
+   </li>
+   <li>
+      <a href="#SVM" title="https://w3id.org/BIGOWLAlgorithms/SVM">Support Vector Machine Training (SVM)</a>
+   </li>
+   <li>
+      <a href="#SwarmIntelligenceAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/SwarmIntelligenceAlgorithm">Swarm Intelligence Algorithm</a>
    </li>
    <li>
       <a href="#TestingAlgorithm"
          title="https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm">Testing Algorithm</a>
+   </li>
+   <li>
+      <a href="#TrajectoryAlgorithm"
+         title="https://w3id.org/BIGOWLAlgorithms/TrajectoryAlgorithm">Trajectory Algorithm</a>
    </li>
    <li>
       <a href="#WebServiceAlgorithm"
@@ -420,7 +699,16 @@ This ontology has the following classes and properties.</span>
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     class="hlist">
    <li>
+      <a href="#manages" title="https://w3id.org/BIGOWLAlgorithms/manages">manages</a>
+   </li>
+   <li>
       <a href="#solves" title="https://w3id.org/BIGOWLAlgorithms/solves">solves</a>
+   </li>
+</ul><h4>Data Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#dealWith" title="https://w3id.org/BIGOWLAlgorithms/dealWith">deals with</a>
    </li>
 </ul><h4>Annotation Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -483,7 +771,7 @@ This ontology has the following classes and properties.</span>
 <!--DESCRIPTION SECTION-->
     <div id="description"><h2 id="desc" class="list">BIGOWLAlgorithms Ontology: Description <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
 
-<span class="markdown">This ontology classifies the algorithms that the components of a workflow run. It has five main subclasses, one for each kind of component: data collection, data processing, data analysis, data flow and data sink. Data analysis includes the machine learning algorithms that train, test and apply classifiers, some of which come from DMOP. The property solves links an algorithm with a problem of BIGOWLProblems.</span></div>
+<span class="markdown">This ontology classifies the algorithms that the components of a workflow run. It has five main subclasses, one for each kind of component: data collection, data processing, data analysis, data flow and data sink. Data analysis includes the optimization algorithms and the machine learning algorithms that train, test and apply models of classification, regression, clustering and forecasting. Some classes come from DMOP. The property solves links an algorithm with a problem of BIGOWLProblems, and dealWith and manages help to choose an algorithm for a problem.</span></div>
    
 
 <!--CROSSREF SECTION-->
@@ -493,39 +781,74 @@ This section provides details for each class and property defined by BIGOWLAlgor
  <h3 id="classes-headline" class="list">Classes</h3>
  <ul class="hlist">
   <li><a href="#Algorithm" title="https://w3id.org/BIGOWLAlgorithms/Algorithm">Algorithm</a></li>
+  <li><a href="#ARIMAAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ARIMAAlgorithm">ARIMA Algorithm</a></li>
   <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm">Classification Modeling Algorithm</a></li>
   <li><a href="#ClassificationPredictingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm">Classification Predicting Algorithm</a></li>
   <li><a href="#ClassificationTestingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm">Classification Testing Algorithm</a></li>
-  <li><a href="#ConvNetLSTM" title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM">Conv Net LSTM</a></li>
-  <li><a href="#ConvNetLSTMPredict" title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict">Conv Net LSTM Predict</a></li>
-  <li><a href="#ConvNetLSTMTesting" title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting">Conv Net LSTM Testing</a></li>
+  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm">Clustering Algorithm</a></li>
+  <li><a href="#ClusteringPredictingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ClusteringPredictingAlgorithm">Clustering Predicting Algorithm</a></li>
+  <li><a href="#ClusteringTestingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ClusteringTestingAlgorithm">Clustering Testing Algorithm</a></li>
+  <li><a href="#ConvNetLSTMPredict" title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict">Convolutional LSTM Network Prediction (ConvNetLSTM)</a></li>
+  <li><a href="#ConvNetLSTMTesting" title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting">Convolutional LSTM Network Testing (ConvNetLSTM)</a></li>
+  <li><a href="#ConvNetLSTM" title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM">Convolutional LSTM Network Training (ConvNetLSTM)</a></li>
   <li><a href="#DataAnalysingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm">Data Analysing Algorithm</a></li>
   <li><a href="#DataCollectionAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/DataCollectionAlgorithm">Data Collection Algorithm</a></li>
   <li><a href="#DataFlowAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/DataFlowAlgorithm">Data Flow Algorithm</a></li>
   <li><a href="#DataProcessingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm">Data Processing Algorithm</a></li>
   <li><a href="#DataSinkAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/DataSinkAlgorithm">Data Sink Algorithm</a></li>
-  <li><a href="#DTC" title="https://w3id.org/BIGOWLAlgorithms/DTC">DTC</a></li>
-  <li><a href="#DTCPredict" title="https://w3id.org/BIGOWLAlgorithms/DTCPredict">DTC Predict</a></li>
-  <li><a href="#DTCTesting" title="https://w3id.org/BIGOWLAlgorithms/DTCTesting">DTC Testing</a></li>
-  <li><a href="#KNN" title="https://w3id.org/BIGOWLAlgorithms/KNN">KNN</a></li>
-  <li><a href="#KNNPredict" title="https://w3id.org/BIGOWLAlgorithms/KNNPredict">KNN Predict</a></li>
-  <li><a href="#KNNTesting" title="https://w3id.org/BIGOWLAlgorithms/KNNTesting">KNN Testing</a></li>
+  <li><a href="#https://w3id.org/BIGOWLData/DataType" title="https://w3id.org/BIGOWLData/DataType">Data Type</a></li>
+  <li><a href="#DTCPredict" title="https://w3id.org/BIGOWLAlgorithms/DTCPredict">Decision Tree Prediction (DTC)</a></li>
+  <li><a href="#DTCTesting" title="https://w3id.org/BIGOWLAlgorithms/DTCTesting">Decision Tree Testing (DTC)</a></li>
+  <li><a href="#DTC" title="https://w3id.org/BIGOWLAlgorithms/DTC">Decision Tree Training (DTC)</a></li>
+  <li><a href="#EvolutionStrategyAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/EvolutionStrategyAlgorithm">Evolution Strategy Algorithm</a></li>
+  <li><a href="#EvolutionaryAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm">Evolutionary Algorithm</a></li>
+  <li><a href="#ExactAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ExactAlgorithm">Exact Algorithm</a></li>
+  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm">Feature Extraction Algorithm</a></li>
+  <li><a href="#ForecastingModelingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm">Forecasting Modeling Algorithm</a></li>
+  <li><a href="#ForecastingPredictingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ForecastingPredictingAlgorithm">Forecasting Predicting Algorithm</a></li>
+  <li><a href="#ForecastingTestingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ForecastingTestingAlgorithm">Forecasting Testing Algorithm</a></li>
+  <li><a href="#GaussianMixtureAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/GaussianMixtureAlgorithm">Gaussian Mixture Algorithm</a></li>
+  <li><a href="#GeneticAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/GeneticAlgorithm">Genetic Algorithm</a></li>
+  <li><a href="#HeuristicAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/HeuristicAlgorithm">Heuristic Algorithm</a></li>
+  <li><a href="#HierarchicalClusteringAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/HierarchicalClusteringAlgorithm">Hierarchical Clustering Algorithm</a></li>
+  <li><a href="#InterpolationAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/InterpolationAlgorithm">Interpolation Algorithm</a></li>
+  <li><a href="#KMeansAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/KMeansAlgorithm">K-Means Algorithm</a></li>
+  <li><a href="#KNNPredict" title="https://w3id.org/BIGOWLAlgorithms/KNNPredict">K-Nearest Neighbors Prediction (KNN)</a></li>
+  <li><a href="#KNNTesting" title="https://w3id.org/BIGOWLAlgorithms/KNNTesting">K-Nearest Neighbors Testing (KNN)</a></li>
+  <li><a href="#KNN" title="https://w3id.org/BIGOWLAlgorithms/KNN">K-Nearest Neighbors Training (KNN)</a></li>
+  <li><a href="#LinearRegressionAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/LinearRegressionAlgorithm">Linear Regression Algorithm</a></li>
+  <li><a href="#LogisticRegressionAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/LogisticRegressionAlgorithm">Logistic Regression Algorithm</a></li>
+  <li><a href="#LSTMForecastingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/LSTMForecastingAlgorithm">LSTM Forecasting Algorithm</a></li>
   <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm">Machine Learning Algorithm</a></li>
+  <li><a href="#MetaheuristicAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm">Metaheuristic Algorithm</a></li>
   <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm">Modeling Algorithm</a></li>
+  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NaiveBayesAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NaiveBayesAlgorithm">Naive Bayes Algorithm</a></li>
+  <li><a href="#OptimizationAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm">Optimization Algorithm</a></li>
+  <li><a href="#PopulationBasedAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm">Population-Based Algorithm</a></li>
   <li><a href="#PredictingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm">Predicting Algorithm</a></li>
+  <li><a href="#PrincipalComponentAnalysisAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/PrincipalComponentAnalysisAlgorithm">Principal Component Analysis Algorithm</a></li>
   <li><a href="#https://w3id.org/BIGOWLProblems/Problem" title="https://w3id.org/BIGOWLProblems/Problem">Problem</a></li>
-  <li><a href="#RF" title="https://w3id.org/BIGOWLAlgorithms/RF">RF</a></li>
-  <li><a href="#RFPredict" title="https://w3id.org/BIGOWLAlgorithms/RFPredict">RF Predict</a></li>
-  <li><a href="#RFTesting" title="https://w3id.org/BIGOWLAlgorithms/RFTesting">RF Testing</a></li>
-  <li><a href="#SVM" title="https://w3id.org/BIGOWLAlgorithms/SVM">SVM</a></li>
-  <li><a href="#SVMPredict" title="https://w3id.org/BIGOWLAlgorithms/SVMPredict">SVM Predict</a></li>
-  <li><a href="#SVMTesting" title="https://w3id.org/BIGOWLAlgorithms/SVMTesting">SVM Testing</a></li>
+  <li><a href="#RFPredict" title="https://w3id.org/BIGOWLAlgorithms/RFPredict">Random Forest Prediction (RF)</a></li>
+  <li><a href="#RandomForestRegressionAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/RandomForestRegressionAlgorithm">Random Forest Regression Algorithm</a></li>
+  <li><a href="#RFTesting" title="https://w3id.org/BIGOWLAlgorithms/RFTesting">Random Forest Testing (RF)</a></li>
+  <li><a href="#RF" title="https://w3id.org/BIGOWLAlgorithms/RF">Random Forest Training (RF)</a></li>
+  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm">Regression Modeling Algorithm</a></li>
+  <li><a href="#RegressionPredictingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/RegressionPredictingAlgorithm">Regression Predicting Algorithm</a></li>
+  <li><a href="#RegressionTestingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/RegressionTestingAlgorithm">Regression Testing Algorithm</a></li>
+  <li><a href="#SVMPredict" title="https://w3id.org/BIGOWLAlgorithms/SVMPredict">Support Vector Machine Prediction (SVM)</a></li>
+  <li><a href="#SVMTesting" title="https://w3id.org/BIGOWLAlgorithms/SVMTesting">Support Vector Machine Testing (SVM)</a></li>
+  <li><a href="#SVM" title="https://w3id.org/BIGOWLAlgorithms/SVM">Support Vector Machine Training (SVM)</a></li>
+  <li><a href="#SwarmIntelligenceAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/SwarmIntelligenceAlgorithm">Swarm Intelligence Algorithm</a></li>
   <li><a href="#TestingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm">Testing Algorithm</a></li>
+  <li><a href="#TrajectoryAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/TrajectoryAlgorithm">Trajectory Algorithm</a></li>
   <li><a href="#WebServiceAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm">Web Service Algorithm</a></li>
  </ul>
  <div class="entity" id="Algorithm">
   <h3>Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/Algorithm</p>
+  <div class="comment">
+   <span class="markdown">Algorithm that solves a problem.</span>
+  </div>
   <dl class="description">
    <dt>
     has sub-classes
@@ -537,13 +860,37 @@ This section provides details for each class and property defined by BIGOWLAlgor
     is in domain of
    </dt>
    <dd>
-    <a href="#solves" title="https://w3id.org/BIGOWLAlgorithms/solves">solves</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#dealWith" title="https://w3id.org/BIGOWLAlgorithms/dealWith">deals with</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#manages" title="https://w3id.org/BIGOWLAlgorithms/manages">manages</a> <sup class="type-op" title="object property">op</sup>, <a href="#solves" title="https://w3id.org/BIGOWLAlgorithms/solves">solves</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>
+    is disjoint with
+   </dt>
+   <dd>
+    <a href="#https://w3id.org/BIGOWLProblems/Problem" title="https://w3id.org/BIGOWLProblems/Problem">Problem</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="ARIMAAlgorithm">
+  <h3>ARIMA Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/ARIMAAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Trains an autoregressive model with moving averages. It includes variants such as SARIMA and SARIMAX.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#ForecastingModelingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm">Forecasting Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
  <div class="entity" id="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm">
   <h3>Classification Modeling Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Trains a classifier with labelled data.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -555,13 +902,16 @@ This section provides details for each class and property defined by BIGOWLAlgor
     has sub-classes
    </dt>
    <dd>
-    <a href="#ConvNetLSTM" title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM">Conv Net LSTM</a> <sup class="type-c" title="class">c</sup>, <a href="#DTC" title="https://w3id.org/BIGOWLAlgorithms/DTC">DTC</a> <sup class="type-c" title="class">c</sup>, <a href="#KNN" title="https://w3id.org/BIGOWLAlgorithms/KNN">KNN</a> <sup class="type-c" title="class">c</sup>, <a href="#RF" title="https://w3id.org/BIGOWLAlgorithms/RF">RF</a> <sup class="type-c" title="class">c</sup>, <a href="#SVM" title="https://w3id.org/BIGOWLAlgorithms/SVM">SVM</a> <sup class="type-c" title="class">c</sup>
+    <a href="#ConvNetLSTM" title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM">Convolutional LSTM Network Training (ConvNetLSTM)</a> <sup class="type-c" title="class">c</sup>, <a href="#DTC" title="https://w3id.org/BIGOWLAlgorithms/DTC">Decision Tree Training (DTC)</a> <sup class="type-c" title="class">c</sup>, <a href="#KNN" title="https://w3id.org/BIGOWLAlgorithms/KNN">K-Nearest Neighbors Training (KNN)</a> <sup class="type-c" title="class">c</sup>, <a href="#LogisticRegressionAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/LogisticRegressionAlgorithm">Logistic Regression Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NaiveBayesAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NaiveBayesAlgorithm">Naive Bayes Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#RF" title="https://w3id.org/BIGOWLAlgorithms/RF">Random Forest Training (RF)</a> <sup class="type-c" title="class">c</sup>, <a href="#SVM" title="https://w3id.org/BIGOWLAlgorithms/SVM">Support Vector Machine Training (SVM)</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
  <div class="entity" id="ClassificationPredictingAlgorithm">
   <h3>Classification Predicting Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Predicts the class of new data with a trained classifier.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -573,13 +923,16 @@ This section provides details for each class and property defined by BIGOWLAlgor
     has sub-classes
    </dt>
    <dd>
-    <a href="#ConvNetLSTMPredict" title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict">Conv Net LSTM Predict</a> <sup class="type-c" title="class">c</sup>, <a href="#DTCPredict" title="https://w3id.org/BIGOWLAlgorithms/DTCPredict">DTC Predict</a> <sup class="type-c" title="class">c</sup>, <a href="#KNNPredict" title="https://w3id.org/BIGOWLAlgorithms/KNNPredict">KNN Predict</a> <sup class="type-c" title="class">c</sup>, <a href="#RFPredict" title="https://w3id.org/BIGOWLAlgorithms/RFPredict">RF Predict</a> <sup class="type-c" title="class">c</sup>, <a href="#SVMPredict" title="https://w3id.org/BIGOWLAlgorithms/SVMPredict">SVM Predict</a> <sup class="type-c" title="class">c</sup>
+    <a href="#ConvNetLSTMPredict" title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict">Convolutional LSTM Network Prediction (ConvNetLSTM)</a> <sup class="type-c" title="class">c</sup>, <a href="#DTCPredict" title="https://w3id.org/BIGOWLAlgorithms/DTCPredict">Decision Tree Prediction (DTC)</a> <sup class="type-c" title="class">c</sup>, <a href="#KNNPredict" title="https://w3id.org/BIGOWLAlgorithms/KNNPredict">K-Nearest Neighbors Prediction (KNN)</a> <sup class="type-c" title="class">c</sup>, <a href="#RFPredict" title="https://w3id.org/BIGOWLAlgorithms/RFPredict">Random Forest Prediction (RF)</a> <sup class="type-c" title="class">c</sup>, <a href="#SVMPredict" title="https://w3id.org/BIGOWLAlgorithms/SVMPredict">Support Vector Machine Prediction (SVM)</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
  <div class="entity" id="ClassificationTestingAlgorithm">
   <h3>Classification Testing Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Measures how well a classifier works.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -591,25 +944,67 @@ This section provides details for each class and property defined by BIGOWLAlgor
     has sub-classes
    </dt>
    <dd>
-    <a href="#ConvNetLSTMTesting" title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting">Conv Net LSTM Testing</a> <sup class="type-c" title="class">c</sup>, <a href="#DTCTesting" title="https://w3id.org/BIGOWLAlgorithms/DTCTesting">DTC Testing</a> <sup class="type-c" title="class">c</sup>, <a href="#KNNTesting" title="https://w3id.org/BIGOWLAlgorithms/KNNTesting">KNN Testing</a> <sup class="type-c" title="class">c</sup>, <a href="#RFTesting" title="https://w3id.org/BIGOWLAlgorithms/RFTesting">RF Testing</a> <sup class="type-c" title="class">c</sup>, <a href="#SVMTesting" title="https://w3id.org/BIGOWLAlgorithms/SVMTesting">SVM Testing</a> <sup class="type-c" title="class">c</sup>
+    <a href="#ConvNetLSTMTesting" title="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting">Convolutional LSTM Network Testing (ConvNetLSTM)</a> <sup class="type-c" title="class">c</sup>, <a href="#DTCTesting" title="https://w3id.org/BIGOWLAlgorithms/DTCTesting">Decision Tree Testing (DTC)</a> <sup class="type-c" title="class">c</sup>, <a href="#KNNTesting" title="https://w3id.org/BIGOWLAlgorithms/KNNTesting">K-Nearest Neighbors Testing (KNN)</a> <sup class="type-c" title="class">c</sup>, <a href="#RFTesting" title="https://w3id.org/BIGOWLAlgorithms/RFTesting">Random Forest Testing (RF)</a> <sup class="type-c" title="class">c</sup>, <a href="#SVMTesting" title="https://w3id.org/BIGOWLAlgorithms/SVMTesting">Support Vector Machine Testing (SVM)</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="ConvNetLSTM">
-  <h3>Conv Net LSTM<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM</p>
+ <div class="entity" id="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm">
+  <h3>Clustering Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Groups similar data without using labels.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
    </dt>
    <dd>
-    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm">Classification Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm">Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#GaussianMixtureAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/GaussianMixtureAlgorithm">Gaussian Mixture Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#HierarchicalClusteringAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/HierarchicalClusteringAlgorithm">Hierarchical Clustering Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#KMeansAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/KMeansAlgorithm">K-Means Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="ClusteringPredictingAlgorithm">
+  <h3>Clustering Predicting Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/ClusteringPredictingAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Assigns new data to the groups of a trained clustering model.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#PredictingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm">Predicting Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="ClusteringTestingAlgorithm">
+  <h3>Clustering Testing Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/ClusteringTestingAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Measures the quality of the groups of a clustering model.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#TestingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm">Testing Algorithm</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
  <div class="entity" id="ConvNetLSTMPredict">
-  <h3>Conv Net LSTM Predict<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <h3>Convolutional LSTM Network Prediction (ConvNetLSTM)<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict</p>
+  <div class="comment">
+   <span class="markdown">Predicts with a network that combines convolutional and LSTM layers.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -620,8 +1015,11 @@ This section provides details for each class and property defined by BIGOWLAlgor
   </dl>
  </div>
  <div class="entity" id="ConvNetLSTMTesting">
-  <h3>Conv Net LSTM Testing<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <h3>Convolutional LSTM Network Testing (ConvNetLSTM)<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting</p>
+  <div class="comment">
+   <span class="markdown">Tests a network that combines convolutional and LSTM layers.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -631,9 +1029,27 @@ This section provides details for each class and property defined by BIGOWLAlgor
    </dd>
   </dl>
  </div>
+ <div class="entity" id="ConvNetLSTM">
+  <h3>Convolutional LSTM Network Training (ConvNetLSTM)<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM</p>
+  <div class="comment">
+   <span class="markdown">Trains a network that combines convolutional and LSTM layers.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm">Classification Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="DataAnalysingAlgorithm">
   <h3>Data Analysing Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Analyses data.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -645,13 +1061,16 @@ This section provides details for each class and property defined by BIGOWLAlgor
     has sub-classes
    </dt>
    <dd>
-    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm">Machine Learning Algorithm</a> <sup class="type-c" title="class">c</sup>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm">Machine Learning Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#OptimizationAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm">Optimization Algorithm</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
  <div class="entity" id="DataCollectionAlgorithm">
   <h3>Data Collection Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/DataCollectionAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Obtains the data that the workflow uses.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -664,6 +1083,9 @@ This section provides details for each class and property defined by BIGOWLAlgor
  <div class="entity" id="DataFlowAlgorithm">
   <h3>Data Flow Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/DataFlowAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Controls how the data move through the workflow.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -676,6 +1098,9 @@ This section provides details for each class and property defined by BIGOWLAlgor
  <div class="entity" id="DataProcessingAlgorithm">
   <h3>Data Processing Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Cleans, transforms or combines data.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -687,13 +1112,16 @@ This section provides details for each class and property defined by BIGOWLAlgor
     has sub-classes
    </dt>
    <dd>
-    <a href="#WebServiceAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm">Web Service Algorithm</a> <sup class="type-c" title="class">c</sup>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm">Feature Extraction Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#InterpolationAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/InterpolationAlgorithm">Interpolation Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#WebServiceAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm">Web Service Algorithm</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
  <div class="entity" id="DataSinkAlgorithm">
   <h3>Data Sink Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/DataSinkAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Stores or displays the results.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -703,21 +1131,27 @@ This section provides details for each class and property defined by BIGOWLAlgor
    </dd>
   </dl>
  </div>
- <div class="entity" id="DTC">
-  <h3>DTC<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/DTC</p>
+ <div class="entity" id="https://w3id.org/BIGOWLData/DataType">
+  <h3>Data Type<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/DataType</p>
+  <div class="comment">
+   <span class="markdown">Type of the data that is used or produced. It is either primitive or structured.</span>
+  </div>
   <dl class="description">
    <dt>
-    has super-classes
+    is in range of
    </dt>
    <dd>
-    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm">Classification Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>
+    <a href="#manages" title="https://w3id.org/BIGOWLAlgorithms/manages">manages</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
  <div class="entity" id="DTCPredict">
-  <h3>DTC Predict<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <h3>Decision Tree Prediction (DTC)<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/DTCPredict</p>
+  <div class="comment">
+   <span class="markdown">Predicts with a decision tree classifier.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -728,8 +1162,11 @@ This section provides details for each class and property defined by BIGOWLAlgor
   </dl>
  </div>
  <div class="entity" id="DTCTesting">
-  <h3>DTC Testing<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <h3>Decision Tree Testing (DTC)<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/DTCTesting</p>
+  <div class="comment">
+   <span class="markdown">Tests a decision tree classifier.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -739,9 +1176,12 @@ This section provides details for each class and property defined by BIGOWLAlgor
    </dd>
   </dl>
  </div>
- <div class="entity" id="KNN">
-  <h3>KNN<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/KNN</p>
+ <div class="entity" id="DTC">
+  <h3>Decision Tree Training (DTC)<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/DTC</p>
+  <div class="comment">
+   <span class="markdown">Trains a decision tree classifier.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -751,9 +1191,225 @@ This section provides details for each class and property defined by BIGOWLAlgor
    </dd>
   </dl>
  </div>
+ <div class="entity" id="EvolutionStrategyAlgorithm">
+  <h3>Evolution Strategy Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/EvolutionStrategyAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Evolutionary algorithm based mainly on mutation, whose size usually adapts during the search.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#EvolutionaryAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm">Evolutionary Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="EvolutionaryAlgorithm">
+  <h3>Evolutionary Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Improves a population of solutions with variation and selection, inspired by natural evolution.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#PopulationBasedAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm">Population-Based Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#EvolutionStrategyAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/EvolutionStrategyAlgorithm">Evolution Strategy Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#GeneticAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/GeneticAlgorithm">Genetic Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="ExactAlgorithm">
+  <h3>Exact Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/ExactAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Guarantees the optimal solution, although it can take too long on large problems.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#OptimizationAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm">Optimization Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm">
+  <h3>Feature Extraction Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Computes new variables from the original ones, usually fewer.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#DataProcessingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm">Data Processing Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#PrincipalComponentAnalysisAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/PrincipalComponentAnalysisAlgorithm">Principal Component Analysis Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="ForecastingModelingAlgorithm">
+  <h3>Forecasting Modeling Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Trains a model that estimates the future values of a time series.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm">Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#ARIMAAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ARIMAAlgorithm">ARIMA Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#LSTMForecastingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/LSTMForecastingAlgorithm">LSTM Forecasting Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="ForecastingPredictingAlgorithm">
+  <h3>Forecasting Predicting Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/ForecastingPredictingAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Estimates the future values of a time series with a trained model.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#PredictingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm">Predicting Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="ForecastingTestingAlgorithm">
+  <h3>Forecasting Testing Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/ForecastingTestingAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Measures the error of a forecasting model.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#TestingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm">Testing Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="GaussianMixtureAlgorithm">
+  <h3>Gaussian Mixture Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/GaussianMixtureAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Groups the data as a mixture of normal distributions, with a probability for each group.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm">Clustering Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="GeneticAlgorithm">
+  <h3>Genetic Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/GeneticAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Evolutionary algorithm that combines pairs of solutions and mutates the result, such as NSGA-II.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#EvolutionaryAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm">Evolutionary Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="HeuristicAlgorithm">
+  <h3>Heuristic Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/HeuristicAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Finds a good solution quickly with rules made for one specific problem, without guaranteeing the optimal one.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#OptimizationAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm">Optimization Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="HierarchicalClusteringAlgorithm">
+  <h3>Hierarchical Clustering Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/HierarchicalClusteringAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Builds groups inside other groups, which are usually drawn as a dendrogram.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm">Clustering Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="InterpolationAlgorithm">
+  <h3>Interpolation Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/InterpolationAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Estimates the missing values between known ones, in space or in time, such as kriging or linear interpolation.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#DataProcessingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm">Data Processing Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="KMeansAlgorithm">
+  <h3>K-Means Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/KMeansAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Divides the data into k groups, each one around its mean.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm">Clustering Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="KNNPredict">
-  <h3>KNN Predict<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <h3>K-Nearest Neighbors Prediction (KNN)<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/KNNPredict</p>
+  <div class="comment">
+   <span class="markdown">Predicts with a k-nearest neighbours classifier.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -764,8 +1420,11 @@ This section provides details for each class and property defined by BIGOWLAlgor
   </dl>
  </div>
  <div class="entity" id="KNNTesting">
-  <h3>KNN Testing<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <h3>K-Nearest Neighbors Testing (KNN)<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/KNNTesting</p>
+  <div class="comment">
+   <span class="markdown">Tests a k-nearest neighbours classifier.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -775,9 +1434,72 @@ This section provides details for each class and property defined by BIGOWLAlgor
    </dd>
   </dl>
  </div>
+ <div class="entity" id="KNN">
+  <h3>K-Nearest Neighbors Training (KNN)<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/KNN</p>
+  <div class="comment">
+   <span class="markdown">Trains a k-nearest neighbours classifier.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm">Classification Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="LinearRegressionAlgorithm">
+  <h3>Linear Regression Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/LinearRegressionAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Trains a model that adds up the variables with a weight for each one. It includes variants such as Lasso and Ridge.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm">Regression Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="LogisticRegressionAlgorithm">
+  <h3>Logistic Regression Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/LogisticRegressionAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Trains a classifier that estimates the probability of each class with a logistic function.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm">Classification Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="LSTMForecastingAlgorithm">
+  <h3>LSTM Forecasting Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/LSTMForecastingAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Trains an LSTM neural network that estimates the future values of a time series.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#ForecastingModelingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm">Forecasting Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm">
   <h3>Machine Learning Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Trains, tests or applies a machine learning model.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -793,9 +1515,33 @@ This section provides details for each class and property defined by BIGOWLAlgor
    </dd>
   </dl>
  </div>
+ <div class="entity" id="MetaheuristicAlgorithm">
+  <h3>Metaheuristic Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">General search strategy that can be adapted to many problems, without guaranteeing the optimal solution.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#OptimizationAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm">Optimization Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#PopulationBasedAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm">Population-Based Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#TrajectoryAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/TrajectoryAlgorithm">Trajectory Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm">
   <h3>Modeling Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Learns a model from the data.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -805,15 +1551,75 @@ This section provides details for each class and property defined by BIGOWLAlgor
    </dd>
    <dt>
     has sub-classes
+   </dt>
+   <dd>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm">Classification Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm">Clustering Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#ForecastingModelingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm">Forecasting Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm">Regression Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NaiveBayesAlgorithm">
+  <h3>Naive Bayes Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NaiveBayesAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Trains a classifier that applies Bayes' theorem as if the variables were independent.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
    </dt>
    <dd>
     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm">Classification Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
+ <div class="entity" id="OptimizationAlgorithm">
+  <h3>Optimization Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Searches for the best solution of an optimization problem.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#DataAnalysingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm">Data Analysing Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#ExactAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ExactAlgorithm">Exact Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#HeuristicAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/HeuristicAlgorithm">Heuristic Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#MetaheuristicAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm">Metaheuristic Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="PopulationBasedAlgorithm">
+  <h3>Population-Based Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Metaheuristic that improves a set of solutions at the same time.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#MetaheuristicAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm">Metaheuristic Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#EvolutionaryAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm">Evolutionary Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#SwarmIntelligenceAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/SwarmIntelligenceAlgorithm">Swarm Intelligence Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="PredictingAlgorithm">
   <h3>Predicting Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Predicts with a trained model.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -825,13 +1631,31 @@ This section provides details for each class and property defined by BIGOWLAlgor
     has sub-classes
    </dt>
    <dd>
-    <a href="#ClassificationPredictingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm">Classification Predicting Algorithm</a> <sup class="type-c" title="class">c</sup>
+    <a href="#ClassificationPredictingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm">Classification Predicting Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#ClusteringPredictingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ClusteringPredictingAlgorithm">Clustering Predicting Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#ForecastingPredictingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ForecastingPredictingAlgorithm">Forecasting Predicting Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#RegressionPredictingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/RegressionPredictingAlgorithm">Regression Predicting Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="PrincipalComponentAnalysisAlgorithm">
+  <h3>Principal Component Analysis Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/PrincipalComponentAnalysisAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Replaces the variables with a few combinations of them that keep most of the variance (PCA).</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm">Feature Extraction Algorithm</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
  <div class="entity" id="https://w3id.org/BIGOWLProblems/Problem">
   <h3>Problem<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLProblems/Problem</p>
+  <div class="comment">
+   <span class="markdown">Problem that an algorithm solves.</span>
+  </div>
   <dl class="description">
    <dt>
     is in range of
@@ -839,23 +1663,20 @@ This section provides details for each class and property defined by BIGOWLAlgor
    <dd>
     <a href="#solves" title="https://w3id.org/BIGOWLAlgorithms/solves">solves</a> <sup class="type-op" title="object property">op</sup>
    </dd>
-  </dl>
- </div>
- <div class="entity" id="RF">
-  <h3>RF<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/RF</p>
-  <dl class="description">
    <dt>
-    has super-classes
+    is disjoint with
    </dt>
    <dd>
-    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm">Classification Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Algorithm" title="https://w3id.org/BIGOWLAlgorithms/Algorithm">Algorithm</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
  <div class="entity" id="RFPredict">
-  <h3>RF Predict<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <h3>Random Forest Prediction (RF)<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/RFPredict</p>
+  <div class="comment">
+   <span class="markdown">Predicts with a random forest classifier.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -865,9 +1686,27 @@ This section provides details for each class and property defined by BIGOWLAlgor
    </dd>
   </dl>
  </div>
+ <div class="entity" id="RandomForestRegressionAlgorithm">
+  <h3>Random Forest Regression Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/RandomForestRegressionAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Trains a random forest that estimates a number. For classification, use RF.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm">Regression Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="RFTesting">
-  <h3>RF Testing<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <h3>Random Forest Testing (RF)<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/RFTesting</p>
+  <div class="comment">
+   <span class="markdown">Tests a random forest classifier.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -877,9 +1716,12 @@ This section provides details for each class and property defined by BIGOWLAlgor
    </dd>
   </dl>
  </div>
- <div class="entity" id="SVM">
-  <h3>SVM<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/SVM</p>
+ <div class="entity" id="RF">
+  <h3>Random Forest Training (RF)<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/RF</p>
+  <div class="comment">
+   <span class="markdown">Trains a random forest classifier.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -889,9 +1731,63 @@ This section provides details for each class and property defined by BIGOWLAlgor
    </dd>
   </dl>
  </div>
+ <div class="entity" id="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm">
+  <h3>Regression Modeling Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Trains a model that estimates a number.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm">Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#LinearRegressionAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/LinearRegressionAlgorithm">Linear Regression Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#RandomForestRegressionAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/RandomForestRegressionAlgorithm">Random Forest Regression Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="RegressionPredictingAlgorithm">
+  <h3>Regression Predicting Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/RegressionPredictingAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Estimates a number for new data with a trained regression model.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#PredictingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm">Predicting Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="RegressionTestingAlgorithm">
+  <h3>Regression Testing Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/RegressionTestingAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Measures the error of a regression model.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#TestingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm">Testing Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="SVMPredict">
-  <h3>SVM Predict<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <h3>Support Vector Machine Prediction (SVM)<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/SVMPredict</p>
+  <div class="comment">
+   <span class="markdown">Predicts with a support vector machine classifier.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -902,8 +1798,11 @@ This section provides details for each class and property defined by BIGOWLAlgor
   </dl>
  </div>
  <div class="entity" id="SVMTesting">
-  <h3>SVM Testing<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <h3>Support Vector Machine Testing (SVM)<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/SVMTesting</p>
+  <div class="comment">
+   <span class="markdown">Tests a support vector machine classifier.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -913,9 +1812,42 @@ This section provides details for each class and property defined by BIGOWLAlgor
    </dd>
   </dl>
  </div>
+ <div class="entity" id="SVM">
+  <h3>Support Vector Machine Training (SVM)<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/SVM</p>
+  <div class="comment">
+   <span class="markdown">Trains a support vector machine classifier.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm">Classification Modeling Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="SwarmIntelligenceAlgorithm">
+  <h3>Swarm Intelligence Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/SwarmIntelligenceAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Uses simple agents that share information, such as particle swarm or ant colony optimization.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#PopulationBasedAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm">Population-Based Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="TestingAlgorithm">
   <h3>Testing Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Tests a trained model.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -927,13 +1859,31 @@ This section provides details for each class and property defined by BIGOWLAlgor
     has sub-classes
    </dt>
    <dd>
-    <a href="#ClassificationTestingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm">Classification Testing Algorithm</a> <sup class="type-c" title="class">c</sup>
+    <a href="#ClassificationTestingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm">Classification Testing Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#ClusteringTestingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ClusteringTestingAlgorithm">Clustering Testing Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#ForecastingTestingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/ForecastingTestingAlgorithm">Forecasting Testing Algorithm</a> <sup class="type-c" title="class">c</sup>, <a href="#RegressionTestingAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/RegressionTestingAlgorithm">Regression Testing Algorithm</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="TrajectoryAlgorithm">
+  <h3>Trajectory Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/TrajectoryAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Metaheuristic that improves a single solution step by step, such as simulated annealing or tabu search.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#MetaheuristicAlgorithm" title="https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm">Metaheuristic Algorithm</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
  <div class="entity" id="WebServiceAlgorithm">
   <h3>Web Service Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">Runs in a remote service that is called through its API.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -946,11 +1896,38 @@ This section provides details for each class and property defined by BIGOWLAlgor
 </div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="objectproperties">
  <h3 id="properties" class="list">Object Properties</h3>
  <ul class="hlist">
+  <li><a href="#manages" title="https://w3id.org/BIGOWLAlgorithms/manages">manages</a></li>
   <li><a href="#solves" title="https://w3id.org/BIGOWLAlgorithms/solves">solves</a></li>
  </ul>
+ <div class="entity" id="manages">
+  <h3>manages<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/manages</p>
+  <div class="comment">
+   <span class="markdown">Type of the data that the algorithm works with, such as the encoding of the solutions in an optimization algorithm. It is compared with encodedBy.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Algorithm" title="https://w3id.org/BIGOWLAlgorithms/Algorithm">Algorithm</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/BIGOWLData/DataType" title="https://w3id.org/BIGOWLData/DataType">Data Type</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
  <div class="entity" id="solves">
   <h3>solves<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/solves</p>
+  <div class="comment">
+   <span class="markdown">Problem that the algorithm solves.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -964,6 +1941,34 @@ This section provides details for each class and property defined by BIGOWLAlgor
     </dt>
     <dd>
      <a href="#https://w3id.org/BIGOWLProblems/Problem" title="https://w3id.org/BIGOWLProblems/Problem">Problem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="dataproperties">
+ <h3 id="dataproperties-headline" class="list">Data Properties</h3>
+ <ul class="hlist">
+  <li><a href="#dealWith" title="https://w3id.org/BIGOWLAlgorithms/dealWith">deals with</a></li>
+ </ul>
+ <div class="entity" id="dealWith">
+  <h3>deals with<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLAlgorithms/dealWith</p>
+  <div class="comment">
+   <span class="markdown">Characteristic of a problem that the algorithm can handle. It is compared with hasFeature, so use the same words.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Algorithm" title="https://w3id.org/BIGOWLAlgorithms/Algorithm">Algorithm</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
     </dd>
    </dl>
   </div>
@@ -1027,6 +2032,7 @@ This section provides details for each class and property defined by BIGOWLAlgor
 <div   class="entity">
 <sup class="type-c" title="Classes">c</sup>: Classes <br/>
 <sup class="type-op" title="Object Properties">op</sup>: Object Properties <br/>
+<sup class="type-dp" title="Data Properties">dp</sup>: Data Properties <br/>
 </div>
 </div>
 </div>
@@ -1054,5 +2060,6 @@ The authors would like to thank <a href="http://www.essepuntato.it/">Silvio Pero
 
 
 </div>
+<script>if (location.hash.startsWith("#/")) location.replace("#" + location.hash.slice(2));</script>
 </body>
 </html>

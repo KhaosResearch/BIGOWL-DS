@@ -7,364 +7,530 @@
 <http://purl.org/dc/terms/rights> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 <http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 <http://purl.org/net/opmv/ns#Agent> <http://purl.org/dc/terms/description> "Person, organisation or software that launches a workflow."@en .
+<http://purl.org/net/opmv/ns#Agent> <http://purl.org/dc/terms/description> "Persona, organización o programa que lanza un flujo de trabajo."@es .
 <http://purl.org/net/opmv/ns#Agent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://purl.org/net/opmv/ns#Agent> <http://www.w3.org/2000/01/rdf-schema#label> "Agent"@en .
+<http://purl.org/net/opmv/ns#Agent> <http://www.w3.org/2000/01/rdf-schema#label> "Agente"@es .
 <http://purl.org/vocab/vann/preferredNamespacePrefix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 <http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> <http://purl.org/dc/terms/description> "Ajuste que cambia la forma en que se ejecuta un componente. Cada tarea puede darle un valor."@es .
 <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> <http://purl.org/dc/terms/description> "Setting that changes how a component runs. Each task can give it a value."@en .
 <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> <http://www.w3.org/2000/01/rdf-schema#label> "Parameter"@en .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> <http://www.w3.org/2000/01/rdf-schema#label> "Parámetro"@es .
 <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow> <http://purl.org/dc/terms/description> "Data analysis job made of connected tasks. It guides their correct orchestration."@en .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow> <http://purl.org/dc/terms/description> "Trabajo de análisis de datos formado por tareas conectadas. Guía su orquestación correcta."@es .
 <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow> <http://www.w3.org/2000/01/rdf-schema#label> "Flujo de trabajo"@es .
 <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow> <http://www.w3.org/2000/01/rdf-schema#label> "Workflow"@en .
+<http://www.opmw.org/ontology/WorkflowTemplate> <http://purl.org/dc/terms/description> "Diseño general que siguen uno o varios flujos de trabajo."@es .
 <http://www.opmw.org/ontology/WorkflowTemplate> <http://purl.org/dc/terms/description> "General design that one or more workflows follow."@en .
 <http://www.opmw.org/ontology/WorkflowTemplate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.opmw.org/ontology/WorkflowTemplate> <http://www.w3.org/2000/01/rdf-schema#label> "Plantilla de flujo de trabajo"@es .
 <http://www.opmw.org/ontology/WorkflowTemplate> <http://www.w3.org/2000/01/rdf-schema#label> "Workflow Template"@en .
 <https://w3id.org/BIGOWLAlgorithms/Algorithm> <http://purl.org/dc/terms/description> "Algorithm that solves a problem."@en .
+<https://w3id.org/BIGOWLAlgorithms/Algorithm> <http://purl.org/dc/terms/description> "Algoritmo que resuelve un problema."@es .
 <https://w3id.org/BIGOWLAlgorithms/Algorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/BIGOWLAlgorithms/Algorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Algorithm"@en .
+<https://w3id.org/BIGOWLAlgorithms/Algorithm> <http://www.w3.org/2000/01/rdf-schema#label> "Algoritmo"@es .
 <https://w3id.org/BIGOWLData/Data> <http://purl.org/dc/terms/description> "Annotates the data flowing through the workflow."@en .
+<https://w3id.org/BIGOWLData/Data> <http://purl.org/dc/terms/description> "Describe los datos que circulan por el flujo de trabajo."@es .
 <https://w3id.org/BIGOWLData/Data> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/BIGOWLData/Data> <http://www.w3.org/2000/01/rdf-schema#label> "Data"@en .
+<https://w3id.org/BIGOWLData/Data> <http://www.w3.org/2000/01/rdf-schema#label> "Datos"@es .
+<https://w3id.org/BIGOWLData/DataType> <http://purl.org/dc/terms/description> "Tipo de los datos que se usan o se producen. Es primitivo o estructurado."@es .
 <https://w3id.org/BIGOWLData/DataType> <http://purl.org/dc/terms/description> "Type of the data that is used or produced. It is either primitive or structured."@en .
 <https://w3id.org/BIGOWLData/DataType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/BIGOWLData/DataType> <http://www.w3.org/2000/01/rdf-schema#label> "Data Type"@en .
+<https://w3id.org/BIGOWLData/DataType> <http://www.w3.org/2000/01/rdf-schema#label> "Tipo de dato"@es .
 <https://w3id.org/BIGOWLWorkflows/Channel> <http://purl.org/dc/terms/description> "Means by which a task delivers its output."@en .
+<https://w3id.org/BIGOWLWorkflows/Channel> <http://purl.org/dc/terms/description> "Medio por el que una tarea entrega su salida."@es .
 <https://w3id.org/BIGOWLWorkflows/Channel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/BIGOWLWorkflows/Channel> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents a topic when a workflow is executed, this class is used for annotating the process of execution"@en .
+<https://w3id.org/BIGOWLWorkflows/Channel> <http://www.w3.org/2000/01/rdf-schema#label> "Canal"@es .
 <https://w3id.org/BIGOWLWorkflows/Channel> <http://www.w3.org/2000/01/rdf-schema#label> "Channel"@en .
+<https://w3id.org/BIGOWLWorkflows/Component> <http://purl.org/dc/terms/description> "Cada paso de procesamiento del flujo de trabajo. Encapsula una función concreta con sus parámetros, entradas y salidas."@es .
 <https://w3id.org/BIGOWLWorkflows/Component> <http://purl.org/dc/terms/description> "Represents each processing step in the analytic workflow; it encapsulates a concrete functionality with its parameters and I/O"@en .
 <https://w3id.org/BIGOWLWorkflows/Component> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/BIGOWLWorkflows/Component> <http://www.w3.org/2000/01/rdf-schema#label> "Component"@en .
+<https://w3id.org/BIGOWLWorkflows/Component> <http://www.w3.org/2000/01/rdf-schema#label> "Componente"@es .
+<https://w3id.org/BIGOWLWorkflows/Connection> <http://purl.org/dc/terms/description> "Enlace entre un puerto de salida de una tarea y un puerto de entrada de otra."@es .
 <https://w3id.org/BIGOWLWorkflows/Connection> <http://purl.org/dc/terms/description> "Link from an output port of a task to an input port of another task."@en .
 <https://w3id.org/BIGOWLWorkflows/Connection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLWorkflows/Connection> <http://www.w3.org/2000/01/rdf-schema#label> "Conexión"@es .
 <https://w3id.org/BIGOWLWorkflows/Connection> <http://www.w3.org/2000/01/rdf-schema#label> "Connection"@en .
 <https://w3id.org/BIGOWLWorkflows/DataAnalysing> <http://purl.org/dc/terms/description> "Performs the main algorithmic function of the data analysis."@en .
+<https://w3id.org/BIGOWLWorkflows/DataAnalysing> <http://purl.org/dc/terms/description> "Realiza la función algorítmica principal del análisis de datos."@es .
 <https://w3id.org/BIGOWLWorkflows/DataAnalysing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLWorkflows/DataAnalysing> <http://www.w3.org/2000/01/rdf-schema#label> "Análisis de datos"@es .
 <https://w3id.org/BIGOWLWorkflows/DataAnalysing> <http://www.w3.org/2000/01/rdf-schema#label> "Data Analysing"@en .
 <https://w3id.org/BIGOWLWorkflows/DataAnalysing> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLWorkflows/Component> .
 <https://w3id.org/BIGOWLWorkflows/DataCollection> <http://purl.org/dc/terms/description> "Connects to data sources and gathers the data required for analysis."@en .
+<https://w3id.org/BIGOWLWorkflows/DataCollection> <http://purl.org/dc/terms/description> "Se conecta a las fuentes y reúne los datos necesarios para el análisis."@es .
 <https://w3id.org/BIGOWLWorkflows/DataCollection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/BIGOWLWorkflows/DataCollection> <http://www.w3.org/2000/01/rdf-schema#label> "Data Collection"@en .
+<https://w3id.org/BIGOWLWorkflows/DataCollection> <http://www.w3.org/2000/01/rdf-schema#label> "Recogida de datos"@es .
 <https://w3id.org/BIGOWLWorkflows/DataCollection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLWorkflows/Component> .
+<https://w3id.org/BIGOWLWorkflows/DataFlow> <http://purl.org/dc/terms/description> "Controla cómo se mueven los datos por el flujo de trabajo."@es .
 <https://w3id.org/BIGOWLWorkflows/DataFlow> <http://purl.org/dc/terms/description> "Controls how the data move through the workflow."@en .
 <https://w3id.org/BIGOWLWorkflows/DataFlow> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/BIGOWLWorkflows/DataFlow> <http://www.w3.org/2000/01/rdf-schema#label> "Data Flow"@en .
+<https://w3id.org/BIGOWLWorkflows/DataFlow> <http://www.w3.org/2000/01/rdf-schema#label> "Flujo de datos"@es .
 <https://w3id.org/BIGOWLWorkflows/DataFlow> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLWorkflows/Component> .
+<https://w3id.org/BIGOWLWorkflows/DataIngestion> <http://purl.org/dc/terms/description> "Carga en el flujo de trabajo datos de una fuente externa."@es .
 <https://w3id.org/BIGOWLWorkflows/DataIngestion> <http://purl.org/dc/terms/description> "Loads data from an external source into the workflow."@en .
 <https://w3id.org/BIGOWLWorkflows/DataIngestion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/BIGOWLWorkflows/DataIngestion> <http://www.w3.org/2000/01/rdf-schema#label> "Data Ingestion"@en .
+<https://w3id.org/BIGOWLWorkflows/DataIngestion> <http://www.w3.org/2000/01/rdf-schema#label> "Ingesta de datos"@es .
 <https://w3id.org/BIGOWLWorkflows/DataIngestion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLWorkflows/DataCollection> .
 <https://w3id.org/BIGOWLWorkflows/DataMining> <http://purl.org/dc/terms/description> "Extracts patterns from the data."@en .
+<https://w3id.org/BIGOWLWorkflows/DataMining> <http://purl.org/dc/terms/description> "Extrae patrones de los datos."@es .
 <https://w3id.org/BIGOWLWorkflows/DataMining> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/BIGOWLWorkflows/DataMining> <http://www.w3.org/2000/01/rdf-schema#label> "Data Mining"@en .
+<https://w3id.org/BIGOWLWorkflows/DataMining> <http://www.w3.org/2000/01/rdf-schema#label> "Minería de datos"@es .
 <https://w3id.org/BIGOWLWorkflows/DataMining> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLWorkflows/MachineLearning> .
 <https://w3id.org/BIGOWLWorkflows/DataProcessing> <http://purl.org/dc/terms/description> "Cleans, curates, fuses, and consolidates data prior to the analytic stage."@en .
+<https://w3id.org/BIGOWLWorkflows/DataProcessing> <http://purl.org/dc/terms/description> "Limpia, depura, fusiona y consolida los datos antes del análisis."@es .
 <https://w3id.org/BIGOWLWorkflows/DataProcessing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/BIGOWLWorkflows/DataProcessing> <http://www.w3.org/2000/01/rdf-schema#label> "Data Processing"@en .
+<https://w3id.org/BIGOWLWorkflows/DataProcessing> <http://www.w3.org/2000/01/rdf-schema#label> "Procesamiento de datos"@es .
 <https://w3id.org/BIGOWLWorkflows/DataProcessing> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLWorkflows/Component> .
 <https://w3id.org/BIGOWLWorkflows/DataSink> <http://purl.org/dc/terms/description> "Final step in the data flow; stores and/or visualizes analysis results."@en .
+<https://w3id.org/BIGOWLWorkflows/DataSink> <http://purl.org/dc/terms/description> "Paso final del flujo de datos: guarda o muestra los resultados del análisis."@es .
 <https://w3id.org/BIGOWLWorkflows/DataSink> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/BIGOWLWorkflows/DataSink> <http://www.w3.org/2000/01/rdf-schema#label> "Data Sink"@en .
+<https://w3id.org/BIGOWLWorkflows/DataSink> <http://www.w3.org/2000/01/rdf-schema#label> "Salida de datos"@es .
 <https://w3id.org/BIGOWLWorkflows/DataSink> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLWorkflows/Component> .
+<https://w3id.org/BIGOWLWorkflows/DataTransform> <http://purl.org/dc/terms/description> "Cambia la estructura o el formato de los datos."@es .
 <https://w3id.org/BIGOWLWorkflows/DataTransform> <http://purl.org/dc/terms/description> "Changes the structure or the format of the data."@en .
 <https://w3id.org/BIGOWLWorkflows/DataTransform> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/BIGOWLWorkflows/DataTransform> <http://www.w3.org/2000/01/rdf-schema#label> "Data Transform"@en .
+<https://w3id.org/BIGOWLWorkflows/DataTransform> <http://www.w3.org/2000/01/rdf-schema#label> "Transformación de datos"@es .
 <https://w3id.org/BIGOWLWorkflows/DataTransform> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLWorkflows/DataProcessing> .
+<https://w3id.org/BIGOWLWorkflows/Implementation> <http://purl.org/dc/terms/description> "Programa que implementa un componente."@es .
 <https://w3id.org/BIGOWLWorkflows/Implementation> <http://purl.org/dc/terms/description> "Software that implements a component."@en .
 <https://w3id.org/BIGOWLWorkflows/Implementation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLWorkflows/Implementation> <http://www.w3.org/2000/01/rdf-schema#label> "Implementación"@es .
 <https://w3id.org/BIGOWLWorkflows/Implementation> <http://www.w3.org/2000/01/rdf-schema#label> "Implementation"@en .
+<https://w3id.org/BIGOWLWorkflows/InputPort> <http://purl.org/dc/terms/description> "Entrada de un componente."@es .
 <https://w3id.org/BIGOWLWorkflows/InputPort> <http://purl.org/dc/terms/description> "Input of a component."@en .
 <https://w3id.org/BIGOWLWorkflows/InputPort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/BIGOWLWorkflows/InputPort> <http://www.w3.org/2000/01/rdf-schema#label> "Input port"@en .
+<https://w3id.org/BIGOWLWorkflows/InputPort> <http://www.w3.org/2000/01/rdf-schema#label> "Puerto de entrada"@es .
 <https://w3id.org/BIGOWLWorkflows/InputPort> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLWorkflows/Port> .
 <https://w3id.org/BIGOWLWorkflows/InputPort> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/BIGOWLWorkflows/OutputPort> .
+<https://w3id.org/BIGOWLWorkflows/MachineLearning> <http://purl.org/dc/terms/description> "Entrena, prueba o aplica un modelo de aprendizaje automático."@es .
 <https://w3id.org/BIGOWLWorkflows/MachineLearning> <http://purl.org/dc/terms/description> "Trains, tests or applies a machine learning model."@en .
 <https://w3id.org/BIGOWLWorkflows/MachineLearning> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLWorkflows/MachineLearning> <http://www.w3.org/2000/01/rdf-schema#label> "Aprendizaje automático"@es .
 <https://w3id.org/BIGOWLWorkflows/MachineLearning> <http://www.w3.org/2000/01/rdf-schema#label> "Machine Learning"@en .
 <https://w3id.org/BIGOWLWorkflows/MachineLearning> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLWorkflows/DataAnalysing> .
+<https://w3id.org/BIGOWLWorkflows/Optimization> <http://purl.org/dc/terms/description> "Busca la mejor solución de un problema de optimización."@es .
+<https://w3id.org/BIGOWLWorkflows/Optimization> <http://purl.org/dc/terms/description> "Searches for the best solution of an optimization problem."@en .
+<https://w3id.org/BIGOWLWorkflows/Optimization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLWorkflows/Optimization> <http://www.w3.org/2000/01/rdf-schema#label> "Optimización"@es .
+<https://w3id.org/BIGOWLWorkflows/Optimization> <http://www.w3.org/2000/01/rdf-schema#label> "Optimization"@en .
+<https://w3id.org/BIGOWLWorkflows/Optimization> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLWorkflows/DataAnalysing> .
 <https://w3id.org/BIGOWLWorkflows/OutputPort> <http://purl.org/dc/terms/description> "Output of a component."@en .
+<https://w3id.org/BIGOWLWorkflows/OutputPort> <http://purl.org/dc/terms/description> "Salida de un componente."@es .
 <https://w3id.org/BIGOWLWorkflows/OutputPort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/BIGOWLWorkflows/OutputPort> <http://www.w3.org/2000/01/rdf-schema#label> "Output port"@en .
+<https://w3id.org/BIGOWLWorkflows/OutputPort> <http://www.w3.org/2000/01/rdf-schema#label> "Puerto de salida"@es .
 <https://w3id.org/BIGOWLWorkflows/OutputPort> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLWorkflows/Port> .
+<https://w3id.org/BIGOWLWorkflows/Port> <http://purl.org/dc/terms/description> "Entrada o salida de un componente, con su nombre."@es .
 <https://w3id.org/BIGOWLWorkflows/Port> <http://purl.org/dc/terms/description> "Named input or output of a component."@en .
 <https://w3id.org/BIGOWLWorkflows/Port> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/BIGOWLWorkflows/Port> <http://www.w3.org/2000/01/rdf-schema#label> "Port"@en .
+<https://w3id.org/BIGOWLWorkflows/Port> <http://www.w3.org/2000/01/rdf-schema#label> "Puerto"@es .
+<https://w3id.org/BIGOWLWorkflows/RemoveOutlier> <http://purl.org/dc/terms/description> "Elimina los valores atípicos de un conjunto de datos."@es .
 <https://w3id.org/BIGOWLWorkflows/RemoveOutlier> <http://purl.org/dc/terms/description> "Removes outliers from a dataset."@en .
 <https://w3id.org/BIGOWLWorkflows/RemoveOutlier> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLWorkflows/RemoveOutlier> <http://www.w3.org/2000/01/rdf-schema#label> "Eliminación de valores atípicos"@es .
 <https://w3id.org/BIGOWLWorkflows/RemoveOutlier> <http://www.w3.org/2000/01/rdf-schema#label> "Remove Outlier"@en .
 <https://w3id.org/BIGOWLWorkflows/RemoveOutlier> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLWorkflows/DataProcessing> .
+<https://w3id.org/BIGOWLWorkflows/Split> <http://purl.org/dc/terms/description> "Divide un conjunto de datos en partes."@es .
 <https://w3id.org/BIGOWLWorkflows/Split> <http://purl.org/dc/terms/description> "Splits a dataset into parts."@en .
 <https://w3id.org/BIGOWLWorkflows/Split> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLWorkflows/Split> <http://www.w3.org/2000/01/rdf-schema#label> "División"@es .
 <https://w3id.org/BIGOWLWorkflows/Split> <http://www.w3.org/2000/01/rdf-schema#label> "Split"@en .
 <https://w3id.org/BIGOWLWorkflows/Split> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLWorkflows/DataProcessing> .
+<https://w3id.org/BIGOWLWorkflows/SplitShuffle> <http://purl.org/dc/terms/description> "Divide un conjunto de datos en partes después de mezclarlo."@es .
 <https://w3id.org/BIGOWLWorkflows/SplitShuffle> <http://purl.org/dc/terms/description> "Splits a dataset into parts after shuffling it."@en .
 <https://w3id.org/BIGOWLWorkflows/SplitShuffle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLWorkflows/SplitShuffle> <http://www.w3.org/2000/01/rdf-schema#label> "División con mezcla"@es .
 <https://w3id.org/BIGOWLWorkflows/SplitShuffle> <http://www.w3.org/2000/01/rdf-schema#label> "Split Shuffle"@en .
 <https://w3id.org/BIGOWLWorkflows/SplitShuffle> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLWorkflows/Split> .
 <https://w3id.org/BIGOWLWorkflows/Task> <http://purl.org/dc/terms/description> "Executable instance of a Component within a workflow; includes execution order and compatibility between connected tasks."@en .
+<https://w3id.org/BIGOWLWorkflows/Task> <http://purl.org/dc/terms/description> "Instancia ejecutable de un componente dentro de un flujo de trabajo. Incluye el orden de ejecución y la compatibilidad entre tareas conectadas."@es .
 <https://w3id.org/BIGOWLWorkflows/Task> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLWorkflows/Task> <http://www.w3.org/2000/01/rdf-schema#label> "Tarea"@es .
 <https://w3id.org/BIGOWLWorkflows/Task> <http://www.w3.org/2000/01/rdf-schema#label> "Task"@en .
+<https://w3id.org/BIGOWLWorkflows/Visualization> <http://purl.org/dc/terms/description> "Muestra los resultados como un gráfico, un mapa u otra imagen."@es .
+<https://w3id.org/BIGOWLWorkflows/Visualization> <http://purl.org/dc/terms/description> "Shows the results as a chart, a map or another image."@en .
+<https://w3id.org/BIGOWLWorkflows/Visualization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLWorkflows/Visualization> <http://www.w3.org/2000/01/rdf-schema#label> "Visualización"@es .
+<https://w3id.org/BIGOWLWorkflows/Visualization> <http://www.w3.org/2000/01/rdf-schema#label> "Visualization"@en .
+<https://w3id.org/BIGOWLWorkflows/Visualization> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLWorkflows/DataSink> .
 <https://w3id.org/BIGOWLWorkflows/WebService> <http://purl.org/dc/terms/description> "Calls a remote service through its API."@en .
+<https://w3id.org/BIGOWLWorkflows/WebService> <http://purl.org/dc/terms/description> "Llama a un servicio remoto mediante su API."@es .
 <https://w3id.org/BIGOWLWorkflows/WebService> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLWorkflows/WebService> <http://www.w3.org/2000/01/rdf-schema#label> "Servicio web"@es .
 <https://w3id.org/BIGOWLWorkflows/WebService> <http://www.w3.org/2000/01/rdf-schema#label> "Web Service"@en .
 <https://w3id.org/BIGOWLWorkflows/WebService> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLWorkflows/DataProcessing> .
+<https://w3id.org/BIGOWLWorkflows/allowedValue> <http://purl.org/dc/terms/description> "Valor que admite el parámetro. Si hay al menos uno, ningún otro valor es válido."@es .
 <https://w3id.org/BIGOWLWorkflows/allowedValue> <http://purl.org/dc/terms/description> "Value that the parameter admits. When there is at least one, no other value is valid."@en .
 <https://w3id.org/BIGOWLWorkflows/allowedValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/allowedValue> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> .
 <https://w3id.org/BIGOWLWorkflows/allowedValue> <http://www.w3.org/2000/01/rdf-schema#label> "allowed value"@en .
+<https://w3id.org/BIGOWLWorkflows/allowedValue> <http://www.w3.org/2000/01/rdf-schema#label> "valor permitido"@es .
 <https://w3id.org/BIGOWLWorkflows/carriesData> <http://purl.org/dc/terms/description> "Actual data that travels through the connection. It is known once the origin task has finished, or before running when the file already exists."@en .
+<https://w3id.org/BIGOWLWorkflows/carriesData> <http://purl.org/dc/terms/description> "Datos reales que pasan por la conexión. Se conocen cuando termina la tarea de origen, o antes de ejecutar si el fichero ya existe."@es .
 <https://w3id.org/BIGOWLWorkflows/carriesData> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/carriesData> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Connection> .
 <https://w3id.org/BIGOWLWorkflows/carriesData> <http://www.w3.org/2000/01/rdf-schema#label> "carries data"@en .
+<https://w3id.org/BIGOWLWorkflows/carriesData> <http://www.w3.org/2000/01/rdf-schema#label> "transporta datos"@es .
 <https://w3id.org/BIGOWLWorkflows/carriesData> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLData/Data> .
 <https://w3id.org/BIGOWLWorkflows/className> <http://purl.org/dc/terms/description> "Name of the class that contains the implementation."@en .
+<https://w3id.org/BIGOWLWorkflows/className> <http://purl.org/dc/terms/description> "Nombre de la clase que contiene la implementación."@es .
 <https://w3id.org/BIGOWLWorkflows/className> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/className> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Implementation> .
 <https://w3id.org/BIGOWLWorkflows/className> <http://www.w3.org/2000/01/rdf-schema#label> "class name"@en .
+<https://w3id.org/BIGOWLWorkflows/className> <http://www.w3.org/2000/01/rdf-schema#label> "nombre de la clase"@es .
 <https://w3id.org/BIGOWLWorkflows/className> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://w3id.org/BIGOWLWorkflows/classNameSerialized> <http://purl.org/dc/terms/description> "Name of the class of the data that the channel carries in serialised form."@en .
+<https://w3id.org/BIGOWLWorkflows/classNameSerialized> <http://purl.org/dc/terms/description> "Nombre de la clase de los datos que el canal transporta serializados."@es .
 <https://w3id.org/BIGOWLWorkflows/classNameSerialized> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/classNameSerialized> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Channel> .
 <https://w3id.org/BIGOWLWorkflows/classNameSerialized> <http://www.w3.org/2000/01/rdf-schema#label> "class name serialized"@en .
+<https://w3id.org/BIGOWLWorkflows/classNameSerialized> <http://www.w3.org/2000/01/rdf-schema#label> "nombre de la clase serializada"@es .
 <https://w3id.org/BIGOWLWorkflows/classNameSerialized> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLWorkflows/connectedTo> <http://purl.org/dc/terms/description> "La salida de la primera tarea alimenta a la segunda. Usa Connection cuando importe el puerto."@es .
 <https://w3id.org/BIGOWLWorkflows/connectedTo> <http://purl.org/dc/terms/description> "The output of the first task feeds the second one. Use Connection when the port matters."@en .
 <https://w3id.org/BIGOWLWorkflows/connectedTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/connectedTo> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Task> .
+<https://w3id.org/BIGOWLWorkflows/connectedTo> <http://www.w3.org/2000/01/rdf-schema#label> "conectada con"@es .
 <https://w3id.org/BIGOWLWorkflows/connectedTo> <http://www.w3.org/2000/01/rdf-schema#label> "connected to"@en .
 <https://w3id.org/BIGOWLWorkflows/connectedTo> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLWorkflows/Task> .
+<https://w3id.org/BIGOWLWorkflows/correspondsToTemplate> <http://purl.org/dc/terms/description> "Plantilla que sigue el flujo de trabajo."@es .
 <https://w3id.org/BIGOWLWorkflows/correspondsToTemplate> <http://purl.org/dc/terms/description> "Template that the workflow follows."@en .
 <https://w3id.org/BIGOWLWorkflows/correspondsToTemplate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/correspondsToTemplate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow> .
+<https://w3id.org/BIGOWLWorkflows/correspondsToTemplate> <http://www.w3.org/2000/01/rdf-schema#label> "corresponde a la plantilla"@es .
 <https://w3id.org/BIGOWLWorkflows/correspondsToTemplate> <http://www.w3.org/2000/01/rdf-schema#label> "corresponds to template"@en .
 <https://w3id.org/BIGOWLWorkflows/correspondsToTemplate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.opmw.org/ontology/WorkflowTemplate> .
+<https://w3id.org/BIGOWLWorkflows/endedAt> <http://purl.org/dc/terms/description> "Momento en que terminó la tarea."@es .
 <https://w3id.org/BIGOWLWorkflows/endedAt> <http://purl.org/dc/terms/description> "Time at which the task ended."@en .
 <https://w3id.org/BIGOWLWorkflows/endedAt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/endedAt> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Task> .
 <https://w3id.org/BIGOWLWorkflows/endedAt> <http://www.w3.org/2000/01/rdf-schema#label> "ended at"@en .
+<https://w3id.org/BIGOWLWorkflows/endedAt> <http://www.w3.org/2000/01/rdf-schema#label> "terminó en"@es .
 <https://w3id.org/BIGOWLWorkflows/endedAt> <http://www.w3.org/2000/01/rdf-schema#range> _:cb176e89d8432c9e9183bddba71dbb4c0b090cf4832a1113cf42825105607eac6ec .
 <https://w3id.org/BIGOWLWorkflows/endedAt> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://www.w3.org/ns/prov#endedAtTime> .
 <https://w3id.org/BIGOWLWorkflows/fromPort> <http://purl.org/dc/terms/description> "Output port that produces the data."@en .
+<https://w3id.org/BIGOWLWorkflows/fromPort> <http://purl.org/dc/terms/description> "Puerto de salida que produce los datos."@es .
 <https://w3id.org/BIGOWLWorkflows/fromPort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
 <https://w3id.org/BIGOWLWorkflows/fromPort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/fromPort> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Connection> .
 <https://w3id.org/BIGOWLWorkflows/fromPort> <http://www.w3.org/2000/01/rdf-schema#label> "from port"@en .
+<https://w3id.org/BIGOWLWorkflows/fromPort> <http://www.w3.org/2000/01/rdf-schema#label> "puerto de origen"@es .
 <https://w3id.org/BIGOWLWorkflows/fromPort> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLWorkflows/OutputPort> .
+<https://w3id.org/BIGOWLWorkflows/fromTask> <http://purl.org/dc/terms/description> "Tarea que produce los datos."@es .
 <https://w3id.org/BIGOWLWorkflows/fromTask> <http://purl.org/dc/terms/description> "Task that produces the data."@en .
 <https://w3id.org/BIGOWLWorkflows/fromTask> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
 <https://w3id.org/BIGOWLWorkflows/fromTask> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/fromTask> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Connection> .
 <https://w3id.org/BIGOWLWorkflows/fromTask> <http://www.w3.org/2000/01/rdf-schema#label> "from task"@en .
+<https://w3id.org/BIGOWLWorkflows/fromTask> <http://www.w3.org/2000/01/rdf-schema#label> "tarea de origen"@es .
 <https://w3id.org/BIGOWLWorkflows/fromTask> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLWorkflows/Task> .
 <https://w3id.org/BIGOWLWorkflows/hasAlgorithm> <http://purl.org/dc/terms/description> "Algorithm that the component runs."@en .
+<https://w3id.org/BIGOWLWorkflows/hasAlgorithm> <http://purl.org/dc/terms/description> "Algoritmo que ejecuta el componente."@es .
 <https://w3id.org/BIGOWLWorkflows/hasAlgorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/hasAlgorithm> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Component> .
 <https://w3id.org/BIGOWLWorkflows/hasAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "has algorithm"@en .
+<https://w3id.org/BIGOWLWorkflows/hasAlgorithm> <http://www.w3.org/2000/01/rdf-schema#label> "tiene algoritmo"@es .
 <https://w3id.org/BIGOWLWorkflows/hasAlgorithm> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLAlgorithms/Algorithm> .
+<https://w3id.org/BIGOWLWorkflows/hasChannelOutput> <http://purl.org/dc/terms/description> "Canal por el que la tarea entrega su salida."@es .
 <https://w3id.org/BIGOWLWorkflows/hasChannelOutput> <http://purl.org/dc/terms/description> "Channel through which the task delivers its output."@en .
 <https://w3id.org/BIGOWLWorkflows/hasChannelOutput> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/hasChannelOutput> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Task> .
 <https://w3id.org/BIGOWLWorkflows/hasChannelOutput> <http://www.w3.org/2000/01/rdf-schema#label> "has channel output"@en .
+<https://w3id.org/BIGOWLWorkflows/hasChannelOutput> <http://www.w3.org/2000/01/rdf-schema#label> "tiene canal de salida"@es .
 <https://w3id.org/BIGOWLWorkflows/hasChannelOutput> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLWorkflows/Channel> .
 <https://w3id.org/BIGOWLWorkflows/hasComponent> <http://purl.org/dc/terms/description> "Component that the task runs."@en .
+<https://w3id.org/BIGOWLWorkflows/hasComponent> <http://purl.org/dc/terms/description> "Componente que ejecuta la tarea."@es .
 <https://w3id.org/BIGOWLWorkflows/hasComponent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/hasComponent> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Task> .
 <https://w3id.org/BIGOWLWorkflows/hasComponent> <http://www.w3.org/2000/01/rdf-schema#label> "has component"@en .
+<https://w3id.org/BIGOWLWorkflows/hasComponent> <http://www.w3.org/2000/01/rdf-schema#label> "tiene componente"@es .
 <https://w3id.org/BIGOWLWorkflows/hasComponent> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLWorkflows/Component> .
+<https://w3id.org/BIGOWLWorkflows/hasConnection> <http://purl.org/dc/terms/description> "Conexión que pertenece al flujo de trabajo."@es .
 <https://w3id.org/BIGOWLWorkflows/hasConnection> <http://purl.org/dc/terms/description> "Connection that belongs to the workflow."@en .
 <https://w3id.org/BIGOWLWorkflows/hasConnection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/hasConnection> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow> .
 <https://w3id.org/BIGOWLWorkflows/hasConnection> <http://www.w3.org/2000/01/rdf-schema#label> "has connection"@en .
+<https://w3id.org/BIGOWLWorkflows/hasConnection> <http://www.w3.org/2000/01/rdf-schema#label> "tiene conexión"@es .
 <https://w3id.org/BIGOWLWorkflows/hasConnection> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLWorkflows/Connection> .
+<https://w3id.org/BIGOWLWorkflows/hasDataType> <http://purl.org/dc/terms/description> "Tipo de los valores que toma el parámetro."@es .
 <https://w3id.org/BIGOWLWorkflows/hasDataType> <http://purl.org/dc/terms/description> "Type of the values that the parameter takes."@en .
 <https://w3id.org/BIGOWLWorkflows/hasDataType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/hasDataType> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> .
 <https://w3id.org/BIGOWLWorkflows/hasDataType> <http://www.w3.org/2000/01/rdf-schema#label> "has data type"@en .
+<https://w3id.org/BIGOWLWorkflows/hasDataType> <http://www.w3.org/2000/01/rdf-schema#label> "tiene tipo de dato"@es .
 <https://w3id.org/BIGOWLWorkflows/hasDataType> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLData/DataType> .
+<https://w3id.org/BIGOWLWorkflows/hasDataValue> <http://purl.org/dc/terms/description> "Valor que se da al parámetro en esta tarea. Tiene prioridad sobre el valor por defecto."@es .
 <https://w3id.org/BIGOWLWorkflows/hasDataValue> <http://purl.org/dc/terms/description> "Value given to the parameter in this task. It takes precedence over the default value."@en .
 <https://w3id.org/BIGOWLWorkflows/hasDataValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/hasDataValue> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> .
 <https://w3id.org/BIGOWLWorkflows/hasDataValue> <http://www.w3.org/2000/01/rdf-schema#label> "has data value"@en .
+<https://w3id.org/BIGOWLWorkflows/hasDataValue> <http://www.w3.org/2000/01/rdf-schema#label> "tiene valor"@es .
 <https://w3id.org/BIGOWLWorkflows/hasDataValue> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLWorkflows/hasDefaultValue> <http://purl.org/dc/terms/description> "Valor que se usa cuando la tarea no da ninguno."@es .
 <https://w3id.org/BIGOWLWorkflows/hasDefaultValue> <http://purl.org/dc/terms/description> "Value used when the task gives none."@en .
 <https://w3id.org/BIGOWLWorkflows/hasDefaultValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/hasDefaultValue> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> .
 <https://w3id.org/BIGOWLWorkflows/hasDefaultValue> <http://www.w3.org/2000/01/rdf-schema#label> "has default value"@en .
+<https://w3id.org/BIGOWLWorkflows/hasDefaultValue> <http://www.w3.org/2000/01/rdf-schema#label> "tiene valor por defecto"@es .
 <https://w3id.org/BIGOWLWorkflows/hasDefaultValue> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLWorkflows/hasDocumentation> <http://purl.org/dc/terms/description> "Documentación de la plantilla de flujo de trabajo."@es .
 <https://w3id.org/BIGOWLWorkflows/hasDocumentation> <http://purl.org/dc/terms/description> "Documentation of the workflow template."@en .
 <https://w3id.org/BIGOWLWorkflows/hasDocumentation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/hasDocumentation> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.opmw.org/ontology/WorkflowTemplate> .
 <https://w3id.org/BIGOWLWorkflows/hasDocumentation> <http://www.w3.org/2000/01/rdf-schema#label> "has documentation"@en .
+<https://w3id.org/BIGOWLWorkflows/hasDocumentation> <http://www.w3.org/2000/01/rdf-schema#label> "tiene documentación"@es .
 <https://w3id.org/BIGOWLWorkflows/hasDocumentation> <http://www.w3.org/2000/01/rdf-schema#range> _:cb1df9907dca6fb62d85a251d9db32b938a812dd8c9f92527280bc09f189b95beda .
 <https://w3id.org/BIGOWLWorkflows/hasDocumentation> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://www.opmw.org/ontology/hasDocumentation> .
+<https://w3id.org/BIGOWLWorkflows/hasImplementation> <http://purl.org/dc/terms/description> "Programa que implementa el componente."@es .
 <https://w3id.org/BIGOWLWorkflows/hasImplementation> <http://purl.org/dc/terms/description> "Software that implements the component."@en .
 <https://w3id.org/BIGOWLWorkflows/hasImplementation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/hasImplementation> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Component> .
 <https://w3id.org/BIGOWLWorkflows/hasImplementation> <http://www.w3.org/2000/01/rdf-schema#label> "has implementation"@en .
+<https://w3id.org/BIGOWLWorkflows/hasImplementation> <http://www.w3.org/2000/01/rdf-schema#label> "tiene implementación"@es .
 <https://w3id.org/BIGOWLWorkflows/hasImplementation> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLWorkflows/Implementation> .
+<https://w3id.org/BIGOWLWorkflows/hasInputPort> <http://purl.org/dc/terms/description> "Entrada del componente."@es .
 <https://w3id.org/BIGOWLWorkflows/hasInputPort> <http://purl.org/dc/terms/description> "Input of the component."@en .
 <https://w3id.org/BIGOWLWorkflows/hasInputPort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/hasInputPort> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Component> .
 <https://w3id.org/BIGOWLWorkflows/hasInputPort> <http://www.w3.org/2000/01/rdf-schema#label> "has input port"@en .
+<https://w3id.org/BIGOWLWorkflows/hasInputPort> <http://www.w3.org/2000/01/rdf-schema#label> "tiene puerto de entrada"@es .
 <https://w3id.org/BIGOWLWorkflows/hasInputPort> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLWorkflows/InputPort> .
+<https://w3id.org/BIGOWLWorkflows/hasListValue> <http://purl.org/dc/terms/description> "Valor que se da a un parámetro que admite una lista, como texto."@es .
 <https://w3id.org/BIGOWLWorkflows/hasListValue> <http://purl.org/dc/terms/description> "Value given to a parameter that takes a list, as text."@en .
 <https://w3id.org/BIGOWLWorkflows/hasListValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/hasListValue> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> .
 <https://w3id.org/BIGOWLWorkflows/hasListValue> <http://www.w3.org/2000/01/rdf-schema#label> "has list value"@en .
+<https://w3id.org/BIGOWLWorkflows/hasListValue> <http://www.w3.org/2000/01/rdf-schema#label> "tiene valor de lista"@es .
 <https://w3id.org/BIGOWLWorkflows/hasListValue> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://w3id.org/BIGOWLWorkflows/hasName> <http://purl.org/dc/terms/description> "Name of the element. The name of a parameter is the one that the software expects."@en .
+<https://w3id.org/BIGOWLWorkflows/hasName> <http://purl.org/dc/terms/description> "Nombre del elemento. El nombre de un parámetro es el que espera el programa."@es .
 <https://w3id.org/BIGOWLWorkflows/hasName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/hasName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.w3.org/2002/07/owl#Thing> .
 <https://w3id.org/BIGOWLWorkflows/hasName> <http://www.w3.org/2000/01/rdf-schema#label> "has name"@en .
+<https://w3id.org/BIGOWLWorkflows/hasName> <http://www.w3.org/2000/01/rdf-schema#label> "tiene nombre"@es .
 <https://w3id.org/BIGOWLWorkflows/hasName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://w3id.org/BIGOWLWorkflows/hasOutputPort> <http://purl.org/dc/terms/description> "Output of the component."@en .
+<https://w3id.org/BIGOWLWorkflows/hasOutputPort> <http://purl.org/dc/terms/description> "Salida del componente."@es .
 <https://w3id.org/BIGOWLWorkflows/hasOutputPort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/hasOutputPort> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Component> .
 <https://w3id.org/BIGOWLWorkflows/hasOutputPort> <http://www.w3.org/2000/01/rdf-schema#label> "has output port"@en .
+<https://w3id.org/BIGOWLWorkflows/hasOutputPort> <http://www.w3.org/2000/01/rdf-schema#label> "tiene puerto de salida"@es .
 <https://w3id.org/BIGOWLWorkflows/hasOutputPort> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLWorkflows/OutputPort> .
 <https://w3id.org/BIGOWLWorkflows/hasParameter> <http://purl.org/dc/terms/description> "Parameter of the component or task."@en .
+<https://w3id.org/BIGOWLWorkflows/hasParameter> <http://purl.org/dc/terms/description> "Parámetro del componente o de la tarea."@es .
 <https://w3id.org/BIGOWLWorkflows/hasParameter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/hasParameter> <http://www.w3.org/2000/01/rdf-schema#domain> _:cb207f1ff3196c10a431ed5a2b484ae4588808102d7bcffefa12c7ca8f9ad92e478 .
 <https://w3id.org/BIGOWLWorkflows/hasParameter> <http://www.w3.org/2000/01/rdf-schema#label> "has parameter"@en .
+<https://w3id.org/BIGOWLWorkflows/hasParameter> <http://www.w3.org/2000/01/rdf-schema#label> "tiene parámetro"@es .
 <https://w3id.org/BIGOWLWorkflows/hasParameter> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> .
+<https://w3id.org/BIGOWLWorkflows/hasTask> <http://purl.org/dc/terms/description> "Tarea que pertenece al flujo de trabajo."@es .
 <https://w3id.org/BIGOWLWorkflows/hasTask> <http://purl.org/dc/terms/description> "Task that belongs to the workflow."@en .
 <https://w3id.org/BIGOWLWorkflows/hasTask> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/hasTask> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow> .
 <https://w3id.org/BIGOWLWorkflows/hasTask> <http://www.w3.org/2000/01/rdf-schema#label> "has task"@en .
+<https://w3id.org/BIGOWLWorkflows/hasTask> <http://www.w3.org/2000/01/rdf-schema#label> "tiene tarea"@es .
 <https://w3id.org/BIGOWLWorkflows/hasTask> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLWorkflows/Task> .
+<https://w3id.org/BIGOWLWorkflows/implementationLanguage> <http://purl.org/dc/terms/description> "Lenguaje de programación de la implementación."@es .
 <https://w3id.org/BIGOWLWorkflows/implementationLanguage> <http://purl.org/dc/terms/description> "Programming language of the implementation."@en .
 <https://w3id.org/BIGOWLWorkflows/implementationLanguage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/implementationLanguage> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Implementation> .
 <https://w3id.org/BIGOWLWorkflows/implementationLanguage> <http://www.w3.org/2000/01/rdf-schema#label> "implementation language"@en .
+<https://w3id.org/BIGOWLWorkflows/implementationLanguage> <http://www.w3.org/2000/01/rdf-schema#label> "lenguaje de implementación"@es .
 <https://w3id.org/BIGOWLWorkflows/implementationLanguage> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://w3id.org/BIGOWLWorkflows/instanceParameterOf> <http://purl.org/dc/terms/description> "Parameter of which this one is an instance, such as the parameter of the component when this one belongs to a task."@en .
+<https://w3id.org/BIGOWLWorkflows/instanceParameterOf> <http://purl.org/dc/terms/description> "Parámetro del que este es una instancia, como el parámetro del componente cuando este pertenece a una tarea."@es .
 <https://w3id.org/BIGOWLWorkflows/instanceParameterOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/instanceParameterOf> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> .
 <https://w3id.org/BIGOWLWorkflows/instanceParameterOf> <http://www.w3.org/2000/01/rdf-schema#label> "instance parameter of"@en .
+<https://w3id.org/BIGOWLWorkflows/instanceParameterOf> <http://www.w3.org/2000/01/rdf-schema#label> "instancia del parámetro"@es .
 <https://w3id.org/BIGOWLWorkflows/instanceParameterOf> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> .
 <https://w3id.org/BIGOWLWorkflows/isAVersionOf> <http://purl.org/dc/terms/description> "Component of which this one is a version."@en .
+<https://w3id.org/BIGOWLWorkflows/isAVersionOf> <http://purl.org/dc/terms/description> "Componente del que este es una versión."@es .
 <https://w3id.org/BIGOWLWorkflows/isAVersionOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/isAVersionOf> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Component> .
+<https://w3id.org/BIGOWLWorkflows/isAVersionOf> <http://www.w3.org/2000/01/rdf-schema#label> "es una versión de"@es .
 <https://w3id.org/BIGOWLWorkflows/isAVersionOf> <http://www.w3.org/2000/01/rdf-schema#label> "is a version of"@en .
 <https://w3id.org/BIGOWLWorkflows/isAVersionOf> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLWorkflows/Component> .
 <https://w3id.org/BIGOWLWorkflows/isCorrectWorkflow> <http://purl.org/dc/terms/description> "Result of validating the workflow, for example with the SHACL shapes in docs/shapes."@en .
+<https://w3id.org/BIGOWLWorkflows/isCorrectWorkflow> <http://purl.org/dc/terms/description> "Resultado de validar el flujo de trabajo, por ejemplo con las reglas SHACL de docs/shapes."@es .
 <https://w3id.org/BIGOWLWorkflows/isCorrectWorkflow> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/isCorrectWorkflow> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow> .
+<https://w3id.org/BIGOWLWorkflows/isCorrectWorkflow> <http://www.w3.org/2000/01/rdf-schema#label> "es un flujo correcto"@es .
 <https://w3id.org/BIGOWLWorkflows/isCorrectWorkflow> <http://www.w3.org/2000/01/rdf-schema#label> "is correct workflow"@en .
 <https://w3id.org/BIGOWLWorkflows/isCorrectWorkflow> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<https://w3id.org/BIGOWLWorkflows/isObligatory> <http://purl.org/dc/terms/description> "Indica si el parámetro necesita un valor para ejecutar el componente."@es .
 <https://w3id.org/BIGOWLWorkflows/isObligatory> <http://purl.org/dc/terms/description> "Whether the parameter needs a value to run the component."@en .
 <https://w3id.org/BIGOWLWorkflows/isObligatory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/isObligatory> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> .
+<https://w3id.org/BIGOWLWorkflows/isObligatory> <http://www.w3.org/2000/01/rdf-schema#label> "es obligatorio"@es .
 <https://w3id.org/BIGOWLWorkflows/isObligatory> <http://www.w3.org/2000/01/rdf-schema#label> "is obligatory"@en .
 <https://w3id.org/BIGOWLWorkflows/isObligatory> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<https://w3id.org/BIGOWLWorkflows/isRequiredPort> <http://purl.org/dc/terms/description> "Indica si la tarea necesita datos en este puerto para ejecutarse."@es .
 <https://w3id.org/BIGOWLWorkflows/isRequiredPort> <http://purl.org/dc/terms/description> "Whether the task needs data in this port to run."@en .
 <https://w3id.org/BIGOWLWorkflows/isRequiredPort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/isRequiredPort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
 <https://w3id.org/BIGOWLWorkflows/isRequiredPort> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Port> .
+<https://w3id.org/BIGOWLWorkflows/isRequiredPort> <http://www.w3.org/2000/01/rdf-schema#label> "es un puerto obligatorio"@es .
 <https://w3id.org/BIGOWLWorkflows/isRequiredPort> <http://www.w3.org/2000/01/rdf-schema#label> "is required port"@en .
 <https://w3id.org/BIGOWLWorkflows/isRequiredPort> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/BIGOWLWorkflows/maximumValue> <http://purl.org/dc/terms/description> "Highest number that the parameter admits."@en .
+<https://w3id.org/BIGOWLWorkflows/maximumValue> <http://purl.org/dc/terms/description> "Número más alto que admite el parámetro."@es .
 <https://w3id.org/BIGOWLWorkflows/maximumValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/maximumValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
 <https://w3id.org/BIGOWLWorkflows/maximumValue> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> .
 <https://w3id.org/BIGOWLWorkflows/maximumValue> <http://www.w3.org/2000/01/rdf-schema#label> "maximum value"@en .
+<https://w3id.org/BIGOWLWorkflows/maximumValue> <http://www.w3.org/2000/01/rdf-schema#label> "valor máximo"@es .
 <https://w3id.org/BIGOWLWorkflows/minimumValue> <http://purl.org/dc/terms/description> "Lowest number that the parameter admits."@en .
+<https://w3id.org/BIGOWLWorkflows/minimumValue> <http://purl.org/dc/terms/description> "Número más bajo que admite el parámetro."@es .
 <https://w3id.org/BIGOWLWorkflows/minimumValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/minimumValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
 <https://w3id.org/BIGOWLWorkflows/minimumValue> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> .
 <https://w3id.org/BIGOWLWorkflows/minimumValue> <http://www.w3.org/2000/01/rdf-schema#label> "minimum value"@en .
+<https://w3id.org/BIGOWLWorkflows/minimumValue> <http://www.w3.org/2000/01/rdf-schema#label> "valor mínimo"@es .
 <https://w3id.org/BIGOWLWorkflows/module> <http://purl.org/dc/terms/description> "Module or package that contains the implementation."@en .
+<https://w3id.org/BIGOWLWorkflows/module> <http://purl.org/dc/terms/description> "Módulo o paquete que contiene la implementación."@es .
 <https://w3id.org/BIGOWLWorkflows/module> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/module> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Implementation> .
 <https://w3id.org/BIGOWLWorkflows/module> <http://www.w3.org/2000/01/rdf-schema#label> "module"@en .
+<https://w3id.org/BIGOWLWorkflows/module> <http://www.w3.org/2000/01/rdf-schema#label> "módulo"@es .
 <https://w3id.org/BIGOWLWorkflows/module> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLWorkflows/namesColumnOf> <http://purl.org/dc/terms/description> "El valor del parámetro es el nombre de una columna de la tabla que se recibe en esa entrada."@es .
 <https://w3id.org/BIGOWLWorkflows/namesColumnOf> <http://purl.org/dc/terms/description> "The value of the parameter is the name of a column of the table received in that input."@en .
 <https://w3id.org/BIGOWLWorkflows/namesColumnOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/namesColumnOf> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> .
 <https://w3id.org/BIGOWLWorkflows/namesColumnOf> <http://www.w3.org/2000/01/rdf-schema#label> "names column of"@en .
+<https://w3id.org/BIGOWLWorkflows/namesColumnOf> <http://www.w3.org/2000/01/rdf-schema#label> "nombra una columna de"@es .
 <https://w3id.org/BIGOWLWorkflows/namesColumnOf> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLWorkflows/InputPort> .
 <https://w3id.org/BIGOWLWorkflows/numTask> <http://purl.org/dc/terms/description> "Number of tasks of the workflow. It is used to validate the workflow."@en .
+<https://w3id.org/BIGOWLWorkflows/numTask> <http://purl.org/dc/terms/description> "Número de tareas del flujo de trabajo. Se usa para validarlo."@es .
 <https://w3id.org/BIGOWLWorkflows/numTask> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/numTask> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow> .
 <https://w3id.org/BIGOWLWorkflows/numTask> <http://www.w3.org/2000/01/rdf-schema#label> "num task"@en .
+<https://w3id.org/BIGOWLWorkflows/numTask> <http://www.w3.org/2000/01/rdf-schema#label> "número de tareas"@es .
 <https://w3id.org/BIGOWLWorkflows/numTask> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
 <https://w3id.org/BIGOWLWorkflows/numberOfInputs> <http://purl.org/dc/terms/description> "Number of inputs of the component or task."@en .
+<https://w3id.org/BIGOWLWorkflows/numberOfInputs> <http://purl.org/dc/terms/description> "Número de entradas del componente o de la tarea."@es .
 <https://w3id.org/BIGOWLWorkflows/numberOfInputs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/numberOfInputs> <http://www.w3.org/2000/01/rdf-schema#domain> _:cb179b2b06009fcf67967969f643eeef2dc2c4bd320ff7f412e824dcd92fa4026d5 .
 <https://w3id.org/BIGOWLWorkflows/numberOfInputs> <http://www.w3.org/2000/01/rdf-schema#label> "number of inputs"@en .
+<https://w3id.org/BIGOWLWorkflows/numberOfInputs> <http://www.w3.org/2000/01/rdf-schema#label> "número de entradas"@es .
 <https://w3id.org/BIGOWLWorkflows/numberOfInputs> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
 <https://w3id.org/BIGOWLWorkflows/numberOfOutputs> <http://purl.org/dc/terms/description> "Number of outputs of the component or task."@en .
+<https://w3id.org/BIGOWLWorkflows/numberOfOutputs> <http://purl.org/dc/terms/description> "Número de salidas del componente o de la tarea."@es .
 <https://w3id.org/BIGOWLWorkflows/numberOfOutputs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/numberOfOutputs> <http://www.w3.org/2000/01/rdf-schema#domain> _:cb1e1555e648b117bf216592fa71da9f32018f6e14aca249d19d247820919b66792 .
 <https://w3id.org/BIGOWLWorkflows/numberOfOutputs> <http://www.w3.org/2000/01/rdf-schema#label> "number of outputs"@en .
+<https://w3id.org/BIGOWLWorkflows/numberOfOutputs> <http://www.w3.org/2000/01/rdf-schema#label> "número de salidas"@es .
 <https://w3id.org/BIGOWLWorkflows/numberOfOutputs> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/BIGOWLWorkflows/order> <http://purl.org/dc/terms/description> "Paso de la ejecución en el que se programa la tarea dentro del flujo de trabajo."@es .
 <https://w3id.org/BIGOWLWorkflows/order> <http://purl.org/dc/terms/description> "Step of the execution in which the task is scheduled within the workflow."@en .
 <https://w3id.org/BIGOWLWorkflows/order> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/order> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Task> .
+<https://w3id.org/BIGOWLWorkflows/order> <http://www.w3.org/2000/01/rdf-schema#label> "orden"@es .
 <https://w3id.org/BIGOWLWorkflows/order> <http://www.w3.org/2000/01/rdf-schema#label> "order"@en .
 <https://w3id.org/BIGOWLWorkflows/order> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/BIGOWLWorkflows/portDataClass> <http://purl.org/dc/terms/description> "Subclase de BIGOWLData/Data que el puerto acepta o produce. El valor es la propia clase, no una instancia."@es .
 <https://w3id.org/BIGOWLWorkflows/portDataClass> <http://purl.org/dc/terms/description> "Subclass of BIGOWLData/Data that the port accepts or produces. The value is the class itself, not an instance."@en .
 <https://w3id.org/BIGOWLWorkflows/portDataClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/portDataClass> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Port> .
+<https://w3id.org/BIGOWLWorkflows/portDataClass> <http://www.w3.org/2000/01/rdf-schema#label> "clase de datos del puerto"@es .
 <https://w3id.org/BIGOWLWorkflows/portDataClass> <http://www.w3.org/2000/01/rdf-schema#label> "port data class"@en .
+<https://w3id.org/BIGOWLWorkflows/private> <http://purl.org/dc/terms/description> "Indica si no se debe mostrar el valor del parámetro, por ejemplo porque es una contraseña."@es .
 <https://w3id.org/BIGOWLWorkflows/private> <http://purl.org/dc/terms/description> "Whether the value of the parameter must not be shown, for example because it is a password."@en .
 <https://w3id.org/BIGOWLWorkflows/private> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/private> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> .
+<https://w3id.org/BIGOWLWorkflows/private> <http://www.w3.org/2000/01/rdf-schema#label> "privado"@es .
 <https://w3id.org/BIGOWLWorkflows/private> <http://www.w3.org/2000/01/rdf-schema#label> "private"@en .
 <https://w3id.org/BIGOWLWorkflows/private> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<https://w3id.org/BIGOWLWorkflows/range> <http://purl.org/dc/terms/description> "Valores que admite el parámetro, como texto libre. Un validador solo puede comprobar allowedValue, minimumValue y maximumValue."@es .
 <https://w3id.org/BIGOWLWorkflows/range> <http://purl.org/dc/terms/description> "Values that the parameter admits, as free text. A validator can only check allowedValue, minimumValue and maximumValue."@en .
 <https://w3id.org/BIGOWLWorkflows/range> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/range> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Parameter> .
 <https://w3id.org/BIGOWLWorkflows/range> <http://www.w3.org/2000/01/rdf-schema#label> "range"@en .
+<https://w3id.org/BIGOWLWorkflows/range> <http://www.w3.org/2000/01/rdf-schema#label> "rango"@es .
 <https://w3id.org/BIGOWLWorkflows/range> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://w3id.org/BIGOWLWorkflows/specifiesInputClass> <http://purl.org/dc/terms/description> "Data that the component or task takes as input. It does not tell inputs apart: use hasInputPort when there are several."@en .
+<https://w3id.org/BIGOWLWorkflows/specifiesInputClass> <http://purl.org/dc/terms/description> "Datos que el componente o la tarea recibe como entrada. No distingue unas entradas de otras: usa hasInputPort cuando haya varias."@es .
 <https://w3id.org/BIGOWLWorkflows/specifiesInputClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/specifiesInputClass> <http://www.w3.org/2000/01/rdf-schema#domain> _:cb1c73d48dae28114b22c814b3e5e4b34024667f75a4065fa47245b6d612482b992 .
+<https://w3id.org/BIGOWLWorkflows/specifiesInputClass> <http://www.w3.org/2000/01/rdf-schema#label> "especifica la clase de entrada"@es .
 <https://w3id.org/BIGOWLWorkflows/specifiesInputClass> <http://www.w3.org/2000/01/rdf-schema#label> "specifies input class"@en .
 <https://w3id.org/BIGOWLWorkflows/specifiesInputClass> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLData/Data> .
 <https://w3id.org/BIGOWLWorkflows/specifiesOutputClass> <http://purl.org/dc/terms/description> "Data that the component or task produces. It does not tell outputs apart: use hasOutputPort when there are several."@en .
+<https://w3id.org/BIGOWLWorkflows/specifiesOutputClass> <http://purl.org/dc/terms/description> "Datos que produce el componente o la tarea. No distingue unas salidas de otras: usa hasOutputPort cuando haya varias."@es .
 <https://w3id.org/BIGOWLWorkflows/specifiesOutputClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/specifiesOutputClass> <http://www.w3.org/2000/01/rdf-schema#domain> _:cbdc9b9740720f5e62ba8b18895098f8bbddab0ea6894f82d608f6fde54e76d34c .
+<https://w3id.org/BIGOWLWorkflows/specifiesOutputClass> <http://www.w3.org/2000/01/rdf-schema#label> "especifica la clase de salida"@es .
 <https://w3id.org/BIGOWLWorkflows/specifiesOutputClass> <http://www.w3.org/2000/01/rdf-schema#label> "specifies output class"@en .
 <https://w3id.org/BIGOWLWorkflows/specifiesOutputClass> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLData/Data> .
+<https://w3id.org/BIGOWLWorkflows/startedAt> <http://purl.org/dc/terms/description> "Momento en que empezó la tarea."@es .
 <https://w3id.org/BIGOWLWorkflows/startedAt> <http://purl.org/dc/terms/description> "Time at which the task started."@en .
 <https://w3id.org/BIGOWLWorkflows/startedAt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/startedAt> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Task> .
+<https://w3id.org/BIGOWLWorkflows/startedAt> <http://www.w3.org/2000/01/rdf-schema#label> "empezó en"@es .
 <https://w3id.org/BIGOWLWorkflows/startedAt> <http://www.w3.org/2000/01/rdf-schema#label> "started at"@en .
 <https://w3id.org/BIGOWLWorkflows/startedAt> <http://www.w3.org/2000/01/rdf-schema#range> _:cb145b5bc6b6431528c36a2f72b7c1f77b53b8f1f34a1aa2ee061f5b831aeb8dc40 .
 <https://w3id.org/BIGOWLWorkflows/startedAt> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://www.w3.org/ns/prov#startedAtTime> .
 <https://w3id.org/BIGOWLWorkflows/toPort> <http://purl.org/dc/terms/description> "Input port that receives the data."@en .
+<https://w3id.org/BIGOWLWorkflows/toPort> <http://purl.org/dc/terms/description> "Puerto de entrada que recibe los datos."@es .
 <https://w3id.org/BIGOWLWorkflows/toPort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
 <https://w3id.org/BIGOWLWorkflows/toPort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/toPort> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Connection> .
+<https://w3id.org/BIGOWLWorkflows/toPort> <http://www.w3.org/2000/01/rdf-schema#label> "puerto de destino"@es .
 <https://w3id.org/BIGOWLWorkflows/toPort> <http://www.w3.org/2000/01/rdf-schema#label> "to port"@en .
 <https://w3id.org/BIGOWLWorkflows/toPort> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLWorkflows/InputPort> .
+<https://w3id.org/BIGOWLWorkflows/toTask> <http://purl.org/dc/terms/description> "Tarea que recibe los datos."@es .
 <https://w3id.org/BIGOWLWorkflows/toTask> <http://purl.org/dc/terms/description> "Task that receives the data."@en .
 <https://w3id.org/BIGOWLWorkflows/toTask> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
 <https://w3id.org/BIGOWLWorkflows/toTask> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/toTask> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Connection> .
+<https://w3id.org/BIGOWLWorkflows/toTask> <http://www.w3.org/2000/01/rdf-schema#label> "tarea de destino"@es .
 <https://w3id.org/BIGOWLWorkflows/toTask> <http://www.w3.org/2000/01/rdf-schema#label> "to task"@en .
 <https://w3id.org/BIGOWLWorkflows/toTask> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLWorkflows/Task> .
 <https://w3id.org/BIGOWLWorkflows/version> <http://purl.org/dc/terms/description> "Version of the component or implementation."@en .
+<https://w3id.org/BIGOWLWorkflows/version> <http://purl.org/dc/terms/description> "Versión del componente o de la implementación."@es .
 <https://w3id.org/BIGOWLWorkflows/version> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/version> <http://www.w3.org/2000/01/rdf-schema#domain> _:cb1be258bd96ea5195c58728671516b05b386d4ae316e9b6d9f98cf7cf1c528d973 .
 <https://w3id.org/BIGOWLWorkflows/version> <http://www.w3.org/2000/01/rdf-schema#label> "version"@en .
+<https://w3id.org/BIGOWLWorkflows/version> <http://www.w3.org/2000/01/rdf-schema#label> "versión"@es .
 <https://w3id.org/BIGOWLWorkflows/version> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://w3id.org/BIGOWLWorkflows/wasLaunchedBy> <http://purl.org/dc/terms/description> "Agent that launched the workflow."@en .
+<https://w3id.org/BIGOWLWorkflows/wasLaunchedBy> <http://purl.org/dc/terms/description> "Agente que lanzó el flujo de trabajo."@es .
 <https://w3id.org/BIGOWLWorkflows/wasLaunchedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/BIGOWLWorkflows/wasLaunchedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#Workflow> .
+<https://w3id.org/BIGOWLWorkflows/wasLaunchedBy> <http://www.w3.org/2000/01/rdf-schema#label> "lanzado por"@es .
 <https://w3id.org/BIGOWLWorkflows/wasLaunchedBy> <http://www.w3.org/2000/01/rdf-schema#label> "was launched by"@en .
 <https://w3id.org/BIGOWLWorkflows/wasLaunchedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://purl.org/net/opmv/ns#Agent> .
+<https://w3id.org/BIGOWLWorkflows/workflow> <http://purl.org/dc/terms/description> "Flujo de trabajo relacionado con el componente, como texto."@es .
 <https://w3id.org/BIGOWLWorkflows/workflow> <http://purl.org/dc/terms/description> "Workflow related to the component, as text."@en .
 <https://w3id.org/BIGOWLWorkflows/workflow> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLWorkflows/workflow> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLWorkflows/Component> .
+<https://w3id.org/BIGOWLWorkflows/workflow> <http://www.w3.org/2000/01/rdf-schema#label> "flujo de trabajo"@es .
 <https://w3id.org/BIGOWLWorkflows/workflow> <http://www.w3.org/2000/01/rdf-schema#label> "workflow"@en .
 <https://w3id.org/BIGOWLWorkflows/workflow> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://w3id.org/BIGOWLWorkflows> <http://purl.org/dc/terms/created> "2022-07-14T09:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/BIGOWLWorkflows> <http://purl.org/dc/terms/creator> "Khaos Research" .
 <https://w3id.org/BIGOWLWorkflows> <http://purl.org/dc/terms/description> "This ontology is used to guide the correct orchestration of a workflow, including elements like tasks, components, parameters, etc. This ontology imports BIGOWLData and BIGOWLAlgorithms to define all the pieces in a workflow." .
 <https://w3id.org/BIGOWLWorkflows> <http://purl.org/dc/terms/license> <https://opensource.org/licenses/MIT> .
-<https://w3id.org/BIGOWLWorkflows> <http://purl.org/dc/terms/modified> "2026-12-23T23:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/BIGOWLWorkflows> <http://purl.org/dc/terms/modified> "2026-12-26T12:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/BIGOWLWorkflows> <http://purl.org/dc/terms/publisher> "Khaos Research" .
 <https://w3id.org/BIGOWLWorkflows> <http://purl.org/dc/terms/rights> "(c) Khaos Research" .
 <https://w3id.org/BIGOWLWorkflows> <http://purl.org/dc/terms/title> "BIGOWLWorkflows" .
@@ -374,8 +540,8 @@
 <https://w3id.org/BIGOWLWorkflows> <http://www.w3.org/2000/01/rdf-schema#label> "BIGOWLWorkflows Ontology" .
 <https://w3id.org/BIGOWLWorkflows> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/BIGOWLAlgorithms> .
 <https://w3id.org/BIGOWLWorkflows> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/BIGOWLData> .
-<https://w3id.org/BIGOWLWorkflows> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/BIGOWLWorkflows> .
-<https://w3id.org/BIGOWLWorkflows> <http://www.w3.org/2002/07/owl#versionInfo> "1.2.0" .
+<https://w3id.org/BIGOWLWorkflows> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/BIGOWLWorkflows/1.3.0> .
+<https://w3id.org/BIGOWLWorkflows> <http://www.w3.org/2002/07/owl#versionInfo> "1.3.0" .
 _:cb11a331f2fb81610d8d9440f8f6b9d6024a3e1bafa9a1f9ba14828bf60d2425118 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/BIGOWLWorkflows/Component> .
 _:cb11a331f2fb81610d8d9440f8f6b9d6024a3e1bafa9a1f9ba14828bf60d2425118 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:cb28dab3e49ecc569a617e167aa6e3d02b7a918dcd148f3fb31ba99a2da59c97420 .
 _:cb140087f343d814d859beda7a4f546456591afadebe80a24e4fe468ca10fa55ae1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/XMLSchema#string> .

@@ -7,20 +7,21 @@
 @base <https://w3id.org/BIGOWLAlgorithms/> .
 
 <https://w3id.org/BIGOWLAlgorithms> rdf:type owl:Ontology ;
-                                     owl:versionIRI <https://w3id.org/BIGOWLAlgorithms> ;
-                                     owl:imports <https://w3id.org/BIGOWLProblems> ;
+                                     owl:versionIRI <https://w3id.org/BIGOWLAlgorithms/1.3.0> ;
+                                     owl:imports <https://w3id.org/BIGOWLData> ,
+                                                 <https://w3id.org/BIGOWLProblems> ;
                                      <http://purl.org/dc/terms/created> "2022-07-14T09:00:00"^^xsd:dateTime ;
                                      <http://purl.org/dc/terms/creator> "Khaos Research" ;
-                                     <http://purl.org/dc/terms/description> "This ontology classifies the algorithms that the components of a workflow run. It has five main subclasses, one for each kind of component: data collection, data processing, data analysis, data flow and data sink. Data analysis includes the machine learning algorithms that train, test and apply classifiers, some of which come from DMOP. The property solves links an algorithm with a problem of BIGOWLProblems." ;
+                                     <http://purl.org/dc/terms/description> "This ontology classifies the algorithms that the components of a workflow run. It has five main subclasses, one for each kind of component: data collection, data processing, data analysis, data flow and data sink. Data analysis includes the optimization algorithms and the machine learning algorithms that train, test and apply models of classification, regression, clustering and forecasting. Some classes come from DMOP. The property solves links an algorithm with a problem of BIGOWLProblems, and dealWith and manages help to choose an algorithm for a problem." ;
                                      <http://purl.org/dc/terms/license> <https://opensource.org/licenses/MIT> ;
-                                     <http://purl.org/dc/terms/modified> "2026-12-23T23:00:00"^^xsd:dateTime ;
+                                     <http://purl.org/dc/terms/modified> "2026-12-26T12:00:00"^^xsd:dateTime ;
                                      <http://purl.org/dc/terms/publisher> "Khaos Research" ;
                                      <http://purl.org/dc/terms/rights> "(c) Khaos Research" ;
                                      <http://purl.org/dc/terms/title> "BIGOWLAlgorithms" ;
                                      <http://purl.org/vocab/vann/preferredNamespacePrefix> "BIGOWLAlgorithms" ;
                                      <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/BIGOWLAlgorithms/" ;
                                      rdfs:label "BIGOWLAlgorithms Ontology" ;
-                                     owl:versionInfo "1.2.0" .
+                                     owl:versionInfo "1.3.0" .
 
 #################################################################
 #    Annotation properties
@@ -70,12 +71,38 @@
 #    Object Properties
 #################################################################
 
+###  https://w3id.org/BIGOWLAlgorithms/manages
+<https://w3id.org/BIGOWLAlgorithms/manages> rdf:type owl:ObjectProperty ;
+                                            rdfs:domain <https://w3id.org/BIGOWLAlgorithms/Algorithm> ;
+                                            rdfs:range <https://w3id.org/BIGOWLData/DataType> ;
+                                            <http://purl.org/dc/terms/description> "Tipo de los datos con los que trabaja el algoritmo, como la codificación de las soluciones en un algoritmo de optimización. Se compara con encodedBy."@es ,
+                                                                                   "Type of the data that the algorithm works with, such as the encoding of the solutions in an optimization algorithm. It is compared with encodedBy."@en ;
+                                            rdfs:label "manages"@en ,
+                                                       "maneja"@es .
+
+
 ###  https://w3id.org/BIGOWLAlgorithms/solves
 <https://w3id.org/BIGOWLAlgorithms/solves> rdf:type owl:ObjectProperty ;
                                            rdfs:domain <https://w3id.org/BIGOWLAlgorithms/Algorithm> ;
                                            rdfs:range <https://w3id.org/BIGOWLProblems/Problem> ;
-                                           <http://purl.org/dc/terms/description> "Problem that the algorithm solves."@en ;
-                                           rdfs:label "solves"@en .
+                                           <http://purl.org/dc/terms/description> "Problem that the algorithm solves."@en ,
+                                                                                  "Problema que resuelve el algoritmo."@es ;
+                                           rdfs:label "resuelve"@es ,
+                                                      "solves"@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  https://w3id.org/BIGOWLAlgorithms/dealWith
+<https://w3id.org/BIGOWLAlgorithms/dealWith> rdf:type owl:DatatypeProperty ;
+                                             rdfs:domain <https://w3id.org/BIGOWLAlgorithms/Algorithm> ;
+                                             rdfs:range xsd:string ;
+                                             <http://purl.org/dc/terms/description> "Característica de un problema que el algoritmo puede tratar. Se compara con hasFeature, así que usa las mismas palabras."@es ,
+                                                                                    "Characteristic of a problem that the algorithm can handle. It is compared with hasFeature, so use the same words."@en ;
+                                             rdfs:label "deals with"@en ,
+                                                        "puede tratar"@es .
 
 
 #################################################################
@@ -85,209 +112,557 @@
 ###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm
 <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> rdf:type owl:Class ;
                                                                                     rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm> ;
-                                                                                    <http://purl.org/dc/terms/description> "Trains a classifier with labelled data."@en ;
-                                                                                    rdfs:label "Classification Modeling Algorithm"@en .
+                                                                                    <http://purl.org/dc/terms/description> "Entrena un clasificador con datos etiquetados."@es ,
+                                                                                                                           "Trains a classifier with labelled data."@en ;
+                                                                                    rdfs:label "Algoritmo de entrenamiento de clasificación"@es ,
+                                                                                               "Classification Modeling Algorithm"@en .
+
+
+###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm> rdf:type owl:Class ;
+                                                                        rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm> ;
+                                                                        <http://purl.org/dc/terms/description> "Agrupa datos parecidos sin usar etiquetas."@es ,
+                                                                                                               "Groups similar data without using labels."@en ;
+                                                                        rdfs:label "Algoritmo de agrupamiento"@es ,
+                                                                                   "Clustering Algorithm"@en .
+
+
+###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm> rdf:type owl:Class ;
+                                                                               rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm> ;
+                                                                               <http://purl.org/dc/terms/description> "Calcula variables nuevas a partir de las originales, normalmente menos."@es ,
+                                                                                                                      "Computes new variables from the original ones, usually fewer."@en ;
+                                                                               rdfs:label "Algoritmo de extracción de características"@es ,
+                                                                                          "Feature Extraction Algorithm"@en .
 
 
 ###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm
 <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm> rdf:type owl:Class ;
                                                                              rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm> ;
-                                                                             <http://purl.org/dc/terms/description> "Trains, tests or applies a machine learning model."@en ;
-                                                                             rdfs:label "Machine Learning Algorithm"@en .
+                                                                             <http://purl.org/dc/terms/description> "Entrena, prueba o aplica un modelo de aprendizaje automático."@es ,
+                                                                                                                    "Trains, tests or applies a machine learning model."@en ;
+                                                                             rdfs:label "Algoritmo de aprendizaje automático"@es ,
+                                                                                        "Machine Learning Algorithm"@en .
 
 
 ###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm
 <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm> rdf:type owl:Class ;
                                                                       rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm> ;
-                                                                      <http://purl.org/dc/terms/description> "Learns a model from the data."@en ;
-                                                                      rdfs:label "Modeling Algorithm"@en .
+                                                                      <http://purl.org/dc/terms/description> "Aprende un modelo a partir de los datos."@es ,
+                                                                                                             "Learns a model from the data."@en ;
+                                                                      rdfs:label "Algoritmo de modelado"@es ,
+                                                                                 "Modeling Algorithm"@en .
+
+
+###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NaiveBayesAlgorithm
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NaiveBayesAlgorithm> rdf:type owl:Class ;
+                                                                        rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> ;
+                                                                        <http://purl.org/dc/terms/description> "Entrena un clasificador que aplica el teorema de Bayes como si las variables fueran independientes."@es ,
+                                                                                                               "Trains a classifier that applies Bayes' theorem as if the variables were independent."@en ;
+                                                                        rdfs:label "Algoritmo bayesiano ingenuo (naive Bayes)"@es ,
+                                                                                   "Naive Bayes Algorithm"@en .
+
+
+###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm> rdf:type owl:Class ;
+                                                                                rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm> ;
+                                                                                <http://purl.org/dc/terms/description> "Entrena un modelo que estima un número."@es ,
+                                                                                                                       "Trains a model that estimates a number."@en ;
+                                                                                rdfs:label "Algoritmo de entrenamiento de regresión"@es ,
+                                                                                           "Regression Modeling Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/ARIMAAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/ARIMAAlgorithm> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm> ;
+                                                   <http://purl.org/dc/terms/description> "Entrena un modelo autorregresivo con medias móviles. Incluye variantes como SARIMA y SARIMAX."@es ,
+                                                                                          "Trains an autoregressive model with moving averages. It includes variants such as SARIMA and SARIMAX."@en ;
+                                                   rdfs:label "ARIMA Algorithm"@en ,
+                                                              "Algoritmo ARIMA"@es .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/Algorithm
 <https://w3id.org/BIGOWLAlgorithms/Algorithm> rdf:type owl:Class ;
-                                              <http://purl.org/dc/terms/description> "Algorithm that solves a problem."@en ;
-                                              rdfs:label "Algorithm"@en .
+                                              owl:disjointWith <https://w3id.org/BIGOWLProblems/Problem> ;
+                                              <http://purl.org/dc/terms/description> "Algorithm that solves a problem."@en ,
+                                                                                     "Algoritmo que resuelve un problema."@es ;
+                                              rdfs:label "Algorithm"@en ,
+                                                         "Algoritmo"@es .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm
 <https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> rdf:type owl:Class ;
                                                                       rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm> ;
-                                                                      <http://purl.org/dc/terms/description> "Predicts the class of new data with a trained classifier."@en ;
-                                                                      rdfs:label "Classification Predicting Algorithm"@en .
+                                                                      <http://purl.org/dc/terms/description> "Predice la clase de datos nuevos con un clasificador entrenado."@es ,
+                                                                                                             "Predicts the class of new data with a trained classifier."@en ;
+                                                                      rdfs:label "Algoritmo de predicción de clasificación"@es ,
+                                                                                 "Classification Predicting Algorithm"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm
 <https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> rdf:type owl:Class ;
                                                                    rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm> ;
-                                                                   <http://purl.org/dc/terms/description> "Measures how well a classifier works."@en ;
-                                                                   rdfs:label "Classification Testing Algorithm"@en .
+                                                                   <http://purl.org/dc/terms/description> "Measures how well a classifier works."@en ,
+                                                                                                          "Mide lo bien que funciona un clasificador."@es ;
+                                                                   rdfs:label "Algoritmo de prueba de clasificación"@es ,
+                                                                              "Classification Testing Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/ClusteringPredictingAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/ClusteringPredictingAlgorithm> rdf:type owl:Class ;
+                                                                  rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm> ;
+                                                                  <http://purl.org/dc/terms/description> "Asigna datos nuevos a los grupos de un modelo de agrupamiento entrenado."@es ,
+                                                                                                         "Assigns new data to the groups of a trained clustering model."@en ;
+                                                                  rdfs:label "Algoritmo de predicción de agrupamiento"@es ,
+                                                                             "Clustering Predicting Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/ClusteringTestingAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/ClusteringTestingAlgorithm> rdf:type owl:Class ;
+                                                               rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm> ;
+                                                               <http://purl.org/dc/terms/description> "Measures the quality of the groups of a clustering model."@en ,
+                                                                                                      "Mide la calidad de los grupos de un modelo de agrupamiento."@es ;
+                                                               rdfs:label "Algoritmo de prueba de agrupamiento"@es ,
+                                                                          "Clustering Testing Algorithm"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM
 <https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM> rdf:type owl:Class ;
                                                 rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> ;
-                                                <http://purl.org/dc/terms/description> "Trains a network that combines convolutional and LSTM layers."@en ;
-                                                rdfs:label "Conv Net LSTM"@en .
+                                                <http://purl.org/dc/terms/description> "Entrena una red que combina capas convolucionales y LSTM."@es ,
+                                                                                       "Trains a network that combines convolutional and LSTM layers."@en ;
+                                                rdfs:label "Convolutional LSTM Network Training (ConvNetLSTM)"@en ,
+                                                           "Entrenamiento de red convolucional LSTM (ConvNetLSTM)"@es .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict
 <https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict> rdf:type owl:Class ;
                                                        rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> ;
-                                                       <http://purl.org/dc/terms/description> "Predicts with a network that combines convolutional and LSTM layers."@en ;
-                                                       rdfs:label "Conv Net LSTM Predict"@en .
+                                                       <http://purl.org/dc/terms/description> "Predice con una red que combina capas convolucionales y LSTM."@es ,
+                                                                                              "Predicts with a network that combines convolutional and LSTM layers."@en ;
+                                                       rdfs:label "Convolutional LSTM Network Prediction (ConvNetLSTM)"@en ,
+                                                                  "Predicción con red convolucional LSTM (ConvNetLSTM)"@es .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting
 <https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting> rdf:type owl:Class ;
                                                        rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> ;
-                                                       <http://purl.org/dc/terms/description> "Tests a network that combines convolutional and LSTM layers."@en ;
-                                                       rdfs:label "Conv Net LSTM Testing"@en .
+                                                       <http://purl.org/dc/terms/description> "Prueba una red que combina capas convolucionales y LSTM."@es ,
+                                                                                              "Tests a network that combines convolutional and LSTM layers."@en ;
+                                                       rdfs:label "Convolutional LSTM Network Testing (ConvNetLSTM)"@en ,
+                                                                  "Prueba de red convolucional LSTM (ConvNetLSTM)"@es .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/DTC
 <https://w3id.org/BIGOWLAlgorithms/DTC> rdf:type owl:Class ;
                                         rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> ;
-                                        <http://purl.org/dc/terms/description> "Trains a decision tree classifier."@en ;
-                                        rdfs:label "DTC"@en .
+                                        <http://purl.org/dc/terms/description> "Entrena un clasificador de árbol de decisión."@es ,
+                                                                               "Trains a decision tree classifier."@en ;
+                                        rdfs:label "Decision Tree Training (DTC)"@en ,
+                                                   "Entrenamiento de árbol de decisión (DTC)"@es .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/DTCPredict
 <https://w3id.org/BIGOWLAlgorithms/DTCPredict> rdf:type owl:Class ;
                                                rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> ;
-                                               <http://purl.org/dc/terms/description> "Predicts with a decision tree classifier."@en ;
-                                               rdfs:label "DTC Predict"@en .
+                                               <http://purl.org/dc/terms/description> "Predice con un clasificador de árbol de decisión."@es ,
+                                                                                      "Predicts with a decision tree classifier."@en ;
+                                               rdfs:label "Decision Tree Prediction (DTC)"@en ,
+                                                          "Predicción con árbol de decisión (DTC)"@es .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/DTCTesting
 <https://w3id.org/BIGOWLAlgorithms/DTCTesting> rdf:type owl:Class ;
                                                rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> ;
-                                               <http://purl.org/dc/terms/description> "Tests a decision tree classifier."@en ;
-                                               rdfs:label "DTC Testing"@en .
+                                               <http://purl.org/dc/terms/description> "Prueba un clasificador de árbol de decisión."@es ,
+                                                                                      "Tests a decision tree classifier."@en ;
+                                               rdfs:label "Decision Tree Testing (DTC)"@en ,
+                                                          "Prueba de árbol de decisión (DTC)"@es .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm
 <https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm> rdf:type owl:Class ;
                                                            rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/Algorithm> ;
-                                                           <http://purl.org/dc/terms/description> "Analyses data."@en ;
-                                                           rdfs:label "Data Analysing Algorithm"@en .
+                                                           <http://purl.org/dc/terms/description> "Analiza datos."@es ,
+                                                                                                  "Analyses data."@en ;
+                                                           rdfs:label "Algoritmo de análisis de datos"@es ,
+                                                                      "Data Analysing Algorithm"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/DataCollectionAlgorithm
 <https://w3id.org/BIGOWLAlgorithms/DataCollectionAlgorithm> rdf:type owl:Class ;
                                                             rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/Algorithm> ;
-                                                            <http://purl.org/dc/terms/description> "Obtains the data that the workflow uses."@en ;
-                                                            rdfs:label "Data Collection Algorithm"@en .
+                                                            <http://purl.org/dc/terms/description> "Obtains the data that the workflow uses."@en ,
+                                                                                                   "Obtiene los datos que usa el flujo de trabajo."@es ;
+                                                            rdfs:label "Algoritmo de recogida de datos"@es ,
+                                                                       "Data Collection Algorithm"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/DataFlowAlgorithm
 <https://w3id.org/BIGOWLAlgorithms/DataFlowAlgorithm> rdf:type owl:Class ;
                                                       rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/Algorithm> ;
-                                                      <http://purl.org/dc/terms/description> "Controls how the data move through the workflow."@en ;
-                                                      rdfs:label "Data Flow Algorithm"@en .
+                                                      <http://purl.org/dc/terms/description> "Controla cómo se mueven los datos por el flujo de trabajo."@es ,
+                                                                                             "Controls how the data move through the workflow."@en ;
+                                                      rdfs:label "Algoritmo de flujo de datos"@es ,
+                                                                 "Data Flow Algorithm"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm
 <https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm> rdf:type owl:Class ;
                                                             rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/Algorithm> ;
-                                                            <http://purl.org/dc/terms/description> "Cleans, transforms or combines data."@en ;
-                                                            rdfs:label "Data Processing Algorithm"@en .
+                                                            <http://purl.org/dc/terms/description> "Cleans, transforms or combines data."@en ,
+                                                                                                   "Limpia, transforma o combina datos."@es ;
+                                                            rdfs:label "Algoritmo de procesamiento de datos"@es ,
+                                                                       "Data Processing Algorithm"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/DataSinkAlgorithm
 <https://w3id.org/BIGOWLAlgorithms/DataSinkAlgorithm> rdf:type owl:Class ;
                                                       rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/Algorithm> ;
-                                                      <http://purl.org/dc/terms/description> "Stores or displays the results."@en ;
-                                                      rdfs:label "Data Sink Algorithm"@en .
+                                                      <http://purl.org/dc/terms/description> "Guarda o muestra los resultados."@es ,
+                                                                                             "Stores or displays the results."@en ;
+                                                      rdfs:label "Algoritmo de salida de datos"@es ,
+                                                                 "Data Sink Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/EvolutionStrategyAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/EvolutionStrategyAlgorithm> rdf:type owl:Class ;
+                                                               rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm> ;
+                                                               <http://purl.org/dc/terms/description> "Algoritmo evolutivo basado sobre todo en la mutación, cuyo tamaño suele adaptarse durante la búsqueda."@es ,
+                                                                                                      "Evolutionary algorithm based mainly on mutation, whose size usually adapts during the search."@en ;
+                                                               rdfs:label "Algoritmo de estrategia evolutiva"@es ,
+                                                                          "Evolution Strategy Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm> ;
+                                                          <http://purl.org/dc/terms/description> "Improves a population of solutions with variation and selection, inspired by natural evolution."@en ,
+                                                                                                 "Mejora una población de soluciones mediante variación y selección, inspirado en la evolución natural."@es ;
+                                                          rdfs:label "Algoritmo evolutivo"@es ,
+                                                                     "Evolutionary Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/ExactAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/ExactAlgorithm> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm> ;
+                                                   <http://purl.org/dc/terms/description> "Garantiza la solución óptima, aunque puede tardar demasiado en problemas grandes."@es ,
+                                                                                          "Guarantees the optimal solution, although it can take too long on large problems."@en ;
+                                                   rdfs:label "Algoritmo exacto"@es ,
+                                                              "Exact Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm> rdf:type owl:Class ;
+                                                                 rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm> ;
+                                                                 <http://purl.org/dc/terms/description> "Entrena un modelo que estima los valores futuros de una serie temporal."@es ,
+                                                                                                        "Trains a model that estimates the future values of a time series."@en ;
+                                                                 rdfs:label "Algoritmo de entrenamiento de series temporales"@es ,
+                                                                            "Forecasting Modeling Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/ForecastingPredictingAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/ForecastingPredictingAlgorithm> rdf:type owl:Class ;
+                                                                   rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm> ;
+                                                                   <http://purl.org/dc/terms/description> "Estima los valores futuros de una serie temporal con un modelo entrenado."@es ,
+                                                                                                          "Estimates the future values of a time series with a trained model."@en ;
+                                                                   rdfs:label "Algoritmo de predicción de series temporales"@es ,
+                                                                              "Forecasting Predicting Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/ForecastingTestingAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/ForecastingTestingAlgorithm> rdf:type owl:Class ;
+                                                                rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm> ;
+                                                                <http://purl.org/dc/terms/description> "Measures the error of a forecasting model."@en ,
+                                                                                                       "Mide el error de un modelo de series temporales."@es ;
+                                                                rdfs:label "Algoritmo de prueba de series temporales"@es ,
+                                                                           "Forecasting Testing Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/GaussianMixtureAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/GaussianMixtureAlgorithm> rdf:type owl:Class ;
+                                                             rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm> ;
+                                                             <http://purl.org/dc/terms/description> "Agrupa los datos como una mezcla de distribuciones normales, con una probabilidad para cada grupo."@es ,
+                                                                                                    "Groups the data as a mixture of normal distributions, with a probability for each group."@en ;
+                                                             rdfs:label "Algoritmo de mezcla de gaussianas"@es ,
+                                                                        "Gaussian Mixture Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/GeneticAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/GeneticAlgorithm> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm> ;
+                                                     <http://purl.org/dc/terms/description> "Algoritmo evolutivo que combina parejas de soluciones y muta el resultado, como NSGA-II."@es ,
+                                                                                            "Evolutionary algorithm that combines pairs of solutions and mutates the result, such as NSGA-II."@en ;
+                                                     rdfs:label "Algoritmo genético"@es ,
+                                                                "Genetic Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/HeuristicAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/HeuristicAlgorithm> rdf:type owl:Class ;
+                                                       rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm> ;
+                                                       <http://purl.org/dc/terms/description> "Encuentra rápido una buena solución con reglas hechas para un problema concreto, sin garantizar la óptima."@es ,
+                                                                                              "Finds a good solution quickly with rules made for one specific problem, without guaranteeing the optimal one."@en ;
+                                                       rdfs:label "Algoritmo heurístico"@es ,
+                                                                  "Heuristic Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/HierarchicalClusteringAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/HierarchicalClusteringAlgorithm> rdf:type owl:Class ;
+                                                                    rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm> ;
+                                                                    <http://purl.org/dc/terms/description> "Builds groups inside other groups, which are usually drawn as a dendrogram."@en ,
+                                                                                                           "Construye grupos dentro de otros grupos, que se suelen dibujar como un dendrograma."@es ;
+                                                                    rdfs:label "Algoritmo de agrupamiento jerárquico"@es ,
+                                                                               "Hierarchical Clustering Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/InterpolationAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/InterpolationAlgorithm> rdf:type owl:Class ;
+                                                           rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm> ;
+                                                           <http://purl.org/dc/terms/description> "Estima los valores que faltan entre otros conocidos, en el espacio o en el tiempo, como el kriging o la interpolación lineal."@es ,
+                                                                                                  "Estimates the missing values between known ones, in space or in time, such as kriging or linear interpolation."@en ;
+                                                           rdfs:label "Algoritmo de interpolación"@es ,
+                                                                      "Interpolation Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/KMeansAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/KMeansAlgorithm> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm> ;
+                                                    <http://purl.org/dc/terms/description> "Divide los datos en k grupos, cada uno alrededor de su media."@es ,
+                                                                                           "Divides the data into k groups, each one around its mean."@en ;
+                                                    rdfs:label "Algoritmo k-medias (k-means)"@es ,
+                                                               "K-Means Algorithm"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/KNN
 <https://w3id.org/BIGOWLAlgorithms/KNN> rdf:type owl:Class ;
                                         rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> ;
-                                        <http://purl.org/dc/terms/description> "Trains a k-nearest neighbours classifier."@en ;
-                                        rdfs:label "KNN"@en .
+                                        <http://purl.org/dc/terms/description> "Entrena un clasificador de k vecinos más cercanos."@es ,
+                                                                               "Trains a k-nearest neighbours classifier."@en ;
+                                        rdfs:label "Entrenamiento de k vecinos más cercanos (KNN)"@es ,
+                                                   "K-Nearest Neighbors Training (KNN)"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/KNNPredict
 <https://w3id.org/BIGOWLAlgorithms/KNNPredict> rdf:type owl:Class ;
                                                rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> ;
-                                               <http://purl.org/dc/terms/description> "Predicts with a k-nearest neighbours classifier."@en ;
-                                               rdfs:label "KNN Predict"@en .
+                                               <http://purl.org/dc/terms/description> "Predice con un clasificador de k vecinos más cercanos."@es ,
+                                                                                      "Predicts with a k-nearest neighbours classifier."@en ;
+                                               rdfs:label "K-Nearest Neighbors Prediction (KNN)"@en ,
+                                                          "Predicción con k vecinos más cercanos (KNN)"@es .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/KNNTesting
 <https://w3id.org/BIGOWLAlgorithms/KNNTesting> rdf:type owl:Class ;
                                                rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> ;
-                                               <http://purl.org/dc/terms/description> "Tests a k-nearest neighbours classifier."@en ;
-                                               rdfs:label "KNN Testing"@en .
+                                               <http://purl.org/dc/terms/description> "Prueba un clasificador de k vecinos más cercanos."@es ,
+                                                                                      "Tests a k-nearest neighbours classifier."@en ;
+                                               rdfs:label "K-Nearest Neighbors Testing (KNN)"@en ,
+                                                          "Prueba de k vecinos más cercanos (KNN)"@es .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/LSTMForecastingAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/LSTMForecastingAlgorithm> rdf:type owl:Class ;
+                                                             rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm> ;
+                                                             <http://purl.org/dc/terms/description> "Entrena una red neuronal LSTM que estima los valores futuros de una serie temporal."@es ,
+                                                                                                    "Trains an LSTM neural network that estimates the future values of a time series."@en ;
+                                                             rdfs:label "Algoritmo de series temporales con LSTM"@es ,
+                                                                        "LSTM Forecasting Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/LinearRegressionAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/LinearRegressionAlgorithm> rdf:type owl:Class ;
+                                                              rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm> ;
+                                                              <http://purl.org/dc/terms/description> "Entrena un modelo que suma las variables con un peso para cada una. Incluye variantes como Lasso y Ridge."@es ,
+                                                                                                     "Trains a model that adds up the variables with a weight for each one. It includes variants such as Lasso and Ridge."@en ;
+                                                              rdfs:label "Algoritmo de regresión lineal"@es ,
+                                                                         "Linear Regression Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/LogisticRegressionAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/LogisticRegressionAlgorithm> rdf:type owl:Class ;
+                                                                rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> ;
+                                                                <http://purl.org/dc/terms/description> "Entrena un clasificador que estima la probabilidad de cada clase con una función logística."@es ,
+                                                                                                       "Trains a classifier that estimates the probability of each class with a logistic function."@en ;
+                                                                rdfs:label "Algoritmo de regresión logística"@es ,
+                                                                           "Logistic Regression Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm> rdf:type owl:Class ;
+                                                           rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm> ;
+                                                           <http://purl.org/dc/terms/description> "Estrategia de búsqueda general que se puede adaptar a muchos problemas, sin garantizar la solución óptima."@es ,
+                                                                                                  "General search strategy that can be adapted to many problems, without guaranteeing the optimal solution."@en ;
+                                                           rdfs:label "Algoritmo metaheurístico"@es ,
+                                                                      "Metaheuristic Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm> rdf:type owl:Class ;
+                                                          rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm> ;
+                                                          <http://purl.org/dc/terms/description> "Busca la mejor solución de un problema de optimización."@es ,
+                                                                                                 "Searches for the best solution of an optimization problem."@en ;
+                                                          rdfs:label "Algoritmo de optimización"@es ,
+                                                                     "Optimization Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm> rdf:type owl:Class ;
+                                                             rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm> ;
+                                                             <http://purl.org/dc/terms/description> "Metaheuristic that improves a set of solutions at the same time."@en ,
+                                                                                                    "Metaheurística que mejora un conjunto de soluciones a la vez."@es ;
+                                                             rdfs:label "Algoritmo basado en población"@es ,
+                                                                        "Population-Based Algorithm"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm
 <https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm> rdf:type owl:Class ;
                                                         rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm> ;
-                                                        <http://purl.org/dc/terms/description> "Predicts with a trained model."@en ;
-                                                        rdfs:label "Predicting Algorithm"@en .
+                                                        <http://purl.org/dc/terms/description> "Predice con un modelo entrenado."@es ,
+                                                                                               "Predicts with a trained model."@en ;
+                                                        rdfs:label "Algoritmo de predicción"@es ,
+                                                                   "Predicting Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/PrincipalComponentAnalysisAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/PrincipalComponentAnalysisAlgorithm> rdf:type owl:Class ;
+                                                                        rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm> ;
+                                                                        <http://purl.org/dc/terms/description> "Replaces the variables with a few combinations of them that keep most of the variance (PCA)."@en ,
+                                                                                                               "Sustituye las variables por unas pocas combinaciones de ellas que conservan la mayor parte de la varianza."@es ;
+                                                                        rdfs:label "Algoritmo de análisis de componentes principales (PCA)"@es ,
+                                                                                   "Principal Component Analysis Algorithm"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/RF
 <https://w3id.org/BIGOWLAlgorithms/RF> rdf:type owl:Class ;
                                        rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> ;
-                                       <http://purl.org/dc/terms/description> "Trains a random forest classifier."@en ;
-                                       rdfs:label "RF"@en .
+                                       <http://purl.org/dc/terms/description> "Entrena un clasificador de bosque aleatorio."@es ,
+                                                                              "Trains a random forest classifier."@en ;
+                                       rdfs:label "Entrenamiento de bosque aleatorio (RF)"@es ,
+                                                  "Random Forest Training (RF)"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/RFPredict
 <https://w3id.org/BIGOWLAlgorithms/RFPredict> rdf:type owl:Class ;
                                               rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> ;
-                                              <http://purl.org/dc/terms/description> "Predicts with a random forest classifier."@en ;
-                                              rdfs:label "RF Predict"@en .
+                                              <http://purl.org/dc/terms/description> "Predice con un clasificador de bosque aleatorio."@es ,
+                                                                                     "Predicts with a random forest classifier."@en ;
+                                              rdfs:label "Predicción con bosque aleatorio (RF)"@es ,
+                                                         "Random Forest Prediction (RF)"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/RFTesting
 <https://w3id.org/BIGOWLAlgorithms/RFTesting> rdf:type owl:Class ;
                                               rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> ;
-                                              <http://purl.org/dc/terms/description> "Tests a random forest classifier."@en ;
-                                              rdfs:label "RF Testing"@en .
+                                              <http://purl.org/dc/terms/description> "Prueba un clasificador de bosque aleatorio."@es ,
+                                                                                     "Tests a random forest classifier."@en ;
+                                              rdfs:label "Prueba de bosque aleatorio (RF)"@es ,
+                                                         "Random Forest Testing (RF)"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/RandomForestRegressionAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/RandomForestRegressionAlgorithm> rdf:type owl:Class ;
+                                                                    rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm> ;
+                                                                    <http://purl.org/dc/terms/description> "Entrena un bosque aleatorio que estima un número. Para clasificar, usa RF."@es ,
+                                                                                                           "Trains a random forest that estimates a number. For classification, use RF."@en ;
+                                                                    rdfs:label "Algoritmo de regresión con bosque aleatorio"@es ,
+                                                                               "Random Forest Regression Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/RegressionPredictingAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/RegressionPredictingAlgorithm> rdf:type owl:Class ;
+                                                                  rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm> ;
+                                                                  <http://purl.org/dc/terms/description> "Estima un número para datos nuevos con un modelo de regresión entrenado."@es ,
+                                                                                                         "Estimates a number for new data with a trained regression model."@en ;
+                                                                  rdfs:label "Algoritmo de predicción de regresión"@es ,
+                                                                             "Regression Predicting Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/RegressionTestingAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/RegressionTestingAlgorithm> rdf:type owl:Class ;
+                                                               rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm> ;
+                                                               <http://purl.org/dc/terms/description> "Measures the error of a regression model."@en ,
+                                                                                                      "Mide el error de un modelo de regresión."@es ;
+                                                               rdfs:label "Algoritmo de prueba de regresión"@es ,
+                                                                          "Regression Testing Algorithm"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/SVM
 <https://w3id.org/BIGOWLAlgorithms/SVM> rdf:type owl:Class ;
                                         rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm> ;
-                                        <http://purl.org/dc/terms/description> "Trains a support vector machine classifier."@en ;
-                                        rdfs:label "SVM"@en .
+                                        <http://purl.org/dc/terms/description> "Entrena un clasificador de máquina de vectores de soporte."@es ,
+                                                                               "Trains a support vector machine classifier."@en ;
+                                        rdfs:label "Entrenamiento de máquina de vectores de soporte (SVM)"@es ,
+                                                   "Support Vector Machine Training (SVM)"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/SVMPredict
 <https://w3id.org/BIGOWLAlgorithms/SVMPredict> rdf:type owl:Class ;
                                                rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm> ;
-                                               <http://purl.org/dc/terms/description> "Predicts with a support vector machine classifier."@en ;
-                                               rdfs:label "SVM Predict"@en .
+                                               <http://purl.org/dc/terms/description> "Predice con un clasificador de máquina de vectores de soporte."@es ,
+                                                                                      "Predicts with a support vector machine classifier."@en ;
+                                               rdfs:label "Predicción con máquina de vectores de soporte (SVM)"@es ,
+                                                          "Support Vector Machine Prediction (SVM)"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/SVMTesting
 <https://w3id.org/BIGOWLAlgorithms/SVMTesting> rdf:type owl:Class ;
                                                rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm> ;
-                                               <http://purl.org/dc/terms/description> "Tests a support vector machine classifier."@en ;
-                                               rdfs:label "SVM Testing"@en .
+                                               <http://purl.org/dc/terms/description> "Prueba un clasificador de máquina de vectores de soporte."@es ,
+                                                                                      "Tests a support vector machine classifier."@en ;
+                                               rdfs:label "Prueba de máquina de vectores de soporte (SVM)"@es ,
+                                                          "Support Vector Machine Testing (SVM)"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/SwarmIntelligenceAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/SwarmIntelligenceAlgorithm> rdf:type owl:Class ;
+                                                               rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm> ;
+                                                               <http://purl.org/dc/terms/description> "Usa agentes sencillos que comparten información, como el enjambre de partículas o la colonia de hormigas."@es ,
+                                                                                                      "Uses simple agents that share information, such as particle swarm or ant colony optimization."@en ;
+                                                               rdfs:label "Algoritmo de inteligencia de enjambre"@es ,
+                                                                          "Swarm Intelligence Algorithm"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm
 <https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm> rdf:type owl:Class ;
                                                      rdfs:subClassOf <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm> ;
-                                                     <http://purl.org/dc/terms/description> "Tests a trained model."@en ;
-                                                     rdfs:label "Testing Algorithm"@en .
+                                                     <http://purl.org/dc/terms/description> "Prueba un modelo entrenado."@es ,
+                                                                                            "Tests a trained model."@en ;
+                                                     rdfs:label "Algoritmo de prueba"@es ,
+                                                                "Testing Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLAlgorithms/TrajectoryAlgorithm
+<https://w3id.org/BIGOWLAlgorithms/TrajectoryAlgorithm> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm> ;
+                                                        <http://purl.org/dc/terms/description> "Metaheuristic that improves a single solution step by step, such as simulated annealing or tabu search."@en ,
+                                                                                               "Metaheurística que mejora una sola solución paso a paso, como el recocido simulado o la búsqueda tabú."@es ;
+                                                        rdfs:label "Algoritmo de trayectoria"@es ,
+                                                                   "Trajectory Algorithm"@en .
 
 
 ###  https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm
 <https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm> rdf:type owl:Class ;
                                                         rdfs:subClassOf <https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm> ;
-                                                        <http://purl.org/dc/terms/description> "Runs in a remote service that is called through its API."@en ;
-                                                        rdfs:label "Web Service Algorithm"@en .
+                                                        <http://purl.org/dc/terms/description> "Runs in a remote service that is called through its API."@en ,
+                                                                                               "Se ejecuta en un servicio remoto al que se llama mediante su API."@es ;
+                                                        rdfs:label "Algoritmo de servicio web"@es ,
+                                                                   "Web Service Algorithm"@en .
+
+
+###  https://w3id.org/BIGOWLData/DataType
+<https://w3id.org/BIGOWLData/DataType> rdf:type owl:Class ;
+                                       <http://purl.org/dc/terms/description> "Tipo de los datos que se usan o se producen. Es primitivo o estructurado."@es ,
+                                                                              "Type of the data that is used or produced. It is either primitive or structured."@en ;
+                                       rdfs:label "Data Type"@en ,
+                                                  "Tipo de dato"@es .
 
 
 ###  https://w3id.org/BIGOWLProblems/Problem
 <https://w3id.org/BIGOWLProblems/Problem> rdf:type owl:Class ;
-                                          <http://purl.org/dc/terms/description> "Problem that an algorithm solves."@en ;
-                                          rdfs:label "Problem"@en .
+                                          <http://purl.org/dc/terms/description> "Problem that an algorithm solves."@en ,
+                                                                                 "Problema que resuelve un algoritmo."@es ;
+                                          rdfs:label "Problem"@en ,
+                                                     "Problema"@es .
 
 
 ###  Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi

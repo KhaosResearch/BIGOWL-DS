@@ -8,7 +8,7 @@ To view BIGOWL's original documentation, please refer to the official repository
 
 ## Ontologies
 
-![BIGOWLWorkflows imports BIGOWLData and BIGOWLAlgorithms. BIGOWLAlgorithms imports BIGOWLProblems.](images/modules.svg)
+![BIGOWLWorkflows imports BIGOWLData and BIGOWLAlgorithms. BIGOWLAlgorithms imports BIGOWLData and BIGOWLProblems. BIGOWLProblems imports BIGOWLData.](images/modules.svg)
 
 | Ontology | What it describes |
 |---|---|
@@ -18,4 +18,4 @@ To view BIGOWL's original documentation, please refer to the official repository
 | [BIGOWLAlgorithms](Algorithms/index-en.html) | Algorithms that the components run |
 | [BIGOWLProblems](Problems/index-en.html) | Problems that the algorithms solve |
 
-There is also a [complete example](examples/workflow.ttl), a set of [SHACL shapes](shapes/workflow-shapes.ttl) that check a workflow before it runs, and a list of the [changes in each version](CHANGELOG.md).
+There is also a [complete example](examples/workflow.ttl), an [example of optimization](examples/optimization.ttl) with a [query that recommends algorithms](examples/recommend-algorithms.rq), a set of [SHACL shapes](shapes/workflow-shapes.ttl) that check a workflow before it runs, and a list of the [changes in each version](CHANGELOG.md).

@@ -218,12 +218,20 @@
       {
         "@language": "en",
         "@value": "Person, organisation or software that launches a workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Persona, organización o programa que lanza un flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Agent"
+      },
+      {
+        "@language": "es",
+        "@value": "Agente"
       }
     ]
   },
@@ -248,12 +256,20 @@
       {
         "@language": "en",
         "@value": "Predictive model whose target is one of a finite set of classes."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo predictivo cuyo objetivo es una de varias clases posibles."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Classification Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de clasificación"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -271,17 +287,87 @@
       {
         "@language": "en",
         "@value": "Trains a classifier with labelled data."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un clasificador con datos etiquetados."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Classification Modeling Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de entrenamiento de clasificación"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Groups similar data without using labels."
+      },
+      {
+        "@language": "es",
+        "@value": "Agrupa datos parecidos sin usar etiquetas."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Clustering Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de agrupamiento"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringModel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Descriptive model that divides the data into groups."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo descriptivo que divide los datos en grupos."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Clustering Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de agrupamiento"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DescriptiveModel"
       }
     ]
   },
@@ -294,12 +380,20 @@
       {
         "@language": "en",
         "@value": "Model obtained by applying a modelling algorithm to a dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo que se obtiene al aplicar un algoritmo de modelado a un conjunto de datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Mining Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de minería de datos"
       }
     ]
   },
@@ -312,17 +406,56 @@
       {
         "@language": "en",
         "@value": "Collection of data that is handled as a unit."
+      },
+      {
+        "@language": "es",
+        "@value": "Colección de datos que se maneja como una unidad."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Dataset"
+      },
+      {
+        "@language": "es",
+        "@value": "Conjunto de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "https://w3id.org/BIGOWLData/Data"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DescriptiveModel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Model that describes the structure of the data instead of predicting a target variable."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo que describe la estructura de los datos en vez de predecir una variable objetivo."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Descriptive Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo descriptivo"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model"
       }
     ]
   },
@@ -335,12 +468,20 @@
       {
         "@language": "en",
         "@value": "Classification model that maps each input directly to a class, without estimating probabilities."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de clasificación que asigna cada entrada directamente a una clase, sin estimar probabilidades."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Discriminant Function Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de función discriminante"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -358,17 +499,56 @@
       {
         "@language": "en",
         "@value": "Classification model that learns how the class depends on the input, without modelling how the inputs are distributed."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de clasificación que aprende cómo depende la clase de la entrada, sin modelar cómo se distribuyen las entradas."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Discriminative Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo discriminativo"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Computes new variables from the original ones, usually fewer."
+      },
+      {
+        "@language": "es",
+        "@value": "Calcula variables nuevas a partir de las originales, normalmente menos."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Feature Extraction Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de extracción de características"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm"
       }
     ]
   },
@@ -381,12 +561,20 @@
       {
         "@language": "en",
         "@value": "Classification model that decides the class of new data from the k closest training examples. Its properties match the parameters of KNeighborsClassifier in scikit-learn."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de clasificación que decide la clase de un dato nuevo a partir de los k ejemplos de entrenamiento más cercanos. Sus propiedades coinciden con los parámetros de KNeighborsClassifier de scikit-learn."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "K-Nearest Neighbor Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de k vecinos más cercanos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -404,12 +592,20 @@
       {
         "@language": "en",
         "@value": "Trains, tests or applies a machine learning model."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena, prueba o aplica un modelo de aprendizaje automático."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Machine Learning Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de aprendizaje automático"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -427,17 +623,56 @@
       {
         "@language": "en",
         "@value": "Learns a model from the data."
+      },
+      {
+        "@language": "es",
+        "@value": "Aprende un modelo a partir de los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Modeling Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de modelado"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NaiveBayesAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Trains a classifier that applies Bayes' theorem as if the variables were independent."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un clasificador que aplica el teorema de Bayes como si las variables fueran independientes."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Naive Bayes Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo bayesiano ingenuo (naive Bayes)"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm"
       }
     ]
   },
@@ -450,17 +685,56 @@
       {
         "@language": "en",
         "@value": "Model made of layers of connected units whose weights are learned from the data."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo formado por capas de unidades conectadas cuyos pesos se aprenden de los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Neural Network Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de red neuronal"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Find the values of the variables that give the best value of one or more objectives and satisfy the constraints."
+      },
+      {
+        "@language": "es",
+        "@value": "Encontrar los valores de las variables que dan el mejor valor de uno o varios objetivos y cumplen las restricciones."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Optimization Problem"
+      },
+      {
+        "@language": "es",
+        "@value": "Problema de optimización"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/Problem"
       }
     ]
   },
@@ -473,12 +747,20 @@
       {
         "@language": "en",
         "@value": "Setting that changes how a component runs. Each task can give it a value."
+      },
+      {
+        "@language": "es",
+        "@value": "Ajuste que cambia la forma en que se ejecuta un componente. Cada tarea puede darle un valor."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Parameter"
+      },
+      {
+        "@language": "es",
+        "@value": "Parámetro"
       }
     ]
   },
@@ -491,17 +773,87 @@
       {
         "@language": "en",
         "@value": "Model that predicts the value of a target variable for new data."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo que predice el valor de una variable objetivo para datos nuevos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Predictive Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo predictivo"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Predictive model whose target is a number."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo predictivo cuyo objetivo es un número."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Regression Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de regresión"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Trains a model that estimates a number."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un modelo que estima un número."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Regression Modeling Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de entrenamiento de regresión"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm"
       }
     ]
   },
@@ -514,12 +866,20 @@
       {
         "@language": "en",
         "@value": "Data analysis job made of connected tasks. It guides their correct orchestration."
+      },
+      {
+        "@language": "es",
+        "@value": "Trabajo de análisis de datos formado por tareas conectadas. Guía su orquestación correcta."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Workflow"
+      },
+      {
+        "@language": "es",
+        "@value": "Flujo de trabajo"
       }
     ]
   },
@@ -532,12 +892,20 @@
       {
         "@language": "en",
         "@value": "General design that one or more workflows follow."
+      },
+      {
+        "@language": "es",
+        "@value": "Diseño general que siguen uno o varios flujos de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Workflow Template"
+      },
+      {
+        "@language": "es",
+        "@value": "Plantilla de flujo de trabajo"
       }
     ]
   },
@@ -570,7 +938,7 @@
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-23T23:00:00"
+        "@value": "2026-12-26T12:00:00"
       }
     ],
     "http://purl.org/dc/terms/publisher": [
@@ -619,12 +987,43 @@
     ],
     "http://www.w3.org/2002/07/owl#versionIRI": [
       {
-        "@id": "https://w3id.org/BIGOWL"
+        "@id": "https://w3id.org/BIGOWL/1.3.0"
       }
     ],
     "http://www.w3.org/2002/07/owl#versionInfo": [
       {
-        "@value": "1.2.0"
+        "@value": "1.3.0"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/ARIMAAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Trains an autoregressive model with moving averages. It includes variants such as SARIMA and SARIMAX."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un modelo autorregresivo con medias móviles. Incluye variantes como SARIMA y SARIMAX."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "ARIMA Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo ARIMA"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm"
       }
     ]
   },
@@ -637,12 +1036,25 @@
       {
         "@language": "en",
         "@value": "Algorithm that solves a problem."
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo que resuelve un problema."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#disjointWith": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/Problem"
       }
     ]
   },
@@ -655,12 +1067,20 @@
       {
         "@language": "en",
         "@value": "Predicts the class of new data with a trained classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Predice la clase de datos nuevos con un clasificador entrenado."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Classification Predicting Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de predicción de clasificación"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -678,12 +1098,82 @@
       {
         "@language": "en",
         "@value": "Measures how well a classifier works."
+      },
+      {
+        "@language": "es",
+        "@value": "Mide lo bien que funciona un clasificador."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Classification Testing Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de prueba de clasificación"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/ClusteringPredictingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Assigns new data to the groups of a trained clustering model."
+      },
+      {
+        "@language": "es",
+        "@value": "Asigna datos nuevos a los grupos de un modelo de agrupamiento entrenado."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Clustering Predicting Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de predicción de agrupamiento"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/ClusteringTestingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Measures the quality of the groups of a clustering model."
+      },
+      {
+        "@language": "es",
+        "@value": "Mide la calidad de los grupos de un modelo de agrupamiento."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Clustering Testing Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de prueba de agrupamiento"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -701,12 +1191,20 @@
       {
         "@language": "en",
         "@value": "Trains a network that combines convolutional and LSTM layers."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena una red que combina capas convolucionales y LSTM."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Conv Net LSTM"
+        "@value": "Convolutional LSTM Network Training (ConvNetLSTM)"
+      },
+      {
+        "@language": "es",
+        "@value": "Entrenamiento de red convolucional LSTM (ConvNetLSTM)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -724,12 +1222,20 @@
       {
         "@language": "en",
         "@value": "Predicts with a network that combines convolutional and LSTM layers."
+      },
+      {
+        "@language": "es",
+        "@value": "Predice con una red que combina capas convolucionales y LSTM."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Conv Net LSTM Predict"
+        "@value": "Convolutional LSTM Network Prediction (ConvNetLSTM)"
+      },
+      {
+        "@language": "es",
+        "@value": "Predicción con red convolucional LSTM (ConvNetLSTM)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -747,12 +1253,20 @@
       {
         "@language": "en",
         "@value": "Tests a network that combines convolutional and LSTM layers."
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba una red que combina capas convolucionales y LSTM."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Conv Net LSTM Testing"
+        "@value": "Convolutional LSTM Network Testing (ConvNetLSTM)"
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba de red convolucional LSTM (ConvNetLSTM)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -770,12 +1284,20 @@
       {
         "@language": "en",
         "@value": "Trains a decision tree classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un clasificador de árbol de decisión."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "DTC"
+        "@value": "Decision Tree Training (DTC)"
+      },
+      {
+        "@language": "es",
+        "@value": "Entrenamiento de árbol de decisión (DTC)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -793,12 +1315,20 @@
       {
         "@language": "en",
         "@value": "Predicts with a decision tree classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Predice con un clasificador de árbol de decisión."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "DTC Predict"
+        "@value": "Decision Tree Prediction (DTC)"
+      },
+      {
+        "@language": "es",
+        "@value": "Predicción con árbol de decisión (DTC)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -816,12 +1346,20 @@
       {
         "@language": "en",
         "@value": "Tests a decision tree classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba un clasificador de árbol de decisión."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "DTC Testing"
+        "@value": "Decision Tree Testing (DTC)"
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba de árbol de decisión (DTC)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -839,12 +1377,20 @@
       {
         "@language": "en",
         "@value": "Analyses data."
+      },
+      {
+        "@language": "es",
+        "@value": "Analiza datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Analysing Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de análisis de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -862,12 +1408,20 @@
       {
         "@language": "en",
         "@value": "Obtains the data that the workflow uses."
+      },
+      {
+        "@language": "es",
+        "@value": "Obtiene los datos que usa el flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Collection Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de recogida de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -885,12 +1439,20 @@
       {
         "@language": "en",
         "@value": "Controls how the data move through the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Controla cómo se mueven los datos por el flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Flow Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de flujo de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -908,12 +1470,20 @@
       {
         "@language": "en",
         "@value": "Cleans, transforms or combines data."
+      },
+      {
+        "@language": "es",
+        "@value": "Limpia, transforma o combina datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Processing Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de procesamiento de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -931,17 +1501,397 @@
       {
         "@language": "en",
         "@value": "Stores or displays the results."
+      },
+      {
+        "@language": "es",
+        "@value": "Guarda o muestra los resultados."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Sink Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de salida de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "https://w3id.org/BIGOWLAlgorithms/Algorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/EvolutionStrategyAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Evolutionary algorithm based mainly on mutation, whose size usually adapts during the search."
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo evolutivo basado sobre todo en la mutación, cuyo tamaño suele adaptarse durante la búsqueda."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Evolution Strategy Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de estrategia evolutiva"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Improves a population of solutions with variation and selection, inspired by natural evolution."
+      },
+      {
+        "@language": "es",
+        "@value": "Mejora una población de soluciones mediante variación y selección, inspirado en la evolución natural."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Evolutionary Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo evolutivo"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/ExactAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Guarantees the optimal solution, although it can take too long on large problems."
+      },
+      {
+        "@language": "es",
+        "@value": "Garantiza la solución óptima, aunque puede tardar demasiado en problemas grandes."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Exact Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo exacto"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Trains a model that estimates the future values of a time series."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un modelo que estima los valores futuros de una serie temporal."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Forecasting Modeling Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de entrenamiento de series temporales"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/ForecastingPredictingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Estimates the future values of a time series with a trained model."
+      },
+      {
+        "@language": "es",
+        "@value": "Estima los valores futuros de una serie temporal con un modelo entrenado."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Forecasting Predicting Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de predicción de series temporales"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/ForecastingTestingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Measures the error of a forecasting model."
+      },
+      {
+        "@language": "es",
+        "@value": "Mide el error de un modelo de series temporales."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Forecasting Testing Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de prueba de series temporales"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/GaussianMixtureAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Groups the data as a mixture of normal distributions, with a probability for each group."
+      },
+      {
+        "@language": "es",
+        "@value": "Agrupa los datos como una mezcla de distribuciones normales, con una probabilidad para cada grupo."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Gaussian Mixture Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de mezcla de gaussianas"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/GeneticAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Evolutionary algorithm that combines pairs of solutions and mutates the result, such as NSGA-II."
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo evolutivo que combina parejas de soluciones y muta el resultado, como NSGA-II."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Genetic Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo genético"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/HeuristicAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Finds a good solution quickly with rules made for one specific problem, without guaranteeing the optimal one."
+      },
+      {
+        "@language": "es",
+        "@value": "Encuentra rápido una buena solución con reglas hechas para un problema concreto, sin garantizar la óptima."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Heuristic Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo heurístico"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/HierarchicalClusteringAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Builds groups inside other groups, which are usually drawn as a dendrogram."
+      },
+      {
+        "@language": "es",
+        "@value": "Construye grupos dentro de otros grupos, que se suelen dibujar como un dendrograma."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Hierarchical Clustering Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de agrupamiento jerárquico"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/InterpolationAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Estimates the missing values between known ones, in space or in time, such as kriging or linear interpolation."
+      },
+      {
+        "@language": "es",
+        "@value": "Estima los valores que faltan entre otros conocidos, en el espacio o en el tiempo, como el kriging o la interpolación lineal."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Interpolation Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de interpolación"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/KMeansAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Divides the data into k groups, each one around its mean."
+      },
+      {
+        "@language": "es",
+        "@value": "Divide los datos en k grupos, cada uno alrededor de su media."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "K-Means Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo k-medias (k-means)"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm"
       }
     ]
   },
@@ -954,12 +1904,20 @@
       {
         "@language": "en",
         "@value": "Trains a k-nearest neighbours classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un clasificador de k vecinos más cercanos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "KNN"
+        "@value": "K-Nearest Neighbors Training (KNN)"
+      },
+      {
+        "@language": "es",
+        "@value": "Entrenamiento de k vecinos más cercanos (KNN)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -977,12 +1935,20 @@
       {
         "@language": "en",
         "@value": "Predicts with a k-nearest neighbours classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Predice con un clasificador de k vecinos más cercanos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "KNN Predict"
+        "@value": "K-Nearest Neighbors Prediction (KNN)"
+      },
+      {
+        "@language": "es",
+        "@value": "Predicción con k vecinos más cercanos (KNN)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1000,17 +1966,211 @@
       {
         "@language": "en",
         "@value": "Tests a k-nearest neighbours classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba un clasificador de k vecinos más cercanos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "KNN Testing"
+        "@value": "K-Nearest Neighbors Testing (KNN)"
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba de k vecinos más cercanos (KNN)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/LSTMForecastingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Trains an LSTM neural network that estimates the future values of a time series."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena una red neuronal LSTM que estima los valores futuros de una serie temporal."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "LSTM Forecasting Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de series temporales con LSTM"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/LinearRegressionAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Trains a model that adds up the variables with a weight for each one. It includes variants such as Lasso and Ridge."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un modelo que suma las variables con un peso para cada una. Incluye variantes como Lasso y Ridge."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Linear Regression Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de regresión lineal"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/LogisticRegressionAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Trains a classifier that estimates the probability of each class with a logistic function."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un clasificador que estima la probabilidad de cada clase con una función logística."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Logistic Regression Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de regresión logística"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "General search strategy that can be adapted to many problems, without guaranteeing the optimal solution."
+      },
+      {
+        "@language": "es",
+        "@value": "Estrategia de búsqueda general que se puede adaptar a muchos problemas, sin garantizar la solución óptima."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Metaheuristic Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo metaheurístico"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Searches for the best solution of an optimization problem."
+      },
+      {
+        "@language": "es",
+        "@value": "Busca la mejor solución de un problema de optimización."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Optimization Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de optimización"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Metaheuristic that improves a set of solutions at the same time."
+      },
+      {
+        "@language": "es",
+        "@value": "Metaheurística que mejora un conjunto de soluciones a la vez."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Population-Based Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo basado en población"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm"
       }
     ]
   },
@@ -1023,17 +2183,56 @@
       {
         "@language": "en",
         "@value": "Predicts with a trained model."
+      },
+      {
+        "@language": "es",
+        "@value": "Predice con un modelo entrenado."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Predicting Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de predicción"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/PrincipalComponentAnalysisAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Replaces the variables with a few combinations of them that keep most of the variance (PCA)."
+      },
+      {
+        "@language": "es",
+        "@value": "Sustituye las variables por unas pocas combinaciones de ellas que conservan la mayor parte de la varianza."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Principal Component Analysis Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de análisis de componentes principales (PCA)"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm"
       }
     ]
   },
@@ -1046,12 +2245,20 @@
       {
         "@language": "en",
         "@value": "Trains a random forest classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un clasificador de bosque aleatorio."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "RF"
+        "@value": "Random Forest Training (RF)"
+      },
+      {
+        "@language": "es",
+        "@value": "Entrenamiento de bosque aleatorio (RF)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1069,12 +2276,20 @@
       {
         "@language": "en",
         "@value": "Predicts with a random forest classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Predice con un clasificador de bosque aleatorio."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "RF Predict"
+        "@value": "Random Forest Prediction (RF)"
+      },
+      {
+        "@language": "es",
+        "@value": "Predicción con bosque aleatorio (RF)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1092,17 +2307,118 @@
       {
         "@language": "en",
         "@value": "Tests a random forest classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba un clasificador de bosque aleatorio."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "RF Testing"
+        "@value": "Random Forest Testing (RF)"
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba de bosque aleatorio (RF)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/RandomForestRegressionAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Trains a random forest that estimates a number. For classification, use RF."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un bosque aleatorio que estima un número. Para clasificar, usa RF."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Random Forest Regression Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de regresión con bosque aleatorio"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/RegressionPredictingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Estimates a number for new data with a trained regression model."
+      },
+      {
+        "@language": "es",
+        "@value": "Estima un número para datos nuevos con un modelo de regresión entrenado."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Regression Predicting Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de predicción de regresión"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/RegressionTestingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Measures the error of a regression model."
+      },
+      {
+        "@language": "es",
+        "@value": "Mide el error de un modelo de regresión."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Regression Testing Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de prueba de regresión"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm"
       }
     ]
   },
@@ -1115,12 +2431,20 @@
       {
         "@language": "en",
         "@value": "Trains a support vector machine classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un clasificador de máquina de vectores de soporte."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "SVM"
+        "@value": "Support Vector Machine Training (SVM)"
+      },
+      {
+        "@language": "es",
+        "@value": "Entrenamiento de máquina de vectores de soporte (SVM)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1138,12 +2462,20 @@
       {
         "@language": "en",
         "@value": "Predicts with a support vector machine classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Predice con un clasificador de máquina de vectores de soporte."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "SVM Predict"
+        "@value": "Support Vector Machine Prediction (SVM)"
+      },
+      {
+        "@language": "es",
+        "@value": "Predicción con máquina de vectores de soporte (SVM)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1161,17 +2493,56 @@
       {
         "@language": "en",
         "@value": "Tests a support vector machine classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba un clasificador de máquina de vectores de soporte."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "SVM Testing"
+        "@value": "Support Vector Machine Testing (SVM)"
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba de máquina de vectores de soporte (SVM)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/SwarmIntelligenceAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Uses simple agents that share information, such as particle swarm or ant colony optimization."
+      },
+      {
+        "@language": "es",
+        "@value": "Usa agentes sencillos que comparten información, como el enjambre de partículas o la colonia de hormigas."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Swarm Intelligence Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de inteligencia de enjambre"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm"
       }
     ]
   },
@@ -1184,17 +2555,56 @@
       {
         "@language": "en",
         "@value": "Tests a trained model."
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba un modelo entrenado."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Testing Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de prueba"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/TrajectoryAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Metaheuristic that improves a single solution step by step, such as simulated annealing or tabu search."
+      },
+      {
+        "@language": "es",
+        "@value": "Metaheurística que mejora una sola solución paso a paso, como el recocido simulado o la búsqueda tabú."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Trajectory Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de trayectoria"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm"
       }
     ]
   },
@@ -1207,17 +2617,97 @@
       {
         "@language": "en",
         "@value": "Runs in a remote service that is called through its API."
+      },
+      {
+        "@language": "es",
+        "@value": "Se ejecuta en un servicio remoto al que se llama mediante su API."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Web Service Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de servicio web"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/dealWith",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Characteristic of a problem that the algorithm can handle. It is compared with hasFeature, so use the same words."
+      },
+      {
+        "@language": "es",
+        "@value": "Característica de un problema que el algoritmo puede tratar. Se compara con hasFeature, así que usa las mismas palabras."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/Algorithm"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "deals with"
+      },
+      {
+        "@language": "es",
+        "@value": "puede tratar"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/manages",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Type of the data that the algorithm works with, such as the encoding of the solutions in an optimization algorithm. It is compared with encodedBy."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de los datos con los que trabaja el algoritmo, como la codificación de las soluciones en un algoritmo de optimización. Se compara con encodedBy."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/Algorithm"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "manages"
+      },
+      {
+        "@language": "es",
+        "@value": "maneja"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/DataType"
       }
     ]
   },
@@ -1230,6 +2720,10 @@
       {
         "@language": "en",
         "@value": "Problem that the algorithm solves."
+      },
+      {
+        "@language": "es",
+        "@value": "Problema que resuelve el algoritmo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1241,11 +2735,65 @@
       {
         "@language": "en",
         "@value": "solves"
+      },
+      {
+        "@language": "es",
+        "@value": "resuelve"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
       {
         "@id": "https://w3id.org/BIGOWLProblems/Problem"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/Audio",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Sound recording, whatever its format."
+      },
+      {
+        "@language": "es",
+        "@value": "Grabación de sonido, sea cual sea su formato."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Audio"
+      },
+      {
+        "@language": "es",
+        "@value": "Audio"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Data"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "flac"
+      },
+      {
+        "@value": "mp3"
+      },
+      {
+        "@value": "ogg"
+      },
+      {
+        "@value": "wav"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "audio/mpeg"
       }
     ]
   },
@@ -1258,12 +2806,20 @@
       {
         "@language": "en",
         "@value": "Binary file with no more specific class."
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero binario sin una clase más concreta."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "BIN"
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero binario"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1283,6 +2839,38 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/BinaryVector",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://w3id.org/BIGOWLData/StructuredType"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Fixed number of true or false values. It represents, for example, which elements are selected."
+      },
+      {
+        "@language": "es",
+        "@value": "Número fijo de valores verdadero o falso. Representa, por ejemplo, qué elementos se seleccionan."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Binary vector"
+      },
+      {
+        "@language": "es",
+        "@value": "Vector binario"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/hasPrimitiveType": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Boolean"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/Boolean",
     "@type": [
       "http://www.w3.org/2002/07/owl#NamedIndividual",
@@ -1292,12 +2880,20 @@
       {
         "@language": "en",
         "@value": "True or false."
+      },
+      {
+        "@language": "es",
+        "@value": "Verdadero o falso."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Boolean"
+      },
+      {
+        "@language": "es",
+        "@value": "Booleano"
       }
     ]
   },
@@ -1310,12 +2906,20 @@
       {
         "@language": "en",
         "@value": "Cell of a tabular dataset, at the crossing of a row and a column."
+      },
+      {
+        "@language": "es",
+        "@value": "Celda de una tabla de datos, en el cruce de una fila y una columna."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Cell"
+      },
+      {
+        "@language": "es",
+        "@value": "Celda"
       }
     ]
   },
@@ -1328,17 +2932,66 @@
       {
         "@language": "en",
         "@value": "Table with the metrics of a classification model (accuracy, precision, recall, F1...)."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla con las métricas de un modelo de clasificación (exactitud, precisión, exhaustividad, F1...)."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Classification Metric"
+      },
+      {
+        "@language": "es",
+        "@value": "Métricas de clasificación"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "https://w3id.org/BIGOWLData/TabularDataSet"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/mayBeReadAs": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Csv"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/ClusteringMetric",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Table with the quality measures of a clustering model (silhouette, inertia...)."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla con las medidas de calidad de un modelo de agrupamiento (silueta, inercia...)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Clustering Metric"
+      },
+      {
+        "@language": "es",
+        "@value": "Métricas de agrupamiento"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/TabularDataSet"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/mayBeReadAs": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Csv"
       }
     ]
   },
@@ -1351,12 +3004,20 @@
       {
         "@language": "en",
         "@value": "Column of a tabular dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Columna de una tabla de datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Column"
+      },
+      {
+        "@language": "es",
+        "@value": "Columna"
       }
     ]
   },
@@ -1369,11 +3030,19 @@
       {
         "@language": "en",
         "@value": "Table stored as delimiter-separated plain text."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla guardada como texto plano separado por delimitadores."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "CSV"
+      },
+      {
+        "@language": "es",
         "@value": "CSV"
       }
     ],
@@ -1396,6 +3065,9 @@
     "https://w3id.org/BIGOWLData/typicalMediaType": [
       {
         "@value": "text/csv"
+      },
+      {
+        "@value": "text/tab-separated-values"
       }
     ]
   },
@@ -1408,12 +3080,20 @@
       {
         "@language": "en",
         "@value": "Annotates the data flowing through the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Describe los datos que circulan por el flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data"
+      },
+      {
+        "@language": "es",
+        "@value": "Datos"
       }
     ]
   },
@@ -1426,12 +3106,20 @@
       {
         "@language": "en",
         "@value": "Type of the data that is used or produced. It is either primitive or structured."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de los datos que se usan o se producen. Es primitivo o estructurado."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Type"
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de dato"
       }
     ]
   },
@@ -1445,12 +3133,20 @@
       {
         "@language": "en",
         "@value": "Calendar date without the time."
+      },
+      {
+        "@language": "es",
+        "@value": "Fecha del calendario, sin la hora."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Date"
+      },
+      {
+        "@language": "es",
+        "@value": "Fecha"
       }
     ]
   },
@@ -1463,12 +3159,20 @@
       {
         "@language": "en",
         "@value": "Text document in Office Open XML format."
+      },
+      {
+        "@language": "es",
+        "@value": "Documento de texto en formato Office Open XML."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Word document"
+      },
+      {
+        "@language": "es",
+        "@value": "Documento de Word"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1497,12 +3201,20 @@
       {
         "@language": "en",
         "@value": "Double-precision floating-point number."
+      },
+      {
+        "@language": "es",
+        "@value": "Número en coma flotante de doble precisión."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Double"
+      },
+      {
+        "@language": "es",
+        "@value": "Número decimal de doble precisión"
       }
     ]
   },
@@ -1515,11 +3227,19 @@
       {
         "@language": "en",
         "@value": "Nucleotide sequences with their quality scores."
+      },
+      {
+        "@language": "es",
+        "@value": "Secuencias de nucleótidos con sus puntuaciones de calidad."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "Fastq"
+      },
+      {
+        "@language": "es",
         "@value": "Fastq"
       }
     ],
@@ -1552,12 +3272,20 @@
       {
         "@language": "en",
         "@value": "A file."
+      },
+      {
+        "@language": "es",
+        "@value": "Un fichero."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "File"
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero"
       }
     ]
   },
@@ -1571,12 +3299,20 @@
       {
         "@language": "en",
         "@value": "Single-precision floating-point number."
+      },
+      {
+        "@language": "es",
+        "@value": "Número en coma flotante de precisión simple."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Float"
+      },
+      {
+        "@language": "es",
+        "@value": "Número decimal de precisión simple"
       }
     ]
   },
@@ -1590,12 +3326,51 @@
       {
         "@language": "en",
         "@value": "A folder that contains files."
+      },
+      {
+        "@language": "es",
+        "@value": "Una carpeta que contiene ficheros."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Folder"
+      },
+      {
+        "@language": "es",
+        "@value": "Carpeta"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/ForecastingModel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Predictive model that estimates the future values of a time series."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo predictivo que estima los valores futuros de una serie temporal."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Forecasting Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de series temporales"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel"
       }
     ]
   },
@@ -1608,11 +3383,19 @@
       {
         "@language": "en",
         "@value": "Geographic features encoded in JSON (RFC 7946)."
+      },
+      {
+        "@language": "es",
+        "@value": "Elementos geográficos codificados en JSON (RFC 7946)."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "GeoJSON"
+      },
+      {
+        "@language": "es",
         "@value": "GeoJSON"
       }
     ],
@@ -1633,6 +3416,47 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/GeoPackage",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Geographic layers stored in one SQLite database file."
+      },
+      {
+        "@language": "es",
+        "@value": "Capas geográficas guardadas en un solo fichero de base de datos SQLite."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "GeoPackage"
+      },
+      {
+        "@language": "es",
+        "@value": "GeoPackage"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Data"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "gpkg"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "application/geopackage+sqlite3"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/GeoRaster",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
@@ -1641,12 +3465,20 @@
       {
         "@language": "en",
         "@value": "Raster with spatial reference, such as GeoTIFF or JPEG 2000."
+      },
+      {
+        "@language": "es",
+        "@value": "Ráster con referencia espacial, como GeoTIFF o JPEG 2000."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Georeferenced raster"
+      },
+      {
+        "@language": "es",
+        "@value": "Ráster georreferenciado"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1672,6 +3504,50 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/Gzip",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Gzip compressed file. It holds one file, which can be a TAR archive."
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero comprimido con gzip. Contiene un solo fichero, que puede ser un archivo TAR."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Gzip"
+      },
+      {
+        "@language": "es",
+        "@value": "Gzip"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Data"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "gz"
+      },
+      {
+        "@value": "tgz"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "application/gzip"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/HTML",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
@@ -1680,11 +3556,19 @@
       {
         "@language": "en",
         "@value": "Web page."
+      },
+      {
+        "@language": "es",
+        "@value": "Página web."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "HTML"
+      },
+      {
+        "@language": "es",
         "@value": "HTML"
       }
     ],
@@ -1713,12 +3597,20 @@
       {
         "@language": "en",
         "@value": "Trained model stored in HDF5, as Keras does."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo entrenado guardado en HDF5, como hace Keras."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "HDF5 model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo HDF5"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1749,12 +3641,20 @@
       {
         "@language": "en",
         "@value": "Image. Use a subclass when the format matters to the component that reads it."
+      },
+      {
+        "@language": "es",
+        "@value": "Imagen. Usa una subclase cuando el formato importe al componente que la lee."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Image"
+      },
+      {
+        "@language": "es",
+        "@value": "Imagen"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1773,12 +3673,20 @@
       {
         "@language": "en",
         "@value": "A column of an input table."
+      },
+      {
+        "@language": "es",
+        "@value": "Una columna de una tabla de entrada."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Input Column"
+      },
+      {
+        "@language": "es",
+        "@value": "Columna de entrada"
       }
     ]
   },
@@ -1792,12 +3700,96 @@
       {
         "@language": "en",
         "@value": "Whole number."
+      },
+      {
+        "@language": "es",
+        "@value": "Número entero."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Integer"
+      },
+      {
+        "@language": "es",
+        "@value": "Número entero"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/IntegerVector",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://w3id.org/BIGOWLData/StructuredType"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Fixed number of whole numbers."
+      },
+      {
+        "@language": "es",
+        "@value": "Número fijo de números enteros."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Integer vector"
+      },
+      {
+        "@language": "es",
+        "@value": "Vector de enteros"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/hasPrimitiveType": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Integer"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/Jpeg",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Raster image in JPEG format, the usual one for photographs."
+      },
+      {
+        "@language": "es",
+        "@value": "Imagen de mapa de bits en formato JPEG, el habitual en las fotografías."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "JPEG image"
+      },
+      {
+        "@language": "es",
+        "@value": "Imagen JPEG"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Image"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "jpeg"
+      },
+      {
+        "@value": "jpg"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "image/jpeg"
       }
     ]
   },
@@ -1810,11 +3802,19 @@
       {
         "@language": "en",
         "@value": "Document encoded in JSON."
+      },
+      {
+        "@language": "es",
+        "@value": "Documento codificado en JSON."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "JSON"
+      },
+      {
+        "@language": "es",
         "@value": "JSON"
       }
     ],
@@ -1835,6 +3835,47 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/Kml",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Geographic features encoded in KML, as Google Earth does."
+      },
+      {
+        "@language": "es",
+        "@value": "Elementos geográficos codificados en KML, como hace Google Earth."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "KML"
+      },
+      {
+        "@language": "es",
+        "@value": "KML"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Xml"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "kml"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "application/vnd.google-earth.kml+xml"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/List",
     "@type": [
       "http://www.w3.org/2002/07/owl#NamedIndividual",
@@ -1844,12 +3885,20 @@
       {
         "@language": "en",
         "@value": "Ordered collection of values."
+      },
+      {
+        "@language": "es",
+        "@value": "Colección ordenada de valores."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "List"
+      },
+      {
+        "@language": "es",
+        "@value": "Lista"
       }
     ]
   },
@@ -1862,17 +3911,66 @@
       {
         "@language": "en",
         "@value": "Cartographic representation of an area."
+      },
+      {
+        "@language": "es",
+        "@value": "Representación cartográfica de una zona."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Map"
+      },
+      {
+        "@language": "es",
+        "@value": "Mapa"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "https://w3id.org/BIGOWLData/Data"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/Markdown",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Text document with Markdown formatting."
+      },
+      {
+        "@language": "es",
+        "@value": "Documento de texto con formato Markdown."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Markdown"
+      },
+      {
+        "@language": "es",
+        "@value": "Markdown"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Text"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "md"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "text/markdown"
       }
     ]
   },
@@ -1885,12 +3983,20 @@
       {
         "@language": "en",
         "@value": "File that holds a trained machine learning model."
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero que contiene un modelo de aprendizaje automático entrenado."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Trained model file"
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero de modelo entrenado"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1901,6 +4007,47 @@
     "https://w3id.org/BIGOWLData/typicalMediaType": [
       {
         "@value": "application/octet-stream"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/NetCdf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Scientific data in several dimensions, such as time, latitude and longitude. It is usual in climate data."
+      },
+      {
+        "@language": "es",
+        "@value": "Datos científicos en varias dimensiones, como tiempo, latitud y longitud. Es habitual en datos climáticos."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "NetCDF"
+      },
+      {
+        "@language": "es",
+        "@value": "NetCDF"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Data"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "nc"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "application/x-netcdf"
       }
     ]
   },
@@ -1913,12 +4060,20 @@
       {
         "@language": "en",
         "@value": "Numeric array serialised by NumPy."
+      },
+      {
+        "@language": "es",
+        "@value": "Matriz numérica guardada por NumPy."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "NumPy array"
+      },
+      {
+        "@language": "es",
+        "@value": "Matriz de NumPy"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1929,11 +4084,55 @@
     "https://w3id.org/BIGOWLData/typicalFileExtension": [
       {
         "@value": "npy"
+      },
+      {
+        "@value": "npz"
       }
     ],
     "https://w3id.org/BIGOWLData/typicalMediaType": [
       {
         "@value": "application/octet-stream"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/Ods",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Table stored as an OpenDocument spreadsheet, as LibreOffice does."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla guardada como hoja de cálculo OpenDocument, como hace LibreOffice."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "OpenDocument spreadsheet"
+      },
+      {
+        "@language": "es",
+        "@value": "Hoja de cálculo OpenDocument"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/TabularDataSet"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "ods"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "application/vnd.oasis.opendocument.spreadsheet"
       }
     ]
   },
@@ -1946,12 +4145,20 @@
       {
         "@language": "en",
         "@value": "Trained model in the Open Neural Network Exchange format."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo entrenado en el formato Open Neural Network Exchange."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "ONNX model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo ONNX"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1979,12 +4186,20 @@
       {
         "@language": "en",
         "@value": "OWL ontology serialised in any RDF syntax."
+      },
+      {
+        "@language": "es",
+        "@value": "Ontología OWL en cualquier sintaxis RDF."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "OWL ontology file"
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero de ontología OWL"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -2004,6 +4219,47 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/Parquet",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Table stored by columns in Apache Parquet format."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla guardada por columnas en formato Apache Parquet."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Parquet"
+      },
+      {
+        "@language": "es",
+        "@value": "Parquet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/TabularDataSet"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "parquet"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "application/vnd.apache.parquet"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/Pdf",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
@@ -2012,11 +4268,19 @@
       {
         "@language": "en",
         "@value": "Document in PDF format."
+      },
+      {
+        "@language": "es",
+        "@value": "Documento en formato PDF."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "PDF"
+      },
+      {
+        "@language": "es",
         "@value": "PDF"
       }
     ],
@@ -2037,6 +4301,38 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/Permutation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://w3id.org/BIGOWLData/StructuredType"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Order of a set of elements, such as the stops of a route. Each one appears once."
+      },
+      {
+        "@language": "es",
+        "@value": "Orden de un conjunto de elementos, como las paradas de una ruta. Cada uno aparece una vez."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Permutation"
+      },
+      {
+        "@language": "es",
+        "@value": "Permutación"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/hasPrimitiveType": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Integer"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/Pickle",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
@@ -2045,12 +4341,20 @@
       {
         "@language": "en",
         "@value": "Trained model serialised with Python pickle. Loading a pickle runs code: accept it only from a trusted source."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo entrenado guardado con pickle de Python. Al cargar un pickle se ejecuta código: acéptalo solo de una fuente de confianza."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Pickled model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo pickle"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -2081,12 +4385,20 @@
       {
         "@language": "en",
         "@value": "Raster image in PNG format."
+      },
+      {
+        "@language": "es",
+        "@value": "Imagen de mapa de bits en formato PNG."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "PNG image"
+      },
+      {
+        "@language": "es",
+        "@value": "Imagen PNG"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -2114,12 +4426,20 @@
       {
         "@language": "en",
         "@value": "Basic atomic data types representing single values (e.g., Integer, Double, Boolean...)."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipos de datos básicos que representan un solo valor (por ejemplo, Integer, Double o Boolean)."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Primitive Type"
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo primitivo"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -2137,11 +4457,19 @@
       {
         "@language": "en",
         "@value": "RDF graph serialised in any syntax (Turtle, RDF/XML, JSON-LD...)."
+      },
+      {
+        "@language": "es",
+        "@value": "Grafo RDF en cualquier sintaxis (Turtle, RDF/XML, JSON-LD...)."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "RDF"
+      },
+      {
+        "@language": "es",
         "@value": "RDF"
       }
     ],
@@ -2179,11 +4507,19 @@
       {
         "@language": "en",
         "@value": "RAR compressed file."
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero comprimido RAR."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "RAR"
+      },
+      {
+        "@language": "es",
         "@value": "RAR"
       }
     ],
@@ -2204,6 +4540,74 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/RealVector",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://w3id.org/BIGOWLData/StructuredType"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Fixed number of real numbers."
+      },
+      {
+        "@language": "es",
+        "@value": "Número fijo de números reales."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Real vector"
+      },
+      {
+        "@language": "es",
+        "@value": "Vector de números reales"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/hasPrimitiveType": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Double"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/RegressionMetric",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Table with the errors of a regression or forecasting model (MAE, RMSE, R2...)."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla con los errores de un modelo de regresión o de series temporales (MAE, RMSE, R2...)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Regression Metric"
+      },
+      {
+        "@language": "es",
+        "@value": "Métricas de regresión"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/TabularDataSet"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/mayBeReadAs": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Csv"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/Row",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
@@ -2212,12 +4616,20 @@
       {
         "@language": "en",
         "@value": "Row of a tabular dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Fila de una tabla de datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Row"
+      },
+      {
+        "@language": "es",
+        "@value": "Fila"
       }
     ]
   },
@@ -2230,12 +4642,20 @@
       {
         "@language": "en",
         "@value": "System model exported as XML and used as the input of a security or risk analysis."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de un sistema exportado como XML que sirve de entrada a un análisis de seguridad o de riesgos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Security model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de seguridad"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -2263,12 +4683,20 @@
       {
         "@language": "en",
         "@value": "ESRI shapefile (.shp, .shx, .dbf, .prj) packed in one ZIP file."
+      },
+      {
+        "@language": "es",
+        "@value": "Shapefile de ESRI (.shp, .shx, .dbf, .prj) en un solo fichero ZIP."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Zipped shapefile"
+      },
+      {
+        "@language": "es",
+        "@value": "Shapefile comprimido"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -2296,12 +4724,20 @@
       {
         "@language": "en",
         "@value": "Table stored in the binary format of IBM SPSS Statistics."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla guardada en el formato binario de IBM SPSS Statistics."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "SPSS data file"
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero de datos de SPSS"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -2330,12 +4766,20 @@
       {
         "@language": "en",
         "@value": "Text."
+      },
+      {
+        "@language": "es",
+        "@value": "Cadena de texto."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "String"
+      },
+      {
+        "@language": "es",
+        "@value": "Texto"
       }
     ]
   },
@@ -2348,12 +4792,20 @@
       {
         "@language": "en",
         "@value": "Composite data types with internal structure (e.g., File, Folder, List...)."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipos de datos compuestos con estructura interna (por ejemplo, File, Folder o List)."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Structured Type"
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo estructurado"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -2371,12 +4823,20 @@
       {
         "@language": "en",
         "@value": "Vector image in SVG format."
+      },
+      {
+        "@language": "es",
+        "@value": "Imagen vectorial en formato SVG."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "SVG image"
+      },
+      {
+        "@language": "es",
+        "@value": "Imagen SVG"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -2403,18 +4863,31 @@
     "http://purl.org/dc/terms/description": [
       {
         "@language": "en",
-        "@value": "Data arranged in rows and columns, whatever its format. Use Csv, Xlsx or Spss when the format matters to the component that reads it."
+        "@value": "Data arranged in rows and columns, whatever its format. Use Csv, Xlsx or another subclass when the format matters to the component that reads it."
+      },
+      {
+        "@language": "es",
+        "@value": "Datos organizados en filas y columnas, sea cual sea su formato. Usa Csv, Xlsx u otra subclase cuando el formato importe al componente que los lee."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Tabular Dataset"
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/mayBeReadAs": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/TimeSeries"
       }
     ]
   },
@@ -2427,12 +4900,20 @@
       {
         "@language": "en",
         "@value": "Intermediate file whose format is not declared. Avoid it: no compatibility can be checked against it."
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero intermedio cuyo formato no se declara. Evítalo: no se puede comprobar ninguna compatibilidad con él."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Temp File"
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero temporal"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -2450,12 +4931,20 @@
       {
         "@language": "en",
         "@value": "Plain text or a format based on it."
+      },
+      {
+        "@language": "es",
+        "@value": "Texto plano o un formato basado en él."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Text"
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero de texto"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -2475,6 +4964,42 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/TimeSeries",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Table whose rows are observations ordered in time, with a column for the date or time."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla cuyas filas son observaciones ordenadas en el tiempo, con una columna para la fecha o la hora."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Time Series"
+      },
+      {
+        "@language": "es",
+        "@value": "Serie temporal"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/TabularDataSet"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/mayBeReadAs": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Csv"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/Timestamp",
     "@type": [
       "http://www.w3.org/2002/07/owl#NamedIndividual",
@@ -2484,12 +5009,114 @@
       {
         "@language": "en",
         "@value": "Date and time."
+      },
+      {
+        "@language": "es",
+        "@value": "Fecha y hora."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Timestamp"
+      },
+      {
+        "@language": "es",
+        "@value": "Fecha y hora"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/Video",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Video recording, whatever its format."
+      },
+      {
+        "@language": "es",
+        "@value": "Grabación de vídeo, sea cual sea su formato."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Video"
+      },
+      {
+        "@language": "es",
+        "@value": "Vídeo"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Data"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "avi"
+      },
+      {
+        "@value": "mkv"
+      },
+      {
+        "@value": "mov"
+      },
+      {
+        "@value": "mp4"
+      },
+      {
+        "@value": "webm"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "video/mp4"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/Xls",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Table stored in the binary format of old Excel versions. A component that reads Xlsx may not read it."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla guardada en el formato binario de las versiones antiguas de Excel. Un componente que lee Xlsx puede no leerla."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Excel 97-2003 workbook"
+      },
+      {
+        "@language": "es",
+        "@value": "Libro de Excel 97-2003"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/TabularDataSet"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "xls"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "application/vnd.ms-excel"
       }
     ]
   },
@@ -2502,12 +5129,20 @@
       {
         "@language": "en",
         "@value": "Table stored as an Office Open XML spreadsheet. It is not plain text: a component that parses CSV cannot read it."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla guardada como hoja de cálculo Office Open XML. No es texto plano: un componente que lee CSV no puede leerla."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Excel workbook"
+      },
+      {
+        "@language": "es",
+        "@value": "Libro de Excel"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -2535,11 +5170,19 @@
       {
         "@language": "en",
         "@value": "Document encoded in XML."
+      },
+      {
+        "@language": "es",
+        "@value": "Documento codificado en XML."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "XML"
+      },
+      {
+        "@language": "es",
         "@value": "XML"
       }
     ],
@@ -2565,6 +5208,50 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/Yaml",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Document encoded in YAML."
+      },
+      {
+        "@language": "es",
+        "@value": "Documento codificado en YAML."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "YAML"
+      },
+      {
+        "@language": "es",
+        "@value": "YAML"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Text"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "yaml"
+      },
+      {
+        "@value": "yml"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "application/yaml"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/Zip",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
@@ -2573,11 +5260,19 @@
       {
         "@language": "en",
         "@value": "ZIP compressed file."
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero comprimido ZIP."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "ZIP"
+      },
+      {
+        "@language": "es",
         "@value": "ZIP"
       }
     ],
@@ -2606,6 +5301,10 @@
       {
         "@language": "en",
         "@value": "Method used to find the nearest neighbours: auto, ball_tree, kd_tree or brute."
+      },
+      {
+        "@language": "es",
+        "@value": "Método para buscar los vecinos más cercanos: auto, ball_tree, kd_tree o brute."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2617,6 +5316,10 @@
       {
         "@language": "en",
         "@value": "algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "algoritmo"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2634,6 +5337,10 @@
       {
         "@language": "en",
         "@value": "Character that starts a comment. The rest of the line is ignored."
+      },
+      {
+        "@language": "es",
+        "@value": "Carácter que inicia un comentario. El resto de la línea se ignora."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2645,6 +5352,10 @@
       {
         "@language": "en",
         "@value": "comment char"
+      },
+      {
+        "@language": "es",
+        "@value": "carácter de comentario"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2662,6 +5373,10 @@
       {
         "@language": "en",
         "@value": "Character that separates the columns."
+      },
+      {
+        "@language": "es",
+        "@value": "Carácter que separa las columnas."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2673,6 +5388,10 @@
       {
         "@language": "en",
         "@value": "delimiter"
+      },
+      {
+        "@language": "es",
+        "@value": "delimitador"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2690,6 +5409,10 @@
       {
         "@language": "en",
         "@value": "How a quote character is written inside a quoted field: twice, or after the escape character."
+      },
+      {
+        "@language": "es",
+        "@value": "Cómo se escribe una comilla dentro de un campo entrecomillado: dos veces, o después del carácter de escape."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2701,6 +5424,10 @@
       {
         "@language": "en",
         "@value": "double quote"
+      },
+      {
+        "@language": "es",
+        "@value": "comillas dobles"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2718,6 +5445,10 @@
       {
         "@language": "en",
         "@value": "Character encoding of the file, such as UTF-8."
+      },
+      {
+        "@language": "es",
+        "@value": "Codificación de caracteres del fichero, como UTF-8."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2729,6 +5460,10 @@
       {
         "@language": "en",
         "@value": "encoding"
+      },
+      {
+        "@language": "es",
+        "@value": "codificación"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2746,6 +5481,10 @@
       {
         "@language": "en",
         "@value": "Character that removes any special meaning from the one that follows it."
+      },
+      {
+        "@language": "es",
+        "@value": "Carácter que quita cualquier significado especial al que le sigue."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2757,6 +5496,10 @@
       {
         "@language": "en",
         "@value": "escape char"
+      },
+      {
+        "@language": "es",
+        "@value": "carácter de escape"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2774,6 +5517,10 @@
       {
         "@language": "en",
         "@value": "Format of a concrete file, as free text. To declare what a component accepts, use a subclass of Data instead."
+      },
+      {
+        "@language": "es",
+        "@value": "Formato de un fichero concreto, como texto libre. Para declarar lo que acepta un componente, usa una subclase de Data."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2785,6 +5532,10 @@
       {
         "@language": "en",
         "@value": "file format"
+      },
+      {
+        "@language": "es",
+        "@value": "formato del fichero"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2802,6 +5553,10 @@
       {
         "@language": "en",
         "@value": "Cell that belongs to the column."
+      },
+      {
+        "@language": "es",
+        "@value": "Celda que pertenece a la columna."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2813,6 +5568,10 @@
       {
         "@language": "en",
         "@value": "has cell in column"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene celda en la columna"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2830,6 +5589,10 @@
       {
         "@language": "en",
         "@value": "Cell that belongs to the row."
+      },
+      {
+        "@language": "es",
+        "@value": "Celda que pertenece a la fila."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2841,6 +5604,10 @@
       {
         "@language": "en",
         "@value": "has cell in row"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene celda en la fila"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2858,6 +5625,10 @@
       {
         "@language": "en",
         "@value": "Column of the dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Columna de la tabla."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2869,6 +5640,10 @@
       {
         "@language": "en",
         "@value": "has column"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene columna"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2886,6 +5661,10 @@
       {
         "@language": "en",
         "@value": "Name of the column."
+      },
+      {
+        "@language": "es",
+        "@value": "Nombre de la columna."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2897,6 +5676,10 @@
       {
         "@language": "en",
         "@value": "has column name"
+      },
+      {
+        "@language": "es",
+        "@value": "nombre de la columna"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2914,6 +5697,10 @@
       {
         "@language": "en",
         "@value": "Position of the column to which the cell belongs."
+      },
+      {
+        "@language": "es",
+        "@value": "Posición de la columna a la que pertenece la celda."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2925,6 +5712,10 @@
       {
         "@language": "en",
         "@value": "has column position"
+      },
+      {
+        "@language": "es",
+        "@value": "posición de la columna"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2942,6 +5733,10 @@
       {
         "@language": "en",
         "@value": "Primitive type of the values in the column."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo primitivo de los valores de la columna."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2953,6 +5748,10 @@
       {
         "@language": "en",
         "@value": "has data primitive type column"
+      },
+      {
+        "@language": "es",
+        "@value": "tipo primitivo de la columna"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2970,6 +5769,10 @@
       {
         "@language": "en",
         "@value": "Whether the first line holds the names of the columns."
+      },
+      {
+        "@language": "es",
+        "@value": "Indica si la primera línea contiene los nombres de las columnas."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2981,6 +5784,10 @@
       {
         "@language": "en",
         "@value": "has header"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene cabecera"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2998,6 +5805,10 @@
       {
         "@language": "en",
         "@value": "Position of the column in the dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Posición de la columna en la tabla."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3009,11 +5820,51 @@
       {
         "@language": "en",
         "@value": "has position"
+      },
+      {
+        "@language": "es",
+        "@value": "posición"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
       {
         "@id": "http://www.w3.org/2001/XMLSchema#int"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/hasPrimitiveType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Type of each value inside a structured type, such as the elements of a list."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de cada valor de un tipo estructurado, como los elementos de una lista."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/StructuredType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has primitive type"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene tipo primitivo"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/PrimitiveType"
       }
     ]
   },
@@ -3026,6 +5877,10 @@
       {
         "@language": "en",
         "@value": "Row of the dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Fila de la tabla."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3037,6 +5892,10 @@
       {
         "@language": "en",
         "@value": "has row"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene fila"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3054,6 +5913,10 @@
       {
         "@language": "en",
         "@value": "Position of the row to which the cell belongs."
+      },
+      {
+        "@language": "es",
+        "@value": "Posición de la fila a la que pertenece la celda."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3065,6 +5928,10 @@
       {
         "@language": "en",
         "@value": "has row position"
+      },
+      {
+        "@language": "es",
+        "@value": "posición de la fila"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3082,6 +5949,10 @@
       {
         "@language": "en",
         "@value": "Whether the column holds the value to predict, called the label in supervised learning."
+      },
+      {
+        "@language": "es",
+        "@value": "Indica si la columna contiene el valor que se quiere predecir, llamado etiqueta en el aprendizaje supervisado."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3093,6 +5964,10 @@
       {
         "@language": "en",
         "@value": "is label"
+      },
+      {
+        "@language": "es",
+        "@value": "es la etiqueta"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3110,6 +5985,10 @@
       {
         "@language": "en",
         "@value": "Column that holds the class to predict."
+      },
+      {
+        "@language": "es",
+        "@value": "Columna que contiene la clase que se quiere predecir."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3121,6 +6000,10 @@
       {
         "@language": "en",
         "@value": "label"
+      },
+      {
+        "@language": "es",
+        "@value": "etiqueta"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3138,6 +6021,10 @@
       {
         "@language": "en",
         "@value": "Leaf size of the tree used to find the neighbours. It affects speed and memory."
+      },
+      {
+        "@language": "es",
+        "@value": "Tamaño de las hojas del árbol con el que se buscan los vecinos. Afecta a la velocidad y a la memoria."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3149,6 +6036,10 @@
       {
         "@language": "en",
         "@value": "leaf size"
+      },
+      {
+        "@language": "es",
+        "@value": "tamaño de hoja"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3166,6 +6057,10 @@
       {
         "@language": "en",
         "@value": "Character or characters that end each line."
+      },
+      {
+        "@language": "es",
+        "@value": "Carácter o caracteres que terminan cada línea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3177,6 +6072,10 @@
       {
         "@language": "en",
         "@value": "line delimiter"
+      },
+      {
+        "@language": "es",
+        "@value": "delimitador de línea"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3194,6 +6093,10 @@
       {
         "@language": "en",
         "@value": "Correspondence between the columns of the dataset and other names, as text."
+      },
+      {
+        "@language": "es",
+        "@value": "Correspondencia entre las columnas de la tabla y otros nombres, como texto."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3205,6 +6108,10 @@
       {
         "@language": "en",
         "@value": "mapping"
+      },
+      {
+        "@language": "es",
+        "@value": "correspondencia"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3222,12 +6129,20 @@
       {
         "@language": "en",
         "@value": "Some files of the first class can also be read as the second one, but not all: the pair is accepted with a request to review it, never as equivalent."
+      },
+      {
+        "@language": "es",
+        "@value": "Algunos ficheros de la primera clase también se pueden leer como la segunda, pero no todos: la pareja se acepta con una petición de revisión, nunca como equivalente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "may be read as"
+      },
+      {
+        "@language": "es",
+        "@value": "puede leerse como"
       }
     ]
   },
@@ -3240,6 +6155,10 @@
       {
         "@language": "en",
         "@value": "Distance used to compare examples, such as minkowski or euclidean."
+      },
+      {
+        "@language": "es",
+        "@value": "Distancia con la que se comparan los ejemplos, como minkowski o euclidean."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3251,6 +6170,10 @@
       {
         "@language": "en",
         "@value": "metric"
+      },
+      {
+        "@language": "es",
+        "@value": "métrica"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3268,6 +6191,10 @@
       {
         "@language": "en",
         "@value": "Additional arguments of the distance, as text."
+      },
+      {
+        "@language": "es",
+        "@value": "Argumentos adicionales de la distancia, como texto."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3279,6 +6206,10 @@
       {
         "@language": "en",
         "@value": "metric params"
+      },
+      {
+        "@language": "es",
+        "@value": "parámetros de la métrica"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3296,6 +6227,10 @@
       {
         "@language": "en",
         "@value": "Number of parallel jobs used to find the neighbours, as text. The value -1 uses all the processors."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de trabajos en paralelo para buscar los vecinos, como texto. El valor -1 usa todos los procesadores."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3307,6 +6242,10 @@
       {
         "@language": "en",
         "@value": "n jobs"
+      },
+      {
+        "@language": "es",
+        "@value": "número de trabajos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3324,6 +6263,10 @@
       {
         "@language": "en",
         "@value": "Number of neighbours (k) that decide the class."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de vecinos (k) que deciden la clase."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3335,6 +6278,10 @@
       {
         "@language": "en",
         "@value": "n neighbors"
+      },
+      {
+        "@language": "es",
+        "@value": "número de vecinos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3352,6 +6299,10 @@
       {
         "@language": "en",
         "@value": "Number of columns of the dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de columnas de la tabla."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3363,6 +6314,10 @@
       {
         "@language": "en",
         "@value": "number of columns"
+      },
+      {
+        "@language": "es",
+        "@value": "número de columnas"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3380,6 +6335,10 @@
       {
         "@language": "en",
         "@value": "Number of lines of the dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de líneas de la tabla."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3391,6 +6350,10 @@
       {
         "@language": "en",
         "@value": "number of lines"
+      },
+      {
+        "@language": "es",
+        "@value": "número de líneas"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3408,6 +6371,10 @@
       {
         "@language": "en",
         "@value": "Power of the Minkowski distance: 1 is the Manhattan distance and 2 is the Euclidean distance."
+      },
+      {
+        "@language": "es",
+        "@value": "Potencia de la distancia de Minkowski: 1 es la distancia Manhattan y 2 es la distancia euclídea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3418,6 +6385,10 @@
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "p"
+      },
+      {
+        "@language": "es",
         "@value": "p"
       }
     ],
@@ -3436,6 +6407,10 @@
       {
         "@language": "en",
         "@value": "Location of the dataset. It records where the data come from."
+      },
+      {
+        "@language": "es",
+        "@value": "Ubicación de la tabla. Deja constancia de la procedencia de los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3447,6 +6422,10 @@
       {
         "@language": "en",
         "@value": "path tabular data set"
+      },
+      {
+        "@language": "es",
+        "@value": "ubicación de la tabla"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3464,6 +6443,10 @@
       {
         "@language": "en",
         "@value": "Character that encloses the fields that contain special characters."
+      },
+      {
+        "@language": "es",
+        "@value": "Carácter que encierra los campos que contienen caracteres especiales."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3475,6 +6458,10 @@
       {
         "@language": "en",
         "@value": "quote char"
+      },
+      {
+        "@language": "es",
+        "@value": "carácter de comillas"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3492,6 +6479,10 @@
       {
         "@language": "en",
         "@value": "Which fields are enclosed in quotes, for example all of them or only those that need it."
+      },
+      {
+        "@language": "es",
+        "@value": "Qué campos van entre comillas, por ejemplo todos o solo los que lo necesitan."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3503,6 +6494,10 @@
       {
         "@language": "en",
         "@value": "quoting"
+      },
+      {
+        "@language": "es",
+        "@value": "entrecomillado"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3520,6 +6515,10 @@
       {
         "@language": "en",
         "@value": "What the element stands for, as free text."
+      },
+      {
+        "@language": "es",
+        "@value": "Lo que representa el elemento, como texto libre."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3531,6 +6530,10 @@
       {
         "@language": "en",
         "@value": "represents"
+      },
+      {
+        "@language": "es",
+        "@value": "representa"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3548,6 +6551,10 @@
       {
         "@language": "en",
         "@value": "Resource associated with the model, such as the file that contains it."
+      },
+      {
+        "@language": "es",
+        "@value": "Recurso asociado al modelo, como el fichero que lo contiene."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3559,6 +6566,10 @@
       {
         "@language": "en",
         "@value": "resource"
+      },
+      {
+        "@language": "es",
+        "@value": "recurso"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3576,6 +6587,10 @@
       {
         "@language": "en",
         "@value": "Whether the spaces that follow the delimiter are ignored."
+      },
+      {
+        "@language": "es",
+        "@value": "Indica si se ignoran los espacios que siguen al delimitador."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3587,6 +6602,10 @@
       {
         "@language": "en",
         "@value": "skip initial space"
+      },
+      {
+        "@language": "es",
+        "@value": "omitir espacio inicial"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3604,6 +6623,10 @@
       {
         "@language": "en",
         "@value": "Number of lines to skip at the start of the file."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de líneas que se saltan al principio del fichero."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3615,6 +6638,10 @@
       {
         "@language": "en",
         "@value": "skiprows"
+      },
+      {
+        "@language": "es",
+        "@value": "filas omitidas"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3632,6 +6659,10 @@
       {
         "@language": "en",
         "@value": "Whether malformed input causes an error."
+      },
+      {
+        "@language": "es",
+        "@value": "Indica si una entrada mal formada provoca un error."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3643,6 +6674,10 @@
       {
         "@language": "en",
         "@value": "strict"
+      },
+      {
+        "@language": "es",
+        "@value": "estricto"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -3660,12 +6695,20 @@
       {
         "@language": "en",
         "@value": "Usual extension of the files of this class, without the dot."
+      },
+      {
+        "@language": "es",
+        "@value": "Extensión habitual de los ficheros de esta clase, sin el punto."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Typical file extension"
+      },
+      {
+        "@language": "es",
+        "@value": "extensión habitual"
       }
     ]
   },
@@ -3678,12 +6721,20 @@
       {
         "@language": "en",
         "@value": "Usual media type of the files of this class."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de medio habitual de los ficheros de esta clase."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Typical media type"
+      },
+      {
+        "@language": "es",
+        "@value": "tipo de medio habitual"
       }
     ]
   },
@@ -3696,6 +6747,10 @@
       {
         "@language": "en",
         "@value": "Weight of each neighbour in the decision: uniform, or distance to give more weight to the closest ones."
+      },
+      {
+        "@language": "es",
+        "@value": "Peso de cada vecino en la decisión: uniform, o distance para dar más peso a los más cercanos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3707,11 +6762,170 @@
       {
         "@language": "en",
         "@value": "weights"
+      },
+      {
+        "@language": "es",
+        "@value": "pesos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
       {
         "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/ClassificationProblem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Assign each element to one of a finite set of classes, learning from labelled examples."
+      },
+      {
+        "@language": "es",
+        "@value": "Asignar cada elemento a una de varias clases posibles, aprendiendo de ejemplos etiquetados."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Classification Problem"
+      },
+      {
+        "@language": "es",
+        "@value": "Problema de clasificación"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/MachineLearningProblem"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/ClusteringProblem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Group similar elements when the groups are not known beforehand."
+      },
+      {
+        "@language": "es",
+        "@value": "Agrupar elementos parecidos cuando los grupos no se conocen de antemano."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Clustering Problem"
+      },
+      {
+        "@language": "es",
+        "@value": "Problema de agrupamiento"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/MachineLearningProblem"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/DimensionalityReductionProblem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Represent the data with fewer variables while keeping most of their information."
+      },
+      {
+        "@language": "es",
+        "@value": "Representar los datos con menos variables y conservar la mayor parte de su información."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Dimensionality Reduction Problem"
+      },
+      {
+        "@language": "es",
+        "@value": "Problema de reducción de la dimensionalidad"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/MachineLearningProblem"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/ForecastingProblem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Estimate the future values of a time series from its past values."
+      },
+      {
+        "@language": "es",
+        "@value": "Estimar los valores futuros de una serie temporal a partir de los pasados."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Forecasting Problem"
+      },
+      {
+        "@language": "es",
+        "@value": "Problema de predicción de series temporales"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/MachineLearningProblem"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/MachineLearningProblem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Problem that is solved by learning from data."
+      },
+      {
+        "@language": "es",
+        "@value": "Problema que se resuelve aprendiendo de los datos."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Machine Learning Problem"
+      },
+      {
+        "@language": "es",
+        "@value": "Problema de aprendizaje automático"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/Problem"
       }
     ]
   },
@@ -3724,12 +6938,87 @@
       {
         "@language": "en",
         "@value": "Problem that an algorithm solves."
+      },
+      {
+        "@language": "es",
+        "@value": "Problema que resuelve un algoritmo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Problem"
+      },
+      {
+        "@language": "es",
+        "@value": "Problema"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/RegressionProblem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Estimate a number from the values of other variables, learning from examples."
+      },
+      {
+        "@language": "es",
+        "@value": "Estimar un número a partir de los valores de otras variables, aprendiendo de ejemplos."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Regression Problem"
+      },
+      {
+        "@language": "es",
+        "@value": "Problema de regresión"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/MachineLearningProblem"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/encodedBy",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Type of the data that represent a solution of the problem, such as Permutation for a route. An algorithm that manages the same type can work with it."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de los datos que representan una solución del problema, como Permutation para una ruta. Un algoritmo que maneja el mismo tipo puede trabajar con ella."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/Problem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "encoded by"
+      },
+      {
+        "@language": "es",
+        "@value": "codificado con"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/DataType"
       }
     ]
   },
@@ -3742,6 +7031,10 @@
       {
         "@language": "en",
         "@value": "Characteristic of the problem, such as continuous, constrained or separable. It helps to choose a suitable algorithm."
+      },
+      {
+        "@language": "es",
+        "@value": "Característica del problema, como continuo, con restricciones o separable. Ayuda a elegir un algoritmo adecuado."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -3753,11 +7046,123 @@
       {
         "@language": "en",
         "@value": "has feature"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene la característica"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
       {
         "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/numberOfConstraints",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Number of constraints that a solution must satisfy."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de restricciones que debe cumplir una solución."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "number of constraints"
+      },
+      {
+        "@language": "es",
+        "@value": "número de restricciones"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#int"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/numberOfObjectives",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Number of objectives that are optimized at the same time."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de objetivos que se optimizan a la vez."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "number of objectives"
+      },
+      {
+        "@language": "es",
+        "@value": "número de objetivos"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#int"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/numberOfVariables",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Number of variables whose value is searched for."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de variables cuyo valor se busca."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "number of variables"
+      },
+      {
+        "@language": "es",
+        "@value": "número de variables"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#int"
       }
     ]
   },
@@ -3770,6 +7175,10 @@
       {
         "@language": "en",
         "@value": "Means by which a task delivers its output."
+      },
+      {
+        "@language": "es",
+        "@value": "Medio por el que una tarea entrega su salida."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -3782,6 +7191,10 @@
       {
         "@language": "en",
         "@value": "Channel"
+      },
+      {
+        "@language": "es",
+        "@value": "Canal"
       }
     ]
   },
@@ -3794,12 +7207,20 @@
       {
         "@language": "en",
         "@value": "Represents each processing step in the analytic workflow; it encapsulates a concrete functionality with its parameters and I/O"
+      },
+      {
+        "@language": "es",
+        "@value": "Cada paso de procesamiento del flujo de trabajo. Encapsula una función concreta con sus parámetros, entradas y salidas."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Component"
+      },
+      {
+        "@language": "es",
+        "@value": "Componente"
       }
     ]
   },
@@ -3812,12 +7233,20 @@
       {
         "@language": "en",
         "@value": "Link from an output port of a task to an input port of another task."
+      },
+      {
+        "@language": "es",
+        "@value": "Enlace entre un puerto de salida de una tarea y un puerto de entrada de otra."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Connection"
+      },
+      {
+        "@language": "es",
+        "@value": "Conexión"
       }
     ]
   },
@@ -3830,12 +7259,20 @@
       {
         "@language": "en",
         "@value": "Performs the main algorithmic function of the data analysis."
+      },
+      {
+        "@language": "es",
+        "@value": "Realiza la función algorítmica principal del análisis de datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Analysing"
+      },
+      {
+        "@language": "es",
+        "@value": "Análisis de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -3853,12 +7290,20 @@
       {
         "@language": "en",
         "@value": "Connects to data sources and gathers the data required for analysis."
+      },
+      {
+        "@language": "es",
+        "@value": "Se conecta a las fuentes y reúne los datos necesarios para el análisis."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Collection"
+      },
+      {
+        "@language": "es",
+        "@value": "Recogida de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -3876,12 +7321,20 @@
       {
         "@language": "en",
         "@value": "Controls how the data move through the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Controla cómo se mueven los datos por el flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Flow"
+      },
+      {
+        "@language": "es",
+        "@value": "Flujo de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -3899,12 +7352,20 @@
       {
         "@language": "en",
         "@value": "Loads data from an external source into the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Carga en el flujo de trabajo datos de una fuente externa."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Ingestion"
+      },
+      {
+        "@language": "es",
+        "@value": "Ingesta de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -3922,12 +7383,20 @@
       {
         "@language": "en",
         "@value": "Extracts patterns from the data."
+      },
+      {
+        "@language": "es",
+        "@value": "Extrae patrones de los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Mining"
+      },
+      {
+        "@language": "es",
+        "@value": "Minería de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -3945,12 +7414,20 @@
       {
         "@language": "en",
         "@value": "Cleans, curates, fuses, and consolidates data prior to the analytic stage."
+      },
+      {
+        "@language": "es",
+        "@value": "Limpia, depura, fusiona y consolida los datos antes del análisis."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Processing"
+      },
+      {
+        "@language": "es",
+        "@value": "Procesamiento de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -3968,12 +7445,20 @@
       {
         "@language": "en",
         "@value": "Final step in the data flow; stores and/or visualizes analysis results."
+      },
+      {
+        "@language": "es",
+        "@value": "Paso final del flujo de datos: guarda o muestra los resultados del análisis."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Sink"
+      },
+      {
+        "@language": "es",
+        "@value": "Salida de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -3991,12 +7476,20 @@
       {
         "@language": "en",
         "@value": "Changes the structure or the format of the data."
+      },
+      {
+        "@language": "es",
+        "@value": "Cambia la estructura o el formato de los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Transform"
+      },
+      {
+        "@language": "es",
+        "@value": "Transformación de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -4014,12 +7507,20 @@
       {
         "@language": "en",
         "@value": "Software that implements a component."
+      },
+      {
+        "@language": "es",
+        "@value": "Programa que implementa un componente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Implementation"
+      },
+      {
+        "@language": "es",
+        "@value": "Implementación"
       }
     ]
   },
@@ -4032,12 +7533,20 @@
       {
         "@language": "en",
         "@value": "Input of a component."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrada de un componente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Input port"
+      },
+      {
+        "@language": "es",
+        "@value": "Puerto de entrada"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -4060,12 +7569,51 @@
       {
         "@language": "en",
         "@value": "Trains, tests or applies a machine learning model."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena, prueba o aplica un modelo de aprendizaje automático."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Machine Learning"
+      },
+      {
+        "@language": "es",
+        "@value": "Aprendizaje automático"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/DataAnalysing"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/Optimization",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Searches for the best solution of an optimization problem."
+      },
+      {
+        "@language": "es",
+        "@value": "Busca la mejor solución de un problema de optimización."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Optimization"
+      },
+      {
+        "@language": "es",
+        "@value": "Optimización"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -4083,12 +7631,20 @@
       {
         "@language": "en",
         "@value": "Output of a component."
+      },
+      {
+        "@language": "es",
+        "@value": "Salida de un componente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Output port"
+      },
+      {
+        "@language": "es",
+        "@value": "Puerto de salida"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -4106,12 +7662,20 @@
       {
         "@language": "en",
         "@value": "Named input or output of a component."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrada o salida de un componente, con su nombre."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Port"
+      },
+      {
+        "@language": "es",
+        "@value": "Puerto"
       }
     ]
   },
@@ -4124,12 +7688,20 @@
       {
         "@language": "en",
         "@value": "Removes outliers from a dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Elimina los valores atípicos de un conjunto de datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Remove Outlier"
+      },
+      {
+        "@language": "es",
+        "@value": "Eliminación de valores atípicos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -4147,12 +7719,20 @@
       {
         "@language": "en",
         "@value": "Splits a dataset into parts."
+      },
+      {
+        "@language": "es",
+        "@value": "Divide un conjunto de datos en partes."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Split"
+      },
+      {
+        "@language": "es",
+        "@value": "División"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -4170,12 +7750,20 @@
       {
         "@language": "en",
         "@value": "Splits a dataset into parts after shuffling it."
+      },
+      {
+        "@language": "es",
+        "@value": "Divide un conjunto de datos en partes después de mezclarlo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Split Shuffle"
+      },
+      {
+        "@language": "es",
+        "@value": "División con mezcla"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -4193,12 +7781,51 @@
       {
         "@language": "en",
         "@value": "Executable instance of a Component within a workflow; includes execution order and compatibility between connected tasks."
+      },
+      {
+        "@language": "es",
+        "@value": "Instancia ejecutable de un componente dentro de un flujo de trabajo. Incluye el orden de ejecución y la compatibilidad entre tareas conectadas."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Task"
+      },
+      {
+        "@language": "es",
+        "@value": "Tarea"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/Visualization",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Shows the results as a chart, a map or another image."
+      },
+      {
+        "@language": "es",
+        "@value": "Muestra los resultados como un gráfico, un mapa u otra imagen."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Visualization"
+      },
+      {
+        "@language": "es",
+        "@value": "Visualización"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/DataSink"
       }
     ]
   },
@@ -4211,12 +7838,20 @@
       {
         "@language": "en",
         "@value": "Calls a remote service through its API."
+      },
+      {
+        "@language": "es",
+        "@value": "Llama a un servicio remoto mediante su API."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Web Service"
+      },
+      {
+        "@language": "es",
+        "@value": "Servicio web"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -4234,6 +7869,10 @@
       {
         "@language": "en",
         "@value": "Value that the parameter admits. When there is at least one, no other value is valid."
+      },
+      {
+        "@language": "es",
+        "@value": "Valor que admite el parámetro. Si hay al menos uno, ningún otro valor es válido."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4245,6 +7884,10 @@
       {
         "@language": "en",
         "@value": "allowed value"
+      },
+      {
+        "@language": "es",
+        "@value": "valor permitido"
       }
     ]
   },
@@ -4257,6 +7900,10 @@
       {
         "@language": "en",
         "@value": "Actual data that travels through the connection. It is known once the origin task has finished, or before running when the file already exists."
+      },
+      {
+        "@language": "es",
+        "@value": "Datos reales que pasan por la conexión. Se conocen cuando termina la tarea de origen, o antes de ejecutar si el fichero ya existe."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4268,6 +7915,10 @@
       {
         "@language": "en",
         "@value": "carries data"
+      },
+      {
+        "@language": "es",
+        "@value": "transporta datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4285,6 +7936,10 @@
       {
         "@language": "en",
         "@value": "Name of the class that contains the implementation."
+      },
+      {
+        "@language": "es",
+        "@value": "Nombre de la clase que contiene la implementación."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4296,6 +7951,10 @@
       {
         "@language": "en",
         "@value": "class name"
+      },
+      {
+        "@language": "es",
+        "@value": "nombre de la clase"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4313,6 +7972,10 @@
       {
         "@language": "en",
         "@value": "Name of the class of the data that the channel carries in serialised form."
+      },
+      {
+        "@language": "es",
+        "@value": "Nombre de la clase de los datos que el canal transporta serializados."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4324,6 +7987,10 @@
       {
         "@language": "en",
         "@value": "class name serialized"
+      },
+      {
+        "@language": "es",
+        "@value": "nombre de la clase serializada"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4341,6 +8008,10 @@
       {
         "@language": "en",
         "@value": "The output of the first task feeds the second one. Use Connection when the port matters."
+      },
+      {
+        "@language": "es",
+        "@value": "La salida de la primera tarea alimenta a la segunda. Usa Connection cuando importe el puerto."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4352,6 +8023,10 @@
       {
         "@language": "en",
         "@value": "connected to"
+      },
+      {
+        "@language": "es",
+        "@value": "conectada con"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4369,6 +8044,10 @@
       {
         "@language": "en",
         "@value": "Template that the workflow follows."
+      },
+      {
+        "@language": "es",
+        "@value": "Plantilla que sigue el flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4380,6 +8059,10 @@
       {
         "@language": "en",
         "@value": "corresponds to template"
+      },
+      {
+        "@language": "es",
+        "@value": "corresponde a la plantilla"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4397,6 +8080,10 @@
       {
         "@language": "en",
         "@value": "Time at which the task ended."
+      },
+      {
+        "@language": "es",
+        "@value": "Momento en que terminó la tarea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4408,6 +8095,10 @@
       {
         "@language": "en",
         "@value": "ended at"
+      },
+      {
+        "@language": "es",
+        "@value": "terminó en"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4431,6 +8122,10 @@
       {
         "@language": "en",
         "@value": "Output port that produces the data."
+      },
+      {
+        "@language": "es",
+        "@value": "Puerto de salida que produce los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4442,6 +8137,10 @@
       {
         "@language": "en",
         "@value": "from port"
+      },
+      {
+        "@language": "es",
+        "@value": "puerto de origen"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4460,6 +8159,10 @@
       {
         "@language": "en",
         "@value": "Task that produces the data."
+      },
+      {
+        "@language": "es",
+        "@value": "Tarea que produce los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4471,6 +8174,10 @@
       {
         "@language": "en",
         "@value": "from task"
+      },
+      {
+        "@language": "es",
+        "@value": "tarea de origen"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4488,6 +8195,10 @@
       {
         "@language": "en",
         "@value": "Algorithm that the component runs."
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo que ejecuta el componente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4499,6 +8210,10 @@
       {
         "@language": "en",
         "@value": "has algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene algoritmo"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4516,6 +8231,10 @@
       {
         "@language": "en",
         "@value": "Channel through which the task delivers its output."
+      },
+      {
+        "@language": "es",
+        "@value": "Canal por el que la tarea entrega su salida."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4527,6 +8246,10 @@
       {
         "@language": "en",
         "@value": "has channel output"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene canal de salida"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4544,6 +8267,10 @@
       {
         "@language": "en",
         "@value": "Component that the task runs."
+      },
+      {
+        "@language": "es",
+        "@value": "Componente que ejecuta la tarea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4555,6 +8282,10 @@
       {
         "@language": "en",
         "@value": "has component"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene componente"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4572,6 +8303,10 @@
       {
         "@language": "en",
         "@value": "Connection that belongs to the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Conexión que pertenece al flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4583,6 +8318,10 @@
       {
         "@language": "en",
         "@value": "has connection"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene conexión"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4600,6 +8339,10 @@
       {
         "@language": "en",
         "@value": "Type of the values that the parameter takes."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de los valores que toma el parámetro."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4611,6 +8354,10 @@
       {
         "@language": "en",
         "@value": "has data type"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene tipo de dato"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4628,6 +8375,10 @@
       {
         "@language": "en",
         "@value": "Value given to the parameter in this task. It takes precedence over the default value."
+      },
+      {
+        "@language": "es",
+        "@value": "Valor que se da al parámetro en esta tarea. Tiene prioridad sobre el valor por defecto."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4639,6 +8390,10 @@
       {
         "@language": "en",
         "@value": "has data value"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene valor"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4656,6 +8411,10 @@
       {
         "@language": "en",
         "@value": "Value used when the task gives none."
+      },
+      {
+        "@language": "es",
+        "@value": "Valor que se usa cuando la tarea no da ninguno."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4667,6 +8426,10 @@
       {
         "@language": "en",
         "@value": "has default value"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene valor por defecto"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4684,6 +8447,10 @@
       {
         "@language": "en",
         "@value": "Documentation of the workflow template."
+      },
+      {
+        "@language": "es",
+        "@value": "Documentación de la plantilla de flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4695,6 +8462,10 @@
       {
         "@language": "en",
         "@value": "has documentation"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene documentación"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4717,6 +8488,10 @@
       {
         "@language": "en",
         "@value": "Software that implements the component."
+      },
+      {
+        "@language": "es",
+        "@value": "Programa que implementa el componente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4728,6 +8503,10 @@
       {
         "@language": "en",
         "@value": "has implementation"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene implementación"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4745,6 +8524,10 @@
       {
         "@language": "en",
         "@value": "Input of the component."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrada del componente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4756,6 +8539,10 @@
       {
         "@language": "en",
         "@value": "has input port"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene puerto de entrada"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4773,6 +8560,10 @@
       {
         "@language": "en",
         "@value": "Value given to a parameter that takes a list, as text."
+      },
+      {
+        "@language": "es",
+        "@value": "Valor que se da a un parámetro que admite una lista, como texto."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4784,6 +8575,10 @@
       {
         "@language": "en",
         "@value": "has list value"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene valor de lista"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4801,6 +8596,10 @@
       {
         "@language": "en",
         "@value": "Name of the element. The name of a parameter is the one that the software expects."
+      },
+      {
+        "@language": "es",
+        "@value": "Nombre del elemento. El nombre de un parámetro es el que espera el programa."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4812,6 +8611,10 @@
       {
         "@language": "en",
         "@value": "has name"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene nombre"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4829,6 +8632,10 @@
       {
         "@language": "en",
         "@value": "Output of the component."
+      },
+      {
+        "@language": "es",
+        "@value": "Salida del componente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4840,6 +8647,10 @@
       {
         "@language": "en",
         "@value": "has output port"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene puerto de salida"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4857,6 +8668,10 @@
       {
         "@language": "en",
         "@value": "Parameter of the component or task."
+      },
+      {
+        "@language": "es",
+        "@value": "Parámetro del componente o de la tarea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4868,6 +8683,10 @@
       {
         "@language": "en",
         "@value": "has parameter"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene parámetro"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4885,6 +8704,10 @@
       {
         "@language": "en",
         "@value": "Task that belongs to the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Tarea que pertenece al flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4896,6 +8719,10 @@
       {
         "@language": "en",
         "@value": "has task"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene tarea"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4913,6 +8740,10 @@
       {
         "@language": "en",
         "@value": "Programming language of the implementation."
+      },
+      {
+        "@language": "es",
+        "@value": "Lenguaje de programación de la implementación."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4924,6 +8755,10 @@
       {
         "@language": "en",
         "@value": "implementation language"
+      },
+      {
+        "@language": "es",
+        "@value": "lenguaje de implementación"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4941,6 +8776,10 @@
       {
         "@language": "en",
         "@value": "Parameter of which this one is an instance, such as the parameter of the component when this one belongs to a task."
+      },
+      {
+        "@language": "es",
+        "@value": "Parámetro del que este es una instancia, como el parámetro del componente cuando este pertenece a una tarea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4952,6 +8791,10 @@
       {
         "@language": "en",
         "@value": "instance parameter of"
+      },
+      {
+        "@language": "es",
+        "@value": "instancia del parámetro"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4969,6 +8812,10 @@
       {
         "@language": "en",
         "@value": "Component of which this one is a version."
+      },
+      {
+        "@language": "es",
+        "@value": "Componente del que este es una versión."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -4980,6 +8827,10 @@
       {
         "@language": "en",
         "@value": "is a version of"
+      },
+      {
+        "@language": "es",
+        "@value": "es una versión de"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -4997,6 +8848,10 @@
       {
         "@language": "en",
         "@value": "Result of validating the workflow, for example with the SHACL shapes in docs/shapes."
+      },
+      {
+        "@language": "es",
+        "@value": "Resultado de validar el flujo de trabajo, por ejemplo con las reglas SHACL de docs/shapes."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5008,6 +8863,10 @@
       {
         "@language": "en",
         "@value": "is correct workflow"
+      },
+      {
+        "@language": "es",
+        "@value": "es un flujo correcto"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5025,6 +8884,10 @@
       {
         "@language": "en",
         "@value": "Whether the parameter needs a value to run the component."
+      },
+      {
+        "@language": "es",
+        "@value": "Indica si el parámetro necesita un valor para ejecutar el componente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5036,6 +8899,10 @@
       {
         "@language": "en",
         "@value": "is obligatory"
+      },
+      {
+        "@language": "es",
+        "@value": "es obligatorio"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5054,6 +8921,10 @@
       {
         "@language": "en",
         "@value": "Whether the task needs data in this port to run."
+      },
+      {
+        "@language": "es",
+        "@value": "Indica si la tarea necesita datos en este puerto para ejecutarse."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5065,6 +8936,10 @@
       {
         "@language": "en",
         "@value": "is required port"
+      },
+      {
+        "@language": "es",
+        "@value": "es un puerto obligatorio"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5083,6 +8958,10 @@
       {
         "@language": "en",
         "@value": "Highest number that the parameter admits."
+      },
+      {
+        "@language": "es",
+        "@value": "Número más alto que admite el parámetro."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5094,6 +8973,10 @@
       {
         "@language": "en",
         "@value": "maximum value"
+      },
+      {
+        "@language": "es",
+        "@value": "valor máximo"
       }
     ]
   },
@@ -5107,6 +8990,10 @@
       {
         "@language": "en",
         "@value": "Lowest number that the parameter admits."
+      },
+      {
+        "@language": "es",
+        "@value": "Número más bajo que admite el parámetro."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5118,6 +9005,10 @@
       {
         "@language": "en",
         "@value": "minimum value"
+      },
+      {
+        "@language": "es",
+        "@value": "valor mínimo"
       }
     ]
   },
@@ -5130,6 +9021,10 @@
       {
         "@language": "en",
         "@value": "Module or package that contains the implementation."
+      },
+      {
+        "@language": "es",
+        "@value": "Módulo o paquete que contiene la implementación."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5141,6 +9036,10 @@
       {
         "@language": "en",
         "@value": "module"
+      },
+      {
+        "@language": "es",
+        "@value": "módulo"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5158,6 +9057,10 @@
       {
         "@language": "en",
         "@value": "The value of the parameter is the name of a column of the table received in that input."
+      },
+      {
+        "@language": "es",
+        "@value": "El valor del parámetro es el nombre de una columna de la tabla que se recibe en esa entrada."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5169,6 +9072,10 @@
       {
         "@language": "en",
         "@value": "names column of"
+      },
+      {
+        "@language": "es",
+        "@value": "nombra una columna de"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5186,6 +9093,10 @@
       {
         "@language": "en",
         "@value": "Number of tasks of the workflow. It is used to validate the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de tareas del flujo de trabajo. Se usa para validarlo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5197,6 +9108,10 @@
       {
         "@language": "en",
         "@value": "num task"
+      },
+      {
+        "@language": "es",
+        "@value": "número de tareas"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5214,6 +9129,10 @@
       {
         "@language": "en",
         "@value": "Number of inputs of the component or task."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de entradas del componente o de la tarea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5225,6 +9144,10 @@
       {
         "@language": "en",
         "@value": "number of inputs"
+      },
+      {
+        "@language": "es",
+        "@value": "número de entradas"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5242,6 +9165,10 @@
       {
         "@language": "en",
         "@value": "Number of outputs of the component or task."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de salidas del componente o de la tarea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5253,6 +9180,10 @@
       {
         "@language": "en",
         "@value": "number of outputs"
+      },
+      {
+        "@language": "es",
+        "@value": "número de salidas"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5270,6 +9201,10 @@
       {
         "@language": "en",
         "@value": "Step of the execution in which the task is scheduled within the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Paso de la ejecución en el que se programa la tarea dentro del flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5281,6 +9216,10 @@
       {
         "@language": "en",
         "@value": "order"
+      },
+      {
+        "@language": "es",
+        "@value": "orden"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5298,6 +9237,10 @@
       {
         "@language": "en",
         "@value": "Subclass of BIGOWLData/Data that the port accepts or produces. The value is the class itself, not an instance."
+      },
+      {
+        "@language": "es",
+        "@value": "Subclase de BIGOWLData/Data que el puerto acepta o produce. El valor es la propia clase, no una instancia."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5309,6 +9252,10 @@
       {
         "@language": "en",
         "@value": "port data class"
+      },
+      {
+        "@language": "es",
+        "@value": "clase de datos del puerto"
       }
     ]
   },
@@ -5321,6 +9268,10 @@
       {
         "@language": "en",
         "@value": "Whether the value of the parameter must not be shown, for example because it is a password."
+      },
+      {
+        "@language": "es",
+        "@value": "Indica si no se debe mostrar el valor del parámetro, por ejemplo porque es una contraseña."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5332,6 +9283,10 @@
       {
         "@language": "en",
         "@value": "private"
+      },
+      {
+        "@language": "es",
+        "@value": "privado"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5349,6 +9304,10 @@
       {
         "@language": "en",
         "@value": "Values that the parameter admits, as free text. A validator can only check allowedValue, minimumValue and maximumValue."
+      },
+      {
+        "@language": "es",
+        "@value": "Valores que admite el parámetro, como texto libre. Un validador solo puede comprobar allowedValue, minimumValue y maximumValue."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5360,6 +9319,10 @@
       {
         "@language": "en",
         "@value": "range"
+      },
+      {
+        "@language": "es",
+        "@value": "rango"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5377,6 +9340,10 @@
       {
         "@language": "en",
         "@value": "Data that the component or task takes as input. It does not tell inputs apart: use hasInputPort when there are several."
+      },
+      {
+        "@language": "es",
+        "@value": "Datos que el componente o la tarea recibe como entrada. No distingue unas entradas de otras: usa hasInputPort cuando haya varias."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5388,6 +9355,10 @@
       {
         "@language": "en",
         "@value": "specifies input class"
+      },
+      {
+        "@language": "es",
+        "@value": "especifica la clase de entrada"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5405,6 +9376,10 @@
       {
         "@language": "en",
         "@value": "Data that the component or task produces. It does not tell outputs apart: use hasOutputPort when there are several."
+      },
+      {
+        "@language": "es",
+        "@value": "Datos que produce el componente o la tarea. No distingue unas salidas de otras: usa hasOutputPort cuando haya varias."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5416,6 +9391,10 @@
       {
         "@language": "en",
         "@value": "specifies output class"
+      },
+      {
+        "@language": "es",
+        "@value": "especifica la clase de salida"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5433,6 +9412,10 @@
       {
         "@language": "en",
         "@value": "Time at which the task started."
+      },
+      {
+        "@language": "es",
+        "@value": "Momento en que empezó la tarea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5444,6 +9427,10 @@
       {
         "@language": "en",
         "@value": "started at"
+      },
+      {
+        "@language": "es",
+        "@value": "empezó en"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5467,6 +9454,10 @@
       {
         "@language": "en",
         "@value": "Input port that receives the data."
+      },
+      {
+        "@language": "es",
+        "@value": "Puerto de entrada que recibe los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5478,6 +9469,10 @@
       {
         "@language": "en",
         "@value": "to port"
+      },
+      {
+        "@language": "es",
+        "@value": "puerto de destino"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5496,6 +9491,10 @@
       {
         "@language": "en",
         "@value": "Task that receives the data."
+      },
+      {
+        "@language": "es",
+        "@value": "Tarea que recibe los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5507,6 +9506,10 @@
       {
         "@language": "en",
         "@value": "to task"
+      },
+      {
+        "@language": "es",
+        "@value": "tarea de destino"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5524,6 +9527,10 @@
       {
         "@language": "en",
         "@value": "Version of the component or implementation."
+      },
+      {
+        "@language": "es",
+        "@value": "Versión del componente o de la implementación."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5535,6 +9542,10 @@
       {
         "@language": "en",
         "@value": "version"
+      },
+      {
+        "@language": "es",
+        "@value": "versión"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5552,6 +9563,10 @@
       {
         "@language": "en",
         "@value": "Agent that launched the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Agente que lanzó el flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5563,6 +9578,10 @@
       {
         "@language": "en",
         "@value": "was launched by"
+      },
+      {
+        "@language": "es",
+        "@value": "lanzado por"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -5580,6 +9599,10 @@
       {
         "@language": "en",
         "@value": "Workflow related to the component, as text."
+      },
+      {
+        "@language": "es",
+        "@value": "Flujo de trabajo relacionado con el componente, como texto."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -5591,6 +9614,10 @@
       {
         "@language": "en",
         "@value": "workflow"
+      },
+      {
+        "@language": "es",
+        "@value": "flujo de trabajo"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [

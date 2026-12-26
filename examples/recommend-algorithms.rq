@@ -1,0 +1,15 @@
+# Algorithms for a problem. First, the ones that deal with more of its features. If the problem says how its solutions
+# are encoded, the algorithm must manage that type of data.
+# In optimization.ttl: ex:nsga2 (3 features) and ex:antColony (1). ex:particleSwarm manages another type of data.
+PREFIX ex: <https://example.org/>
+PREFIX alg: <https://w3id.org/BIGOWLAlgorithms/>
+PREFIX prob: <https://w3id.org/BIGOWLProblems/>
+
+SELECT ?algorithm (COUNT(DISTINCT ?feature) AS ?features) WHERE {
+    VALUES ?problem { ex:deliveryRoute }
+    ?problem prob:hasFeature ?feature .
+    ?algorithm alg:dealWith ?feature .
+    FILTER NOT EXISTS { ?problem prob:encodedBy ?type . FILTER NOT EXISTS { ?algorithm alg:manages ?type } }
+}
+GROUP BY ?algorithm
+ORDER BY DESC(?features) ?algorithm

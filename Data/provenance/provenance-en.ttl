@@ -2,7 +2,7 @@
 @prefix dc: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix : <> .
-<https://w3id.org/BIGOWLData> a prov:Entity;
+<https://w3id.org/BIGOWLData/1.3.0> a prov:Entity;
 	 dc:title "BIGOWLData";
 	 prov:wasAttributedTo <https://khaos.uma.es/>;
 	 dc:creator <https://khaos.uma.es/>;

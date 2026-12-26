@@ -7,22 +7,24 @@
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:vann="http://purl.org/vocab/vann/"
-     xmlns:terms="http://purl.org/dc/terms/">
+     xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:BIGOWLData="https://w3id.org/BIGOWLData/">
     <owl:Ontology rdf:about="https://w3id.org/BIGOWLAlgorithms">
-        <owl:versionIRI rdf:resource="https://w3id.org/BIGOWLAlgorithms"/>
+        <owl:versionIRI rdf:resource="https://w3id.org/BIGOWLAlgorithms/1.3.0"/>
+        <owl:imports rdf:resource="https://w3id.org/BIGOWLData"/>
         <owl:imports rdf:resource="https://w3id.org/BIGOWLProblems"/>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-07-14T09:00:00</terms:created>
         <terms:creator>Khaos Research</terms:creator>
-        <terms:description>This ontology classifies the algorithms that the components of a workflow run. It has five main subclasses, one for each kind of component: data collection, data processing, data analysis, data flow and data sink. Data analysis includes the machine learning algorithms that train, test and apply classifiers, some of which come from DMOP. The property solves links an algorithm with a problem of BIGOWLProblems.</terms:description>
+        <terms:description>This ontology classifies the algorithms that the components of a workflow run. It has five main subclasses, one for each kind of component: data collection, data processing, data analysis, data flow and data sink. Data analysis includes the optimization algorithms and the machine learning algorithms that train, test and apply models of classification, regression, clustering and forecasting. Some classes come from DMOP. The property solves links an algorithm with a problem of BIGOWLProblems, and dealWith and manages help to choose an algorithm for a problem.</terms:description>
         <terms:license rdf:resource="https://opensource.org/licenses/MIT"/>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-23T23:00:00</terms:modified>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-26T12:00:00</terms:modified>
         <terms:publisher>Khaos Research</terms:publisher>
         <terms:rights>(c) Khaos Research</terms:rights>
         <terms:title>BIGOWLAlgorithms</terms:title>
         <vann:preferredNamespacePrefix>BIGOWLAlgorithms</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri>https://w3id.org/BIGOWLAlgorithms/</vann:preferredNamespaceUri>
         <rdfs:label>BIGOWLAlgorithms Ontology</rdfs:label>
-        <owl:versionInfo>1.2.0</owl:versionInfo>
+        <owl:versionInfo>1.3.0</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -109,14 +111,53 @@
     
 
 
+    <!-- https://w3id.org/BIGOWLAlgorithms/manages -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLAlgorithms/manages">
+        <rdfs:domain rdf:resource="https://w3id.org/BIGOWLAlgorithms/Algorithm"/>
+        <rdfs:range rdf:resource="https://w3id.org/BIGOWLData/DataType"/>
+        <terms:description xml:lang="es">Tipo de los datos con los que trabaja el algoritmo, como la codificación de las soluciones en un algoritmo de optimización. Se compara con encodedBy.</terms:description>
+        <terms:description xml:lang="en">Type of the data that the algorithm works with, such as the encoding of the solutions in an optimization algorithm. It is compared with encodedBy.</terms:description>
+        <rdfs:label xml:lang="en">manages</rdfs:label>
+        <rdfs:label xml:lang="es">maneja</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
     <!-- https://w3id.org/BIGOWLAlgorithms/solves -->
 
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLAlgorithms/solves">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLAlgorithms/Algorithm"/>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLProblems/Problem"/>
         <terms:description xml:lang="en">Problem that the algorithm solves.</terms:description>
+        <terms:description xml:lang="es">Problema que resuelve el algoritmo.</terms:description>
+        <rdfs:label xml:lang="es">resuelve</rdfs:label>
         <rdfs:label xml:lang="en">solves</rdfs:label>
     </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/dealWith -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLAlgorithms/dealWith">
+        <rdfs:domain rdf:resource="https://w3id.org/BIGOWLAlgorithms/Algorithm"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <terms:description xml:lang="es">Característica de un problema que el algoritmo puede tratar. Se compara con hasFeature, así que usa las mismas palabras.</terms:description>
+        <terms:description xml:lang="en">Characteristic of a problem that the algorithm can handle. It is compared with hasFeature, so use the same words.</terms:description>
+        <rdfs:label xml:lang="en">deals with</rdfs:label>
+        <rdfs:label xml:lang="es">puede tratar</rdfs:label>
+    </owl:DatatypeProperty>
     
 
 
@@ -135,8 +176,34 @@
 
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm"/>
+        <terms:description xml:lang="es">Entrena un clasificador con datos etiquetados.</terms:description>
         <terms:description xml:lang="en">Trains a classifier with labelled data.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de entrenamiento de clasificación</rdfs:label>
         <rdfs:label xml:lang="en">Classification Modeling Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm -->
+
+    <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm">
+        <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm"/>
+        <terms:description xml:lang="es">Agrupa datos parecidos sin usar etiquetas.</terms:description>
+        <terms:description xml:lang="en">Groups similar data without using labels.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de agrupamiento</rdfs:label>
+        <rdfs:label xml:lang="en">Clustering Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm -->
+
+    <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm"/>
+        <terms:description xml:lang="es">Calcula variables nuevas a partir de las originales, normalmente menos.</terms:description>
+        <terms:description xml:lang="en">Computes new variables from the original ones, usually fewer.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de extracción de características</rdfs:label>
+        <rdfs:label xml:lang="en">Feature Extraction Algorithm</rdfs:label>
     </owl:Class>
     
 
@@ -145,7 +212,9 @@
 
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm"/>
+        <terms:description xml:lang="es">Entrena, prueba o aplica un modelo de aprendizaje automático.</terms:description>
         <terms:description xml:lang="en">Trains, tests or applies a machine learning model.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de aprendizaje automático</rdfs:label>
         <rdfs:label xml:lang="en">Machine Learning Algorithm</rdfs:label>
     </owl:Class>
     
@@ -155,8 +224,46 @@
 
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm"/>
+        <terms:description xml:lang="es">Aprende un modelo a partir de los datos.</terms:description>
         <terms:description xml:lang="en">Learns a model from the data.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de modelado</rdfs:label>
         <rdfs:label xml:lang="en">Modeling Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NaiveBayesAlgorithm -->
+
+    <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NaiveBayesAlgorithm">
+        <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm"/>
+        <terms:description xml:lang="es">Entrena un clasificador que aplica el teorema de Bayes como si las variables fueran independientes.</terms:description>
+        <terms:description xml:lang="en">Trains a classifier that applies Bayes&apos; theorem as if the variables were independent.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo bayesiano ingenuo (naive Bayes)</rdfs:label>
+        <rdfs:label xml:lang="en">Naive Bayes Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm -->
+
+    <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm">
+        <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm"/>
+        <terms:description xml:lang="es">Entrena un modelo que estima un número.</terms:description>
+        <terms:description xml:lang="en">Trains a model that estimates a number.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de entrenamiento de regresión</rdfs:label>
+        <rdfs:label xml:lang="en">Regression Modeling Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/ARIMAAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ARIMAAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm"/>
+        <terms:description xml:lang="es">Entrena un modelo autorregresivo con medias móviles. Incluye variantes como SARIMA y SARIMAX.</terms:description>
+        <terms:description xml:lang="en">Trains an autoregressive model with moving averages. It includes variants such as SARIMA and SARIMAX.</terms:description>
+        <rdfs:label xml:lang="en">ARIMA Algorithm</rdfs:label>
+        <rdfs:label xml:lang="es">Algoritmo ARIMA</rdfs:label>
     </owl:Class>
     
 
@@ -164,8 +271,11 @@
     <!-- https://w3id.org/BIGOWLAlgorithms/Algorithm -->
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/Algorithm">
+        <owl:disjointWith rdf:resource="https://w3id.org/BIGOWLProblems/Problem"/>
         <terms:description xml:lang="en">Algorithm that solves a problem.</terms:description>
+        <terms:description xml:lang="es">Algoritmo que resuelve un problema.</terms:description>
         <rdfs:label xml:lang="en">Algorithm</rdfs:label>
+        <rdfs:label xml:lang="es">Algoritmo</rdfs:label>
     </owl:Class>
     
 
@@ -174,7 +284,9 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm"/>
+        <terms:description xml:lang="es">Predice la clase de datos nuevos con un clasificador entrenado.</terms:description>
         <terms:description xml:lang="en">Predicts the class of new data with a trained classifier.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de predicción de clasificación</rdfs:label>
         <rdfs:label xml:lang="en">Classification Predicting Algorithm</rdfs:label>
     </owl:Class>
     
@@ -185,7 +297,33 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm"/>
         <terms:description xml:lang="en">Measures how well a classifier works.</terms:description>
+        <terms:description xml:lang="es">Mide lo bien que funciona un clasificador.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de prueba de clasificación</rdfs:label>
         <rdfs:label xml:lang="en">Classification Testing Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/ClusteringPredictingAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ClusteringPredictingAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm"/>
+        <terms:description xml:lang="es">Asigna datos nuevos a los grupos de un modelo de agrupamiento entrenado.</terms:description>
+        <terms:description xml:lang="en">Assigns new data to the groups of a trained clustering model.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de predicción de agrupamiento</rdfs:label>
+        <rdfs:label xml:lang="en">Clustering Predicting Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/ClusteringTestingAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ClusteringTestingAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm"/>
+        <terms:description xml:lang="en">Measures the quality of the groups of a clustering model.</terms:description>
+        <terms:description xml:lang="es">Mide la calidad de los grupos de un modelo de agrupamiento.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de prueba de agrupamiento</rdfs:label>
+        <rdfs:label xml:lang="en">Clustering Testing Algorithm</rdfs:label>
     </owl:Class>
     
 
@@ -194,8 +332,10 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTM">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm"/>
+        <terms:description xml:lang="es">Entrena una red que combina capas convolucionales y LSTM.</terms:description>
         <terms:description xml:lang="en">Trains a network that combines convolutional and LSTM layers.</terms:description>
-        <rdfs:label xml:lang="en">Conv Net LSTM</rdfs:label>
+        <rdfs:label xml:lang="en">Convolutional LSTM Network Training (ConvNetLSTM)</rdfs:label>
+        <rdfs:label xml:lang="es">Entrenamiento de red convolucional LSTM (ConvNetLSTM)</rdfs:label>
     </owl:Class>
     
 
@@ -204,8 +344,10 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMPredict">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm"/>
+        <terms:description xml:lang="es">Predice con una red que combina capas convolucionales y LSTM.</terms:description>
         <terms:description xml:lang="en">Predicts with a network that combines convolutional and LSTM layers.</terms:description>
-        <rdfs:label xml:lang="en">Conv Net LSTM Predict</rdfs:label>
+        <rdfs:label xml:lang="en">Convolutional LSTM Network Prediction (ConvNetLSTM)</rdfs:label>
+        <rdfs:label xml:lang="es">Predicción con red convolucional LSTM (ConvNetLSTM)</rdfs:label>
     </owl:Class>
     
 
@@ -214,8 +356,10 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ConvNetLSTMTesting">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"/>
+        <terms:description xml:lang="es">Prueba una red que combina capas convolucionales y LSTM.</terms:description>
         <terms:description xml:lang="en">Tests a network that combines convolutional and LSTM layers.</terms:description>
-        <rdfs:label xml:lang="en">Conv Net LSTM Testing</rdfs:label>
+        <rdfs:label xml:lang="en">Convolutional LSTM Network Testing (ConvNetLSTM)</rdfs:label>
+        <rdfs:label xml:lang="es">Prueba de red convolucional LSTM (ConvNetLSTM)</rdfs:label>
     </owl:Class>
     
 
@@ -224,8 +368,10 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DTC">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm"/>
+        <terms:description xml:lang="es">Entrena un clasificador de árbol de decisión.</terms:description>
         <terms:description xml:lang="en">Trains a decision tree classifier.</terms:description>
-        <rdfs:label xml:lang="en">DTC</rdfs:label>
+        <rdfs:label xml:lang="en">Decision Tree Training (DTC)</rdfs:label>
+        <rdfs:label xml:lang="es">Entrenamiento de árbol de decisión (DTC)</rdfs:label>
     </owl:Class>
     
 
@@ -234,8 +380,10 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DTCPredict">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm"/>
+        <terms:description xml:lang="es">Predice con un clasificador de árbol de decisión.</terms:description>
         <terms:description xml:lang="en">Predicts with a decision tree classifier.</terms:description>
-        <rdfs:label xml:lang="en">DTC Predict</rdfs:label>
+        <rdfs:label xml:lang="en">Decision Tree Prediction (DTC)</rdfs:label>
+        <rdfs:label xml:lang="es">Predicción con árbol de decisión (DTC)</rdfs:label>
     </owl:Class>
     
 
@@ -244,8 +392,10 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DTCTesting">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"/>
+        <terms:description xml:lang="es">Prueba un clasificador de árbol de decisión.</terms:description>
         <terms:description xml:lang="en">Tests a decision tree classifier.</terms:description>
-        <rdfs:label xml:lang="en">DTC Testing</rdfs:label>
+        <rdfs:label xml:lang="en">Decision Tree Testing (DTC)</rdfs:label>
+        <rdfs:label xml:lang="es">Prueba de árbol de decisión (DTC)</rdfs:label>
     </owl:Class>
     
 
@@ -254,7 +404,9 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/Algorithm"/>
+        <terms:description xml:lang="es">Analiza datos.</terms:description>
         <terms:description xml:lang="en">Analyses data.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de análisis de datos</rdfs:label>
         <rdfs:label xml:lang="en">Data Analysing Algorithm</rdfs:label>
     </owl:Class>
     
@@ -265,6 +417,8 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DataCollectionAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/Algorithm"/>
         <terms:description xml:lang="en">Obtains the data that the workflow uses.</terms:description>
+        <terms:description xml:lang="es">Obtiene los datos que usa el flujo de trabajo.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de recogida de datos</rdfs:label>
         <rdfs:label xml:lang="en">Data Collection Algorithm</rdfs:label>
     </owl:Class>
     
@@ -274,7 +428,9 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DataFlowAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/Algorithm"/>
+        <terms:description xml:lang="es">Controla cómo se mueven los datos por el flujo de trabajo.</terms:description>
         <terms:description xml:lang="en">Controls how the data move through the workflow.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de flujo de datos</rdfs:label>
         <rdfs:label xml:lang="en">Data Flow Algorithm</rdfs:label>
     </owl:Class>
     
@@ -285,6 +441,8 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/Algorithm"/>
         <terms:description xml:lang="en">Cleans, transforms or combines data.</terms:description>
+        <terms:description xml:lang="es">Limpia, transforma o combina datos.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de procesamiento de datos</rdfs:label>
         <rdfs:label xml:lang="en">Data Processing Algorithm</rdfs:label>
     </owl:Class>
     
@@ -294,8 +452,154 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/DataSinkAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/Algorithm"/>
+        <terms:description xml:lang="es">Guarda o muestra los resultados.</terms:description>
         <terms:description xml:lang="en">Stores or displays the results.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de salida de datos</rdfs:label>
         <rdfs:label xml:lang="en">Data Sink Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/EvolutionStrategyAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/EvolutionStrategyAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm"/>
+        <terms:description xml:lang="es">Algoritmo evolutivo basado sobre todo en la mutación, cuyo tamaño suele adaptarse durante la búsqueda.</terms:description>
+        <terms:description xml:lang="en">Evolutionary algorithm based mainly on mutation, whose size usually adapts during the search.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de estrategia evolutiva</rdfs:label>
+        <rdfs:label xml:lang="en">Evolution Strategy Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm"/>
+        <terms:description xml:lang="en">Improves a population of solutions with variation and selection, inspired by natural evolution.</terms:description>
+        <terms:description xml:lang="es">Mejora una población de soluciones mediante variación y selección, inspirado en la evolución natural.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo evolutivo</rdfs:label>
+        <rdfs:label xml:lang="en">Evolutionary Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/ExactAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ExactAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm"/>
+        <terms:description xml:lang="es">Garantiza la solución óptima, aunque puede tardar demasiado en problemas grandes.</terms:description>
+        <terms:description xml:lang="en">Guarantees the optimal solution, although it can take too long on large problems.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo exacto</rdfs:label>
+        <rdfs:label xml:lang="en">Exact Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm">
+        <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm"/>
+        <terms:description xml:lang="es">Entrena un modelo que estima los valores futuros de una serie temporal.</terms:description>
+        <terms:description xml:lang="en">Trains a model that estimates the future values of a time series.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de entrenamiento de series temporales</rdfs:label>
+        <rdfs:label xml:lang="en">Forecasting Modeling Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/ForecastingPredictingAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ForecastingPredictingAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm"/>
+        <terms:description xml:lang="es">Estima los valores futuros de una serie temporal con un modelo entrenado.</terms:description>
+        <terms:description xml:lang="en">Estimates the future values of a time series with a trained model.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de predicción de series temporales</rdfs:label>
+        <rdfs:label xml:lang="en">Forecasting Predicting Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/ForecastingTestingAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/ForecastingTestingAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm"/>
+        <terms:description xml:lang="en">Measures the error of a forecasting model.</terms:description>
+        <terms:description xml:lang="es">Mide el error de un modelo de series temporales.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de prueba de series temporales</rdfs:label>
+        <rdfs:label xml:lang="en">Forecasting Testing Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/GaussianMixtureAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/GaussianMixtureAlgorithm">
+        <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm"/>
+        <terms:description xml:lang="es">Agrupa los datos como una mezcla de distribuciones normales, con una probabilidad para cada grupo.</terms:description>
+        <terms:description xml:lang="en">Groups the data as a mixture of normal distributions, with a probability for each group.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de mezcla de gaussianas</rdfs:label>
+        <rdfs:label xml:lang="en">Gaussian Mixture Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/GeneticAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/GeneticAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm"/>
+        <terms:description xml:lang="es">Algoritmo evolutivo que combina parejas de soluciones y muta el resultado, como NSGA-II.</terms:description>
+        <terms:description xml:lang="en">Evolutionary algorithm that combines pairs of solutions and mutates the result, such as NSGA-II.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo genético</rdfs:label>
+        <rdfs:label xml:lang="en">Genetic Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/HeuristicAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/HeuristicAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm"/>
+        <terms:description xml:lang="es">Encuentra rápido una buena solución con reglas hechas para un problema concreto, sin garantizar la óptima.</terms:description>
+        <terms:description xml:lang="en">Finds a good solution quickly with rules made for one specific problem, without guaranteeing the optimal one.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo heurístico</rdfs:label>
+        <rdfs:label xml:lang="en">Heuristic Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/HierarchicalClusteringAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/HierarchicalClusteringAlgorithm">
+        <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm"/>
+        <terms:description xml:lang="en">Builds groups inside other groups, which are usually drawn as a dendrogram.</terms:description>
+        <terms:description xml:lang="es">Construye grupos dentro de otros grupos, que se suelen dibujar como un dendrograma.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de agrupamiento jerárquico</rdfs:label>
+        <rdfs:label xml:lang="en">Hierarchical Clustering Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/InterpolationAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/InterpolationAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm"/>
+        <terms:description xml:lang="es">Estima los valores que faltan entre otros conocidos, en el espacio o en el tiempo, como el kriging o la interpolación lineal.</terms:description>
+        <terms:description xml:lang="en">Estimates the missing values between known ones, in space or in time, such as kriging or linear interpolation.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de interpolación</rdfs:label>
+        <rdfs:label xml:lang="en">Interpolation Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/KMeansAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/KMeansAlgorithm">
+        <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm"/>
+        <terms:description xml:lang="es">Divide los datos en k grupos, cada uno alrededor de su media.</terms:description>
+        <terms:description xml:lang="en">Divides the data into k groups, each one around its mean.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo k-medias (k-means)</rdfs:label>
+        <rdfs:label xml:lang="en">K-Means Algorithm</rdfs:label>
     </owl:Class>
     
 
@@ -304,8 +608,10 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/KNN">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm"/>
+        <terms:description xml:lang="es">Entrena un clasificador de k vecinos más cercanos.</terms:description>
         <terms:description xml:lang="en">Trains a k-nearest neighbours classifier.</terms:description>
-        <rdfs:label xml:lang="en">KNN</rdfs:label>
+        <rdfs:label xml:lang="es">Entrenamiento de k vecinos más cercanos (KNN)</rdfs:label>
+        <rdfs:label xml:lang="en">K-Nearest Neighbors Training (KNN)</rdfs:label>
     </owl:Class>
     
 
@@ -314,8 +620,10 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/KNNPredict">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm"/>
+        <terms:description xml:lang="es">Predice con un clasificador de k vecinos más cercanos.</terms:description>
         <terms:description xml:lang="en">Predicts with a k-nearest neighbours classifier.</terms:description>
-        <rdfs:label xml:lang="en">KNN Predict</rdfs:label>
+        <rdfs:label xml:lang="en">K-Nearest Neighbors Prediction (KNN)</rdfs:label>
+        <rdfs:label xml:lang="es">Predicción con k vecinos más cercanos (KNN)</rdfs:label>
     </owl:Class>
     
 
@@ -324,8 +632,82 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/KNNTesting">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"/>
+        <terms:description xml:lang="es">Prueba un clasificador de k vecinos más cercanos.</terms:description>
         <terms:description xml:lang="en">Tests a k-nearest neighbours classifier.</terms:description>
-        <rdfs:label xml:lang="en">KNN Testing</rdfs:label>
+        <rdfs:label xml:lang="en">K-Nearest Neighbors Testing (KNN)</rdfs:label>
+        <rdfs:label xml:lang="es">Prueba de k vecinos más cercanos (KNN)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/LSTMForecastingAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/LSTMForecastingAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm"/>
+        <terms:description xml:lang="es">Entrena una red neuronal LSTM que estima los valores futuros de una serie temporal.</terms:description>
+        <terms:description xml:lang="en">Trains an LSTM neural network that estimates the future values of a time series.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de series temporales con LSTM</rdfs:label>
+        <rdfs:label xml:lang="en">LSTM Forecasting Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/LinearRegressionAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/LinearRegressionAlgorithm">
+        <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm"/>
+        <terms:description xml:lang="es">Entrena un modelo que suma las variables con un peso para cada una. Incluye variantes como Lasso y Ridge.</terms:description>
+        <terms:description xml:lang="en">Trains a model that adds up the variables with a weight for each one. It includes variants such as Lasso and Ridge.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de regresión lineal</rdfs:label>
+        <rdfs:label xml:lang="en">Linear Regression Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/LogisticRegressionAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/LogisticRegressionAlgorithm">
+        <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm"/>
+        <terms:description xml:lang="es">Entrena un clasificador que estima la probabilidad de cada clase con una función logística.</terms:description>
+        <terms:description xml:lang="en">Trains a classifier that estimates the probability of each class with a logistic function.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de regresión logística</rdfs:label>
+        <rdfs:label xml:lang="en">Logistic Regression Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm"/>
+        <terms:description xml:lang="es">Estrategia de búsqueda general que se puede adaptar a muchos problemas, sin garantizar la solución óptima.</terms:description>
+        <terms:description xml:lang="en">General search strategy that can be adapted to many problems, without guaranteeing the optimal solution.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo metaheurístico</rdfs:label>
+        <rdfs:label xml:lang="en">Metaheuristic Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm"/>
+        <terms:description xml:lang="es">Busca la mejor solución de un problema de optimización.</terms:description>
+        <terms:description xml:lang="en">Searches for the best solution of an optimization problem.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de optimización</rdfs:label>
+        <rdfs:label xml:lang="en">Optimization Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm"/>
+        <terms:description xml:lang="en">Metaheuristic that improves a set of solutions at the same time.</terms:description>
+        <terms:description xml:lang="es">Metaheurística que mejora un conjunto de soluciones a la vez.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo basado en población</rdfs:label>
+        <rdfs:label xml:lang="en">Population-Based Algorithm</rdfs:label>
     </owl:Class>
     
 
@@ -334,8 +716,22 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm"/>
+        <terms:description xml:lang="es">Predice con un modelo entrenado.</terms:description>
         <terms:description xml:lang="en">Predicts with a trained model.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de predicción</rdfs:label>
         <rdfs:label xml:lang="en">Predicting Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/PrincipalComponentAnalysisAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/PrincipalComponentAnalysisAlgorithm">
+        <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm"/>
+        <terms:description xml:lang="en">Replaces the variables with a few combinations of them that keep most of the variance (PCA).</terms:description>
+        <terms:description xml:lang="es">Sustituye las variables por unas pocas combinaciones de ellas que conservan la mayor parte de la varianza.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de análisis de componentes principales (PCA)</rdfs:label>
+        <rdfs:label xml:lang="en">Principal Component Analysis Algorithm</rdfs:label>
     </owl:Class>
     
 
@@ -344,8 +740,10 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/RF">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm"/>
+        <terms:description xml:lang="es">Entrena un clasificador de bosque aleatorio.</terms:description>
         <terms:description xml:lang="en">Trains a random forest classifier.</terms:description>
-        <rdfs:label xml:lang="en">RF</rdfs:label>
+        <rdfs:label xml:lang="es">Entrenamiento de bosque aleatorio (RF)</rdfs:label>
+        <rdfs:label xml:lang="en">Random Forest Training (RF)</rdfs:label>
     </owl:Class>
     
 
@@ -354,8 +752,10 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/RFPredict">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm"/>
+        <terms:description xml:lang="es">Predice con un clasificador de bosque aleatorio.</terms:description>
         <terms:description xml:lang="en">Predicts with a random forest classifier.</terms:description>
-        <rdfs:label xml:lang="en">RF Predict</rdfs:label>
+        <rdfs:label xml:lang="es">Predicción con bosque aleatorio (RF)</rdfs:label>
+        <rdfs:label xml:lang="en">Random Forest Prediction (RF)</rdfs:label>
     </owl:Class>
     
 
@@ -364,8 +764,46 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/RFTesting">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"/>
+        <terms:description xml:lang="es">Prueba un clasificador de bosque aleatorio.</terms:description>
         <terms:description xml:lang="en">Tests a random forest classifier.</terms:description>
-        <rdfs:label xml:lang="en">RF Testing</rdfs:label>
+        <rdfs:label xml:lang="es">Prueba de bosque aleatorio (RF)</rdfs:label>
+        <rdfs:label xml:lang="en">Random Forest Testing (RF)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/RandomForestRegressionAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/RandomForestRegressionAlgorithm">
+        <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm"/>
+        <terms:description xml:lang="es">Entrena un bosque aleatorio que estima un número. Para clasificar, usa RF.</terms:description>
+        <terms:description xml:lang="en">Trains a random forest that estimates a number. For classification, use RF.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de regresión con bosque aleatorio</rdfs:label>
+        <rdfs:label xml:lang="en">Random Forest Regression Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/RegressionPredictingAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/RegressionPredictingAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm"/>
+        <terms:description xml:lang="es">Estima un número para datos nuevos con un modelo de regresión entrenado.</terms:description>
+        <terms:description xml:lang="en">Estimates a number for new data with a trained regression model.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de predicción de regresión</rdfs:label>
+        <rdfs:label xml:lang="en">Regression Predicting Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/RegressionTestingAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/RegressionTestingAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm"/>
+        <terms:description xml:lang="en">Measures the error of a regression model.</terms:description>
+        <terms:description xml:lang="es">Mide el error de un modelo de regresión.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de prueba de regresión</rdfs:label>
+        <rdfs:label xml:lang="en">Regression Testing Algorithm</rdfs:label>
     </owl:Class>
     
 
@@ -374,8 +812,10 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/SVM">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm"/>
+        <terms:description xml:lang="es">Entrena un clasificador de máquina de vectores de soporte.</terms:description>
         <terms:description xml:lang="en">Trains a support vector machine classifier.</terms:description>
-        <rdfs:label xml:lang="en">SVM</rdfs:label>
+        <rdfs:label xml:lang="es">Entrenamiento de máquina de vectores de soporte (SVM)</rdfs:label>
+        <rdfs:label xml:lang="en">Support Vector Machine Training (SVM)</rdfs:label>
     </owl:Class>
     
 
@@ -384,8 +824,10 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/SVMPredict">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationPredictingAlgorithm"/>
+        <terms:description xml:lang="es">Predice con un clasificador de máquina de vectores de soporte.</terms:description>
         <terms:description xml:lang="en">Predicts with a support vector machine classifier.</terms:description>
-        <rdfs:label xml:lang="en">SVM Predict</rdfs:label>
+        <rdfs:label xml:lang="es">Predicción con máquina de vectores de soporte (SVM)</rdfs:label>
+        <rdfs:label xml:lang="en">Support Vector Machine Prediction (SVM)</rdfs:label>
     </owl:Class>
     
 
@@ -394,8 +836,22 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/SVMTesting">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"/>
+        <terms:description xml:lang="es">Prueba un clasificador de máquina de vectores de soporte.</terms:description>
         <terms:description xml:lang="en">Tests a support vector machine classifier.</terms:description>
-        <rdfs:label xml:lang="en">SVM Testing</rdfs:label>
+        <rdfs:label xml:lang="es">Prueba de máquina de vectores de soporte (SVM)</rdfs:label>
+        <rdfs:label xml:lang="en">Support Vector Machine Testing (SVM)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/SwarmIntelligenceAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/SwarmIntelligenceAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm"/>
+        <terms:description xml:lang="es">Usa agentes sencillos que comparten información, como el enjambre de partículas o la colonia de hormigas.</terms:description>
+        <terms:description xml:lang="en">Uses simple agents that share information, such as particle swarm or ant colony optimization.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de inteligencia de enjambre</rdfs:label>
+        <rdfs:label xml:lang="en">Swarm Intelligence Algorithm</rdfs:label>
     </owl:Class>
     
 
@@ -404,8 +860,22 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm"/>
+        <terms:description xml:lang="es">Prueba un modelo entrenado.</terms:description>
         <terms:description xml:lang="en">Tests a trained model.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de prueba</rdfs:label>
         <rdfs:label xml:lang="en">Testing Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLAlgorithms/TrajectoryAlgorithm -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/TrajectoryAlgorithm">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm"/>
+        <terms:description xml:lang="en">Metaheuristic that improves a single solution step by step, such as simulated annealing or tabu search.</terms:description>
+        <terms:description xml:lang="es">Metaheurística que mejora una sola solución paso a paso, como el recocido simulado o la búsqueda tabú.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de trayectoria</rdfs:label>
+        <rdfs:label xml:lang="en">Trajectory Algorithm</rdfs:label>
     </owl:Class>
     
 
@@ -415,7 +885,20 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLAlgorithms/WebServiceAlgorithm">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm"/>
         <terms:description xml:lang="en">Runs in a remote service that is called through its API.</terms:description>
+        <terms:description xml:lang="es">Se ejecuta en un servicio remoto al que se llama mediante su API.</terms:description>
+        <rdfs:label xml:lang="es">Algoritmo de servicio web</rdfs:label>
         <rdfs:label xml:lang="en">Web Service Algorithm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/DataType -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/DataType">
+        <terms:description xml:lang="es">Tipo de los datos que se usan o se producen. Es primitivo o estructurado.</terms:description>
+        <terms:description xml:lang="en">Type of the data that is used or produced. It is either primitive or structured.</terms:description>
+        <rdfs:label xml:lang="en">Data Type</rdfs:label>
+        <rdfs:label xml:lang="es">Tipo de dato</rdfs:label>
     </owl:Class>
     
 
@@ -424,7 +907,9 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLProblems/Problem">
         <terms:description xml:lang="en">Problem that an algorithm solves.</terms:description>
+        <terms:description xml:lang="es">Problema que resuelve un algoritmo.</terms:description>
         <rdfs:label xml:lang="en">Problem</rdfs:label>
+        <rdfs:label xml:lang="es">Problema</rdfs:label>
     </owl:Class>
 </rdf:RDF>
 

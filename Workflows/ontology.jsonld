@@ -218,12 +218,20 @@
       {
         "@language": "en",
         "@value": "Person, organisation or software that launches a workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Persona, organización o programa que lanza un flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Agent"
+      },
+      {
+        "@language": "es",
+        "@value": "Agente"
       }
     ]
   },
@@ -248,12 +256,20 @@
       {
         "@language": "en",
         "@value": "Setting that changes how a component runs. Each task can give it a value."
+      },
+      {
+        "@language": "es",
+        "@value": "Ajuste que cambia la forma en que se ejecuta un componente. Cada tarea puede darle un valor."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Parameter"
+      },
+      {
+        "@language": "es",
+        "@value": "Parámetro"
       }
     ]
   },
@@ -266,12 +282,20 @@
       {
         "@language": "en",
         "@value": "Data analysis job made of connected tasks. It guides their correct orchestration."
+      },
+      {
+        "@language": "es",
+        "@value": "Trabajo de análisis de datos formado por tareas conectadas. Guía su orquestación correcta."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Workflow"
+      },
+      {
+        "@language": "es",
+        "@value": "Flujo de trabajo"
       }
     ]
   },
@@ -284,12 +308,20 @@
       {
         "@language": "en",
         "@value": "General design that one or more workflows follow."
+      },
+      {
+        "@language": "es",
+        "@value": "Diseño general que siguen uno o varios flujos de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Workflow Template"
+      },
+      {
+        "@language": "es",
+        "@value": "Plantilla de flujo de trabajo"
       }
     ]
   },
@@ -302,12 +334,20 @@
       {
         "@language": "en",
         "@value": "Algorithm that solves a problem."
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo que resuelve un problema."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo"
       }
     ]
   },
@@ -320,12 +360,20 @@
       {
         "@language": "en",
         "@value": "Annotates the data flowing through the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Describe los datos que circulan por el flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data"
+      },
+      {
+        "@language": "es",
+        "@value": "Datos"
       }
     ]
   },
@@ -338,12 +386,20 @@
       {
         "@language": "en",
         "@value": "Type of the data that is used or produced. It is either primitive or structured."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de los datos que se usan o se producen. Es primitivo o estructurado."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Type"
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de dato"
       }
     ]
   },
@@ -376,7 +432,7 @@
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-23T23:00:00"
+        "@value": "2026-12-26T12:00:00"
       }
     ],
     "http://purl.org/dc/terms/publisher": [
@@ -419,12 +475,12 @@
     ],
     "http://www.w3.org/2002/07/owl#versionIRI": [
       {
-        "@id": "https://w3id.org/BIGOWLWorkflows"
+        "@id": "https://w3id.org/BIGOWLWorkflows/1.3.0"
       }
     ],
     "http://www.w3.org/2002/07/owl#versionInfo": [
       {
-        "@value": "1.2.0"
+        "@value": "1.3.0"
       }
     ]
   },
@@ -437,6 +493,10 @@
       {
         "@language": "en",
         "@value": "Means by which a task delivers its output."
+      },
+      {
+        "@language": "es",
+        "@value": "Medio por el que una tarea entrega su salida."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#comment": [
@@ -449,6 +509,10 @@
       {
         "@language": "en",
         "@value": "Channel"
+      },
+      {
+        "@language": "es",
+        "@value": "Canal"
       }
     ]
   },
@@ -461,12 +525,20 @@
       {
         "@language": "en",
         "@value": "Represents each processing step in the analytic workflow; it encapsulates a concrete functionality with its parameters and I/O"
+      },
+      {
+        "@language": "es",
+        "@value": "Cada paso de procesamiento del flujo de trabajo. Encapsula una función concreta con sus parámetros, entradas y salidas."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Component"
+      },
+      {
+        "@language": "es",
+        "@value": "Componente"
       }
     ]
   },
@@ -479,12 +551,20 @@
       {
         "@language": "en",
         "@value": "Link from an output port of a task to an input port of another task."
+      },
+      {
+        "@language": "es",
+        "@value": "Enlace entre un puerto de salida de una tarea y un puerto de entrada de otra."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Connection"
+      },
+      {
+        "@language": "es",
+        "@value": "Conexión"
       }
     ]
   },
@@ -497,12 +577,20 @@
       {
         "@language": "en",
         "@value": "Performs the main algorithmic function of the data analysis."
+      },
+      {
+        "@language": "es",
+        "@value": "Realiza la función algorítmica principal del análisis de datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Analysing"
+      },
+      {
+        "@language": "es",
+        "@value": "Análisis de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -520,12 +608,20 @@
       {
         "@language": "en",
         "@value": "Connects to data sources and gathers the data required for analysis."
+      },
+      {
+        "@language": "es",
+        "@value": "Se conecta a las fuentes y reúne los datos necesarios para el análisis."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Collection"
+      },
+      {
+        "@language": "es",
+        "@value": "Recogida de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -543,12 +639,20 @@
       {
         "@language": "en",
         "@value": "Controls how the data move through the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Controla cómo se mueven los datos por el flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Flow"
+      },
+      {
+        "@language": "es",
+        "@value": "Flujo de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -566,12 +670,20 @@
       {
         "@language": "en",
         "@value": "Loads data from an external source into the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Carga en el flujo de trabajo datos de una fuente externa."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Ingestion"
+      },
+      {
+        "@language": "es",
+        "@value": "Ingesta de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -589,12 +701,20 @@
       {
         "@language": "en",
         "@value": "Extracts patterns from the data."
+      },
+      {
+        "@language": "es",
+        "@value": "Extrae patrones de los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Mining"
+      },
+      {
+        "@language": "es",
+        "@value": "Minería de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -612,12 +732,20 @@
       {
         "@language": "en",
         "@value": "Cleans, curates, fuses, and consolidates data prior to the analytic stage."
+      },
+      {
+        "@language": "es",
+        "@value": "Limpia, depura, fusiona y consolida los datos antes del análisis."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Processing"
+      },
+      {
+        "@language": "es",
+        "@value": "Procesamiento de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -635,12 +763,20 @@
       {
         "@language": "en",
         "@value": "Final step in the data flow; stores and/or visualizes analysis results."
+      },
+      {
+        "@language": "es",
+        "@value": "Paso final del flujo de datos: guarda o muestra los resultados del análisis."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Sink"
+      },
+      {
+        "@language": "es",
+        "@value": "Salida de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -658,12 +794,20 @@
       {
         "@language": "en",
         "@value": "Changes the structure or the format of the data."
+      },
+      {
+        "@language": "es",
+        "@value": "Cambia la estructura o el formato de los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Transform"
+      },
+      {
+        "@language": "es",
+        "@value": "Transformación de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -681,12 +825,20 @@
       {
         "@language": "en",
         "@value": "Software that implements a component."
+      },
+      {
+        "@language": "es",
+        "@value": "Programa que implementa un componente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Implementation"
+      },
+      {
+        "@language": "es",
+        "@value": "Implementación"
       }
     ]
   },
@@ -699,12 +851,20 @@
       {
         "@language": "en",
         "@value": "Input of a component."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrada de un componente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Input port"
+      },
+      {
+        "@language": "es",
+        "@value": "Puerto de entrada"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -727,12 +887,51 @@
       {
         "@language": "en",
         "@value": "Trains, tests or applies a machine learning model."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena, prueba o aplica un modelo de aprendizaje automático."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Machine Learning"
+      },
+      {
+        "@language": "es",
+        "@value": "Aprendizaje automático"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/DataAnalysing"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/Optimization",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Searches for the best solution of an optimization problem."
+      },
+      {
+        "@language": "es",
+        "@value": "Busca la mejor solución de un problema de optimización."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Optimization"
+      },
+      {
+        "@language": "es",
+        "@value": "Optimización"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -750,12 +949,20 @@
       {
         "@language": "en",
         "@value": "Output of a component."
+      },
+      {
+        "@language": "es",
+        "@value": "Salida de un componente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Output port"
+      },
+      {
+        "@language": "es",
+        "@value": "Puerto de salida"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -773,12 +980,20 @@
       {
         "@language": "en",
         "@value": "Named input or output of a component."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrada o salida de un componente, con su nombre."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Port"
+      },
+      {
+        "@language": "es",
+        "@value": "Puerto"
       }
     ]
   },
@@ -791,12 +1006,20 @@
       {
         "@language": "en",
         "@value": "Removes outliers from a dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Elimina los valores atípicos de un conjunto de datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Remove Outlier"
+      },
+      {
+        "@language": "es",
+        "@value": "Eliminación de valores atípicos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -814,12 +1037,20 @@
       {
         "@language": "en",
         "@value": "Splits a dataset into parts."
+      },
+      {
+        "@language": "es",
+        "@value": "Divide un conjunto de datos en partes."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Split"
+      },
+      {
+        "@language": "es",
+        "@value": "División"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -837,12 +1068,20 @@
       {
         "@language": "en",
         "@value": "Splits a dataset into parts after shuffling it."
+      },
+      {
+        "@language": "es",
+        "@value": "Divide un conjunto de datos en partes después de mezclarlo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Split Shuffle"
+      },
+      {
+        "@language": "es",
+        "@value": "División con mezcla"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -860,12 +1099,51 @@
       {
         "@language": "en",
         "@value": "Executable instance of a Component within a workflow; includes execution order and compatibility between connected tasks."
+      },
+      {
+        "@language": "es",
+        "@value": "Instancia ejecutable de un componente dentro de un flujo de trabajo. Incluye el orden de ejecución y la compatibilidad entre tareas conectadas."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Task"
+      },
+      {
+        "@language": "es",
+        "@value": "Tarea"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLWorkflows/Visualization",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Shows the results as a chart, a map or another image."
+      },
+      {
+        "@language": "es",
+        "@value": "Muestra los resultados como un gráfico, un mapa u otra imagen."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Visualization"
+      },
+      {
+        "@language": "es",
+        "@value": "Visualización"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLWorkflows/DataSink"
       }
     ]
   },
@@ -878,12 +1156,20 @@
       {
         "@language": "en",
         "@value": "Calls a remote service through its API."
+      },
+      {
+        "@language": "es",
+        "@value": "Llama a un servicio remoto mediante su API."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Web Service"
+      },
+      {
+        "@language": "es",
+        "@value": "Servicio web"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -901,6 +1187,10 @@
       {
         "@language": "en",
         "@value": "Value that the parameter admits. When there is at least one, no other value is valid."
+      },
+      {
+        "@language": "es",
+        "@value": "Valor que admite el parámetro. Si hay al menos uno, ningún otro valor es válido."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -912,6 +1202,10 @@
       {
         "@language": "en",
         "@value": "allowed value"
+      },
+      {
+        "@language": "es",
+        "@value": "valor permitido"
       }
     ]
   },
@@ -924,6 +1218,10 @@
       {
         "@language": "en",
         "@value": "Actual data that travels through the connection. It is known once the origin task has finished, or before running when the file already exists."
+      },
+      {
+        "@language": "es",
+        "@value": "Datos reales que pasan por la conexión. Se conocen cuando termina la tarea de origen, o antes de ejecutar si el fichero ya existe."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -935,6 +1233,10 @@
       {
         "@language": "en",
         "@value": "carries data"
+      },
+      {
+        "@language": "es",
+        "@value": "transporta datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -952,6 +1254,10 @@
       {
         "@language": "en",
         "@value": "Name of the class that contains the implementation."
+      },
+      {
+        "@language": "es",
+        "@value": "Nombre de la clase que contiene la implementación."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -963,6 +1269,10 @@
       {
         "@language": "en",
         "@value": "class name"
+      },
+      {
+        "@language": "es",
+        "@value": "nombre de la clase"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -980,6 +1290,10 @@
       {
         "@language": "en",
         "@value": "Name of the class of the data that the channel carries in serialised form."
+      },
+      {
+        "@language": "es",
+        "@value": "Nombre de la clase de los datos que el canal transporta serializados."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -991,6 +1305,10 @@
       {
         "@language": "en",
         "@value": "class name serialized"
+      },
+      {
+        "@language": "es",
+        "@value": "nombre de la clase serializada"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1008,6 +1326,10 @@
       {
         "@language": "en",
         "@value": "The output of the first task feeds the second one. Use Connection when the port matters."
+      },
+      {
+        "@language": "es",
+        "@value": "La salida de la primera tarea alimenta a la segunda. Usa Connection cuando importe el puerto."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1019,6 +1341,10 @@
       {
         "@language": "en",
         "@value": "connected to"
+      },
+      {
+        "@language": "es",
+        "@value": "conectada con"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1036,6 +1362,10 @@
       {
         "@language": "en",
         "@value": "Template that the workflow follows."
+      },
+      {
+        "@language": "es",
+        "@value": "Plantilla que sigue el flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1047,6 +1377,10 @@
       {
         "@language": "en",
         "@value": "corresponds to template"
+      },
+      {
+        "@language": "es",
+        "@value": "corresponde a la plantilla"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1064,6 +1398,10 @@
       {
         "@language": "en",
         "@value": "Time at which the task ended."
+      },
+      {
+        "@language": "es",
+        "@value": "Momento en que terminó la tarea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1075,6 +1413,10 @@
       {
         "@language": "en",
         "@value": "ended at"
+      },
+      {
+        "@language": "es",
+        "@value": "terminó en"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1098,6 +1440,10 @@
       {
         "@language": "en",
         "@value": "Output port that produces the data."
+      },
+      {
+        "@language": "es",
+        "@value": "Puerto de salida que produce los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1109,6 +1455,10 @@
       {
         "@language": "en",
         "@value": "from port"
+      },
+      {
+        "@language": "es",
+        "@value": "puerto de origen"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1127,6 +1477,10 @@
       {
         "@language": "en",
         "@value": "Task that produces the data."
+      },
+      {
+        "@language": "es",
+        "@value": "Tarea que produce los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1138,6 +1492,10 @@
       {
         "@language": "en",
         "@value": "from task"
+      },
+      {
+        "@language": "es",
+        "@value": "tarea de origen"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1155,6 +1513,10 @@
       {
         "@language": "en",
         "@value": "Algorithm that the component runs."
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo que ejecuta el componente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1166,6 +1528,10 @@
       {
         "@language": "en",
         "@value": "has algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene algoritmo"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1183,6 +1549,10 @@
       {
         "@language": "en",
         "@value": "Channel through which the task delivers its output."
+      },
+      {
+        "@language": "es",
+        "@value": "Canal por el que la tarea entrega su salida."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1194,6 +1564,10 @@
       {
         "@language": "en",
         "@value": "has channel output"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene canal de salida"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1211,6 +1585,10 @@
       {
         "@language": "en",
         "@value": "Component that the task runs."
+      },
+      {
+        "@language": "es",
+        "@value": "Componente que ejecuta la tarea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1222,6 +1600,10 @@
       {
         "@language": "en",
         "@value": "has component"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene componente"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1239,6 +1621,10 @@
       {
         "@language": "en",
         "@value": "Connection that belongs to the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Conexión que pertenece al flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1250,6 +1636,10 @@
       {
         "@language": "en",
         "@value": "has connection"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene conexión"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1267,6 +1657,10 @@
       {
         "@language": "en",
         "@value": "Type of the values that the parameter takes."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de los valores que toma el parámetro."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1278,6 +1672,10 @@
       {
         "@language": "en",
         "@value": "has data type"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene tipo de dato"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1295,6 +1693,10 @@
       {
         "@language": "en",
         "@value": "Value given to the parameter in this task. It takes precedence over the default value."
+      },
+      {
+        "@language": "es",
+        "@value": "Valor que se da al parámetro en esta tarea. Tiene prioridad sobre el valor por defecto."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1306,6 +1708,10 @@
       {
         "@language": "en",
         "@value": "has data value"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene valor"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1323,6 +1729,10 @@
       {
         "@language": "en",
         "@value": "Value used when the task gives none."
+      },
+      {
+        "@language": "es",
+        "@value": "Valor que se usa cuando la tarea no da ninguno."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1334,6 +1744,10 @@
       {
         "@language": "en",
         "@value": "has default value"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene valor por defecto"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1351,6 +1765,10 @@
       {
         "@language": "en",
         "@value": "Documentation of the workflow template."
+      },
+      {
+        "@language": "es",
+        "@value": "Documentación de la plantilla de flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1362,6 +1780,10 @@
       {
         "@language": "en",
         "@value": "has documentation"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene documentación"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1384,6 +1806,10 @@
       {
         "@language": "en",
         "@value": "Software that implements the component."
+      },
+      {
+        "@language": "es",
+        "@value": "Programa que implementa el componente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1395,6 +1821,10 @@
       {
         "@language": "en",
         "@value": "has implementation"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene implementación"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1412,6 +1842,10 @@
       {
         "@language": "en",
         "@value": "Input of the component."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrada del componente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1423,6 +1857,10 @@
       {
         "@language": "en",
         "@value": "has input port"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene puerto de entrada"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1440,6 +1878,10 @@
       {
         "@language": "en",
         "@value": "Value given to a parameter that takes a list, as text."
+      },
+      {
+        "@language": "es",
+        "@value": "Valor que se da a un parámetro que admite una lista, como texto."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1451,6 +1893,10 @@
       {
         "@language": "en",
         "@value": "has list value"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene valor de lista"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1468,6 +1914,10 @@
       {
         "@language": "en",
         "@value": "Name of the element. The name of a parameter is the one that the software expects."
+      },
+      {
+        "@language": "es",
+        "@value": "Nombre del elemento. El nombre de un parámetro es el que espera el programa."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1479,6 +1929,10 @@
       {
         "@language": "en",
         "@value": "has name"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene nombre"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1496,6 +1950,10 @@
       {
         "@language": "en",
         "@value": "Output of the component."
+      },
+      {
+        "@language": "es",
+        "@value": "Salida del componente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1507,6 +1965,10 @@
       {
         "@language": "en",
         "@value": "has output port"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene puerto de salida"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1524,6 +1986,10 @@
       {
         "@language": "en",
         "@value": "Parameter of the component or task."
+      },
+      {
+        "@language": "es",
+        "@value": "Parámetro del componente o de la tarea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1535,6 +2001,10 @@
       {
         "@language": "en",
         "@value": "has parameter"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene parámetro"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1552,6 +2022,10 @@
       {
         "@language": "en",
         "@value": "Task that belongs to the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Tarea que pertenece al flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1563,6 +2037,10 @@
       {
         "@language": "en",
         "@value": "has task"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene tarea"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1580,6 +2058,10 @@
       {
         "@language": "en",
         "@value": "Programming language of the implementation."
+      },
+      {
+        "@language": "es",
+        "@value": "Lenguaje de programación de la implementación."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1591,6 +2073,10 @@
       {
         "@language": "en",
         "@value": "implementation language"
+      },
+      {
+        "@language": "es",
+        "@value": "lenguaje de implementación"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1608,6 +2094,10 @@
       {
         "@language": "en",
         "@value": "Parameter of which this one is an instance, such as the parameter of the component when this one belongs to a task."
+      },
+      {
+        "@language": "es",
+        "@value": "Parámetro del que este es una instancia, como el parámetro del componente cuando este pertenece a una tarea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1619,6 +2109,10 @@
       {
         "@language": "en",
         "@value": "instance parameter of"
+      },
+      {
+        "@language": "es",
+        "@value": "instancia del parámetro"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1636,6 +2130,10 @@
       {
         "@language": "en",
         "@value": "Component of which this one is a version."
+      },
+      {
+        "@language": "es",
+        "@value": "Componente del que este es una versión."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1647,6 +2145,10 @@
       {
         "@language": "en",
         "@value": "is a version of"
+      },
+      {
+        "@language": "es",
+        "@value": "es una versión de"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1664,6 +2166,10 @@
       {
         "@language": "en",
         "@value": "Result of validating the workflow, for example with the SHACL shapes in docs/shapes."
+      },
+      {
+        "@language": "es",
+        "@value": "Resultado de validar el flujo de trabajo, por ejemplo con las reglas SHACL de docs/shapes."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1675,6 +2181,10 @@
       {
         "@language": "en",
         "@value": "is correct workflow"
+      },
+      {
+        "@language": "es",
+        "@value": "es un flujo correcto"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1692,6 +2202,10 @@
       {
         "@language": "en",
         "@value": "Whether the parameter needs a value to run the component."
+      },
+      {
+        "@language": "es",
+        "@value": "Indica si el parámetro necesita un valor para ejecutar el componente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1703,6 +2217,10 @@
       {
         "@language": "en",
         "@value": "is obligatory"
+      },
+      {
+        "@language": "es",
+        "@value": "es obligatorio"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1721,6 +2239,10 @@
       {
         "@language": "en",
         "@value": "Whether the task needs data in this port to run."
+      },
+      {
+        "@language": "es",
+        "@value": "Indica si la tarea necesita datos en este puerto para ejecutarse."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1732,6 +2254,10 @@
       {
         "@language": "en",
         "@value": "is required port"
+      },
+      {
+        "@language": "es",
+        "@value": "es un puerto obligatorio"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1750,6 +2276,10 @@
       {
         "@language": "en",
         "@value": "Highest number that the parameter admits."
+      },
+      {
+        "@language": "es",
+        "@value": "Número más alto que admite el parámetro."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1761,6 +2291,10 @@
       {
         "@language": "en",
         "@value": "maximum value"
+      },
+      {
+        "@language": "es",
+        "@value": "valor máximo"
       }
     ]
   },
@@ -1774,6 +2308,10 @@
       {
         "@language": "en",
         "@value": "Lowest number that the parameter admits."
+      },
+      {
+        "@language": "es",
+        "@value": "Número más bajo que admite el parámetro."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1785,6 +2323,10 @@
       {
         "@language": "en",
         "@value": "minimum value"
+      },
+      {
+        "@language": "es",
+        "@value": "valor mínimo"
       }
     ]
   },
@@ -1797,6 +2339,10 @@
       {
         "@language": "en",
         "@value": "Module or package that contains the implementation."
+      },
+      {
+        "@language": "es",
+        "@value": "Módulo o paquete que contiene la implementación."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1808,6 +2354,10 @@
       {
         "@language": "en",
         "@value": "module"
+      },
+      {
+        "@language": "es",
+        "@value": "módulo"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1825,6 +2375,10 @@
       {
         "@language": "en",
         "@value": "The value of the parameter is the name of a column of the table received in that input."
+      },
+      {
+        "@language": "es",
+        "@value": "El valor del parámetro es el nombre de una columna de la tabla que se recibe en esa entrada."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1836,6 +2390,10 @@
       {
         "@language": "en",
         "@value": "names column of"
+      },
+      {
+        "@language": "es",
+        "@value": "nombra una columna de"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1853,6 +2411,10 @@
       {
         "@language": "en",
         "@value": "Number of tasks of the workflow. It is used to validate the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de tareas del flujo de trabajo. Se usa para validarlo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1864,6 +2426,10 @@
       {
         "@language": "en",
         "@value": "num task"
+      },
+      {
+        "@language": "es",
+        "@value": "número de tareas"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1881,6 +2447,10 @@
       {
         "@language": "en",
         "@value": "Number of inputs of the component or task."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de entradas del componente o de la tarea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1892,6 +2462,10 @@
       {
         "@language": "en",
         "@value": "number of inputs"
+      },
+      {
+        "@language": "es",
+        "@value": "número de entradas"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1909,6 +2483,10 @@
       {
         "@language": "en",
         "@value": "Number of outputs of the component or task."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de salidas del componente o de la tarea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1920,6 +2498,10 @@
       {
         "@language": "en",
         "@value": "number of outputs"
+      },
+      {
+        "@language": "es",
+        "@value": "número de salidas"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1937,6 +2519,10 @@
       {
         "@language": "en",
         "@value": "Step of the execution in which the task is scheduled within the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Paso de la ejecución en el que se programa la tarea dentro del flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1948,6 +2534,10 @@
       {
         "@language": "en",
         "@value": "order"
+      },
+      {
+        "@language": "es",
+        "@value": "orden"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1965,6 +2555,10 @@
       {
         "@language": "en",
         "@value": "Subclass of BIGOWLData/Data that the port accepts or produces. The value is the class itself, not an instance."
+      },
+      {
+        "@language": "es",
+        "@value": "Subclase de BIGOWLData/Data que el puerto acepta o produce. El valor es la propia clase, no una instancia."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1976,6 +2570,10 @@
       {
         "@language": "en",
         "@value": "port data class"
+      },
+      {
+        "@language": "es",
+        "@value": "clase de datos del puerto"
       }
     ]
   },
@@ -1988,6 +2586,10 @@
       {
         "@language": "en",
         "@value": "Whether the value of the parameter must not be shown, for example because it is a password."
+      },
+      {
+        "@language": "es",
+        "@value": "Indica si no se debe mostrar el valor del parámetro, por ejemplo porque es una contraseña."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1999,6 +2601,10 @@
       {
         "@language": "en",
         "@value": "private"
+      },
+      {
+        "@language": "es",
+        "@value": "privado"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2016,6 +2622,10 @@
       {
         "@language": "en",
         "@value": "Values that the parameter admits, as free text. A validator can only check allowedValue, minimumValue and maximumValue."
+      },
+      {
+        "@language": "es",
+        "@value": "Valores que admite el parámetro, como texto libre. Un validador solo puede comprobar allowedValue, minimumValue y maximumValue."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2027,6 +2637,10 @@
       {
         "@language": "en",
         "@value": "range"
+      },
+      {
+        "@language": "es",
+        "@value": "rango"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2044,6 +2658,10 @@
       {
         "@language": "en",
         "@value": "Data that the component or task takes as input. It does not tell inputs apart: use hasInputPort when there are several."
+      },
+      {
+        "@language": "es",
+        "@value": "Datos que el componente o la tarea recibe como entrada. No distingue unas entradas de otras: usa hasInputPort cuando haya varias."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2055,6 +2673,10 @@
       {
         "@language": "en",
         "@value": "specifies input class"
+      },
+      {
+        "@language": "es",
+        "@value": "especifica la clase de entrada"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2072,6 +2694,10 @@
       {
         "@language": "en",
         "@value": "Data that the component or task produces. It does not tell outputs apart: use hasOutputPort when there are several."
+      },
+      {
+        "@language": "es",
+        "@value": "Datos que produce el componente o la tarea. No distingue unas salidas de otras: usa hasOutputPort cuando haya varias."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2083,6 +2709,10 @@
       {
         "@language": "en",
         "@value": "specifies output class"
+      },
+      {
+        "@language": "es",
+        "@value": "especifica la clase de salida"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2100,6 +2730,10 @@
       {
         "@language": "en",
         "@value": "Time at which the task started."
+      },
+      {
+        "@language": "es",
+        "@value": "Momento en que empezó la tarea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2111,6 +2745,10 @@
       {
         "@language": "en",
         "@value": "started at"
+      },
+      {
+        "@language": "es",
+        "@value": "empezó en"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2134,6 +2772,10 @@
       {
         "@language": "en",
         "@value": "Input port that receives the data."
+      },
+      {
+        "@language": "es",
+        "@value": "Puerto de entrada que recibe los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2145,6 +2787,10 @@
       {
         "@language": "en",
         "@value": "to port"
+      },
+      {
+        "@language": "es",
+        "@value": "puerto de destino"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2163,6 +2809,10 @@
       {
         "@language": "en",
         "@value": "Task that receives the data."
+      },
+      {
+        "@language": "es",
+        "@value": "Tarea que recibe los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2174,6 +2824,10 @@
       {
         "@language": "en",
         "@value": "to task"
+      },
+      {
+        "@language": "es",
+        "@value": "tarea de destino"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2191,6 +2845,10 @@
       {
         "@language": "en",
         "@value": "Version of the component or implementation."
+      },
+      {
+        "@language": "es",
+        "@value": "Versión del componente o de la implementación."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2202,6 +2860,10 @@
       {
         "@language": "en",
         "@value": "version"
+      },
+      {
+        "@language": "es",
+        "@value": "versión"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2219,6 +2881,10 @@
       {
         "@language": "en",
         "@value": "Agent that launched the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Agente que lanzó el flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2230,6 +2896,10 @@
       {
         "@language": "en",
         "@value": "was launched by"
+      },
+      {
+        "@language": "es",
+        "@value": "lanzado por"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2247,6 +2917,10 @@
       {
         "@language": "en",
         "@value": "Workflow related to the component, as text."
+      },
+      {
+        "@language": "es",
+        "@value": "Flujo de trabajo relacionado con el componente, como texto."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2258,6 +2932,10 @@
       {
         "@language": "en",
         "@value": "workflow"
+      },
+      {
+        "@language": "es",
+        "@value": "flujo de trabajo"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [

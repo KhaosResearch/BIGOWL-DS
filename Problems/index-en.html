@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/BIGOWLProblems/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/BIGOWLProblems/","name":"BIGOWLProblems", "headline":"This ontology is used to represent the problem class and its properties. Problem is oriented to the specific problem domain (Smart Cities, Biology, etc.).", "dateReleased":"Wed Dec 23 23:15:54 UTC 2026", "dateModified":"2026-12-23", "version":"1.2.0", "license":"https://opensource.org/licenses/MIT", "author":[{"@type":"Person","name":"Khaos Research","url":"https://khaos.uma.es/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/BIGOWLProblems/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/BIGOWLProblems/","name":"BIGOWLProblems", "headline":"This ontology describes the problems that the algorithms solve. There are two main kinds: machine learning problems (classification, regression, clustering, forecasting and dimensionality reduction) and optimization problems. The features of a problem and the type of data that encodes its solutions help to find a suitable algorithm.", "dateReleased":"Sat Dec 26 12:37:10 UTC 2026", "dateModified":"2026-12-26", "version":"1.3.0", "license":"https://opensource.org/licenses/MIT", "author":[{"@type":"Person","name":"Khaos Research","url":"https://khaos.uma.es/"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -69,24 +69,27 @@ $(function(){
 
 
 <dl>
-<dt>Modified on: 2026-12-23</dt>
+<dt>Modified on: 2026-12-26</dt>
 <dt>This version:</dt>
-<dd><a href="https://w3id.org/BIGOWLProblems">https://w3id.org/BIGOWLProblems</a></dd>
+<dd><a href="https://w3id.org/BIGOWLProblems/1.3.0">https://w3id.org/BIGOWLProblems/1.3.0</a></dd>
 <dt>Latest version:</dt>
 <dd><a href="https://w3id.org/BIGOWLProblems">https://w3id.org/BIGOWLProblems</a></dd>
 <dt>Revision:</dt>
-<dd>1.2.0</dd>
+<dd>1.3.0</dd>
 <dt>Issued on:</dt>
-<dd>2026-12-23</dd>
+<dd>2026-12-26</dd>
 <dt>Authors:</dt>
 <dd><a href="https://khaos.uma.es/">Khaos Research</a></dd>
 
 <dt>Publisher:</dt>
 <dd>Khaos Research</dd>
+<dt>Imported Ontologies:</dt>
+<dd><a href="https://w3id.org/BIGOWLData">BIGOWLData</a></dd>
+
 <dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://opensource.org/licenses/MIT" target="_blank"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="https://opensource.org/licenses/MIT" /></a>
 </dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
 <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd><dt>Cite as:</dt>
-<dd>Khaos Research. BIGOWLProblems. Revision: 1.2.0. Retrieved from: https://w3id.org/BIGOWLProblems</dd>
+<dd>Khaos Research. BIGOWLProblems. Revision: 1.3.0. Retrieved from: https://w3id.org/BIGOWLProblems/1.3.0</dd>
 </dl>
 
 <a href="provenance/provenance-en.html" target="_blank">Provenance of this page</a><hr/>
@@ -96,23 +99,23 @@ $(function(){
 <span>Ontology Specification</span>
 </div>
 </div>     <div id="abstract"><h2>Abstract</h2><span class="markdown">
-This ontology is used to represent the problem class and its properties. Problem is oriented to the specific problem domain (Smart Cities, Biology, etc.).</span>
+This ontology describes the problems that the algorithms solve. There are two main kinds: machine learning problems (classification, regression, clustering, forecasting and dimensionality reduction) and optimization problems. The features of a problem and the type of data that encodes its solutions help to find a suitable algorithm.</span>
 </div>
 <div id="toc"></div> 
 
 <!--INTRODUCTION SECTION-->
     <div id="introduction"><h2 id="intro" class="list">Introduction <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
-<p>This module describes the problems that the algorithms of <a href="../Algorithms/index-en.html">BIGOWLAlgorithms</a> solve. The features of a problem, as free text, help to find a suitable algorithm. The dashed boxes do not belong to this module.</p>
-<div style="overflow-x:auto;margin:1em 0"><svg width="393pt" height="44pt"
- viewBox="0.00 0.00 393.00 44.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 40)">
-<polygon fill="white" stroke="none" points="-4,4 -4,-40 388.68,-40 388.68,4 -4,4"/>
+<p>This module describes the problems that the algorithms of <a href="../Algorithms/index-en.html">BIGOWLAlgorithms</a> solve. There are machine learning problems and optimization problems. An empty arrowhead goes from a class to its more general class, and the dashed boxes do not belong to this module.</p>
+<div style="overflow-x:auto;margin:1em 0"><svg width="764pt" height="349pt"
+ viewBox="0.00 0.00 764.00 349.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 345)">
+<polygon fill="white" stroke="none" points="-4,4 -4,-345 759.62,-345 759.62,4 -4,4"/>
 <!-- al -->
 <g id="node1" class="node">
 <title>al</title>
 <g id="a_node1"><a xlink:href="../Algorithms/index-en.html#Algorithm" xlink:title="Algorithm" target="_self">
-<path fill="#f5f5f5" stroke="#888888" stroke-dasharray="5,2" d="M63.07,-36C63.07,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 63.07,0 63.07,0 69.07,0 75.07,-6 75.07,-12 75.07,-12 75.07,-24 75.07,-24 75.07,-30 69.07,-36 63.07,-36"/>
-<text xml:space="preserve" text-anchor="middle" x="37.53" y="-14.1" font-family="Arial" font-size="13.00">Algorithm</text>
+<path fill="#f5f5f5" stroke="#888888" stroke-dasharray="5,2" d="M63.07,-127C63.07,-127 12,-127 12,-127 6,-127 0,-121 0,-115 0,-115 0,-103 0,-103 0,-97 6,-91 12,-91 12,-91 63.07,-91 63.07,-91 69.07,-91 75.07,-97 75.07,-103 75.07,-103 75.07,-115 75.07,-115 75.07,-121 69.07,-127 63.07,-127"/>
+<text xml:space="preserve" text-anchor="middle" x="37.53" y="-105.1" font-family="Arial" font-size="13.00">Algorithm</text>
 </a>
 </g>
 </g>
@@ -120,8 +123,8 @@ This ontology is used to represent the problem class and its properties. Problem
 <g id="node2" class="node">
 <title>pb</title>
 <g id="a_node2"><a xlink:href="#Problem" xlink:title="Problem" target="_self">
-<path fill="#e8f1fb" stroke="#2f6fab" d="M212.93,-36C212.93,-36 168.36,-36 168.36,-36 162.36,-36 156.36,-30 156.36,-24 156.36,-24 156.36,-12 156.36,-12 156.36,-6 162.36,0 168.36,0 168.36,0 212.93,0 212.93,0 218.93,0 224.93,-6 224.93,-12 224.93,-12 224.93,-24 224.93,-24 224.93,-30 218.93,-36 212.93,-36"/>
-<text xml:space="preserve" text-anchor="middle" x="190.64" y="-14.1" font-family="Arial" font-size="13.00">Problem</text>
+<path fill="#e8f1fb" stroke="#2f6fab" d="M212.93,-127C212.93,-127 168.36,-127 168.36,-127 162.36,-127 156.36,-121 156.36,-115 156.36,-115 156.36,-103 156.36,-103 156.36,-97 162.36,-91 168.36,-91 168.36,-91 212.93,-91 212.93,-91 218.93,-91 224.93,-97 224.93,-103 224.93,-103 224.93,-115 224.93,-115 224.93,-121 218.93,-127 212.93,-127"/>
+<text xml:space="preserve" text-anchor="middle" x="190.64" y="-105.1" font-family="Arial" font-size="13.00">Problem</text>
 </a>
 </g>
 </g>
@@ -129,48 +132,192 @@ This ontology is used to represent the problem class and its properties. Problem
 <g id="edge1" class="edge">
 <title>al&#45;&gt;pb</title>
 <g id="a_edge1"><a xlink:href="../Algorithms/index-en.html#solves" xlink:title=" solves " target="_self">
-<path fill="none" stroke="#555555" d="M75.5,-18C96.98,-18 124.15,-18 146.6,-18"/>
-<polygon fill="#555555" stroke="#555555" points="146.38,-20.8 154.38,-18 146.38,-15.2 146.38,-20.8"/>
+<path fill="none" stroke="#555555" d="M75.5,-109C96.98,-109 124.15,-109 146.6,-109"/>
+<polygon fill="#555555" stroke="#555555" points="146.38,-111.8 154.38,-109 146.38,-106.2 146.38,-111.8"/>
 </a>
 </g>
 <g id="a_edge1&#45;label"><a xlink:href="../Algorithms/index-en.html#solves" xlink:title=" solves " target="_self">
-<text xml:space="preserve" text-anchor="middle" x="115.71" y="-21.3" font-family="Arial" font-size="11.00" fill="#333333"> solves </text>
+<text xml:space="preserve" text-anchor="middle" x="115.71" y="-112.3" font-family="Arial" font-size="11.00" fill="#333333"> solves </text>
+</a>
+</g>
+</g>
+<!-- ml -->
+<g id="node3" class="node">
+<title>ml</title>
+<g id="a_node3"><a xlink:href="#MachineLearningProblem" xlink:title="MachineLearningProblem" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M486.98,-219C486.98,-219 342.68,-219 342.68,-219 336.68,-219 330.68,-213 330.68,-207 330.68,-207 330.68,-195 330.68,-195 330.68,-189 336.68,-183 342.68,-183 342.68,-183 486.98,-183 486.98,-183 492.98,-183 498.98,-189 498.98,-195 498.98,-195 498.98,-207 498.98,-207 498.98,-213 492.98,-219 486.98,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="414.83" y="-197.1" font-family="Arial" font-size="13.00">MachineLearningProblem</text>
+</a>
+</g>
+</g>
+<!-- pb&#45;&gt;ml -->
+<g id="edge4" class="edge">
+<title>pb&#45;&gt;ml</title>
+<path fill="none" stroke="#555555" d="M226.88,-132.23C233.41,-136.08 240.27,-139.84 246.93,-143 280.05,-158.71 318.62,-172.39 350.33,-182.52"/>
+<polygon fill="none" stroke="#555555" points="228.41,-129.88 220.12,-128.12 225.5,-134.67 228.41,-129.88"/>
+</g>
+<!-- op -->
+<g id="node4" class="node">
+<title>op</title>
+<g id="a_node4"><a xlink:href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem" xlink:title="OptimizationProblem" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M473.24,-158C473.24,-158 356.43,-158 356.43,-158 350.43,-158 344.43,-152 344.43,-146 344.43,-146 344.43,-134 344.43,-134 344.43,-128 350.43,-122 356.43,-122 356.43,-122 473.24,-122 473.24,-122 479.24,-122 485.24,-128 485.24,-134 485.24,-134 485.24,-146 485.24,-146 485.24,-152 479.24,-158 473.24,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="414.83" y="-136.1" font-family="Arial" font-size="13.00">OptimizationProblem</text>
+</a>
+</g>
+</g>
+<!-- pb&#45;&gt;op -->
+<g id="edge5" class="edge">
+<title>pb&#45;&gt;op</title>
+<path fill="none" stroke="#555555" d="M234.38,-117.84C238.61,-118.62 242.85,-119.35 246.93,-120 278.77,-125.07 314.23,-129.49 344.24,-132.87"/>
+<polygon fill="none" stroke="#555555" points="235.06,-115.12 226.68,-116.39 234.02,-120.62 235.06,-115.12"/>
+</g>
+<!-- dt -->
+<g id="node10" class="node">
+<title>dt</title>
+<g id="a_node10"><a xlink:href="../Data/index-en.html#DataType" xlink:title="DataType" target="_self">
+<path fill="#f5f5f5" stroke="#888888" stroke-dasharray="5,2" d="M441.09,-97C441.09,-97 388.57,-97 388.57,-97 382.57,-97 376.57,-91 376.57,-85 376.57,-85 376.57,-73 376.57,-73 376.57,-67 382.57,-61 388.57,-61 388.57,-61 441.09,-61 441.09,-61 447.09,-61 453.09,-67 453.09,-73 453.09,-73 453.09,-85 453.09,-85 453.09,-91 447.09,-97 441.09,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="414.83" y="-75.1" font-family="Arial" font-size="13.00">DataType</text>
+</a>
+</g>
+</g>
+<!-- pb&#45;&gt;dt -->
+<g id="edge3" class="edge">
+<title>pb&#45;&gt;dt</title>
+<g id="a_edge3"><a xlink:href="#encodedBy" xlink:title=" encodedBy " target="_self">
+<path fill="none" stroke="#555555" d="M225.39,-104.44C263.2,-99.34 324.74,-91.03 367.15,-85.3"/>
+<polygon fill="#555555" stroke="#555555" points="367.37,-88.1 374.92,-84.25 366.62,-82.55 367.37,-88.1"/>
+</a>
+</g>
+<g id="a_edge3&#45;label"><a xlink:href="#encodedBy" xlink:title=" encodedBy " target="_self">
+<text xml:space="preserve" text-anchor="middle" x="277.8" y="-104.25" font-family="Arial" font-size="11.00" fill="#333333"> encodedBy </text>
 </a>
 </g>
 </g>
 <!-- tx -->
-<g id="node3" class="node">
+<g id="node11" class="node">
 <title>tx</title>
-<path fill="none" stroke="#888888" stroke-dasharray="5,2" d="M372.68,-36C372.68,-36 342.68,-36 342.68,-36 336.68,-36 330.68,-30 330.68,-24 330.68,-24 330.68,-12 330.68,-12 330.68,-6 336.68,0 342.68,0 342.68,0 372.68,0 372.68,0 378.68,0 384.68,-6 384.68,-12 384.68,-12 384.68,-24 384.68,-24 384.68,-30 378.68,-36 372.68,-36"/>
-<text xml:space="preserve" text-anchor="middle" x="357.68" y="-14.1" font-family="Arial" font-size="13.00">text</text>
+<path fill="none" stroke="#888888" stroke-dasharray="5,2" d="M429.83,-36C429.83,-36 399.83,-36 399.83,-36 393.83,-36 387.83,-30 387.83,-24 387.83,-24 387.83,-12 387.83,-12 387.83,-6 393.83,0 399.83,0 399.83,0 429.83,0 429.83,0 435.83,0 441.83,-6 441.83,-12 441.83,-12 441.83,-24 441.83,-24 441.83,-30 435.83,-36 429.83,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="414.83" y="-14.1" font-family="Arial" font-size="13.00">text</text>
 </g>
 <!-- pb&#45;&gt;tx -->
 <g id="edge2" class="edge">
 <title>pb&#45;&gt;tx</title>
 <g id="a_edge2"><a xlink:href="#hasFeature" xlink:title=" hasFeature " target="_self">
-<path fill="none" stroke="#555555" d="M225.04,-18C252.97,-18 292.69,-18 321.19,-18"/>
-<polygon fill="#555555" stroke="#555555" points="320.88,-20.8 328.88,-18 320.88,-15.2 320.88,-20.8"/>
+<path fill="none" stroke="#555555" d="M218.79,-90.51C227.54,-85.02 237.43,-79.28 246.93,-74.8 290.76,-54.11 344.23,-37.28 378.64,-27.46"/>
+<polygon fill="#555555" stroke="#555555" points="378.99,-30.27 385.93,-25.4 377.47,-24.88 378.99,-30.27"/>
 </a>
 </g>
 <g id="a_edge2&#45;label"><a xlink:href="#hasFeature" xlink:title=" hasFeature " target="_self">
-<text xml:space="preserve" text-anchor="middle" x="277.8" y="-21.3" font-family="Arial" font-size="11.00" fill="#333333"> hasFeature </text>
+<text xml:space="preserve" text-anchor="middle" x="277.8" y="-78.1" font-family="Arial" font-size="11.00" fill="#333333"> hasFeature </text>
 </a>
 </g>
+</g>
+<!-- c1 -->
+<g id="node5" class="node">
+<title>c1</title>
+<g id="a_node5"><a xlink:href="#ClassificationProblem" xlink:title="ClassificationProblem" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M710.38,-341C710.38,-341 589.23,-341 589.23,-341 583.23,-341 577.23,-335 577.23,-329 577.23,-329 577.23,-317 577.23,-317 577.23,-311 583.23,-305 589.23,-305 589.23,-305 710.38,-305 710.38,-305 716.38,-305 722.38,-311 722.38,-317 722.38,-317 722.38,-329 722.38,-329 722.38,-335 716.38,-341 710.38,-341"/>
+<text xml:space="preserve" text-anchor="middle" x="649.8" y="-319.1" font-family="Arial" font-size="13.00">ClassificationProblem</text>
+</a>
+</g>
+</g>
+<!-- ml&#45;&gt;c1 -->
+<g id="edge6" class="edge">
+<title>ml&#45;&gt;c1</title>
+<path fill="none" stroke="#555555" d="M443.87,-225.5C468.69,-246.08 506.67,-274.94 543.98,-293 554.29,-297.99 565.58,-302.29 576.81,-305.96"/>
+<polygon fill="none" stroke="#555555" points="445.69,-223.38 437.76,-220.38 442.09,-227.66 445.69,-223.38"/>
+</g>
+<!-- c2 -->
+<g id="node6" class="node">
+<title>c2</title>
+<g id="a_node6"><a xlink:href="#RegressionProblem" xlink:title="RegressionProblem" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M704.96,-280C704.96,-280 594.64,-280 594.64,-280 588.64,-280 582.64,-274 582.64,-268 582.64,-268 582.64,-256 582.64,-256 582.64,-250 588.64,-244 594.64,-244 594.64,-244 704.96,-244 704.96,-244 710.96,-244 716.96,-250 716.96,-256 716.96,-256 716.96,-268 716.96,-268 716.96,-274 710.96,-280 704.96,-280"/>
+<text xml:space="preserve" text-anchor="middle" x="649.8" y="-258.1" font-family="Arial" font-size="13.00">RegressionProblem</text>
+</a>
+</g>
+</g>
+<!-- ml&#45;&gt;c2 -->
+<g id="edge7" class="edge">
+<title>ml&#45;&gt;c2</title>
+<path fill="none" stroke="#555555" d="M495.44,-221.84C523.79,-229.27 555.38,-237.54 582.5,-244.64"/>
+<polygon fill="none" stroke="#555555" points="496.28,-219.17 487.83,-219.85 494.86,-224.59 496.28,-219.17"/>
+</g>
+<!-- c3 -->
+<g id="node7" class="node">
+<title>c3</title>
+<g id="a_node7"><a xlink:href="#ClusteringProblem" xlink:title="ClusteringProblem" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M701.35,-219C701.35,-219 598.26,-219 598.26,-219 592.26,-219 586.26,-213 586.26,-207 586.26,-207 586.26,-195 586.26,-195 586.26,-189 592.26,-183 598.26,-183 598.26,-183 701.35,-183 701.35,-183 707.35,-183 713.35,-189 713.35,-195 713.35,-195 713.35,-207 713.35,-207 713.35,-213 707.35,-219 701.35,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="649.8" y="-197.1" font-family="Arial" font-size="13.00">ClusteringProblem</text>
+</a>
+</g>
+</g>
+<!-- ml&#45;&gt;c3 -->
+<g id="edge8" class="edge">
+<title>ml&#45;&gt;c3</title>
+<path fill="none" stroke="#555555" d="M508.76,-201C534.71,-201 562.28,-201 586.04,-201"/>
+<polygon fill="none" stroke="#555555" points="508.8,-198.2 500.8,-201 508.8,-203.8 508.8,-198.2"/>
+</g>
+<!-- c4 -->
+<g id="node8" class="node">
+<title>c4</title>
+<g id="a_node8"><a xlink:href="#ForecastingProblem" xlink:title="ForecastingProblem" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M706.05,-158C706.05,-158 593.56,-158 593.56,-158 587.56,-158 581.56,-152 581.56,-146 581.56,-146 581.56,-134 581.56,-134 581.56,-128 587.56,-122 593.56,-122 593.56,-122 706.05,-122 706.05,-122 712.05,-122 718.05,-128 718.05,-134 718.05,-134 718.05,-146 718.05,-146 718.05,-152 712.05,-158 706.05,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="649.8" y="-136.1" font-family="Arial" font-size="13.00">ForecastingProblem</text>
+</a>
+</g>
+</g>
+<!-- ml&#45;&gt;c4 -->
+<g id="edge9" class="edge">
+<title>ml&#45;&gt;c4</title>
+<path fill="none" stroke="#555555" d="M495.32,-180.19C523.29,-172.86 554.43,-164.71 581.31,-157.67"/>
+<polygon fill="none" stroke="#555555" points="494.86,-177.41 487.83,-182.15 496.28,-182.83 494.86,-177.41"/>
+</g>
+<!-- c5 -->
+<g id="node9" class="node">
+<title>c5</title>
+<g id="a_node9"><a xlink:href="#DimensionalityReductionProblem" xlink:title="DimensionalityReductionProblem" target="_self">
+<path fill="#e8f1fb" stroke="#2f6fab" d="M743.62,-97C743.62,-97 555.98,-97 555.98,-97 549.98,-97 543.98,-91 543.98,-85 543.98,-85 543.98,-73 543.98,-73 543.98,-67 549.98,-61 555.98,-61 555.98,-61 743.62,-61 743.62,-61 749.62,-61 755.62,-67 755.62,-73 755.62,-73 755.62,-85 755.62,-85 755.62,-91 749.62,-97 743.62,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="649.8" y="-75.1" font-family="Arial" font-size="13.00">DimensionalityReductionProblem</text>
+</a>
+</g>
+</g>
+<!-- ml&#45;&gt;c5 -->
+<g id="edge10" class="edge">
+<title>ml&#45;&gt;c5</title>
+<path fill="none" stroke="#555555" d="M487.57,-178.36C491.57,-176.12 495.41,-173.67 498.98,-171 525.99,-150.86 516.4,-129.34 543.98,-110 550.98,-105.1 558.75,-100.96 566.81,-97.47"/>
+<polygon fill="none" stroke="#555555" points="486.36,-175.84 480.53,-182 488.92,-180.82 486.36,-175.84"/>
 </g>
 </g>
 </svg>
 
 </div>
-<h3>Example</h3>
+<h3>Recommended features</h3>
+<p><a href="#hasFeature">hasFeature</a> is free text, and it is compared with <a href="../Algorithms/index-en.html#dealWith">dealWith</a>. Use these words when they fit, so that the descriptions of different people match.</p>
+<table><tbody>
+<tr><td><b>Machine learning</b></td><td>supervised, unsupervised, binary, multiclass, multilabel, imbalanced, high-dimensional, nonlinear, missing values, seasonal, spatial</td></tr>
+<tr><td><b>Optimization</b></td><td>continuous, combinatorial, constrained, unconstrained, single-objective, multiobjective, separable, non-separable, unimodal, multimodal, convex, non-convex, disconnected, deceptive</td></tr>
+</tbody></table>
+<h3>Examples</h3>
 <p>A classification problem with two features.</p>
-<pre>ex:flowerClassification a prob:Problem ;
+<pre>ex:flowerClassification a prob:ClassificationProblem ;
     rdfs:label "Find the species of a flower from its measurements"@en ;
     prob:hasFeature "supervised", "multiclass" .</pre>
+<p>An optimization problem. <a href="#encodedBy">encodedBy</a> says that a solution is an order of the stops.</p>
+<pre>ex:deliveryRoute a dmop:OptimizationProblem ;
+    rdfs:label "Order the stops of a delivery route to reduce its time and its distance"@en ;
+    prob:hasFeature "combinatorial", "constrained", "multiobjective" ;
+    prob:encodedBy data:Permutation ;
+    prob:numberOfObjectives 2 ;
+    prob:numberOfVariables 100 ;
+    prob:numberOfConstraints 1 .</pre>
+<p>To describe each variable, objective and constraint of an optimization problem, there is a specific ontology, <a href="https://github.com/ProyectoAether/jCOS">COP</a>.</p>
 
 <div id="namespacedeclarations"><h3 id="ns" class="list">Namespace declarations</h3>
 <div align="center"><table><caption>Namespaces used in the document</caption>
 <tbody>
+<tr><td><b>data</b></td><td>&lt;https://w3id.org/BIGOWLData/&gt;</td></tr>
 <tr><td><b>prob</b></td><td>&lt;https://w3id.org/BIGOWLProblems/&gt;</td></tr>
+<tr><td><b>dmop</b></td><td>&lt;http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#&gt;</td></tr>
 <tr><td><b>dcterms</b></td><td>&lt;http://purl.org/dc/terms/&gt;</td></tr>
 <tr><td><b>vann</b></td><td>&lt;http://purl.org/vocab/vann/&gt;</td></tr>
 <tr><td><b>owl</b></td><td>&lt;http://www.w3.org/2002/07/owl#&gt;</td></tr>
@@ -190,13 +337,62 @@ This ontology has the following classes and properties.</span>
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     class="hlist">
    <li>
+      <a href="#ClassificationProblem"
+         title="https://w3id.org/BIGOWLProblems/ClassificationProblem">Classification Problem</a>
+   </li>
+   <li>
+      <a href="#ClusteringProblem"
+         title="https://w3id.org/BIGOWLProblems/ClusteringProblem">Clustering Problem</a>
+   </li>
+   <li>
+      <a href="#https://w3id.org/BIGOWLData/DataType" title="https://w3id.org/BIGOWLData/DataType">Data Type</a>
+   </li>
+   <li>
+      <a href="#DimensionalityReductionProblem"
+         title="https://w3id.org/BIGOWLProblems/DimensionalityReductionProblem">Dimensionality Reduction Problem</a>
+   </li>
+   <li>
+      <a href="#ForecastingProblem"
+         title="https://w3id.org/BIGOWLProblems/ForecastingProblem">Forecasting Problem</a>
+   </li>
+   <li>
+      <a href="#MachineLearningProblem"
+         title="https://w3id.org/BIGOWLProblems/MachineLearningProblem">Machine Learning Problem</a>
+   </li>
+   <li>
+      <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem"
+         title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem">Optimization Problem</a>
+   </li>
+   <li>
       <a href="#Problem" title="https://w3id.org/BIGOWLProblems/Problem">Problem</a>
+   </li>
+   <li>
+      <a href="#RegressionProblem"
+         title="https://w3id.org/BIGOWLProblems/RegressionProblem">Regression Problem</a>
+   </li>
+</ul><h4>Object Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#encodedBy" title="https://w3id.org/BIGOWLProblems/encodedBy">encoded by</a>
    </li>
 </ul><h4>Data Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     class="hlist">
    <li>
       <a href="#hasFeature" title="https://w3id.org/BIGOWLProblems/hasFeature">has feature</a>
+   </li>
+   <li>
+      <a href="#numberOfConstraints"
+         title="https://w3id.org/BIGOWLProblems/numberOfConstraints">number of constraints</a>
+   </li>
+   <li>
+      <a href="#numberOfObjectives"
+         title="https://w3id.org/BIGOWLProblems/numberOfObjectives">number of objectives</a>
+   </li>
+   <li>
+      <a href="#numberOfVariables"
+         title="https://w3id.org/BIGOWLProblems/numberOfVariables">number of variables</a>
    </li>
 </ul><h4>Annotation Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -259,7 +455,7 @@ This ontology has the following classes and properties.</span>
 <!--DESCRIPTION SECTION-->
     <div id="description"><h2 id="desc" class="list">BIGOWLProblems Ontology: Description <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
 
-<span class="markdown">This ontology is used to represent the problem class and its properties. Problem is oriented to the specific problem domain (Smart Cities, Biology, etc.).</span></div>
+<span class="markdown">This ontology describes the problems that the algorithms solve. There are two main kinds: machine learning problems (classification, regression, clustering, forecasting and dimensionality reduction) and optimization problems. The features of a problem and the type of data that encodes its solutions help to find a suitable algorithm.</span></div>
    
 
 <!--CROSSREF SECTION-->
@@ -268,28 +464,211 @@ This section provides details for each class and property defined by BIGOWLProbl
 <div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="classes">
  <h3 id="classes-headline" class="list">Classes</h3>
  <ul class="hlist">
+  <li><a href="#ClassificationProblem" title="https://w3id.org/BIGOWLProblems/ClassificationProblem">Classification Problem</a></li>
+  <li><a href="#ClusteringProblem" title="https://w3id.org/BIGOWLProblems/ClusteringProblem">Clustering Problem</a></li>
+  <li><a href="#https://w3id.org/BIGOWLData/DataType" title="https://w3id.org/BIGOWLData/DataType">Data Type</a></li>
+  <li><a href="#DimensionalityReductionProblem" title="https://w3id.org/BIGOWLProblems/DimensionalityReductionProblem">Dimensionality Reduction Problem</a></li>
+  <li><a href="#ForecastingProblem" title="https://w3id.org/BIGOWLProblems/ForecastingProblem">Forecasting Problem</a></li>
+  <li><a href="#MachineLearningProblem" title="https://w3id.org/BIGOWLProblems/MachineLearningProblem">Machine Learning Problem</a></li>
+  <li><a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem">Optimization Problem</a></li>
   <li><a href="#Problem" title="https://w3id.org/BIGOWLProblems/Problem">Problem</a></li>
+  <li><a href="#RegressionProblem" title="https://w3id.org/BIGOWLProblems/RegressionProblem">Regression Problem</a></li>
  </ul>
- <div class="entity" id="Problem">
-  <h3>Problem<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://w3id.org/BIGOWLProblems/Problem</p>
+ <div class="entity" id="ClassificationProblem">
+  <h3>Classification Problem<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLProblems/ClassificationProblem</p>
+  <div class="comment">
+   <span class="markdown">Assign each element to one of a finite set of classes, learning from labelled examples.</span>
+  </div>
   <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#MachineLearningProblem" title="https://w3id.org/BIGOWLProblems/MachineLearningProblem">Machine Learning Problem</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="ClusteringProblem">
+  <h3>Clustering Problem<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLProblems/ClusteringProblem</p>
+  <div class="comment">
+   <span class="markdown">Group similar elements when the groups are not known beforehand.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#MachineLearningProblem" title="https://w3id.org/BIGOWLProblems/MachineLearningProblem">Machine Learning Problem</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://w3id.org/BIGOWLData/DataType">
+  <h3>Data Type<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLData/DataType</p>
+  <div class="comment">
+   <span class="markdown">Type of the data that is used or produced. It is either primitive or structured.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#encodedBy" title="https://w3id.org/BIGOWLProblems/encodedBy">encoded by</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="DimensionalityReductionProblem">
+  <h3>Dimensionality Reduction Problem<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLProblems/DimensionalityReductionProblem</p>
+  <div class="comment">
+   <span class="markdown">Represent the data with fewer variables while keeping most of their information.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#MachineLearningProblem" title="https://w3id.org/BIGOWLProblems/MachineLearningProblem">Machine Learning Problem</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="ForecastingProblem">
+  <h3>Forecasting Problem<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLProblems/ForecastingProblem</p>
+  <div class="comment">
+   <span class="markdown">Estimate the future values of a time series from its past values.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#MachineLearningProblem" title="https://w3id.org/BIGOWLProblems/MachineLearningProblem">Machine Learning Problem</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="MachineLearningProblem">
+  <h3>Machine Learning Problem<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLProblems/MachineLearningProblem</p>
+  <div class="comment">
+   <span class="markdown">Problem that is solved by learning from data.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Problem" title="https://w3id.org/BIGOWLProblems/Problem">Problem</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#ClassificationProblem" title="https://w3id.org/BIGOWLProblems/ClassificationProblem">Classification Problem</a> <sup class="type-c" title="class">c</sup>, <a href="#ClusteringProblem" title="https://w3id.org/BIGOWLProblems/ClusteringProblem">Clustering Problem</a> <sup class="type-c" title="class">c</sup>, <a href="#DimensionalityReductionProblem" title="https://w3id.org/BIGOWLProblems/DimensionalityReductionProblem">Dimensionality Reduction Problem</a> <sup class="type-c" title="class">c</sup>, <a href="#ForecastingProblem" title="https://w3id.org/BIGOWLProblems/ForecastingProblem">Forecasting Problem</a> <sup class="type-c" title="class">c</sup>, <a href="#RegressionProblem" title="https://w3id.org/BIGOWLProblems/RegressionProblem">Regression Problem</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem">
+  <h3>Optimization Problem<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem</p>
+  <div class="comment">
+   <span class="markdown">Find the values of the variables that give the best value of one or more objectives and satisfy the constraints.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Problem" title="https://w3id.org/BIGOWLProblems/Problem">Problem</a> <sup class="type-c" title="class">c</sup>
+   </dd>
    <dt>
     is in domain of
    </dt>
    <dd>
-    <a href="#hasFeature" title="https://w3id.org/BIGOWLProblems/hasFeature">has feature</a> <sup class="type-dp" title="data property">dp</sup>
+    <a href="#numberOfConstraints" title="https://w3id.org/BIGOWLProblems/numberOfConstraints">number of constraints</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#numberOfObjectives" title="https://w3id.org/BIGOWLProblems/numberOfObjectives">number of objectives</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#numberOfVariables" title="https://w3id.org/BIGOWLProblems/numberOfVariables">number of variables</a> <sup class="type-dp" title="data property">dp</sup>
    </dd>
   </dl>
+ </div>
+ <div class="entity" id="Problem">
+  <h3>Problem<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLProblems/Problem</p>
+  <div class="comment">
+   <span class="markdown">Problem that an algorithm solves.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#MachineLearningProblem" title="https://w3id.org/BIGOWLProblems/MachineLearningProblem">Machine Learning Problem</a> <sup class="type-c" title="class">c</sup>, <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem">Optimization Problem</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#encodedBy" title="https://w3id.org/BIGOWLProblems/encodedBy">encoded by</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasFeature" title="https://w3id.org/BIGOWLProblems/hasFeature">has feature</a> <sup class="type-dp" title="data property">dp</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="RegressionProblem">
+  <h3>Regression Problem<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLProblems/RegressionProblem</p>
+  <div class="comment">
+   <span class="markdown">Estimate a number from the values of other variables, learning from examples.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#MachineLearningProblem" title="https://w3id.org/BIGOWLProblems/MachineLearningProblem">Machine Learning Problem</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="objectproperties">
+ <h3 id="properties" class="list">Object Properties</h3>
+ <ul class="hlist">
+  <li><a href="#encodedBy" title="https://w3id.org/BIGOWLProblems/encodedBy">encoded by</a></li>
+ </ul>
+ <div class="entity" id="encodedBy">
+  <h3>encoded by<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLProblems/encodedBy</p>
+  <div class="comment">
+   <span class="markdown">Type of the data that represent a solution of the problem, such as Permutation for a route. An algorithm that manages the same type can work with it.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#Problem" title="https://w3id.org/BIGOWLProblems/Problem">Problem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/BIGOWLData/DataType" title="https://w3id.org/BIGOWLData/DataType">Data Type</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
  </div>
 </div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="dataproperties">
  <h3 id="dataproperties-headline" class="list">Data Properties</h3>
  <ul class="hlist">
   <li><a href="#hasFeature" title="https://w3id.org/BIGOWLProblems/hasFeature">has feature</a></li>
+  <li><a href="#numberOfConstraints" title="https://w3id.org/BIGOWLProblems/numberOfConstraints">number of constraints</a></li>
+  <li><a href="#numberOfObjectives" title="https://w3id.org/BIGOWLProblems/numberOfObjectives">number of objectives</a></li>
+  <li><a href="#numberOfVariables" title="https://w3id.org/BIGOWLProblems/numberOfVariables">number of variables</a></li>
  </ul>
  <div class="entity" id="hasFeature">
   <h3>has feature<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/BIGOWLProblems/hasFeature</p>
+  <div class="comment">
+   <span class="markdown">Characteristic of the problem, such as continuous, constrained or separable. It helps to choose a suitable algorithm.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -303,6 +682,75 @@ This section provides details for each class and property defined by BIGOWLProbl
     </dt>
     <dd>
      <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="numberOfConstraints">
+  <h3>number of constraints<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLProblems/numberOfConstraints</p>
+  <div class="comment">
+   <span class="markdown">Number of constraints that a solution must satisfy.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem">Optimization Problem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#int" target="_blank" title="http://www.w3.org/2001/XMLSchema#int">int</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="numberOfObjectives">
+  <h3>number of objectives<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLProblems/numberOfObjectives</p>
+  <div class="comment">
+   <span class="markdown">Number of objectives that are optimized at the same time.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem">Optimization Problem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#int" target="_blank" title="http://www.w3.org/2001/XMLSchema#int">int</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="numberOfVariables">
+  <h3>number of variables<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/BIGOWLProblems/numberOfVariables</p>
+  <div class="comment">
+   <span class="markdown">Number of variables whose value is searched for.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem" title="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem">Optimization Problem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#int" target="_blank" title="http://www.w3.org/2001/XMLSchema#int">int</a>
     </dd>
    </dl>
   </div>
@@ -365,6 +813,7 @@ This section provides details for each class and property defined by BIGOWLProbl
 <h2>Legend <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
 <div   class="entity">
 <sup class="type-c" title="Classes">c</sup>: Classes <br/>
+<sup class="type-op" title="Object Properties">op</sup>: Object Properties <br/>
 <sup class="type-dp" title="Data Properties">dp</sup>: Data Properties <br/>
 </div>
 </div>
@@ -393,5 +842,6 @@ The authors would like to thank <a href="http://www.essepuntato.it/">Silvio Pero
 
 
 </div>
+<script>if (location.hash.startsWith("#/")) location.replace("#" + location.hash.slice(2));</script>
 </body>
 </html>
