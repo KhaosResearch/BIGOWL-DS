@@ -5,6 +5,8 @@
 @prefix owl:  <http://www.w3.org/2002/07/owl#> .
 @prefix data: <https://w3id.org/BIGOWLData/> .
 @prefix wf:   <https://w3id.org/BIGOWLWorkflows/> .
+@prefix alg:  <https://w3id.org/BIGOWLAlgorithms/> .
+@prefix prob: <https://w3id.org/BIGOWLProblems/> .
 @prefix dmop: <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#> .
 @prefix s:    <https://w3id.org/BIGOWL/shapes/> .
 
@@ -16,10 +18,12 @@
 
 <https://w3id.org/BIGOWL/shapes> a owl:Ontology ;
     dct:title "BIGOWL workflow shapes" ;
-    owl:versionInfo "1.1.0" ;
+    owl:versionInfo "1.3.0" ;
     sh:declare [ sh:prefix "rdfs" ; sh:namespace "http://www.w3.org/2000/01/rdf-schema#"^^xsd:anyURI ] ,
                [ sh:prefix "data" ; sh:namespace "https://w3id.org/BIGOWLData/"^^xsd:anyURI ] ,
-               [ sh:prefix "wf" ; sh:namespace "https://w3id.org/BIGOWLWorkflows/"^^xsd:anyURI ] .
+               [ sh:prefix "wf" ; sh:namespace "https://w3id.org/BIGOWLWorkflows/"^^xsd:anyURI ] ,
+               [ sh:prefix "alg" ; sh:namespace "https://w3id.org/BIGOWLAlgorithms/"^^xsd:anyURI ] ,
+               [ sh:prefix "prob" ; sh:namespace "https://w3id.org/BIGOWLProblems/"^^xsd:anyURI ] .
 
 s:PortShape a sh:NodeShape ;
     sh:targetSubjectsOf wf:portDataClass ;
@@ -161,4 +165,33 @@ s:ColumnShape a sh:NodeShape ;
                 BIND ( STR(COALESCE(?own, ?def, "")) AS ?value )
                 FILTER ( ?value != "" )
                 FILTER NOT EXISTS { ?table data:hasColumn/data:hasColumnName ?column . FILTER ( STR(?column) = ?value ) }
+            }""" ] .
+
+# --- Algorithms and problems --------------------------------------------------------------------------------------
+# They only compare what both sides declare: an algorithm without dealWith or manages raises nothing.
+
+s:AlgorithmDataShape a sh:NodeShape ;
+    sh:targetSubjectsOf alg:solves ;
+    sh:severity sh:Warning ;
+    sh:sparql [
+        sh:message "The solutions of the problem {?problem} are encoded by {?type}, which the algorithm does not manage." ;
+        sh:prefixes <https://w3id.org/BIGOWL/shapes> ;
+        sh:select """
+            SELECT DISTINCT $this ?problem ?type WHERE {
+                $this alg:solves ?problem ; alg:manages ?any .
+                ?problem prob:encodedBy ?type .
+                FILTER NOT EXISTS { $this alg:manages ?managed . ?problem prob:encodedBy ?managed }
+            }""" ] .
+
+s:AlgorithmFeatureShape a sh:NodeShape ;
+    sh:targetSubjectsOf alg:solves ;
+    sh:severity sh:Info ;
+    sh:sparql [
+        sh:message "Review it: the algorithm does not say that it deals with the feature \"{?feature}\" of the problem {?problem}." ;
+        sh:prefixes <https://w3id.org/BIGOWL/shapes> ;
+        sh:select """
+            SELECT DISTINCT $this ?problem ?feature WHERE {
+                $this alg:solves ?problem ; alg:dealWith ?any .
+                ?problem prob:hasFeature ?feature .
+                FILTER NOT EXISTS { $this alg:dealWith ?known . FILTER ( LCASE(STR(?known)) = LCASE(STR(?feature)) ) }
             }""" ] .

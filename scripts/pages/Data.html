@@ -1,6 +1,7 @@
 <p>This module describes the data that a workflow reads and produces. Each subclass of <a href="#Data">Data</a> is a format, so a component can ask for any table (<a href="#TabularDataSet">TabularDataSet</a>) or only for a CSV file (<a href="#Csv">Csv</a>). The diagram shows the main classes. An empty arrowhead goes from a class to its more general class.</p>
 {{diagram}}
-<p><a href="#DataType">DataType</a> is a different thing: it is the type of a single value, such as the value of a parameter or of a column.</p>
+<p>Some classes say what a table contains and not its format, such as <a href="#TimeSeries">TimeSeries</a> or <a href="#ClassificationMetric">ClassificationMetric</a>. For images, video and sound there are general classes (<a href="#Image">Image</a>, <a href="#Video">Video</a>, <a href="#Audio">Audio</a>) for the formats that have no class of their own.</p>
+<p><a href="#DataType">DataType</a> is a different thing: it is the type of a value, such as the value of a parameter or of a column. The types <a href="#BinaryVector">BinaryVector</a>, <a href="#IntegerVector">IntegerVector</a>, <a href="#RealVector">RealVector</a> and <a href="#Permutation">Permutation</a> encode the solutions of an optimization problem.</p>
 <h3>Example</h3>
 <p>A CSV file with a header and two columns. The column with the species is the one to predict.</p>
 {{example Data}}

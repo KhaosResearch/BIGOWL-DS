@@ -1,4 +1,4 @@
-"""Writes the introduction of each page: its text, its diagram, its part of the example and the table of prefixes.
+"""Writes the introduction of each page: its text, its diagram, its part of the examples and the table of prefixes.
 
 Usage: python scripts/render-introductions.py <output folder>. The texts and diagrams are in scripts/pages.
 """
@@ -27,9 +27,12 @@ PREFIXES = {
 }
 HEADING = ('<h2 id="intro" class="list">Introduction <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>')
 
-# "# --- Name" starts each part of the example.
-parts = re.split(r"^# --- (.+)\n", (ROOT / "docs/examples/workflow.ttl").read_text("utf-8"), flags=re.M)
-EXAMPLE = {name: text.strip() for name, text in zip(parts[1::2], parts[2::2])}
+# "# --- Name" starts each part of an example.
+EXAMPLE = {}
+for file in sorted((ROOT / "docs/examples").glob("*.ttl")):
+    parts = re.split(r"^# --- (.+)\n", file.read_text("utf-8"), flags=re.M)
+    EXAMPLE |= {name: text.strip() for name, text in zip(parts[1::2], parts[2::2])}
+EXAMPLE["Query"] = (ROOT / "docs/examples/recommend-algorithms.rq").read_text("utf-8").strip()
 
 
 def introduction(name):

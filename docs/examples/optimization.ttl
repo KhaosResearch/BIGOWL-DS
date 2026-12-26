@@ -1,0 +1,33 @@
+@prefix ex: <https://example.org/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix data: <https://w3id.org/BIGOWLData/> .
+@prefix alg: <https://w3id.org/BIGOWLAlgorithms/> .
+@prefix prob: <https://w3id.org/BIGOWLProblems/> .
+@prefix dmop: <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#> .
+
+# An optimization problem and three algorithms. The query recommend-algorithms.rq finds the suitable ones.
+
+# --- Optimization problem
+ex:deliveryRoute a dmop:OptimizationProblem ;
+    rdfs:label "Order the stops of a delivery route to reduce its time and its distance"@en ;
+    prob:hasFeature "combinatorial", "constrained", "multiobjective" ;
+    prob:encodedBy data:Permutation ;
+    prob:numberOfObjectives 2 ;
+    prob:numberOfVariables 100 ;
+    prob:numberOfConstraints 1 .
+
+# --- Optimization algorithms
+ex:nsga2 a alg:GeneticAlgorithm ;
+    rdfs:label "NSGA-II for permutations"@en ;
+    alg:manages data:Permutation ;
+    alg:dealWith "combinatorial", "constrained", "multiobjective" .
+
+ex:antColony a alg:SwarmIntelligenceAlgorithm ;
+    rdfs:label "Ant colony optimization"@en ;
+    alg:manages data:Permutation ;
+    alg:dealWith "combinatorial" .
+
+ex:particleSwarm a alg:SwarmIntelligenceAlgorithm ;
+    rdfs:label "Particle swarm optimization"@en ;
+    alg:manages data:RealVector ;
+    alg:dealWith "continuous", "multiobjective" .

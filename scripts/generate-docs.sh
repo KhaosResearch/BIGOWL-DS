@@ -26,7 +26,12 @@ OOPS=(-oops) && [ -z "${NO_OOPS:-}" ] || OOPS=()
 build() {
   local m=$1
   mkdir "$WORK/$m"
-  for i in "${MODULES[@]}"; do cp "docs/$i/ontology.owl" "$WORK/$m/$i.owl"; done
+  # Widoco only shows the description of a class or property when it is an rdfs:comment, and it mixes the languages.
+  # So it reads a copy with the English texts as comments. ROBOT writes each text in one line.
+  for i in "${MODULES[@]}"; do
+    sed -E '/xml:lang="es"/d; s|terms:description( xml:lang="en">.*</)terms:description>|rdfs:comment\1rdfs:comment>|' \
+      "docs/$i/ontology.owl" > "$WORK/$m/$i.owl"
+  done
   # Take the imported modules from this commit: w3id.org serves main, and GitHub caches it for some
   # minutes after a merge.
   IMPORTS=()
@@ -64,6 +69,8 @@ build() {
   out=$WORK/$m/out && [ ! -d "$out/doc" ] || out=$out/doc
   # Keep the ontology files as they are in the repository, not the ones Widoco writes again.
   rm -f "$out"/ontology.* "$out/readme.md" "$out/.htaccess"
+  # w3id.org sends the address of a term to "#/Term", but Widoco names the section "Term".
+  sed -i 's|</body>|<script>if (location.hash.startsWith("#/")) location.replace("#" + location.hash.slice(2));</script>\n</body>|' "$out/index-en.html"
   cp -r "$out/." "$SITE/$m/"
   echo "$m done"
 }

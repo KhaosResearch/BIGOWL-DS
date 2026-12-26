@@ -68,17 +68,87 @@
       {
         "@language": "en",
         "@value": "Trains a classifier with labelled data."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un clasificador con datos etiquetados."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Classification Modeling Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de entrenamiento de clasificación"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Groups similar data without using labels."
+      },
+      {
+        "@language": "es",
+        "@value": "Agrupa datos parecidos sin usar etiquetas."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Clustering Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de agrupamiento"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Computes new variables from the original ones, usually fewer."
+      },
+      {
+        "@language": "es",
+        "@value": "Calcula variables nuevas a partir de las originales, normalmente menos."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Feature Extraction Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de extracción de características"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm"
       }
     ]
   },
@@ -91,12 +161,20 @@
       {
         "@language": "en",
         "@value": "Trains, tests or applies a machine learning model."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena, prueba o aplica un modelo de aprendizaje automático."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Machine Learning Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de aprendizaje automático"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -114,17 +192,87 @@
       {
         "@language": "en",
         "@value": "Learns a model from the data."
+      },
+      {
+        "@language": "es",
+        "@value": "Aprende un modelo a partir de los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Modeling Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de modelado"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NaiveBayesAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Trains a classifier that applies Bayes' theorem as if the variables were independent."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un clasificador que aplica el teorema de Bayes como si las variables fueran independientes."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Naive Bayes Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo bayesiano ingenuo (naive Bayes)"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Trains a model that estimates a number."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un modelo que estima un número."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Regression Modeling Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de entrenamiento de regresión"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm"
       }
     ]
   },
@@ -146,7 +294,7 @@
     ],
     "http://purl.org/dc/terms/description": [
       {
-        "@value": "This ontology classifies the algorithms that the components of a workflow run. It has five main subclasses, one for each kind of component: data collection, data processing, data analysis, data flow and data sink. Data analysis includes the machine learning algorithms that train, test and apply classifiers, some of which come from DMOP. The property solves links an algorithm with a problem of BIGOWLProblems."
+        "@value": "This ontology classifies the algorithms that the components of a workflow run. It has five main subclasses, one for each kind of component: data collection, data processing, data analysis, data flow and data sink. Data analysis includes the optimization algorithms and the machine learning algorithms that train, test and apply models of classification, regression, clustering and forecasting. Some classes come from DMOP. The property solves links an algorithm with a problem of BIGOWLProblems, and dealWith and manages help to choose an algorithm for a problem."
       }
     ],
     "http://purl.org/dc/terms/license": [
@@ -157,7 +305,7 @@
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-23T23:00:00"
+        "@value": "2026-12-26T12:00:00"
       }
     ],
     "http://purl.org/dc/terms/publisher": [
@@ -192,17 +340,51 @@
     ],
     "http://www.w3.org/2002/07/owl#imports": [
       {
+        "@id": "https://w3id.org/BIGOWLData"
+      },
+      {
         "@id": "https://w3id.org/BIGOWLProblems"
       }
     ],
     "http://www.w3.org/2002/07/owl#versionIRI": [
       {
-        "@id": "https://w3id.org/BIGOWLAlgorithms"
+        "@id": "https://w3id.org/BIGOWLAlgorithms/1.3.0"
       }
     ],
     "http://www.w3.org/2002/07/owl#versionInfo": [
       {
-        "@value": "1.2.0"
+        "@value": "1.3.0"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/ARIMAAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Trains an autoregressive model with moving averages. It includes variants such as SARIMA and SARIMAX."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un modelo autorregresivo con medias móviles. Incluye variantes como SARIMA y SARIMAX."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "ARIMA Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo ARIMA"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm"
       }
     ]
   },
@@ -215,12 +397,25 @@
       {
         "@language": "en",
         "@value": "Algorithm that solves a problem."
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo que resuelve un problema."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#disjointWith": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/Problem"
       }
     ]
   },
@@ -233,12 +428,20 @@
       {
         "@language": "en",
         "@value": "Predicts the class of new data with a trained classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Predice la clase de datos nuevos con un clasificador entrenado."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Classification Predicting Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de predicción de clasificación"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -256,12 +459,82 @@
       {
         "@language": "en",
         "@value": "Measures how well a classifier works."
+      },
+      {
+        "@language": "es",
+        "@value": "Mide lo bien que funciona un clasificador."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Classification Testing Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de prueba de clasificación"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/ClusteringPredictingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Assigns new data to the groups of a trained clustering model."
+      },
+      {
+        "@language": "es",
+        "@value": "Asigna datos nuevos a los grupos de un modelo de agrupamiento entrenado."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Clustering Predicting Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de predicción de agrupamiento"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/ClusteringTestingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Measures the quality of the groups of a clustering model."
+      },
+      {
+        "@language": "es",
+        "@value": "Mide la calidad de los grupos de un modelo de agrupamiento."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Clustering Testing Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de prueba de agrupamiento"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -279,12 +552,20 @@
       {
         "@language": "en",
         "@value": "Trains a network that combines convolutional and LSTM layers."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena una red que combina capas convolucionales y LSTM."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Conv Net LSTM"
+        "@value": "Convolutional LSTM Network Training (ConvNetLSTM)"
+      },
+      {
+        "@language": "es",
+        "@value": "Entrenamiento de red convolucional LSTM (ConvNetLSTM)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -302,12 +583,20 @@
       {
         "@language": "en",
         "@value": "Predicts with a network that combines convolutional and LSTM layers."
+      },
+      {
+        "@language": "es",
+        "@value": "Predice con una red que combina capas convolucionales y LSTM."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Conv Net LSTM Predict"
+        "@value": "Convolutional LSTM Network Prediction (ConvNetLSTM)"
+      },
+      {
+        "@language": "es",
+        "@value": "Predicción con red convolucional LSTM (ConvNetLSTM)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -325,12 +614,20 @@
       {
         "@language": "en",
         "@value": "Tests a network that combines convolutional and LSTM layers."
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba una red que combina capas convolucionales y LSTM."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Conv Net LSTM Testing"
+        "@value": "Convolutional LSTM Network Testing (ConvNetLSTM)"
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba de red convolucional LSTM (ConvNetLSTM)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -348,12 +645,20 @@
       {
         "@language": "en",
         "@value": "Trains a decision tree classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un clasificador de árbol de decisión."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "DTC"
+        "@value": "Decision Tree Training (DTC)"
+      },
+      {
+        "@language": "es",
+        "@value": "Entrenamiento de árbol de decisión (DTC)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -371,12 +676,20 @@
       {
         "@language": "en",
         "@value": "Predicts with a decision tree classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Predice con un clasificador de árbol de decisión."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "DTC Predict"
+        "@value": "Decision Tree Prediction (DTC)"
+      },
+      {
+        "@language": "es",
+        "@value": "Predicción con árbol de decisión (DTC)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -394,12 +707,20 @@
       {
         "@language": "en",
         "@value": "Tests a decision tree classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba un clasificador de árbol de decisión."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "DTC Testing"
+        "@value": "Decision Tree Testing (DTC)"
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba de árbol de decisión (DTC)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -417,12 +738,20 @@
       {
         "@language": "en",
         "@value": "Analyses data."
+      },
+      {
+        "@language": "es",
+        "@value": "Analiza datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Analysing Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de análisis de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -440,12 +769,20 @@
       {
         "@language": "en",
         "@value": "Obtains the data that the workflow uses."
+      },
+      {
+        "@language": "es",
+        "@value": "Obtiene los datos que usa el flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Collection Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de recogida de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -463,12 +800,20 @@
       {
         "@language": "en",
         "@value": "Controls how the data move through the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Controla cómo se mueven los datos por el flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Flow Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de flujo de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -486,12 +831,20 @@
       {
         "@language": "en",
         "@value": "Cleans, transforms or combines data."
+      },
+      {
+        "@language": "es",
+        "@value": "Limpia, transforma o combina datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Processing Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de procesamiento de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -509,17 +862,397 @@
       {
         "@language": "en",
         "@value": "Stores or displays the results."
+      },
+      {
+        "@language": "es",
+        "@value": "Guarda o muestra los resultados."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Sink Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de salida de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "https://w3id.org/BIGOWLAlgorithms/Algorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/EvolutionStrategyAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Evolutionary algorithm based mainly on mutation, whose size usually adapts during the search."
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo evolutivo basado sobre todo en la mutación, cuyo tamaño suele adaptarse durante la búsqueda."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Evolution Strategy Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de estrategia evolutiva"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Improves a population of solutions with variation and selection, inspired by natural evolution."
+      },
+      {
+        "@language": "es",
+        "@value": "Mejora una población de soluciones mediante variación y selección, inspirado en la evolución natural."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Evolutionary Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo evolutivo"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/ExactAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Guarantees the optimal solution, although it can take too long on large problems."
+      },
+      {
+        "@language": "es",
+        "@value": "Garantiza la solución óptima, aunque puede tardar demasiado en problemas grandes."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Exact Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo exacto"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Trains a model that estimates the future values of a time series."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un modelo que estima los valores futuros de una serie temporal."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Forecasting Modeling Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de entrenamiento de series temporales"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ModelingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/ForecastingPredictingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Estimates the future values of a time series with a trained model."
+      },
+      {
+        "@language": "es",
+        "@value": "Estima los valores futuros de una serie temporal con un modelo entrenado."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Forecasting Predicting Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de predicción de series temporales"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/ForecastingTestingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Measures the error of a forecasting model."
+      },
+      {
+        "@language": "es",
+        "@value": "Mide el error de un modelo de series temporales."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Forecasting Testing Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de prueba de series temporales"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/GaussianMixtureAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Groups the data as a mixture of normal distributions, with a probability for each group."
+      },
+      {
+        "@language": "es",
+        "@value": "Agrupa los datos como una mezcla de distribuciones normales, con una probabilidad para cada grupo."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Gaussian Mixture Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de mezcla de gaussianas"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/GeneticAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Evolutionary algorithm that combines pairs of solutions and mutates the result, such as NSGA-II."
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo evolutivo que combina parejas de soluciones y muta el resultado, como NSGA-II."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Genetic Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo genético"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/EvolutionaryAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/HeuristicAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Finds a good solution quickly with rules made for one specific problem, without guaranteeing the optimal one."
+      },
+      {
+        "@language": "es",
+        "@value": "Encuentra rápido una buena solución con reglas hechas para un problema concreto, sin garantizar la óptima."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Heuristic Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo heurístico"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/HierarchicalClusteringAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Builds groups inside other groups, which are usually drawn as a dendrogram."
+      },
+      {
+        "@language": "es",
+        "@value": "Construye grupos dentro de otros grupos, que se suelen dibujar como un dendrograma."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Hierarchical Clustering Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de agrupamiento jerárquico"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/InterpolationAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Estimates the missing values between known ones, in space or in time, such as kriging or linear interpolation."
+      },
+      {
+        "@language": "es",
+        "@value": "Estima los valores que faltan entre otros conocidos, en el espacio o en el tiempo, como el kriging o la interpolación lineal."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Interpolation Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de interpolación"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/KMeansAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Divides the data into k groups, each one around its mean."
+      },
+      {
+        "@language": "es",
+        "@value": "Divide los datos en k grupos, cada uno alrededor de su media."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "K-Means Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo k-medias (k-means)"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm"
       }
     ]
   },
@@ -532,12 +1265,20 @@
       {
         "@language": "en",
         "@value": "Trains a k-nearest neighbours classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un clasificador de k vecinos más cercanos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "KNN"
+        "@value": "K-Nearest Neighbors Training (KNN)"
+      },
+      {
+        "@language": "es",
+        "@value": "Entrenamiento de k vecinos más cercanos (KNN)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -555,12 +1296,20 @@
       {
         "@language": "en",
         "@value": "Predicts with a k-nearest neighbours classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Predice con un clasificador de k vecinos más cercanos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "KNN Predict"
+        "@value": "K-Nearest Neighbors Prediction (KNN)"
+      },
+      {
+        "@language": "es",
+        "@value": "Predicción con k vecinos más cercanos (KNN)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -578,17 +1327,211 @@
       {
         "@language": "en",
         "@value": "Tests a k-nearest neighbours classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba un clasificador de k vecinos más cercanos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "KNN Testing"
+        "@value": "K-Nearest Neighbors Testing (KNN)"
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba de k vecinos más cercanos (KNN)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/LSTMForecastingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Trains an LSTM neural network that estimates the future values of a time series."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena una red neuronal LSTM que estima los valores futuros de una serie temporal."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "LSTM Forecasting Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de series temporales con LSTM"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/ForecastingModelingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/LinearRegressionAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Trains a model that adds up the variables with a weight for each one. It includes variants such as Lasso and Ridge."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un modelo que suma las variables con un peso para cada una. Incluye variantes como Lasso y Ridge."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Linear Regression Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de regresión lineal"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/LogisticRegressionAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Trains a classifier that estimates the probability of each class with a logistic function."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un clasificador que estima la probabilidad de cada clase con una función logística."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Logistic Regression Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de regresión logística"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModelingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "General search strategy that can be adapted to many problems, without guaranteeing the optimal solution."
+      },
+      {
+        "@language": "es",
+        "@value": "Estrategia de búsqueda general que se puede adaptar a muchos problemas, sin garantizar la solución óptima."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Metaheuristic Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo metaheurístico"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/OptimizationAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Searches for the best solution of an optimization problem."
+      },
+      {
+        "@language": "es",
+        "@value": "Busca la mejor solución de un problema de optimización."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Optimization Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de optimización"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/DataAnalysingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Metaheuristic that improves a set of solutions at the same time."
+      },
+      {
+        "@language": "es",
+        "@value": "Metaheurística que mejora un conjunto de soluciones a la vez."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Population-Based Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo basado en población"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm"
       }
     ]
   },
@@ -601,17 +1544,56 @@
       {
         "@language": "en",
         "@value": "Predicts with a trained model."
+      },
+      {
+        "@language": "es",
+        "@value": "Predice con un modelo entrenado."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Predicting Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de predicción"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/PrincipalComponentAnalysisAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Replaces the variables with a few combinations of them that keep most of the variance (PCA)."
+      },
+      {
+        "@language": "es",
+        "@value": "Sustituye las variables por unas pocas combinaciones de ellas que conservan la mayor parte de la varianza."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Principal Component Analysis Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de análisis de componentes principales (PCA)"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#FeatureExtractionAlgorithm"
       }
     ]
   },
@@ -624,12 +1606,20 @@
       {
         "@language": "en",
         "@value": "Trains a random forest classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un clasificador de bosque aleatorio."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "RF"
+        "@value": "Random Forest Training (RF)"
+      },
+      {
+        "@language": "es",
+        "@value": "Entrenamiento de bosque aleatorio (RF)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -647,12 +1637,20 @@
       {
         "@language": "en",
         "@value": "Predicts with a random forest classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Predice con un clasificador de bosque aleatorio."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "RF Predict"
+        "@value": "Random Forest Prediction (RF)"
+      },
+      {
+        "@language": "es",
+        "@value": "Predicción con bosque aleatorio (RF)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -670,17 +1668,118 @@
       {
         "@language": "en",
         "@value": "Tests a random forest classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba un clasificador de bosque aleatorio."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "RF Testing"
+        "@value": "Random Forest Testing (RF)"
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba de bosque aleatorio (RF)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/RandomForestRegressionAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Trains a random forest that estimates a number. For classification, use RF."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un bosque aleatorio que estima un número. Para clasificar, usa RF."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Random Forest Regression Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de regresión con bosque aleatorio"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/RegressionPredictingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Estimates a number for new data with a trained regression model."
+      },
+      {
+        "@language": "es",
+        "@value": "Estima un número para datos nuevos con un modelo de regresión entrenado."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Regression Predicting Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de predicción de regresión"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/PredictingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/RegressionTestingAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Measures the error of a regression model."
+      },
+      {
+        "@language": "es",
+        "@value": "Mide el error de un modelo de regresión."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Regression Testing Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de prueba de regresión"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/TestingAlgorithm"
       }
     ]
   },
@@ -693,12 +1792,20 @@
       {
         "@language": "en",
         "@value": "Trains a support vector machine classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Entrena un clasificador de máquina de vectores de soporte."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "SVM"
+        "@value": "Support Vector Machine Training (SVM)"
+      },
+      {
+        "@language": "es",
+        "@value": "Entrenamiento de máquina de vectores de soporte (SVM)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -716,12 +1823,20 @@
       {
         "@language": "en",
         "@value": "Predicts with a support vector machine classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Predice con un clasificador de máquina de vectores de soporte."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "SVM Predict"
+        "@value": "Support Vector Machine Prediction (SVM)"
+      },
+      {
+        "@language": "es",
+        "@value": "Predicción con máquina de vectores de soporte (SVM)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -739,17 +1854,56 @@
       {
         "@language": "en",
         "@value": "Tests a support vector machine classifier."
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba un clasificador de máquina de vectores de soporte."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "SVM Testing"
+        "@value": "Support Vector Machine Testing (SVM)"
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba de máquina de vectores de soporte (SVM)"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "https://w3id.org/BIGOWLAlgorithms/ClassificationTestingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/SwarmIntelligenceAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Uses simple agents that share information, such as particle swarm or ant colony optimization."
+      },
+      {
+        "@language": "es",
+        "@value": "Usa agentes sencillos que comparten información, como el enjambre de partículas o la colonia de hormigas."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Swarm Intelligence Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de inteligencia de enjambre"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/PopulationBasedAlgorithm"
       }
     ]
   },
@@ -762,17 +1916,56 @@
       {
         "@language": "en",
         "@value": "Tests a trained model."
+      },
+      {
+        "@language": "es",
+        "@value": "Prueba un modelo entrenado."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Testing Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de prueba"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#MachineLearningAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/TrajectoryAlgorithm",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Metaheuristic that improves a single solution step by step, such as simulated annealing or tabu search."
+      },
+      {
+        "@language": "es",
+        "@value": "Metaheurística que mejora una sola solución paso a paso, como el recocido simulado o la búsqueda tabú."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Trajectory Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de trayectoria"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/MetaheuristicAlgorithm"
       }
     ]
   },
@@ -785,17 +1978,97 @@
       {
         "@language": "en",
         "@value": "Runs in a remote service that is called through its API."
+      },
+      {
+        "@language": "es",
+        "@value": "Se ejecuta en un servicio remoto al que se llama mediante su API."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Web Service Algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "Algoritmo de servicio web"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "https://w3id.org/BIGOWLAlgorithms/DataProcessingAlgorithm"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/dealWith",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Characteristic of a problem that the algorithm can handle. It is compared with hasFeature, so use the same words."
+      },
+      {
+        "@language": "es",
+        "@value": "Característica de un problema que el algoritmo puede tratar. Se compara con hasFeature, así que usa las mismas palabras."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/Algorithm"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "deals with"
+      },
+      {
+        "@language": "es",
+        "@value": "puede tratar"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLAlgorithms/manages",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Type of the data that the algorithm works with, such as the encoding of the solutions in an optimization algorithm. It is compared with encodedBy."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de los datos con los que trabaja el algoritmo, como la codificación de las soluciones en un algoritmo de optimización. Se compara con encodedBy."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLAlgorithms/Algorithm"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "manages"
+      },
+      {
+        "@language": "es",
+        "@value": "maneja"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/DataType"
       }
     ]
   },
@@ -808,6 +2081,10 @@
       {
         "@language": "en",
         "@value": "Problem that the algorithm solves."
+      },
+      {
+        "@language": "es",
+        "@value": "Problema que resuelve el algoritmo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -819,11 +2096,41 @@
       {
         "@language": "en",
         "@value": "solves"
+      },
+      {
+        "@language": "es",
+        "@value": "resuelve"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
       {
         "@id": "https://w3id.org/BIGOWLProblems/Problem"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/DataType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Type of the data that is used or produced. It is either primitive or structured."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de los datos que se usan o se producen. Es primitivo o estructurado."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Data Type"
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de dato"
       }
     ]
   },
@@ -836,12 +2143,20 @@
       {
         "@language": "en",
         "@value": "Problem that an algorithm solves."
+      },
+      {
+        "@language": "es",
+        "@value": "Problema que resuelve un algoritmo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Problem"
+      },
+      {
+        "@language": "es",
+        "@value": "Problema"
       }
     ]
   }

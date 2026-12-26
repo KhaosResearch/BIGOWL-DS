@@ -7,19 +7,20 @@
 @base <https://w3id.org/BIGOWLProblems/> .
 
 <https://w3id.org/BIGOWLProblems> rdf:type owl:Ontology ;
-                                   owl:versionIRI <https://w3id.org/BIGOWLProblems> ;
+                                   owl:versionIRI <https://w3id.org/BIGOWLProblems/1.3.0> ;
+                                   owl:imports <https://w3id.org/BIGOWLData> ;
                                    <http://purl.org/dc/terms/created> "2022-07-14T09:00:00"^^xsd:dateTime ;
                                    <http://purl.org/dc/terms/creator> "Khaos Research" ;
-                                   <http://purl.org/dc/terms/description> "This ontology is used to represent the problem class and its properties. Problem is oriented to the specific problem domain (Smart Cities, Biology, etc.)." ;
+                                   <http://purl.org/dc/terms/description> "This ontology describes the problems that the algorithms solve. There are two main kinds: machine learning problems (classification, regression, clustering, forecasting and dimensionality reduction) and optimization problems. The features of a problem and the type of data that encodes its solutions help to find a suitable algorithm." ;
                                    <http://purl.org/dc/terms/license> <https://opensource.org/licenses/MIT> ;
-                                   <http://purl.org/dc/terms/modified> "2026-12-23T23:00:00"^^xsd:dateTime ;
+                                   <http://purl.org/dc/terms/modified> "2026-12-26T12:00:00"^^xsd:dateTime ;
                                    <http://purl.org/dc/terms/publisher> "Khaos Research" ;
                                    <http://purl.org/dc/terms/rights> "(c) Khaos Research" ;
                                    <http://purl.org/dc/terms/title> "BIGOWLProblems" ;
                                    <http://purl.org/vocab/vann/preferredNamespacePrefix> "BIGOWLProblems" ;
                                    <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/BIGOWLProblems/" ;
                                    rdfs:label "BIGOWLProblems Ontology" ;
-                                   owl:versionInfo "1.2.0" .
+                                   owl:versionInfo "1.3.0" .
 
 #################################################################
 #    Annotation properties
@@ -66,6 +67,20 @@
 
 
 #################################################################
+#    Object Properties
+#################################################################
+
+###  https://w3id.org/BIGOWLProblems/encodedBy
+<https://w3id.org/BIGOWLProblems/encodedBy> rdf:type owl:ObjectProperty ;
+                                            rdfs:domain <https://w3id.org/BIGOWLProblems/Problem> ;
+                                            rdfs:range <https://w3id.org/BIGOWLData/DataType> ;
+                                            <http://purl.org/dc/terms/description> "Tipo de los datos que representan una solución del problema, como Permutation para una ruta. Un algoritmo que maneja el mismo tipo puede trabajar con ella."@es ,
+                                                                                   "Type of the data that represent a solution of the problem, such as Permutation for a route. An algorithm that manages the same type can work with it."@en ;
+                                            rdfs:label "codificado con"@es ,
+                                                       "encoded by"@en .
+
+
+#################################################################
 #    Data properties
 #################################################################
 
@@ -73,18 +88,123 @@
 <https://w3id.org/BIGOWLProblems/hasFeature> rdf:type owl:DatatypeProperty ;
                                              rdfs:domain <https://w3id.org/BIGOWLProblems/Problem> ;
                                              rdfs:range xsd:string ;
-                                             <http://purl.org/dc/terms/description> "Characteristic of the problem, such as continuous, constrained or separable. It helps to choose a suitable algorithm."@en ;
-                                             rdfs:label "has feature"@en .
+                                             <http://purl.org/dc/terms/description> "Característica del problema, como continuo, con restricciones o separable. Ayuda a elegir un algoritmo adecuado."@es ,
+                                                                                    "Characteristic of the problem, such as continuous, constrained or separable. It helps to choose a suitable algorithm."@en ;
+                                             rdfs:label "has feature"@en ,
+                                                        "tiene la característica"@es .
+
+
+###  https://w3id.org/BIGOWLProblems/numberOfConstraints
+<https://w3id.org/BIGOWLProblems/numberOfConstraints> rdf:type owl:DatatypeProperty ;
+                                                      rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem> ;
+                                                      rdfs:range xsd:int ;
+                                                      <http://purl.org/dc/terms/description> "Number of constraints that a solution must satisfy."@en ,
+                                                                                             "Número de restricciones que debe cumplir una solución."@es ;
+                                                      rdfs:label "number of constraints"@en ,
+                                                                 "número de restricciones"@es .
+
+
+###  https://w3id.org/BIGOWLProblems/numberOfObjectives
+<https://w3id.org/BIGOWLProblems/numberOfObjectives> rdf:type owl:DatatypeProperty ;
+                                                     rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem> ;
+                                                     rdfs:range xsd:int ;
+                                                     <http://purl.org/dc/terms/description> "Number of objectives that are optimized at the same time."@en ,
+                                                                                            "Número de objetivos que se optimizan a la vez."@es ;
+                                                     rdfs:label "number of objectives"@en ,
+                                                                "número de objetivos"@es .
+
+
+###  https://w3id.org/BIGOWLProblems/numberOfVariables
+<https://w3id.org/BIGOWLProblems/numberOfVariables> rdf:type owl:DatatypeProperty ;
+                                                    rdfs:domain <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem> ;
+                                                    rdfs:range xsd:int ;
+                                                    <http://purl.org/dc/terms/description> "Number of variables whose value is searched for."@en ,
+                                                                                           "Número de variables cuyo valor se busca."@es ;
+                                                    rdfs:label "number of variables"@en ,
+                                                               "número de variables"@es .
 
 
 #################################################################
 #    Classes
 #################################################################
 
+###  http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem> rdf:type owl:Class ;
+                                                                        rdfs:subClassOf <https://w3id.org/BIGOWLProblems/Problem> ;
+                                                                        <http://purl.org/dc/terms/description> "Encontrar los valores de las variables que dan el mejor valor de uno o varios objetivos y cumplen las restricciones."@es ,
+                                                                                                               "Find the values of the variables that give the best value of one or more objectives and satisfy the constraints."@en ;
+                                                                        rdfs:label "Optimization Problem"@en ,
+                                                                                   "Problema de optimización"@es .
+
+
+###  https://w3id.org/BIGOWLData/DataType
+<https://w3id.org/BIGOWLData/DataType> rdf:type owl:Class ;
+                                       <http://purl.org/dc/terms/description> "Tipo de los datos que se usan o se producen. Es primitivo o estructurado."@es ,
+                                                                              "Type of the data that is used or produced. It is either primitive or structured."@en ;
+                                       rdfs:label "Data Type"@en ,
+                                                  "Tipo de dato"@es .
+
+
+###  https://w3id.org/BIGOWLProblems/ClassificationProblem
+<https://w3id.org/BIGOWLProblems/ClassificationProblem> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <https://w3id.org/BIGOWLProblems/MachineLearningProblem> ;
+                                                        <http://purl.org/dc/terms/description> "Asignar cada elemento a una de varias clases posibles, aprendiendo de ejemplos etiquetados."@es ,
+                                                                                               "Assign each element to one of a finite set of classes, learning from labelled examples."@en ;
+                                                        rdfs:label "Classification Problem"@en ,
+                                                                   "Problema de clasificación"@es .
+
+
+###  https://w3id.org/BIGOWLProblems/ClusteringProblem
+<https://w3id.org/BIGOWLProblems/ClusteringProblem> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <https://w3id.org/BIGOWLProblems/MachineLearningProblem> ;
+                                                    <http://purl.org/dc/terms/description> "Agrupar elementos parecidos cuando los grupos no se conocen de antemano."@es ,
+                                                                                           "Group similar elements when the groups are not known beforehand."@en ;
+                                                    rdfs:label "Clustering Problem"@en ,
+                                                               "Problema de agrupamiento"@es .
+
+
+###  https://w3id.org/BIGOWLProblems/DimensionalityReductionProblem
+<https://w3id.org/BIGOWLProblems/DimensionalityReductionProblem> rdf:type owl:Class ;
+                                                                 rdfs:subClassOf <https://w3id.org/BIGOWLProblems/MachineLearningProblem> ;
+                                                                 <http://purl.org/dc/terms/description> "Represent the data with fewer variables while keeping most of their information."@en ,
+                                                                                                        "Representar los datos con menos variables y conservar la mayor parte de su información."@es ;
+                                                                 rdfs:label "Dimensionality Reduction Problem"@en ,
+                                                                            "Problema de reducción de la dimensionalidad"@es .
+
+
+###  https://w3id.org/BIGOWLProblems/ForecastingProblem
+<https://w3id.org/BIGOWLProblems/ForecastingProblem> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <https://w3id.org/BIGOWLProblems/MachineLearningProblem> ;
+                                                     <http://purl.org/dc/terms/description> "Estimar los valores futuros de una serie temporal a partir de los pasados."@es ,
+                                                                                            "Estimate the future values of a time series from its past values."@en ;
+                                                     rdfs:label "Forecasting Problem"@en ,
+                                                                "Problema de predicción de series temporales"@es .
+
+
+###  https://w3id.org/BIGOWLProblems/MachineLearningProblem
+<https://w3id.org/BIGOWLProblems/MachineLearningProblem> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <https://w3id.org/BIGOWLProblems/Problem> ;
+                                                         <http://purl.org/dc/terms/description> "Problem that is solved by learning from data."@en ,
+                                                                                                "Problema que se resuelve aprendiendo de los datos."@es ;
+                                                         rdfs:label "Machine Learning Problem"@en ,
+                                                                    "Problema de aprendizaje automático"@es .
+
+
 ###  https://w3id.org/BIGOWLProblems/Problem
 <https://w3id.org/BIGOWLProblems/Problem> rdf:type owl:Class ;
-                                          <http://purl.org/dc/terms/description> "Problem that an algorithm solves."@en ;
-                                          rdfs:label "Problem"@en .
+                                          <http://purl.org/dc/terms/description> "Problem that an algorithm solves."@en ,
+                                                                                 "Problema que resuelve un algoritmo."@es ;
+                                          rdfs:label "Problem"@en ,
+                                                     "Problema"@es .
+
+
+###  https://w3id.org/BIGOWLProblems/RegressionProblem
+<https://w3id.org/BIGOWLProblems/RegressionProblem> rdf:type owl:Class ;
+                                                    rdfs:subClassOf <https://w3id.org/BIGOWLProblems/MachineLearningProblem> ;
+                                                    <http://purl.org/dc/terms/description> "Estimar un número a partir de los valores de otras variables, aprendiendo de ejemplos."@es ,
+                                                                                           "Estimate a number from the values of other variables, learning from examples."@en ;
+                                                    rdfs:label "Problema de regresión"@es ,
+                                                               "Regression Problem"@en .
 
 
 ###  Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi

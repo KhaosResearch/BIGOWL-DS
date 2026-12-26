@@ -8,19 +8,98 @@
 <http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 <http://purl.org/vocab/vann/preferredNamespacePrefix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 <http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem> <http://purl.org/dc/terms/description> "Encontrar los valores de las variables que dan el mejor valor de uno o varios objetivos y cumplen las restricciones."@es .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem> <http://purl.org/dc/terms/description> "Find the values of the variables that give the best value of one or more objectives and satisfy the constraints."@en .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem> <http://www.w3.org/2000/01/rdf-schema#label> "Optimization Problem"@en .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem> <http://www.w3.org/2000/01/rdf-schema#label> "Problema de optimización"@es .
+<http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLProblems/Problem> .
+<https://w3id.org/BIGOWLData/DataType> <http://purl.org/dc/terms/description> "Tipo de los datos que se usan o se producen. Es primitivo o estructurado."@es .
+<https://w3id.org/BIGOWLData/DataType> <http://purl.org/dc/terms/description> "Type of the data that is used or produced. It is either primitive or structured."@en .
+<https://w3id.org/BIGOWLData/DataType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLData/DataType> <http://www.w3.org/2000/01/rdf-schema#label> "Data Type"@en .
+<https://w3id.org/BIGOWLData/DataType> <http://www.w3.org/2000/01/rdf-schema#label> "Tipo de dato"@es .
+<https://w3id.org/BIGOWLProblems/ClassificationProblem> <http://purl.org/dc/terms/description> "Asignar cada elemento a una de varias clases posibles, aprendiendo de ejemplos etiquetados."@es .
+<https://w3id.org/BIGOWLProblems/ClassificationProblem> <http://purl.org/dc/terms/description> "Assign each element to one of a finite set of classes, learning from labelled examples."@en .
+<https://w3id.org/BIGOWLProblems/ClassificationProblem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLProblems/ClassificationProblem> <http://www.w3.org/2000/01/rdf-schema#label> "Classification Problem"@en .
+<https://w3id.org/BIGOWLProblems/ClassificationProblem> <http://www.w3.org/2000/01/rdf-schema#label> "Problema de clasificación"@es .
+<https://w3id.org/BIGOWLProblems/ClassificationProblem> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLProblems/MachineLearningProblem> .
+<https://w3id.org/BIGOWLProblems/ClusteringProblem> <http://purl.org/dc/terms/description> "Agrupar elementos parecidos cuando los grupos no se conocen de antemano."@es .
+<https://w3id.org/BIGOWLProblems/ClusteringProblem> <http://purl.org/dc/terms/description> "Group similar elements when the groups are not known beforehand."@en .
+<https://w3id.org/BIGOWLProblems/ClusteringProblem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLProblems/ClusteringProblem> <http://www.w3.org/2000/01/rdf-schema#label> "Clustering Problem"@en .
+<https://w3id.org/BIGOWLProblems/ClusteringProblem> <http://www.w3.org/2000/01/rdf-schema#label> "Problema de agrupamiento"@es .
+<https://w3id.org/BIGOWLProblems/ClusteringProblem> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLProblems/MachineLearningProblem> .
+<https://w3id.org/BIGOWLProblems/DimensionalityReductionProblem> <http://purl.org/dc/terms/description> "Represent the data with fewer variables while keeping most of their information."@en .
+<https://w3id.org/BIGOWLProblems/DimensionalityReductionProblem> <http://purl.org/dc/terms/description> "Representar los datos con menos variables y conservar la mayor parte de su información."@es .
+<https://w3id.org/BIGOWLProblems/DimensionalityReductionProblem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLProblems/DimensionalityReductionProblem> <http://www.w3.org/2000/01/rdf-schema#label> "Dimensionality Reduction Problem"@en .
+<https://w3id.org/BIGOWLProblems/DimensionalityReductionProblem> <http://www.w3.org/2000/01/rdf-schema#label> "Problema de reducción de la dimensionalidad"@es .
+<https://w3id.org/BIGOWLProblems/DimensionalityReductionProblem> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLProblems/MachineLearningProblem> .
+<https://w3id.org/BIGOWLProblems/ForecastingProblem> <http://purl.org/dc/terms/description> "Estimar los valores futuros de una serie temporal a partir de los pasados."@es .
+<https://w3id.org/BIGOWLProblems/ForecastingProblem> <http://purl.org/dc/terms/description> "Estimate the future values of a time series from its past values."@en .
+<https://w3id.org/BIGOWLProblems/ForecastingProblem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLProblems/ForecastingProblem> <http://www.w3.org/2000/01/rdf-schema#label> "Forecasting Problem"@en .
+<https://w3id.org/BIGOWLProblems/ForecastingProblem> <http://www.w3.org/2000/01/rdf-schema#label> "Problema de predicción de series temporales"@es .
+<https://w3id.org/BIGOWLProblems/ForecastingProblem> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLProblems/MachineLearningProblem> .
+<https://w3id.org/BIGOWLProblems/MachineLearningProblem> <http://purl.org/dc/terms/description> "Problem that is solved by learning from data."@en .
+<https://w3id.org/BIGOWLProblems/MachineLearningProblem> <http://purl.org/dc/terms/description> "Problema que se resuelve aprendiendo de los datos."@es .
+<https://w3id.org/BIGOWLProblems/MachineLearningProblem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLProblems/MachineLearningProblem> <http://www.w3.org/2000/01/rdf-schema#label> "Machine Learning Problem"@en .
+<https://w3id.org/BIGOWLProblems/MachineLearningProblem> <http://www.w3.org/2000/01/rdf-schema#label> "Problema de aprendizaje automático"@es .
+<https://w3id.org/BIGOWLProblems/MachineLearningProblem> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLProblems/Problem> .
 <https://w3id.org/BIGOWLProblems/Problem> <http://purl.org/dc/terms/description> "Problem that an algorithm solves."@en .
+<https://w3id.org/BIGOWLProblems/Problem> <http://purl.org/dc/terms/description> "Problema que resuelve un algoritmo."@es .
 <https://w3id.org/BIGOWLProblems/Problem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/BIGOWLProblems/Problem> <http://www.w3.org/2000/01/rdf-schema#label> "Problem"@en .
+<https://w3id.org/BIGOWLProblems/Problem> <http://www.w3.org/2000/01/rdf-schema#label> "Problema"@es .
+<https://w3id.org/BIGOWLProblems/RegressionProblem> <http://purl.org/dc/terms/description> "Estimar un número a partir de los valores de otras variables, aprendiendo de ejemplos."@es .
+<https://w3id.org/BIGOWLProblems/RegressionProblem> <http://purl.org/dc/terms/description> "Estimate a number from the values of other variables, learning from examples."@en .
+<https://w3id.org/BIGOWLProblems/RegressionProblem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/BIGOWLProblems/RegressionProblem> <http://www.w3.org/2000/01/rdf-schema#label> "Problema de regresión"@es .
+<https://w3id.org/BIGOWLProblems/RegressionProblem> <http://www.w3.org/2000/01/rdf-schema#label> "Regression Problem"@en .
+<https://w3id.org/BIGOWLProblems/RegressionProblem> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/BIGOWLProblems/MachineLearningProblem> .
+<https://w3id.org/BIGOWLProblems/encodedBy> <http://purl.org/dc/terms/description> "Tipo de los datos que representan una solución del problema, como Permutation para una ruta. Un algoritmo que maneja el mismo tipo puede trabajar con ella."@es .
+<https://w3id.org/BIGOWLProblems/encodedBy> <http://purl.org/dc/terms/description> "Type of the data that represent a solution of the problem, such as Permutation for a route. An algorithm that manages the same type can work with it."@en .
+<https://w3id.org/BIGOWLProblems/encodedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/BIGOWLProblems/encodedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLProblems/Problem> .
+<https://w3id.org/BIGOWLProblems/encodedBy> <http://www.w3.org/2000/01/rdf-schema#label> "codificado con"@es .
+<https://w3id.org/BIGOWLProblems/encodedBy> <http://www.w3.org/2000/01/rdf-schema#label> "encoded by"@en .
+<https://w3id.org/BIGOWLProblems/encodedBy> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/BIGOWLData/DataType> .
+<https://w3id.org/BIGOWLProblems/hasFeature> <http://purl.org/dc/terms/description> "Característica del problema, como continuo, con restricciones o separable. Ayuda a elegir un algoritmo adecuado."@es .
 <https://w3id.org/BIGOWLProblems/hasFeature> <http://purl.org/dc/terms/description> "Characteristic of the problem, such as continuous, constrained or separable. It helps to choose a suitable algorithm."@en .
 <https://w3id.org/BIGOWLProblems/hasFeature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/BIGOWLProblems/hasFeature> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/BIGOWLProblems/Problem> .
 <https://w3id.org/BIGOWLProblems/hasFeature> <http://www.w3.org/2000/01/rdf-schema#label> "has feature"@en .
+<https://w3id.org/BIGOWLProblems/hasFeature> <http://www.w3.org/2000/01/rdf-schema#label> "tiene la característica"@es .
 <https://w3id.org/BIGOWLProblems/hasFeature> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/BIGOWLProblems/numberOfConstraints> <http://purl.org/dc/terms/description> "Number of constraints that a solution must satisfy."@en .
+<https://w3id.org/BIGOWLProblems/numberOfConstraints> <http://purl.org/dc/terms/description> "Número de restricciones que debe cumplir una solución."@es .
+<https://w3id.org/BIGOWLProblems/numberOfConstraints> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLProblems/numberOfConstraints> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem> .
+<https://w3id.org/BIGOWLProblems/numberOfConstraints> <http://www.w3.org/2000/01/rdf-schema#label> "number of constraints"@en .
+<https://w3id.org/BIGOWLProblems/numberOfConstraints> <http://www.w3.org/2000/01/rdf-schema#label> "número de restricciones"@es .
+<https://w3id.org/BIGOWLProblems/numberOfConstraints> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/BIGOWLProblems/numberOfObjectives> <http://purl.org/dc/terms/description> "Number of objectives that are optimized at the same time."@en .
+<https://w3id.org/BIGOWLProblems/numberOfObjectives> <http://purl.org/dc/terms/description> "Número de objetivos que se optimizan a la vez."@es .
+<https://w3id.org/BIGOWLProblems/numberOfObjectives> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLProblems/numberOfObjectives> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem> .
+<https://w3id.org/BIGOWLProblems/numberOfObjectives> <http://www.w3.org/2000/01/rdf-schema#label> "number of objectives"@en .
+<https://w3id.org/BIGOWLProblems/numberOfObjectives> <http://www.w3.org/2000/01/rdf-schema#label> "número de objetivos"@es .
+<https://w3id.org/BIGOWLProblems/numberOfObjectives> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
+<https://w3id.org/BIGOWLProblems/numberOfVariables> <http://purl.org/dc/terms/description> "Number of variables whose value is searched for."@en .
+<https://w3id.org/BIGOWLProblems/numberOfVariables> <http://purl.org/dc/terms/description> "Número de variables cuyo valor se busca."@es .
+<https://w3id.org/BIGOWLProblems/numberOfVariables> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/BIGOWLProblems/numberOfVariables> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem> .
+<https://w3id.org/BIGOWLProblems/numberOfVariables> <http://www.w3.org/2000/01/rdf-schema#label> "number of variables"@en .
+<https://w3id.org/BIGOWLProblems/numberOfVariables> <http://www.w3.org/2000/01/rdf-schema#label> "número de variables"@es .
+<https://w3id.org/BIGOWLProblems/numberOfVariables> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
 <https://w3id.org/BIGOWLProblems> <http://purl.org/dc/terms/created> "2022-07-14T09:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/BIGOWLProblems> <http://purl.org/dc/terms/creator> "Khaos Research" .
-<https://w3id.org/BIGOWLProblems> <http://purl.org/dc/terms/description> "This ontology is used to represent the problem class and its properties. Problem is oriented to the specific problem domain (Smart Cities, Biology, etc.)." .
+<https://w3id.org/BIGOWLProblems> <http://purl.org/dc/terms/description> "This ontology describes the problems that the algorithms solve. There are two main kinds: machine learning problems (classification, regression, clustering, forecasting and dimensionality reduction) and optimization problems. The features of a problem and the type of data that encodes its solutions help to find a suitable algorithm." .
 <https://w3id.org/BIGOWLProblems> <http://purl.org/dc/terms/license> <https://opensource.org/licenses/MIT> .
-<https://w3id.org/BIGOWLProblems> <http://purl.org/dc/terms/modified> "2026-12-23T23:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/BIGOWLProblems> <http://purl.org/dc/terms/modified> "2026-12-26T12:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/BIGOWLProblems> <http://purl.org/dc/terms/publisher> "Khaos Research" .
 <https://w3id.org/BIGOWLProblems> <http://purl.org/dc/terms/rights> "(c) Khaos Research" .
 <https://w3id.org/BIGOWLProblems> <http://purl.org/dc/terms/title> "BIGOWLProblems" .
@@ -28,5 +107,6 @@
 <https://w3id.org/BIGOWLProblems> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/BIGOWLProblems/" .
 <https://w3id.org/BIGOWLProblems> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
 <https://w3id.org/BIGOWLProblems> <http://www.w3.org/2000/01/rdf-schema#label> "BIGOWLProblems Ontology" .
-<https://w3id.org/BIGOWLProblems> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/BIGOWLProblems> .
-<https://w3id.org/BIGOWLProblems> <http://www.w3.org/2002/07/owl#versionInfo> "1.2.0" .
+<https://w3id.org/BIGOWLProblems> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/BIGOWLData> .
+<https://w3id.org/BIGOWLProblems> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/BIGOWLProblems/1.3.0> .
+<https://w3id.org/BIGOWLProblems> <http://www.w3.org/2002/07/owl#versionInfo> "1.3.0" .
