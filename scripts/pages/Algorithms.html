@@ -1,6 +1,11 @@
-<p>This module classifies the algorithms that the components run. The first level matches the kinds of component of <a href="../Workflows/index-en.html">BIGOWLWorkflows</a>. Machine learning separates the algorithms that train a model, test it and predict with it. The diagram shows the main classes. An empty arrowhead goes from a class to its more general class, and the dashed box belongs to another module.</p>
+<p>This module classifies the algorithms that the components run. The first level matches the kinds of component of <a href="../Workflows/index-en.html">BIGOWLWorkflows</a>. Data analysis has two families. Machine learning separates the algorithms that train a model, test it and predict with it. Optimization separates the exact, heuristic and metaheuristic algorithms. The diagram shows the main classes. An empty arrowhead goes from a class to its more general class, and the dashed box belongs to another module.</p>
 {{diagram}}
-<p>The specific algorithms are classifiers: decision trees (<a href="#DTC">DTC</a>), nearest neighbours (<a href="#KNN">KNN</a>), random forests (<a href="#RF">RF</a>), support vector machines (<a href="#SVM">SVM</a>) and neural networks (<a href="#ConvNetLSTM">ConvNetLSTM</a>).</p>
-<h3>Example</h3>
+<p>The specific classifiers are decision trees (<a href="#DTC">DTC</a>), nearest neighbours (<a href="#KNN">KNN</a>), random forests (<a href="#RF">RF</a>), support vector machines (<a href="#SVM">SVM</a>), neural networks (<a href="#ConvNetLSTM">ConvNetLSTM</a>), <a href="#LogisticRegressionAlgorithm">logistic regression</a> and <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NaiveBayesAlgorithm">naive Bayes</a>. There are also algorithms of <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModelingAlgorithm">regression</a>, <a href="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringAlgorithm">clustering</a> and <a href="#ForecastingModelingAlgorithm">forecasting</a>. If an algorithm has no class of its own, use the closest general class and give it a label.</p>
+<h3>Examples</h3>
 <p>An algorithm and the problem that it solves.</p>
 {{example Algorithms}}
+<p>Three optimization algorithms. <a href="#manages">manages</a> is the type of the solutions that they work with, and <a href="#dealWith">dealWith</a> lists the features of a problem that they can handle.</p>
+{{example Optimization algorithms}}
+<h3>Choose an algorithm for a problem</h3>
+<p>This query compares each algorithm with the <a href="../Problems/index-en.html#encodedBy">encoding</a> and the <a href="../Problems/index-en.html#hasFeature">features</a> of the problem, as the original BIGOWL proposed.</p>
+{{example Query}}

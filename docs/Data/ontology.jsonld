@@ -68,17 +68,56 @@
       {
         "@language": "en",
         "@value": "Predictive model whose target is one of a finite set of classes."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo predictivo cuyo objetivo es una de varias clases posibles."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Classification Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de clasificación"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringModel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Descriptive model that divides the data into groups."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo descriptivo que divide los datos en grupos."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Clustering Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de agrupamiento"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DescriptiveModel"
       }
     ]
   },
@@ -91,12 +130,20 @@
       {
         "@language": "en",
         "@value": "Model obtained by applying a modelling algorithm to a dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo que se obtiene al aplicar un algoritmo de modelado a un conjunto de datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Mining Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de minería de datos"
       }
     ]
   },
@@ -109,17 +156,56 @@
       {
         "@language": "en",
         "@value": "Collection of data that is handled as a unit."
+      },
+      {
+        "@language": "es",
+        "@value": "Colección de datos que se maneja como una unidad."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Dataset"
+      },
+      {
+        "@language": "es",
+        "@value": "Conjunto de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "https://w3id.org/BIGOWLData/Data"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DescriptiveModel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Model that describes the structure of the data instead of predicting a target variable."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo que describe la estructura de los datos en vez de predecir una variable objetivo."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Descriptive Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo descriptivo"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model"
       }
     ]
   },
@@ -132,12 +218,20 @@
       {
         "@language": "en",
         "@value": "Classification model that maps each input directly to a class, without estimating probabilities."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de clasificación que asigna cada entrada directamente a una clase, sin estimar probabilidades."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Discriminant Function Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de función discriminante"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -155,12 +249,20 @@
       {
         "@language": "en",
         "@value": "Classification model that learns how the class depends on the input, without modelling how the inputs are distributed."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de clasificación que aprende cómo depende la clase de la entrada, sin modelar cómo se distribuyen las entradas."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Discriminative Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo discriminativo"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -178,12 +280,20 @@
       {
         "@language": "en",
         "@value": "Classification model that decides the class of new data from the k closest training examples. Its properties match the parameters of KNeighborsClassifier in scikit-learn."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de clasificación que decide la clase de un dato nuevo a partir de los k ejemplos de entrenamiento más cercanos. Sus propiedades coinciden con los parámetros de KNeighborsClassifier de scikit-learn."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "K-Nearest Neighbor Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de k vecinos más cercanos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -201,12 +311,20 @@
       {
         "@language": "en",
         "@value": "Model made of layers of connected units whose weights are learned from the data."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo formado por capas de unidades conectadas cuyos pesos se aprenden de los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Neural Network Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de red neuronal"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -224,17 +342,56 @@
       {
         "@language": "en",
         "@value": "Model that predicts the value of a target variable for new data."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo que predice el valor de una variable objetivo para datos nuevos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Predictive Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo predictivo"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model"
+      }
+    ]
+  },
+  {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Predictive model whose target is a number."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo predictivo cuyo objetivo es un número."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Regression Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de regresión"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel"
       }
     ]
   },
@@ -256,7 +413,7 @@
     ],
     "http://purl.org/dc/terms/description": [
       {
-        "@value": "This ontology contains the classes and properties related to data. Data annotates all the data flowing throughout the analytic workflow, and its subclasses are the formats that the components exchange. The columns, rows and cells of a TabularDataSet can also be described, and pathTabularDataSet records the origin of the table. DataType defines the type of a value: PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (File, Folder, List, etc.)."
+        "@value": "This ontology contains the classes and properties related to data. Data annotates all the data flowing throughout the analytic workflow, and its subclasses are the formats that the components exchange. The columns, rows and cells of a TabularDataSet can also be described, and pathTabularDataSet records the origin of the table. DataType defines the type of a value: PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (File, Folder, List, etc.). Several classes of DMOP describe the models that the algorithms learn."
       }
     ],
     "http://purl.org/dc/terms/license": [
@@ -267,7 +424,7 @@
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-23T23:00:00"
+        "@value": "2026-12-26T12:00:00"
       }
     ],
     "http://purl.org/dc/terms/publisher": [
@@ -302,12 +459,62 @@
     ],
     "http://www.w3.org/2002/07/owl#versionIRI": [
       {
-        "@id": "https://w3id.org/BIGOWLData"
+        "@id": "https://w3id.org/BIGOWLData/1.3.0"
       }
     ],
     "http://www.w3.org/2002/07/owl#versionInfo": [
       {
-        "@value": "1.2.0"
+        "@value": "1.3.0"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/Audio",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Sound recording, whatever its format."
+      },
+      {
+        "@language": "es",
+        "@value": "Grabación de sonido, sea cual sea su formato."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Audio"
+      },
+      {
+        "@language": "es",
+        "@value": "Audio"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Data"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "flac"
+      },
+      {
+        "@value": "mp3"
+      },
+      {
+        "@value": "ogg"
+      },
+      {
+        "@value": "wav"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "audio/mpeg"
       }
     ]
   },
@@ -320,12 +527,20 @@
       {
         "@language": "en",
         "@value": "Binary file with no more specific class."
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero binario sin una clase más concreta."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "BIN"
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero binario"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -345,6 +560,38 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/BinaryVector",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://w3id.org/BIGOWLData/StructuredType"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Fixed number of true or false values. It represents, for example, which elements are selected."
+      },
+      {
+        "@language": "es",
+        "@value": "Número fijo de valores verdadero o falso. Representa, por ejemplo, qué elementos se seleccionan."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Binary vector"
+      },
+      {
+        "@language": "es",
+        "@value": "Vector binario"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/hasPrimitiveType": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Boolean"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/Boolean",
     "@type": [
       "http://www.w3.org/2002/07/owl#NamedIndividual",
@@ -354,12 +601,20 @@
       {
         "@language": "en",
         "@value": "True or false."
+      },
+      {
+        "@language": "es",
+        "@value": "Verdadero o falso."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Boolean"
+      },
+      {
+        "@language": "es",
+        "@value": "Booleano"
       }
     ]
   },
@@ -372,12 +627,20 @@
       {
         "@language": "en",
         "@value": "Cell of a tabular dataset, at the crossing of a row and a column."
+      },
+      {
+        "@language": "es",
+        "@value": "Celda de una tabla de datos, en el cruce de una fila y una columna."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Cell"
+      },
+      {
+        "@language": "es",
+        "@value": "Celda"
       }
     ]
   },
@@ -390,17 +653,66 @@
       {
         "@language": "en",
         "@value": "Table with the metrics of a classification model (accuracy, precision, recall, F1...)."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla con las métricas de un modelo de clasificación (exactitud, precisión, exhaustividad, F1...)."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Classification Metric"
+      },
+      {
+        "@language": "es",
+        "@value": "Métricas de clasificación"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "https://w3id.org/BIGOWLData/TabularDataSet"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/mayBeReadAs": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Csv"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/ClusteringMetric",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Table with the quality measures of a clustering model (silhouette, inertia...)."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla con las medidas de calidad de un modelo de agrupamiento (silueta, inercia...)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Clustering Metric"
+      },
+      {
+        "@language": "es",
+        "@value": "Métricas de agrupamiento"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/TabularDataSet"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/mayBeReadAs": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Csv"
       }
     ]
   },
@@ -413,12 +725,20 @@
       {
         "@language": "en",
         "@value": "Column of a tabular dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Columna de una tabla de datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Column"
+      },
+      {
+        "@language": "es",
+        "@value": "Columna"
       }
     ]
   },
@@ -431,11 +751,19 @@
       {
         "@language": "en",
         "@value": "Table stored as delimiter-separated plain text."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla guardada como texto plano separado por delimitadores."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "CSV"
+      },
+      {
+        "@language": "es",
         "@value": "CSV"
       }
     ],
@@ -458,6 +786,9 @@
     "https://w3id.org/BIGOWLData/typicalMediaType": [
       {
         "@value": "text/csv"
+      },
+      {
+        "@value": "text/tab-separated-values"
       }
     ]
   },
@@ -470,12 +801,20 @@
       {
         "@language": "en",
         "@value": "Annotates the data flowing through the workflow."
+      },
+      {
+        "@language": "es",
+        "@value": "Describe los datos que circulan por el flujo de trabajo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data"
+      },
+      {
+        "@language": "es",
+        "@value": "Datos"
       }
     ]
   },
@@ -488,12 +827,20 @@
       {
         "@language": "en",
         "@value": "Type of the data that is used or produced. It is either primitive or structured."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de los datos que se usan o se producen. Es primitivo o estructurado."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Data Type"
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de dato"
       }
     ]
   },
@@ -507,12 +854,20 @@
       {
         "@language": "en",
         "@value": "Calendar date without the time."
+      },
+      {
+        "@language": "es",
+        "@value": "Fecha del calendario, sin la hora."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Date"
+      },
+      {
+        "@language": "es",
+        "@value": "Fecha"
       }
     ]
   },
@@ -525,12 +880,20 @@
       {
         "@language": "en",
         "@value": "Text document in Office Open XML format."
+      },
+      {
+        "@language": "es",
+        "@value": "Documento de texto en formato Office Open XML."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Word document"
+      },
+      {
+        "@language": "es",
+        "@value": "Documento de Word"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -559,12 +922,20 @@
       {
         "@language": "en",
         "@value": "Double-precision floating-point number."
+      },
+      {
+        "@language": "es",
+        "@value": "Número en coma flotante de doble precisión."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Double"
+      },
+      {
+        "@language": "es",
+        "@value": "Número decimal de doble precisión"
       }
     ]
   },
@@ -577,11 +948,19 @@
       {
         "@language": "en",
         "@value": "Nucleotide sequences with their quality scores."
+      },
+      {
+        "@language": "es",
+        "@value": "Secuencias de nucleótidos con sus puntuaciones de calidad."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "Fastq"
+      },
+      {
+        "@language": "es",
         "@value": "Fastq"
       }
     ],
@@ -614,12 +993,20 @@
       {
         "@language": "en",
         "@value": "A file."
+      },
+      {
+        "@language": "es",
+        "@value": "Un fichero."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "File"
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero"
       }
     ]
   },
@@ -633,12 +1020,20 @@
       {
         "@language": "en",
         "@value": "Single-precision floating-point number."
+      },
+      {
+        "@language": "es",
+        "@value": "Número en coma flotante de precisión simple."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Float"
+      },
+      {
+        "@language": "es",
+        "@value": "Número decimal de precisión simple"
       }
     ]
   },
@@ -652,12 +1047,51 @@
       {
         "@language": "en",
         "@value": "A folder that contains files."
+      },
+      {
+        "@language": "es",
+        "@value": "Una carpeta que contiene ficheros."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Folder"
+      },
+      {
+        "@language": "es",
+        "@value": "Carpeta"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/ForecastingModel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Predictive model that estimates the future values of a time series."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo predictivo que estima los valores futuros de una serie temporal."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Forecasting Model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de series temporales"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel"
       }
     ]
   },
@@ -670,11 +1104,19 @@
       {
         "@language": "en",
         "@value": "Geographic features encoded in JSON (RFC 7946)."
+      },
+      {
+        "@language": "es",
+        "@value": "Elementos geográficos codificados en JSON (RFC 7946)."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "GeoJSON"
+      },
+      {
+        "@language": "es",
         "@value": "GeoJSON"
       }
     ],
@@ -695,6 +1137,47 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/GeoPackage",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Geographic layers stored in one SQLite database file."
+      },
+      {
+        "@language": "es",
+        "@value": "Capas geográficas guardadas en un solo fichero de base de datos SQLite."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "GeoPackage"
+      },
+      {
+        "@language": "es",
+        "@value": "GeoPackage"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Data"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "gpkg"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "application/geopackage+sqlite3"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/GeoRaster",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
@@ -703,12 +1186,20 @@
       {
         "@language": "en",
         "@value": "Raster with spatial reference, such as GeoTIFF or JPEG 2000."
+      },
+      {
+        "@language": "es",
+        "@value": "Ráster con referencia espacial, como GeoTIFF o JPEG 2000."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Georeferenced raster"
+      },
+      {
+        "@language": "es",
+        "@value": "Ráster georreferenciado"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -734,6 +1225,50 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/Gzip",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Gzip compressed file. It holds one file, which can be a TAR archive."
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero comprimido con gzip. Contiene un solo fichero, que puede ser un archivo TAR."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Gzip"
+      },
+      {
+        "@language": "es",
+        "@value": "Gzip"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Data"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "gz"
+      },
+      {
+        "@value": "tgz"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "application/gzip"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/HTML",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
@@ -742,11 +1277,19 @@
       {
         "@language": "en",
         "@value": "Web page."
+      },
+      {
+        "@language": "es",
+        "@value": "Página web."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "HTML"
+      },
+      {
+        "@language": "es",
         "@value": "HTML"
       }
     ],
@@ -775,12 +1318,20 @@
       {
         "@language": "en",
         "@value": "Trained model stored in HDF5, as Keras does."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo entrenado guardado en HDF5, como hace Keras."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "HDF5 model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo HDF5"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -811,12 +1362,20 @@
       {
         "@language": "en",
         "@value": "Image. Use a subclass when the format matters to the component that reads it."
+      },
+      {
+        "@language": "es",
+        "@value": "Imagen. Usa una subclase cuando el formato importe al componente que la lee."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Image"
+      },
+      {
+        "@language": "es",
+        "@value": "Imagen"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -835,12 +1394,20 @@
       {
         "@language": "en",
         "@value": "A column of an input table."
+      },
+      {
+        "@language": "es",
+        "@value": "Una columna de una tabla de entrada."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Input Column"
+      },
+      {
+        "@language": "es",
+        "@value": "Columna de entrada"
       }
     ]
   },
@@ -854,12 +1421,96 @@
       {
         "@language": "en",
         "@value": "Whole number."
+      },
+      {
+        "@language": "es",
+        "@value": "Número entero."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Integer"
+      },
+      {
+        "@language": "es",
+        "@value": "Número entero"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/IntegerVector",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://w3id.org/BIGOWLData/StructuredType"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Fixed number of whole numbers."
+      },
+      {
+        "@language": "es",
+        "@value": "Número fijo de números enteros."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Integer vector"
+      },
+      {
+        "@language": "es",
+        "@value": "Vector de enteros"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/hasPrimitiveType": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Integer"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/Jpeg",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Raster image in JPEG format, the usual one for photographs."
+      },
+      {
+        "@language": "es",
+        "@value": "Imagen de mapa de bits en formato JPEG, el habitual en las fotografías."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "JPEG image"
+      },
+      {
+        "@language": "es",
+        "@value": "Imagen JPEG"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Image"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "jpeg"
+      },
+      {
+        "@value": "jpg"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "image/jpeg"
       }
     ]
   },
@@ -872,11 +1523,19 @@
       {
         "@language": "en",
         "@value": "Document encoded in JSON."
+      },
+      {
+        "@language": "es",
+        "@value": "Documento codificado en JSON."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "JSON"
+      },
+      {
+        "@language": "es",
         "@value": "JSON"
       }
     ],
@@ -897,6 +1556,47 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/Kml",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Geographic features encoded in KML, as Google Earth does."
+      },
+      {
+        "@language": "es",
+        "@value": "Elementos geográficos codificados en KML, como hace Google Earth."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "KML"
+      },
+      {
+        "@language": "es",
+        "@value": "KML"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Xml"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "kml"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "application/vnd.google-earth.kml+xml"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/List",
     "@type": [
       "http://www.w3.org/2002/07/owl#NamedIndividual",
@@ -906,12 +1606,20 @@
       {
         "@language": "en",
         "@value": "Ordered collection of values."
+      },
+      {
+        "@language": "es",
+        "@value": "Colección ordenada de valores."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "List"
+      },
+      {
+        "@language": "es",
+        "@value": "Lista"
       }
     ]
   },
@@ -924,17 +1632,66 @@
       {
         "@language": "en",
         "@value": "Cartographic representation of an area."
+      },
+      {
+        "@language": "es",
+        "@value": "Representación cartográfica de una zona."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Map"
+      },
+      {
+        "@language": "es",
+        "@value": "Mapa"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "https://w3id.org/BIGOWLData/Data"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/Markdown",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Text document with Markdown formatting."
+      },
+      {
+        "@language": "es",
+        "@value": "Documento de texto con formato Markdown."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Markdown"
+      },
+      {
+        "@language": "es",
+        "@value": "Markdown"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Text"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "md"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "text/markdown"
       }
     ]
   },
@@ -947,12 +1704,20 @@
       {
         "@language": "en",
         "@value": "File that holds a trained machine learning model."
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero que contiene un modelo de aprendizaje automático entrenado."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Trained model file"
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero de modelo entrenado"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -963,6 +1728,47 @@
     "https://w3id.org/BIGOWLData/typicalMediaType": [
       {
         "@value": "application/octet-stream"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/NetCdf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Scientific data in several dimensions, such as time, latitude and longitude. It is usual in climate data."
+      },
+      {
+        "@language": "es",
+        "@value": "Datos científicos en varias dimensiones, como tiempo, latitud y longitud. Es habitual en datos climáticos."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "NetCDF"
+      },
+      {
+        "@language": "es",
+        "@value": "NetCDF"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Data"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "nc"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "application/x-netcdf"
       }
     ]
   },
@@ -975,12 +1781,20 @@
       {
         "@language": "en",
         "@value": "Numeric array serialised by NumPy."
+      },
+      {
+        "@language": "es",
+        "@value": "Matriz numérica guardada por NumPy."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "NumPy array"
+      },
+      {
+        "@language": "es",
+        "@value": "Matriz de NumPy"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -991,11 +1805,55 @@
     "https://w3id.org/BIGOWLData/typicalFileExtension": [
       {
         "@value": "npy"
+      },
+      {
+        "@value": "npz"
       }
     ],
     "https://w3id.org/BIGOWLData/typicalMediaType": [
       {
         "@value": "application/octet-stream"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/Ods",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Table stored as an OpenDocument spreadsheet, as LibreOffice does."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla guardada como hoja de cálculo OpenDocument, como hace LibreOffice."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "OpenDocument spreadsheet"
+      },
+      {
+        "@language": "es",
+        "@value": "Hoja de cálculo OpenDocument"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/TabularDataSet"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "ods"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "application/vnd.oasis.opendocument.spreadsheet"
       }
     ]
   },
@@ -1008,12 +1866,20 @@
       {
         "@language": "en",
         "@value": "Trained model in the Open Neural Network Exchange format."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo entrenado en el formato Open Neural Network Exchange."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "ONNX model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo ONNX"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1041,12 +1907,20 @@
       {
         "@language": "en",
         "@value": "OWL ontology serialised in any RDF syntax."
+      },
+      {
+        "@language": "es",
+        "@value": "Ontología OWL en cualquier sintaxis RDF."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "OWL ontology file"
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero de ontología OWL"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1066,6 +1940,47 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/Parquet",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Table stored by columns in Apache Parquet format."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla guardada por columnas en formato Apache Parquet."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Parquet"
+      },
+      {
+        "@language": "es",
+        "@value": "Parquet"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/TabularDataSet"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "parquet"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "application/vnd.apache.parquet"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/Pdf",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
@@ -1074,11 +1989,19 @@
       {
         "@language": "en",
         "@value": "Document in PDF format."
+      },
+      {
+        "@language": "es",
+        "@value": "Documento en formato PDF."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "PDF"
+      },
+      {
+        "@language": "es",
         "@value": "PDF"
       }
     ],
@@ -1099,6 +2022,38 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/Permutation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://w3id.org/BIGOWLData/StructuredType"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Order of a set of elements, such as the stops of a route. Each one appears once."
+      },
+      {
+        "@language": "es",
+        "@value": "Orden de un conjunto de elementos, como las paradas de una ruta. Cada uno aparece una vez."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Permutation"
+      },
+      {
+        "@language": "es",
+        "@value": "Permutación"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/hasPrimitiveType": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Integer"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/Pickle",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
@@ -1107,12 +2062,20 @@
       {
         "@language": "en",
         "@value": "Trained model serialised with Python pickle. Loading a pickle runs code: accept it only from a trusted source."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo entrenado guardado con pickle de Python. Al cargar un pickle se ejecuta código: acéptalo solo de una fuente de confianza."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Pickled model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo pickle"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1143,12 +2106,20 @@
       {
         "@language": "en",
         "@value": "Raster image in PNG format."
+      },
+      {
+        "@language": "es",
+        "@value": "Imagen de mapa de bits en formato PNG."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "PNG image"
+      },
+      {
+        "@language": "es",
+        "@value": "Imagen PNG"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1176,12 +2147,20 @@
       {
         "@language": "en",
         "@value": "Basic atomic data types representing single values (e.g., Integer, Double, Boolean...)."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipos de datos básicos que representan un solo valor (por ejemplo, Integer, Double o Boolean)."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Primitive Type"
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo primitivo"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1199,11 +2178,19 @@
       {
         "@language": "en",
         "@value": "RDF graph serialised in any syntax (Turtle, RDF/XML, JSON-LD...)."
+      },
+      {
+        "@language": "es",
+        "@value": "Grafo RDF en cualquier sintaxis (Turtle, RDF/XML, JSON-LD...)."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "RDF"
+      },
+      {
+        "@language": "es",
         "@value": "RDF"
       }
     ],
@@ -1241,11 +2228,19 @@
       {
         "@language": "en",
         "@value": "RAR compressed file."
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero comprimido RAR."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "RAR"
+      },
+      {
+        "@language": "es",
         "@value": "RAR"
       }
     ],
@@ -1266,6 +2261,74 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/RealVector",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://w3id.org/BIGOWLData/StructuredType"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Fixed number of real numbers."
+      },
+      {
+        "@language": "es",
+        "@value": "Número fijo de números reales."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Real vector"
+      },
+      {
+        "@language": "es",
+        "@value": "Vector de números reales"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/hasPrimitiveType": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Double"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/RegressionMetric",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Table with the errors of a regression or forecasting model (MAE, RMSE, R2...)."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla con los errores de un modelo de regresión o de series temporales (MAE, RMSE, R2...)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Regression Metric"
+      },
+      {
+        "@language": "es",
+        "@value": "Métricas de regresión"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/TabularDataSet"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/mayBeReadAs": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Csv"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/Row",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
@@ -1274,12 +2337,20 @@
       {
         "@language": "en",
         "@value": "Row of a tabular dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Fila de una tabla de datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Row"
+      },
+      {
+        "@language": "es",
+        "@value": "Fila"
       }
     ]
   },
@@ -1292,12 +2363,20 @@
       {
         "@language": "en",
         "@value": "System model exported as XML and used as the input of a security or risk analysis."
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de un sistema exportado como XML que sirve de entrada a un análisis de seguridad o de riesgos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Security model"
+      },
+      {
+        "@language": "es",
+        "@value": "Modelo de seguridad"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1325,12 +2404,20 @@
       {
         "@language": "en",
         "@value": "ESRI shapefile (.shp, .shx, .dbf, .prj) packed in one ZIP file."
+      },
+      {
+        "@language": "es",
+        "@value": "Shapefile de ESRI (.shp, .shx, .dbf, .prj) en un solo fichero ZIP."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Zipped shapefile"
+      },
+      {
+        "@language": "es",
+        "@value": "Shapefile comprimido"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1358,12 +2445,20 @@
       {
         "@language": "en",
         "@value": "Table stored in the binary format of IBM SPSS Statistics."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla guardada en el formato binario de IBM SPSS Statistics."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "SPSS data file"
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero de datos de SPSS"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1392,12 +2487,20 @@
       {
         "@language": "en",
         "@value": "Text."
+      },
+      {
+        "@language": "es",
+        "@value": "Cadena de texto."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "String"
+      },
+      {
+        "@language": "es",
+        "@value": "Texto"
       }
     ]
   },
@@ -1410,12 +2513,20 @@
       {
         "@language": "en",
         "@value": "Composite data types with internal structure (e.g., File, Folder, List...)."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipos de datos compuestos con estructura interna (por ejemplo, File, Folder o List)."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Structured Type"
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo estructurado"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1433,12 +2544,20 @@
       {
         "@language": "en",
         "@value": "Vector image in SVG format."
+      },
+      {
+        "@language": "es",
+        "@value": "Imagen vectorial en formato SVG."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "SVG image"
+      },
+      {
+        "@language": "es",
+        "@value": "Imagen SVG"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1465,18 +2584,31 @@
     "http://purl.org/dc/terms/description": [
       {
         "@language": "en",
-        "@value": "Data arranged in rows and columns, whatever its format. Use Csv, Xlsx or Spss when the format matters to the component that reads it."
+        "@value": "Data arranged in rows and columns, whatever its format. Use Csv, Xlsx or another subclass when the format matters to the component that reads it."
+      },
+      {
+        "@language": "es",
+        "@value": "Datos organizados en filas y columnas, sea cual sea su formato. Usa Csv, Xlsx u otra subclase cuando el formato importe al componente que los lee."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Tabular Dataset"
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla de datos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
       {
         "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/mayBeReadAs": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/TimeSeries"
       }
     ]
   },
@@ -1489,12 +2621,20 @@
       {
         "@language": "en",
         "@value": "Intermediate file whose format is not declared. Avoid it: no compatibility can be checked against it."
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero intermedio cuyo formato no se declara. Evítalo: no se puede comprobar ninguna compatibilidad con él."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Temp File"
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero temporal"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1512,12 +2652,20 @@
       {
         "@language": "en",
         "@value": "Plain text or a format based on it."
+      },
+      {
+        "@language": "es",
+        "@value": "Texto plano o un formato basado en él."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Text"
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero de texto"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1537,6 +2685,42 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/TimeSeries",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Table whose rows are observations ordered in time, with a column for the date or time."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla cuyas filas son observaciones ordenadas en el tiempo, con una columna para la fecha o la hora."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Time Series"
+      },
+      {
+        "@language": "es",
+        "@value": "Serie temporal"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/TabularDataSet"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/mayBeReadAs": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Csv"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/Timestamp",
     "@type": [
       "http://www.w3.org/2002/07/owl#NamedIndividual",
@@ -1546,12 +2730,114 @@
       {
         "@language": "en",
         "@value": "Date and time."
+      },
+      {
+        "@language": "es",
+        "@value": "Fecha y hora."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Timestamp"
+      },
+      {
+        "@language": "es",
+        "@value": "Fecha y hora"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/Video",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Video recording, whatever its format."
+      },
+      {
+        "@language": "es",
+        "@value": "Grabación de vídeo, sea cual sea su formato."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Video"
+      },
+      {
+        "@language": "es",
+        "@value": "Vídeo"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Data"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "avi"
+      },
+      {
+        "@value": "mkv"
+      },
+      {
+        "@value": "mov"
+      },
+      {
+        "@value": "mp4"
+      },
+      {
+        "@value": "webm"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "video/mp4"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/Xls",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Table stored in the binary format of old Excel versions. A component that reads Xlsx may not read it."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla guardada en el formato binario de las versiones antiguas de Excel. Un componente que lee Xlsx puede no leerla."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Excel 97-2003 workbook"
+      },
+      {
+        "@language": "es",
+        "@value": "Libro de Excel 97-2003"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/TabularDataSet"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "xls"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "application/vnd.ms-excel"
       }
     ]
   },
@@ -1564,12 +2850,20 @@
       {
         "@language": "en",
         "@value": "Table stored as an Office Open XML spreadsheet. It is not plain text: a component that parses CSV cannot read it."
+      },
+      {
+        "@language": "es",
+        "@value": "Tabla guardada como hoja de cálculo Office Open XML. No es texto plano: un componente que lee CSV no puede leerla."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Excel workbook"
+      },
+      {
+        "@language": "es",
+        "@value": "Libro de Excel"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
@@ -1597,11 +2891,19 @@
       {
         "@language": "en",
         "@value": "Document encoded in XML."
+      },
+      {
+        "@language": "es",
+        "@value": "Documento codificado en XML."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "XML"
+      },
+      {
+        "@language": "es",
         "@value": "XML"
       }
     ],
@@ -1627,6 +2929,50 @@
     ]
   },
   {
+    "@id": "https://w3id.org/BIGOWLData/Yaml",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Document encoded in YAML."
+      },
+      {
+        "@language": "es",
+        "@value": "Documento codificado en YAML."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "YAML"
+      },
+      {
+        "@language": "es",
+        "@value": "YAML"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/Text"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalFileExtension": [
+      {
+        "@value": "yaml"
+      },
+      {
+        "@value": "yml"
+      }
+    ],
+    "https://w3id.org/BIGOWLData/typicalMediaType": [
+      {
+        "@value": "application/yaml"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLData/Zip",
     "@type": [
       "http://www.w3.org/2002/07/owl#Class"
@@ -1635,11 +2981,19 @@
       {
         "@language": "en",
         "@value": "ZIP compressed file."
+      },
+      {
+        "@language": "es",
+        "@value": "Fichero comprimido ZIP."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "ZIP"
+      },
+      {
+        "@language": "es",
         "@value": "ZIP"
       }
     ],
@@ -1668,6 +3022,10 @@
       {
         "@language": "en",
         "@value": "Method used to find the nearest neighbours: auto, ball_tree, kd_tree or brute."
+      },
+      {
+        "@language": "es",
+        "@value": "Método para buscar los vecinos más cercanos: auto, ball_tree, kd_tree o brute."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1679,6 +3037,10 @@
       {
         "@language": "en",
         "@value": "algorithm"
+      },
+      {
+        "@language": "es",
+        "@value": "algoritmo"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1696,6 +3058,10 @@
       {
         "@language": "en",
         "@value": "Character that starts a comment. The rest of the line is ignored."
+      },
+      {
+        "@language": "es",
+        "@value": "Carácter que inicia un comentario. El resto de la línea se ignora."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1707,6 +3073,10 @@
       {
         "@language": "en",
         "@value": "comment char"
+      },
+      {
+        "@language": "es",
+        "@value": "carácter de comentario"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1724,6 +3094,10 @@
       {
         "@language": "en",
         "@value": "Character that separates the columns."
+      },
+      {
+        "@language": "es",
+        "@value": "Carácter que separa las columnas."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1735,6 +3109,10 @@
       {
         "@language": "en",
         "@value": "delimiter"
+      },
+      {
+        "@language": "es",
+        "@value": "delimitador"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1752,6 +3130,10 @@
       {
         "@language": "en",
         "@value": "How a quote character is written inside a quoted field: twice, or after the escape character."
+      },
+      {
+        "@language": "es",
+        "@value": "Cómo se escribe una comilla dentro de un campo entrecomillado: dos veces, o después del carácter de escape."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1763,6 +3145,10 @@
       {
         "@language": "en",
         "@value": "double quote"
+      },
+      {
+        "@language": "es",
+        "@value": "comillas dobles"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1780,6 +3166,10 @@
       {
         "@language": "en",
         "@value": "Character encoding of the file, such as UTF-8."
+      },
+      {
+        "@language": "es",
+        "@value": "Codificación de caracteres del fichero, como UTF-8."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1791,6 +3181,10 @@
       {
         "@language": "en",
         "@value": "encoding"
+      },
+      {
+        "@language": "es",
+        "@value": "codificación"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1808,6 +3202,10 @@
       {
         "@language": "en",
         "@value": "Character that removes any special meaning from the one that follows it."
+      },
+      {
+        "@language": "es",
+        "@value": "Carácter que quita cualquier significado especial al que le sigue."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1819,6 +3217,10 @@
       {
         "@language": "en",
         "@value": "escape char"
+      },
+      {
+        "@language": "es",
+        "@value": "carácter de escape"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1836,6 +3238,10 @@
       {
         "@language": "en",
         "@value": "Format of a concrete file, as free text. To declare what a component accepts, use a subclass of Data instead."
+      },
+      {
+        "@language": "es",
+        "@value": "Formato de un fichero concreto, como texto libre. Para declarar lo que acepta un componente, usa una subclase de Data."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1847,6 +3253,10 @@
       {
         "@language": "en",
         "@value": "file format"
+      },
+      {
+        "@language": "es",
+        "@value": "formato del fichero"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1864,6 +3274,10 @@
       {
         "@language": "en",
         "@value": "Cell that belongs to the column."
+      },
+      {
+        "@language": "es",
+        "@value": "Celda que pertenece a la columna."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1875,6 +3289,10 @@
       {
         "@language": "en",
         "@value": "has cell in column"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene celda en la columna"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1892,6 +3310,10 @@
       {
         "@language": "en",
         "@value": "Cell that belongs to the row."
+      },
+      {
+        "@language": "es",
+        "@value": "Celda que pertenece a la fila."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1903,6 +3325,10 @@
       {
         "@language": "en",
         "@value": "has cell in row"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene celda en la fila"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1920,6 +3346,10 @@
       {
         "@language": "en",
         "@value": "Column of the dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Columna de la tabla."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1931,6 +3361,10 @@
       {
         "@language": "en",
         "@value": "has column"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene columna"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1948,6 +3382,10 @@
       {
         "@language": "en",
         "@value": "Name of the column."
+      },
+      {
+        "@language": "es",
+        "@value": "Nombre de la columna."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1959,6 +3397,10 @@
       {
         "@language": "en",
         "@value": "has column name"
+      },
+      {
+        "@language": "es",
+        "@value": "nombre de la columna"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -1976,6 +3418,10 @@
       {
         "@language": "en",
         "@value": "Position of the column to which the cell belongs."
+      },
+      {
+        "@language": "es",
+        "@value": "Posición de la columna a la que pertenece la celda."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -1987,6 +3433,10 @@
       {
         "@language": "en",
         "@value": "has column position"
+      },
+      {
+        "@language": "es",
+        "@value": "posición de la columna"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2004,6 +3454,10 @@
       {
         "@language": "en",
         "@value": "Primitive type of the values in the column."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo primitivo de los valores de la columna."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2015,6 +3469,10 @@
       {
         "@language": "en",
         "@value": "has data primitive type column"
+      },
+      {
+        "@language": "es",
+        "@value": "tipo primitivo de la columna"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2032,6 +3490,10 @@
       {
         "@language": "en",
         "@value": "Whether the first line holds the names of the columns."
+      },
+      {
+        "@language": "es",
+        "@value": "Indica si la primera línea contiene los nombres de las columnas."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2043,6 +3505,10 @@
       {
         "@language": "en",
         "@value": "has header"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene cabecera"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2060,6 +3526,10 @@
       {
         "@language": "en",
         "@value": "Position of the column in the dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Posición de la columna en la tabla."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2071,11 +3541,51 @@
       {
         "@language": "en",
         "@value": "has position"
+      },
+      {
+        "@language": "es",
+        "@value": "posición"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
       {
         "@id": "http://www.w3.org/2001/XMLSchema#int"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/hasPrimitiveType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Type of each value inside a structured type, such as the elements of a list."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de cada valor de un tipo estructurado, como los elementos de una lista."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/StructuredType"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has primitive type"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene tipo primitivo"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/PrimitiveType"
       }
     ]
   },
@@ -2088,6 +3598,10 @@
       {
         "@language": "en",
         "@value": "Row of the dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Fila de la tabla."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2099,6 +3613,10 @@
       {
         "@language": "en",
         "@value": "has row"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene fila"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2116,6 +3634,10 @@
       {
         "@language": "en",
         "@value": "Position of the row to which the cell belongs."
+      },
+      {
+        "@language": "es",
+        "@value": "Posición de la fila a la que pertenece la celda."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2127,6 +3649,10 @@
       {
         "@language": "en",
         "@value": "has row position"
+      },
+      {
+        "@language": "es",
+        "@value": "posición de la fila"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2144,6 +3670,10 @@
       {
         "@language": "en",
         "@value": "Whether the column holds the value to predict, called the label in supervised learning."
+      },
+      {
+        "@language": "es",
+        "@value": "Indica si la columna contiene el valor que se quiere predecir, llamado etiqueta en el aprendizaje supervisado."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2155,6 +3685,10 @@
       {
         "@language": "en",
         "@value": "is label"
+      },
+      {
+        "@language": "es",
+        "@value": "es la etiqueta"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2172,6 +3706,10 @@
       {
         "@language": "en",
         "@value": "Column that holds the class to predict."
+      },
+      {
+        "@language": "es",
+        "@value": "Columna que contiene la clase que se quiere predecir."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2183,6 +3721,10 @@
       {
         "@language": "en",
         "@value": "label"
+      },
+      {
+        "@language": "es",
+        "@value": "etiqueta"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2200,6 +3742,10 @@
       {
         "@language": "en",
         "@value": "Leaf size of the tree used to find the neighbours. It affects speed and memory."
+      },
+      {
+        "@language": "es",
+        "@value": "Tamaño de las hojas del árbol con el que se buscan los vecinos. Afecta a la velocidad y a la memoria."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2211,6 +3757,10 @@
       {
         "@language": "en",
         "@value": "leaf size"
+      },
+      {
+        "@language": "es",
+        "@value": "tamaño de hoja"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2228,6 +3778,10 @@
       {
         "@language": "en",
         "@value": "Character or characters that end each line."
+      },
+      {
+        "@language": "es",
+        "@value": "Carácter o caracteres que terminan cada línea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2239,6 +3793,10 @@
       {
         "@language": "en",
         "@value": "line delimiter"
+      },
+      {
+        "@language": "es",
+        "@value": "delimitador de línea"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2256,6 +3814,10 @@
       {
         "@language": "en",
         "@value": "Correspondence between the columns of the dataset and other names, as text."
+      },
+      {
+        "@language": "es",
+        "@value": "Correspondencia entre las columnas de la tabla y otros nombres, como texto."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2267,6 +3829,10 @@
       {
         "@language": "en",
         "@value": "mapping"
+      },
+      {
+        "@language": "es",
+        "@value": "correspondencia"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2284,12 +3850,20 @@
       {
         "@language": "en",
         "@value": "Some files of the first class can also be read as the second one, but not all: the pair is accepted with a request to review it, never as equivalent."
+      },
+      {
+        "@language": "es",
+        "@value": "Algunos ficheros de la primera clase también se pueden leer como la segunda, pero no todos: la pareja se acepta con una petición de revisión, nunca como equivalente."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "may be read as"
+      },
+      {
+        "@language": "es",
+        "@value": "puede leerse como"
       }
     ]
   },
@@ -2302,6 +3876,10 @@
       {
         "@language": "en",
         "@value": "Distance used to compare examples, such as minkowski or euclidean."
+      },
+      {
+        "@language": "es",
+        "@value": "Distancia con la que se comparan los ejemplos, como minkowski o euclidean."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2313,6 +3891,10 @@
       {
         "@language": "en",
         "@value": "metric"
+      },
+      {
+        "@language": "es",
+        "@value": "métrica"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2330,6 +3912,10 @@
       {
         "@language": "en",
         "@value": "Additional arguments of the distance, as text."
+      },
+      {
+        "@language": "es",
+        "@value": "Argumentos adicionales de la distancia, como texto."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2341,6 +3927,10 @@
       {
         "@language": "en",
         "@value": "metric params"
+      },
+      {
+        "@language": "es",
+        "@value": "parámetros de la métrica"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2358,6 +3948,10 @@
       {
         "@language": "en",
         "@value": "Number of parallel jobs used to find the neighbours, as text. The value -1 uses all the processors."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de trabajos en paralelo para buscar los vecinos, como texto. El valor -1 usa todos los procesadores."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2369,6 +3963,10 @@
       {
         "@language": "en",
         "@value": "n jobs"
+      },
+      {
+        "@language": "es",
+        "@value": "número de trabajos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2386,6 +3984,10 @@
       {
         "@language": "en",
         "@value": "Number of neighbours (k) that decide the class."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de vecinos (k) que deciden la clase."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2397,6 +3999,10 @@
       {
         "@language": "en",
         "@value": "n neighbors"
+      },
+      {
+        "@language": "es",
+        "@value": "número de vecinos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2414,6 +4020,10 @@
       {
         "@language": "en",
         "@value": "Number of columns of the dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de columnas de la tabla."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2425,6 +4035,10 @@
       {
         "@language": "en",
         "@value": "number of columns"
+      },
+      {
+        "@language": "es",
+        "@value": "número de columnas"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2442,6 +4056,10 @@
       {
         "@language": "en",
         "@value": "Number of lines of the dataset."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de líneas de la tabla."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2453,6 +4071,10 @@
       {
         "@language": "en",
         "@value": "number of lines"
+      },
+      {
+        "@language": "es",
+        "@value": "número de líneas"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2470,6 +4092,10 @@
       {
         "@language": "en",
         "@value": "Power of the Minkowski distance: 1 is the Manhattan distance and 2 is the Euclidean distance."
+      },
+      {
+        "@language": "es",
+        "@value": "Potencia de la distancia de Minkowski: 1 es la distancia Manhattan y 2 es la distancia euclídea."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2480,6 +4106,10 @@
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
+        "@value": "p"
+      },
+      {
+        "@language": "es",
         "@value": "p"
       }
     ],
@@ -2498,6 +4128,10 @@
       {
         "@language": "en",
         "@value": "Location of the dataset. It records where the data come from."
+      },
+      {
+        "@language": "es",
+        "@value": "Ubicación de la tabla. Deja constancia de la procedencia de los datos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2509,6 +4143,10 @@
       {
         "@language": "en",
         "@value": "path tabular data set"
+      },
+      {
+        "@language": "es",
+        "@value": "ubicación de la tabla"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2526,6 +4164,10 @@
       {
         "@language": "en",
         "@value": "Character that encloses the fields that contain special characters."
+      },
+      {
+        "@language": "es",
+        "@value": "Carácter que encierra los campos que contienen caracteres especiales."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2537,6 +4179,10 @@
       {
         "@language": "en",
         "@value": "quote char"
+      },
+      {
+        "@language": "es",
+        "@value": "carácter de comillas"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2554,6 +4200,10 @@
       {
         "@language": "en",
         "@value": "Which fields are enclosed in quotes, for example all of them or only those that need it."
+      },
+      {
+        "@language": "es",
+        "@value": "Qué campos van entre comillas, por ejemplo todos o solo los que lo necesitan."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2565,6 +4215,10 @@
       {
         "@language": "en",
         "@value": "quoting"
+      },
+      {
+        "@language": "es",
+        "@value": "entrecomillado"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2582,6 +4236,10 @@
       {
         "@language": "en",
         "@value": "What the element stands for, as free text."
+      },
+      {
+        "@language": "es",
+        "@value": "Lo que representa el elemento, como texto libre."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2593,6 +4251,10 @@
       {
         "@language": "en",
         "@value": "represents"
+      },
+      {
+        "@language": "es",
+        "@value": "representa"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2610,6 +4272,10 @@
       {
         "@language": "en",
         "@value": "Resource associated with the model, such as the file that contains it."
+      },
+      {
+        "@language": "es",
+        "@value": "Recurso asociado al modelo, como el fichero que lo contiene."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2621,6 +4287,10 @@
       {
         "@language": "en",
         "@value": "resource"
+      },
+      {
+        "@language": "es",
+        "@value": "recurso"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2638,6 +4308,10 @@
       {
         "@language": "en",
         "@value": "Whether the spaces that follow the delimiter are ignored."
+      },
+      {
+        "@language": "es",
+        "@value": "Indica si se ignoran los espacios que siguen al delimitador."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2649,6 +4323,10 @@
       {
         "@language": "en",
         "@value": "skip initial space"
+      },
+      {
+        "@language": "es",
+        "@value": "omitir espacio inicial"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2666,6 +4344,10 @@
       {
         "@language": "en",
         "@value": "Number of lines to skip at the start of the file."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de líneas que se saltan al principio del fichero."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2677,6 +4359,10 @@
       {
         "@language": "en",
         "@value": "skiprows"
+      },
+      {
+        "@language": "es",
+        "@value": "filas omitidas"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2694,6 +4380,10 @@
       {
         "@language": "en",
         "@value": "Whether malformed input causes an error."
+      },
+      {
+        "@language": "es",
+        "@value": "Indica si una entrada mal formada provoca un error."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2705,6 +4395,10 @@
       {
         "@language": "en",
         "@value": "strict"
+      },
+      {
+        "@language": "es",
+        "@value": "estricto"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
@@ -2722,12 +4416,20 @@
       {
         "@language": "en",
         "@value": "Usual extension of the files of this class, without the dot."
+      },
+      {
+        "@language": "es",
+        "@value": "Extensión habitual de los ficheros de esta clase, sin el punto."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Typical file extension"
+      },
+      {
+        "@language": "es",
+        "@value": "extensión habitual"
       }
     ]
   },
@@ -2740,12 +4442,20 @@
       {
         "@language": "en",
         "@value": "Usual media type of the files of this class."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de medio habitual de los ficheros de esta clase."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Typical media type"
+      },
+      {
+        "@language": "es",
+        "@value": "tipo de medio habitual"
       }
     ]
   },
@@ -2758,6 +4468,10 @@
       {
         "@language": "en",
         "@value": "Weight of each neighbour in the decision: uniform, or distance to give more weight to the closest ones."
+      },
+      {
+        "@language": "es",
+        "@value": "Peso de cada vecino en la decisión: uniform, o distance para dar más peso a los más cercanos."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -2769,6 +4483,10 @@
       {
         "@language": "en",
         "@value": "weights"
+      },
+      {
+        "@language": "es",
+        "@value": "pesos"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [

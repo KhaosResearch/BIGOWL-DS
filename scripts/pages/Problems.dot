@@ -6,7 +6,23 @@ digraph {
   edge [color="#555555" fontname="Arial" fontsize=11 fontcolor="#333333" arrowsize=0.8 target="_self"];
   al [label="Algorithm" URL="../Algorithms/index-en.html#Algorithm" style="rounded,filled,dashed" fillcolor="#f5f5f5" color="#888888"];
   pb [label="Problem" URL="#Problem"];
+  ml [label="MachineLearningProblem" URL="#MachineLearningProblem"];
+  op [label="OptimizationProblem" URL="#http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem"];
+  c1 [label="ClassificationProblem" URL="#ClassificationProblem"];
+  c2 [label="RegressionProblem" URL="#RegressionProblem"];
+  c3 [label="ClusteringProblem" URL="#ClusteringProblem"];
+  c4 [label="ForecastingProblem" URL="#ForecastingProblem"];
+  c5 [label="DimensionalityReductionProblem" URL="#DimensionalityReductionProblem"];
+  dt [label="DataType" URL="../Data/index-en.html#DataType" style="rounded,filled,dashed" fillcolor="#f5f5f5" color="#888888"];
   tx [label="text" style="rounded,dashed" color="#888888"];
   al -> pb [label=" solves " URL="../Algorithms/index-en.html#solves"];
   pb -> tx [label=" hasFeature " URL="#hasFeature"];
+  pb -> dt [label=" encodedBy " URL="#encodedBy"];
+  pb -> ml [dir=back arrowtail=empty];
+  pb -> op [dir=back arrowtail=empty];
+  ml -> c1 [dir=back arrowtail=empty];
+  ml -> c2 [dir=back arrowtail=empty];
+  ml -> c3 [dir=back arrowtail=empty];
+  ml -> c4 [dir=back arrowtail=empty];
+  ml -> c5 [dir=back arrowtail=empty];
 }

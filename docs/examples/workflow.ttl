@@ -26,13 +26,14 @@ ex:species a data:Column ;
     data:isLabel true .
 
 # --- Problems
-ex:flowerClassification a prob:Problem ;
+ex:flowerClassification a prob:ClassificationProblem ;
     rdfs:label "Find the species of a flower from its measurements"@en ;
     prob:hasFeature "supervised", "multiclass" .
 
 # --- Algorithms
 ex:nearestNeighbours a alg:KNN ;
     rdfs:label "k-nearest neighbours"@en ;
+    alg:dealWith "supervised", "binary", "multiclass" ;
     alg:solves ex:flowerClassification .
 
 # --- Components

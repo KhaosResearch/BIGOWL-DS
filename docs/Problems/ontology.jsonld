@@ -60,6 +60,63 @@
     ]
   },
   {
+    "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Find the values of the variables that give the best value of one or more objectives and satisfy the constraints."
+      },
+      {
+        "@language": "es",
+        "@value": "Encontrar los valores de las variables que dan el mejor valor de uno o varios objetivos y cumplen las restricciones."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Optimization Problem"
+      },
+      {
+        "@language": "es",
+        "@value": "Problema de optimización"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/Problem"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLData/DataType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Type of the data that is used or produced. It is either primitive or structured."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de los datos que se usan o se producen. Es primitivo o estructurado."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Data Type"
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de dato"
+      }
+    ]
+  },
+  {
     "@id": "https://w3id.org/BIGOWLProblems",
     "@type": [
       "http://www.w3.org/2002/07/owl#Ontology"
@@ -77,7 +134,7 @@
     ],
     "http://purl.org/dc/terms/description": [
       {
-        "@value": "This ontology is used to represent the problem class and its properties. Problem is oriented to the specific problem domain (Smart Cities, Biology, etc.)."
+        "@value": "This ontology describes the problems that the algorithms solve. There are two main kinds: machine learning problems (classification, regression, clustering, forecasting and dimensionality reduction) and optimization problems. The features of a problem and the type of data that encodes its solutions help to find a suitable algorithm."
       }
     ],
     "http://purl.org/dc/terms/license": [
@@ -88,7 +145,7 @@
     "http://purl.org/dc/terms/modified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-23T23:00:00"
+        "@value": "2026-12-26T12:00:00"
       }
     ],
     "http://purl.org/dc/terms/publisher": [
@@ -121,14 +178,174 @@
         "@value": "BIGOWLProblems Ontology"
       }
     ],
+    "http://www.w3.org/2002/07/owl#imports": [
+      {
+        "@id": "https://w3id.org/BIGOWLData"
+      }
+    ],
     "http://www.w3.org/2002/07/owl#versionIRI": [
       {
-        "@id": "https://w3id.org/BIGOWLProblems"
+        "@id": "https://w3id.org/BIGOWLProblems/1.3.0"
       }
     ],
     "http://www.w3.org/2002/07/owl#versionInfo": [
       {
-        "@value": "1.2.0"
+        "@value": "1.3.0"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/ClassificationProblem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Assign each element to one of a finite set of classes, learning from labelled examples."
+      },
+      {
+        "@language": "es",
+        "@value": "Asignar cada elemento a una de varias clases posibles, aprendiendo de ejemplos etiquetados."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Classification Problem"
+      },
+      {
+        "@language": "es",
+        "@value": "Problema de clasificación"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/MachineLearningProblem"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/ClusteringProblem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Group similar elements when the groups are not known beforehand."
+      },
+      {
+        "@language": "es",
+        "@value": "Agrupar elementos parecidos cuando los grupos no se conocen de antemano."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Clustering Problem"
+      },
+      {
+        "@language": "es",
+        "@value": "Problema de agrupamiento"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/MachineLearningProblem"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/DimensionalityReductionProblem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Represent the data with fewer variables while keeping most of their information."
+      },
+      {
+        "@language": "es",
+        "@value": "Representar los datos con menos variables y conservar la mayor parte de su información."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Dimensionality Reduction Problem"
+      },
+      {
+        "@language": "es",
+        "@value": "Problema de reducción de la dimensionalidad"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/MachineLearningProblem"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/ForecastingProblem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Estimate the future values of a time series from its past values."
+      },
+      {
+        "@language": "es",
+        "@value": "Estimar los valores futuros de una serie temporal a partir de los pasados."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Forecasting Problem"
+      },
+      {
+        "@language": "es",
+        "@value": "Problema de predicción de series temporales"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/MachineLearningProblem"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/MachineLearningProblem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Problem that is solved by learning from data."
+      },
+      {
+        "@language": "es",
+        "@value": "Problema que se resuelve aprendiendo de los datos."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Machine Learning Problem"
+      },
+      {
+        "@language": "es",
+        "@value": "Problema de aprendizaje automático"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/Problem"
       }
     ]
   },
@@ -141,12 +358,87 @@
       {
         "@language": "en",
         "@value": "Problem that an algorithm solves."
+      },
+      {
+        "@language": "es",
+        "@value": "Problema que resuelve un algoritmo."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
         "@value": "Problem"
+      },
+      {
+        "@language": "es",
+        "@value": "Problema"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/RegressionProblem",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Estimate a number from the values of other variables, learning from examples."
+      },
+      {
+        "@language": "es",
+        "@value": "Estimar un número a partir de los valores de otras variables, aprendiendo de ejemplos."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Regression Problem"
+      },
+      {
+        "@language": "es",
+        "@value": "Problema de regresión"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/MachineLearningProblem"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/encodedBy",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Type of the data that represent a solution of the problem, such as Permutation for a route. An algorithm that manages the same type can work with it."
+      },
+      {
+        "@language": "es",
+        "@value": "Tipo de los datos que representan una solución del problema, como Permutation para una ruta. Un algoritmo que maneja el mismo tipo puede trabajar con ella."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://w3id.org/BIGOWLProblems/Problem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "encoded by"
+      },
+      {
+        "@language": "es",
+        "@value": "codificado con"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://w3id.org/BIGOWLData/DataType"
       }
     ]
   },
@@ -159,6 +451,10 @@
       {
         "@language": "en",
         "@value": "Characteristic of the problem, such as continuous, constrained or separable. It helps to choose a suitable algorithm."
+      },
+      {
+        "@language": "es",
+        "@value": "Característica del problema, como continuo, con restricciones o separable. Ayuda a elegir un algoritmo adecuado."
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#domain": [
@@ -170,11 +466,123 @@
       {
         "@language": "en",
         "@value": "has feature"
+      },
+      {
+        "@language": "es",
+        "@value": "tiene la característica"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#range": [
       {
         "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/numberOfConstraints",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Number of constraints that a solution must satisfy."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de restricciones que debe cumplir una solución."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "number of constraints"
+      },
+      {
+        "@language": "es",
+        "@value": "número de restricciones"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#int"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/numberOfObjectives",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Number of objectives that are optimized at the same time."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de objetivos que se optimizan a la vez."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "number of objectives"
+      },
+      {
+        "@language": "es",
+        "@value": "número de objetivos"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#int"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/BIGOWLProblems/numberOfVariables",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Number of variables whose value is searched for."
+      },
+      {
+        "@language": "es",
+        "@value": "Número de variables cuyo valor se busca."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#OptimizationProblem"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "number of variables"
+      },
+      {
+        "@language": "es",
+        "@value": "número de variables"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#int"
       }
     ]
   }

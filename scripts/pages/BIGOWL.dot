@@ -11,4 +11,6 @@ digraph {
   edge [label=" imports "];
   Workflows -> Algorithms -> Problems;
   Workflows -> Data;
+  Algorithms -> Data;
+  Problems -> Data;
 }

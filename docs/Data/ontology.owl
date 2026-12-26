@@ -10,19 +10,19 @@
      xmlns:terms="http://purl.org/dc/terms/"
      xmlns:BIGOWLData="https://w3id.org/BIGOWLData/">
     <owl:Ontology rdf:about="https://w3id.org/BIGOWLData">
-        <owl:versionIRI rdf:resource="https://w3id.org/BIGOWLData"/>
+        <owl:versionIRI rdf:resource="https://w3id.org/BIGOWLData/1.3.0"/>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-07-14T09:00:00</terms:created>
         <terms:creator>Khaos Research</terms:creator>
-        <terms:description>This ontology contains the classes and properties related to data. Data annotates all the data flowing throughout the analytic workflow, and its subclasses are the formats that the components exchange. The columns, rows and cells of a TabularDataSet can also be described, and pathTabularDataSet records the origin of the table. DataType defines the type of a value: PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (File, Folder, List, etc.).</terms:description>
+        <terms:description>This ontology contains the classes and properties related to data. Data annotates all the data flowing throughout the analytic workflow, and its subclasses are the formats that the components exchange. The columns, rows and cells of a TabularDataSet can also be described, and pathTabularDataSet records the origin of the table. DataType defines the type of a value: PrimitiveType (Double, Integer, Boolean, etc.) or StructuredType (File, Folder, List, etc.). Several classes of DMOP describe the models that the algorithms learn.</terms:description>
         <terms:license rdf:resource="https://opensource.org/licenses/MIT"/>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-23T23:00:00</terms:modified>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-26T12:00:00</terms:modified>
         <terms:publisher>Khaos Research</terms:publisher>
         <terms:rights>(c) Khaos Research</terms:rights>
         <terms:title>BIGOWLData</terms:title>
         <vann:preferredNamespacePrefix>BIGOWLData</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri>https://w3id.org/BIGOWLData/</vann:preferredNamespaceUri>
         <rdfs:label>BIGOWLData Ontology</rdfs:label>
-        <owl:versionInfo>1.2.0</owl:versionInfo>
+        <owl:versionInfo>1.3.0</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -101,8 +101,10 @@
     <!-- https://w3id.org/BIGOWLData/mayBeReadAs -->
 
     <owl:AnnotationProperty rdf:about="https://w3id.org/BIGOWLData/mayBeReadAs">
+        <terms:description xml:lang="es">Algunos ficheros de la primera clase también se pueden leer como la segunda, pero no todos: la pareja se acepta con una petición de revisión, nunca como equivalente.</terms:description>
         <terms:description xml:lang="en">Some files of the first class can also be read as the second one, but not all: the pair is accepted with a request to review it, never as equivalent.</terms:description>
         <rdfs:label xml:lang="en">may be read as</rdfs:label>
+        <rdfs:label xml:lang="es">puede leerse como</rdfs:label>
     </owl:AnnotationProperty>
     
 
@@ -110,8 +112,10 @@
     <!-- https://w3id.org/BIGOWLData/typicalFileExtension -->
 
     <owl:AnnotationProperty rdf:about="https://w3id.org/BIGOWLData/typicalFileExtension">
+        <terms:description xml:lang="es">Extensión habitual de los ficheros de esta clase, sin el punto.</terms:description>
         <terms:description xml:lang="en">Usual extension of the files of this class, without the dot.</terms:description>
         <rdfs:label xml:lang="en">Typical file extension</rdfs:label>
+        <rdfs:label xml:lang="es">extensión habitual</rdfs:label>
     </owl:AnnotationProperty>
     
 
@@ -119,8 +123,10 @@
     <!-- https://w3id.org/BIGOWLData/typicalMediaType -->
 
     <owl:AnnotationProperty rdf:about="https://w3id.org/BIGOWLData/typicalMediaType">
+        <terms:description xml:lang="es">Tipo de medio habitual de los ficheros de esta clase.</terms:description>
         <terms:description xml:lang="en">Usual media type of the files of this class.</terms:description>
         <rdfs:label xml:lang="en">Typical media type</rdfs:label>
+        <rdfs:label xml:lang="es">tipo de medio habitual</rdfs:label>
     </owl:AnnotationProperty>
     
 
@@ -141,8 +147,10 @@
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLData/hasCellInColumn">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/Column"/>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLData/Cell"/>
+        <terms:description xml:lang="es">Celda que pertenece a la columna.</terms:description>
         <terms:description xml:lang="en">Cell that belongs to the column.</terms:description>
         <rdfs:label xml:lang="en">has cell in column</rdfs:label>
+        <rdfs:label xml:lang="es">tiene celda en la columna</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -152,8 +160,10 @@
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLData/hasCellInRow">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/Row"/>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLData/Cell"/>
+        <terms:description xml:lang="es">Celda que pertenece a la fila.</terms:description>
         <terms:description xml:lang="en">Cell that belongs to the row.</terms:description>
         <rdfs:label xml:lang="en">has cell in row</rdfs:label>
+        <rdfs:label xml:lang="es">tiene celda en la fila</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -164,7 +174,9 @@
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLData/Column"/>
         <terms:description xml:lang="en">Column of the dataset.</terms:description>
+        <terms:description xml:lang="es">Columna de la tabla.</terms:description>
         <rdfs:label xml:lang="en">has column</rdfs:label>
+        <rdfs:label xml:lang="es">tiene columna</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -175,7 +187,22 @@
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/Column"/>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLData/PrimitiveType"/>
         <terms:description xml:lang="en">Primitive type of the values in the column.</terms:description>
+        <terms:description xml:lang="es">Tipo primitivo de los valores de la columna.</terms:description>
         <rdfs:label xml:lang="en">has data primitive type column</rdfs:label>
+        <rdfs:label xml:lang="es">tipo primitivo de la columna</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/hasPrimitiveType -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLData/hasPrimitiveType">
+        <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/StructuredType"/>
+        <rdfs:range rdf:resource="https://w3id.org/BIGOWLData/PrimitiveType"/>
+        <terms:description xml:lang="es">Tipo de cada valor de un tipo estructurado, como los elementos de una lista.</terms:description>
+        <terms:description xml:lang="en">Type of each value inside a structured type, such as the elements of a list.</terms:description>
+        <rdfs:label xml:lang="en">has primitive type</rdfs:label>
+        <rdfs:label xml:lang="es">tiene tipo primitivo</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -185,8 +212,10 @@
     <owl:ObjectProperty rdf:about="https://w3id.org/BIGOWLData/hasRow">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="https://w3id.org/BIGOWLData/Row"/>
+        <terms:description xml:lang="es">Fila de la tabla.</terms:description>
         <terms:description xml:lang="en">Row of the dataset.</terms:description>
         <rdfs:label xml:lang="en">has row</rdfs:label>
+        <rdfs:label xml:lang="es">tiene fila</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -208,7 +237,9 @@
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <terms:description xml:lang="en">Method used to find the nearest neighbours: auto, ball_tree, kd_tree or brute.</terms:description>
+        <terms:description xml:lang="es">Método para buscar los vecinos más cercanos: auto, ball_tree, kd_tree o brute.</terms:description>
         <rdfs:label xml:lang="en">algorithm</rdfs:label>
+        <rdfs:label xml:lang="es">algoritmo</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -218,7 +249,9 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/commentChar">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <terms:description xml:lang="es">Carácter que inicia un comentario. El resto de la línea se ignora.</terms:description>
         <terms:description xml:lang="en">Character that starts a comment. The rest of the line is ignored.</terms:description>
+        <rdfs:label xml:lang="es">carácter de comentario</rdfs:label>
         <rdfs:label xml:lang="en">comment char</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -229,7 +262,9 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/delimiter">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <terms:description xml:lang="es">Carácter que separa las columnas.</terms:description>
         <terms:description xml:lang="en">Character that separates the columns.</terms:description>
+        <rdfs:label xml:lang="es">delimitador</rdfs:label>
         <rdfs:label xml:lang="en">delimiter</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -240,7 +275,9 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/doubleQuote">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <terms:description xml:lang="es">Cómo se escribe una comilla dentro de un campo entrecomillado: dos veces, o después del carácter de escape.</terms:description>
         <terms:description xml:lang="en">How a quote character is written inside a quoted field: twice, or after the escape character.</terms:description>
+        <rdfs:label xml:lang="es">comillas dobles</rdfs:label>
         <rdfs:label xml:lang="en">double quote</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -252,6 +289,8 @@
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <terms:description xml:lang="en">Character encoding of the file, such as UTF-8.</terms:description>
+        <terms:description xml:lang="es">Codificación de caracteres del fichero, como UTF-8.</terms:description>
+        <rdfs:label xml:lang="es">codificación</rdfs:label>
         <rdfs:label xml:lang="en">encoding</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -262,7 +301,9 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/escapeChar">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <terms:description xml:lang="es">Carácter que quita cualquier significado especial al que le sigue.</terms:description>
         <terms:description xml:lang="en">Character that removes any special meaning from the one that follows it.</terms:description>
+        <rdfs:label xml:lang="es">carácter de escape</rdfs:label>
         <rdfs:label xml:lang="en">escape char</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -274,7 +315,9 @@
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/Data"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <terms:description xml:lang="en">Format of a concrete file, as free text. To declare what a component accepts, use a subclass of Data instead.</terms:description>
+        <terms:description xml:lang="es">Formato de un fichero concreto, como texto libre. Para declarar lo que acepta un componente, usa una subclase de Data.</terms:description>
         <rdfs:label xml:lang="en">file format</rdfs:label>
+        <rdfs:label xml:lang="es">formato del fichero</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -285,7 +328,9 @@
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/Column"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <terms:description xml:lang="en">Name of the column.</terms:description>
+        <terms:description xml:lang="es">Nombre de la columna.</terms:description>
         <rdfs:label xml:lang="en">has column name</rdfs:label>
+        <rdfs:label xml:lang="es">nombre de la columna</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -295,8 +340,10 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/hasColumnPosition">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/Cell"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <terms:description xml:lang="es">Posición de la columna a la que pertenece la celda.</terms:description>
         <terms:description xml:lang="en">Position of the column to which the cell belongs.</terms:description>
         <rdfs:label xml:lang="en">has column position</rdfs:label>
+        <rdfs:label xml:lang="es">posición de la columna</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -306,8 +353,10 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/hasHeader">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <terms:description xml:lang="es">Indica si la primera línea contiene los nombres de las columnas.</terms:description>
         <terms:description xml:lang="en">Whether the first line holds the names of the columns.</terms:description>
         <rdfs:label xml:lang="en">has header</rdfs:label>
+        <rdfs:label xml:lang="es">tiene cabecera</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -317,8 +366,10 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/hasPosition">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/Column"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <terms:description xml:lang="es">Posición de la columna en la tabla.</terms:description>
         <terms:description xml:lang="en">Position of the column in the dataset.</terms:description>
         <rdfs:label xml:lang="en">has position</rdfs:label>
+        <rdfs:label xml:lang="es">posición</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -328,8 +379,10 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/hasRowPosition">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/Cell"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <terms:description xml:lang="es">Posición de la fila a la que pertenece la celda.</terms:description>
         <terms:description xml:lang="en">Position of the row to which the cell belongs.</terms:description>
         <rdfs:label xml:lang="en">has row position</rdfs:label>
+        <rdfs:label xml:lang="es">posición de la fila</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -339,7 +392,9 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/isLabel">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/Column"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <terms:description xml:lang="es">Indica si la columna contiene el valor que se quiere predecir, llamado etiqueta en el aprendizaje supervisado.</terms:description>
         <terms:description xml:lang="en">Whether the column holds the value to predict, called the label in supervised learning.</terms:description>
+        <rdfs:label xml:lang="es">es la etiqueta</rdfs:label>
         <rdfs:label xml:lang="en">is label</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -351,6 +406,8 @@
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <terms:description xml:lang="en">Column that holds the class to predict.</terms:description>
+        <terms:description xml:lang="es">Columna que contiene la clase que se quiere predecir.</terms:description>
+        <rdfs:label xml:lang="es">etiqueta</rdfs:label>
         <rdfs:label xml:lang="en">label</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -362,7 +419,9 @@
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
         <terms:description xml:lang="en">Leaf size of the tree used to find the neighbours. It affects speed and memory.</terms:description>
+        <terms:description xml:lang="es">Tamaño de las hojas del árbol con el que se buscan los vecinos. Afecta a la velocidad y a la memoria.</terms:description>
         <rdfs:label xml:lang="en">leaf size</rdfs:label>
+        <rdfs:label xml:lang="es">tamaño de hoja</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -372,7 +431,9 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/lineDelimiter">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <terms:description xml:lang="es">Carácter o caracteres que terminan cada línea.</terms:description>
         <terms:description xml:lang="en">Character or characters that end each line.</terms:description>
+        <rdfs:label xml:lang="es">delimitador de línea</rdfs:label>
         <rdfs:label xml:lang="en">line delimiter</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -384,6 +445,8 @@
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <terms:description xml:lang="en">Correspondence between the columns of the dataset and other names, as text.</terms:description>
+        <terms:description xml:lang="es">Correspondencia entre las columnas de la tabla y otros nombres, como texto.</terms:description>
+        <rdfs:label xml:lang="es">correspondencia</rdfs:label>
         <rdfs:label xml:lang="en">mapping</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -395,7 +458,9 @@
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <terms:description xml:lang="en">Distance used to compare examples, such as minkowski or euclidean.</terms:description>
+        <terms:description xml:lang="es">Distancia con la que se comparan los ejemplos, como minkowski o euclidean.</terms:description>
         <rdfs:label xml:lang="en">metric</rdfs:label>
+        <rdfs:label xml:lang="es">métrica</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -406,7 +471,9 @@
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <terms:description xml:lang="en">Additional arguments of the distance, as text.</terms:description>
+        <terms:description xml:lang="es">Argumentos adicionales de la distancia, como texto.</terms:description>
         <rdfs:label xml:lang="en">metric params</rdfs:label>
+        <rdfs:label xml:lang="es">parámetros de la métrica</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -417,7 +484,9 @@
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <terms:description xml:lang="en">Number of parallel jobs used to find the neighbours, as text. The value -1 uses all the processors.</terms:description>
+        <terms:description xml:lang="es">Número de trabajos en paralelo para buscar los vecinos, como texto. El valor -1 usa todos los procesadores.</terms:description>
         <rdfs:label xml:lang="en">n jobs</rdfs:label>
+        <rdfs:label xml:lang="es">número de trabajos</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -428,7 +497,9 @@
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
         <terms:description xml:lang="en">Number of neighbours (k) that decide the class.</terms:description>
+        <terms:description xml:lang="es">Número de vecinos (k) que deciden la clase.</terms:description>
         <rdfs:label xml:lang="en">n neighbors</rdfs:label>
+        <rdfs:label xml:lang="es">número de vecinos</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -439,7 +510,9 @@
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
         <terms:description xml:lang="en">Number of columns of the dataset.</terms:description>
+        <terms:description xml:lang="es">Número de columnas de la tabla.</terms:description>
         <rdfs:label xml:lang="en">number of columns</rdfs:label>
+        <rdfs:label xml:lang="es">número de columnas</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -450,7 +523,9 @@
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
         <terms:description xml:lang="en">Number of lines of the dataset.</terms:description>
+        <terms:description xml:lang="es">Número de líneas de la tabla.</terms:description>
         <rdfs:label xml:lang="en">number of lines</rdfs:label>
+        <rdfs:label xml:lang="es">número de líneas</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -460,8 +535,10 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/p">
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <terms:description xml:lang="es">Potencia de la distancia de Minkowski: 1 es la distancia Manhattan y 2 es la distancia euclídea.</terms:description>
         <terms:description xml:lang="en">Power of the Minkowski distance: 1 is the Manhattan distance and 2 is the Euclidean distance.</terms:description>
         <rdfs:label xml:lang="en">p</rdfs:label>
+        <rdfs:label xml:lang="es">p</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -472,7 +549,9 @@
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <terms:description xml:lang="en">Location of the dataset. It records where the data come from.</terms:description>
+        <terms:description xml:lang="es">Ubicación de la tabla. Deja constancia de la procedencia de los datos.</terms:description>
         <rdfs:label xml:lang="en">path tabular data set</rdfs:label>
+        <rdfs:label xml:lang="es">ubicación de la tabla</rdfs:label>
     </owl:DatatypeProperty>
     
 
@@ -482,7 +561,9 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/quoteChar">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <terms:description xml:lang="es">Carácter que encierra los campos que contienen caracteres especiales.</terms:description>
         <terms:description xml:lang="en">Character that encloses the fields that contain special characters.</terms:description>
+        <rdfs:label xml:lang="es">carácter de comillas</rdfs:label>
         <rdfs:label xml:lang="en">quote char</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -493,7 +574,9 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/quoting">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <terms:description xml:lang="es">Qué campos van entre comillas, por ejemplo todos o solo los que lo necesitan.</terms:description>
         <terms:description xml:lang="en">Which fields are enclosed in quotes, for example all of them or only those that need it.</terms:description>
+        <rdfs:label xml:lang="es">entrecomillado</rdfs:label>
         <rdfs:label xml:lang="en">quoting</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -504,7 +587,9 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/represents">
         <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <terms:description xml:lang="es">Lo que representa el elemento, como texto libre.</terms:description>
         <terms:description xml:lang="en">What the element stands for, as free text.</terms:description>
+        <rdfs:label xml:lang="es">representa</rdfs:label>
         <rdfs:label xml:lang="en">represents</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -515,7 +600,9 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/resource">
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <terms:description xml:lang="es">Recurso asociado al modelo, como el fichero que lo contiene.</terms:description>
         <terms:description xml:lang="en">Resource associated with the model, such as the file that contains it.</terms:description>
+        <rdfs:label xml:lang="es">recurso</rdfs:label>
         <rdfs:label xml:lang="en">resource</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -526,7 +613,9 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/skipInitialSpace">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <terms:description xml:lang="es">Indica si se ignoran los espacios que siguen al delimitador.</terms:description>
         <terms:description xml:lang="en">Whether the spaces that follow the delimiter are ignored.</terms:description>
+        <rdfs:label xml:lang="es">omitir espacio inicial</rdfs:label>
         <rdfs:label xml:lang="en">skip initial space</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -538,6 +627,8 @@
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
         <terms:description xml:lang="en">Number of lines to skip at the start of the file.</terms:description>
+        <terms:description xml:lang="es">Número de líneas que se saltan al principio del fichero.</terms:description>
+        <rdfs:label xml:lang="es">filas omitidas</rdfs:label>
         <rdfs:label xml:lang="en">skiprows</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -548,7 +639,9 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/strict">
         <rdfs:domain rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <terms:description xml:lang="es">Indica si una entrada mal formada provoca un error.</terms:description>
         <terms:description xml:lang="en">Whether malformed input causes an error.</terms:description>
+        <rdfs:label xml:lang="es">estricto</rdfs:label>
         <rdfs:label xml:lang="en">strict</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -559,7 +652,9 @@
     <owl:DatatypeProperty rdf:about="https://w3id.org/BIGOWLData/weights">
         <rdfs:domain rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <terms:description xml:lang="es">Peso de cada vecino en la decisión: uniform, o distance para dar más peso a los más cercanos.</terms:description>
         <terms:description xml:lang="en">Weight of each neighbour in the decision: uniform, or distance to give more weight to the closest ones.</terms:description>
+        <rdfs:label xml:lang="es">pesos</rdfs:label>
         <rdfs:label xml:lang="en">weights</rdfs:label>
     </owl:DatatypeProperty>
     
@@ -580,8 +675,22 @@
 
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel"/>
+        <terms:description xml:lang="es">Modelo predictivo cuyo objetivo es una de varias clases posibles.</terms:description>
         <terms:description xml:lang="en">Predictive model whose target is one of a finite set of classes.</terms:description>
         <rdfs:label xml:lang="en">Classification Model</rdfs:label>
+        <rdfs:label xml:lang="es">Modelo de clasificación</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringModel -->
+
+    <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClusteringModel">
+        <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DescriptiveModel"/>
+        <terms:description xml:lang="en">Descriptive model that divides the data into groups.</terms:description>
+        <terms:description xml:lang="es">Modelo descriptivo que divide los datos en grupos.</terms:description>
+        <rdfs:label xml:lang="en">Clustering Model</rdfs:label>
+        <rdfs:label xml:lang="es">Modelo de agrupamiento</rdfs:label>
     </owl:Class>
     
 
@@ -590,7 +699,9 @@
 
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model">
         <terms:description xml:lang="en">Model obtained by applying a modelling algorithm to a dataset.</terms:description>
+        <terms:description xml:lang="es">Modelo que se obtiene al aplicar un algoritmo de modelado a un conjunto de datos.</terms:description>
         <rdfs:label xml:lang="en">Data Mining Model</rdfs:label>
+        <rdfs:label xml:lang="es">Modelo de minería de datos</rdfs:label>
     </owl:Class>
     
 
@@ -599,8 +710,22 @@
 
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Data"/>
+        <terms:description xml:lang="es">Colección de datos que se maneja como una unidad.</terms:description>
         <terms:description xml:lang="en">Collection of data that is handled as a unit.</terms:description>
+        <rdfs:label xml:lang="es">Conjunto de datos</rdfs:label>
         <rdfs:label xml:lang="en">Dataset</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DescriptiveModel -->
+
+    <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DescriptiveModel">
+        <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model"/>
+        <terms:description xml:lang="en">Model that describes the structure of the data instead of predicting a target variable.</terms:description>
+        <terms:description xml:lang="es">Modelo que describe la estructura de los datos en vez de predecir una variable objetivo.</terms:description>
+        <rdfs:label xml:lang="en">Descriptive Model</rdfs:label>
+        <rdfs:label xml:lang="es">Modelo descriptivo</rdfs:label>
     </owl:Class>
     
 
@@ -610,7 +735,9 @@
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel"/>
         <terms:description xml:lang="en">Classification model that maps each input directly to a class, without estimating probabilities.</terms:description>
+        <terms:description xml:lang="es">Modelo de clasificación que asigna cada entrada directamente a una clase, sin estimar probabilidades.</terms:description>
         <rdfs:label xml:lang="en">Discriminant Function Model</rdfs:label>
+        <rdfs:label xml:lang="es">Modelo de función discriminante</rdfs:label>
     </owl:Class>
     
 
@@ -620,7 +747,9 @@
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#ClassificationModel"/>
         <terms:description xml:lang="en">Classification model that learns how the class depends on the input, without modelling how the inputs are distributed.</terms:description>
+        <terms:description xml:lang="es">Modelo de clasificación que aprende cómo depende la clase de la entrada, sin modelar cómo se distribuyen las entradas.</terms:description>
         <rdfs:label xml:lang="en">Discriminative Model</rdfs:label>
+        <rdfs:label xml:lang="es">Modelo discriminativo</rdfs:label>
     </owl:Class>
     
 
@@ -630,7 +759,9 @@
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#KNearestNeighborModel">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminativeModel"/>
         <terms:description xml:lang="en">Classification model that decides the class of new data from the k closest training examples. Its properties match the parameters of KNeighborsClassifier in scikit-learn.</terms:description>
+        <terms:description xml:lang="es">Modelo de clasificación que decide la clase de un dato nuevo a partir de los k ejemplos de entrenamiento más cercanos. Sus propiedades coinciden con los parámetros de KNeighborsClassifier de scikit-learn.</terms:description>
         <rdfs:label xml:lang="en">K-Nearest Neighbor Model</rdfs:label>
+        <rdfs:label xml:lang="es">Modelo de k vecinos más cercanos</rdfs:label>
     </owl:Class>
     
 
@@ -640,6 +771,8 @@
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#NeuralNetworkModel">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DiscriminantFunctionModel"/>
         <terms:description xml:lang="en">Model made of layers of connected units whose weights are learned from the data.</terms:description>
+        <terms:description xml:lang="es">Modelo formado por capas de unidades conectadas cuyos pesos se aprenden de los datos.</terms:description>
+        <rdfs:label xml:lang="es">Modelo de red neuronal</rdfs:label>
         <rdfs:label xml:lang="en">Neural Network Model</rdfs:label>
     </owl:Class>
     
@@ -650,7 +783,38 @@
     <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DM-Model"/>
         <terms:description xml:lang="en">Model that predicts the value of a target variable for new data.</terms:description>
+        <terms:description xml:lang="es">Modelo que predice el valor de una variable objetivo para datos nuevos.</terms:description>
+        <rdfs:label xml:lang="es">Modelo predictivo</rdfs:label>
         <rdfs:label xml:lang="en">Predictive Model</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModel -->
+
+    <owl:Class rdf:about="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#RegressionModel">
+        <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel"/>
+        <terms:description xml:lang="es">Modelo predictivo cuyo objetivo es un número.</terms:description>
+        <terms:description xml:lang="en">Predictive model whose target is a number.</terms:description>
+        <rdfs:label xml:lang="es">Modelo de regresión</rdfs:label>
+        <rdfs:label xml:lang="en">Regression Model</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/Audio -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/Audio">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Data"/>
+        <terms:description xml:lang="es">Grabación de sonido, sea cual sea su formato.</terms:description>
+        <terms:description xml:lang="en">Sound recording, whatever its format.</terms:description>
+        <rdfs:label xml:lang="en">Audio</rdfs:label>
+        <rdfs:label xml:lang="es">Audio</rdfs:label>
+        <BIGOWLData:typicalFileExtension>flac</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalFileExtension>mp3</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalFileExtension>ogg</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalFileExtension>wav</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalMediaType>audio/mpeg</BIGOWLData:typicalMediaType>
     </owl:Class>
     
 
@@ -660,7 +824,9 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Bin">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Data"/>
         <terms:description xml:lang="en">Binary file with no more specific class.</terms:description>
+        <terms:description xml:lang="es">Fichero binario sin una clase más concreta.</terms:description>
         <rdfs:label xml:lang="en">BIN</rdfs:label>
+        <rdfs:label xml:lang="es">Fichero binario</rdfs:label>
         <BIGOWLData:typicalFileExtension>bin</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>application/octet-stream</BIGOWLData:typicalMediaType>
     </owl:Class>
@@ -670,7 +836,9 @@
     <!-- https://w3id.org/BIGOWLData/Cell -->
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Cell">
+        <terms:description xml:lang="es">Celda de una tabla de datos, en el cruce de una fila y una columna.</terms:description>
         <terms:description xml:lang="en">Cell of a tabular dataset, at the crossing of a row and a column.</terms:description>
+        <rdfs:label xml:lang="es">Celda</rdfs:label>
         <rdfs:label xml:lang="en">Cell</rdfs:label>
     </owl:Class>
     
@@ -680,8 +848,24 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/ClassificationMetric">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
+        <terms:description xml:lang="es">Tabla con las métricas de un modelo de clasificación (exactitud, precisión, exhaustividad, F1...).</terms:description>
         <terms:description xml:lang="en">Table with the metrics of a classification model (accuracy, precision, recall, F1...).</terms:description>
         <rdfs:label xml:lang="en">Classification Metric</rdfs:label>
+        <rdfs:label xml:lang="es">Métricas de clasificación</rdfs:label>
+        <BIGOWLData:mayBeReadAs rdf:resource="https://w3id.org/BIGOWLData/Csv"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/ClusteringMetric -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/ClusteringMetric">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
+        <terms:description xml:lang="es">Tabla con las medidas de calidad de un modelo de agrupamiento (silueta, inercia...).</terms:description>
+        <terms:description xml:lang="en">Table with the quality measures of a clustering model (silhouette, inertia...).</terms:description>
+        <rdfs:label xml:lang="en">Clustering Metric</rdfs:label>
+        <rdfs:label xml:lang="es">Métricas de agrupamiento</rdfs:label>
+        <BIGOWLData:mayBeReadAs rdf:resource="https://w3id.org/BIGOWLData/Csv"/>
     </owl:Class>
     
 
@@ -690,7 +874,9 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Column">
         <terms:description xml:lang="en">Column of a tabular dataset.</terms:description>
+        <terms:description xml:lang="es">Columna de una tabla de datos.</terms:description>
         <rdfs:label xml:lang="en">Column</rdfs:label>
+        <rdfs:label xml:lang="es">Columna</rdfs:label>
     </owl:Class>
     
 
@@ -700,11 +886,14 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Csv">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Text"/>
+        <terms:description xml:lang="es">Tabla guardada como texto plano separado por delimitadores.</terms:description>
         <terms:description xml:lang="en">Table stored as delimiter-separated plain text.</terms:description>
         <rdfs:label xml:lang="en">CSV</rdfs:label>
+        <rdfs:label xml:lang="es">CSV</rdfs:label>
         <BIGOWLData:typicalFileExtension>csv</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalFileExtension>tsv</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>text/csv</BIGOWLData:typicalMediaType>
+        <BIGOWLData:typicalMediaType>text/tab-separated-values</BIGOWLData:typicalMediaType>
     </owl:Class>
     
 
@@ -713,7 +902,9 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Data">
         <terms:description xml:lang="en">Annotates the data flowing through the workflow.</terms:description>
+        <terms:description xml:lang="es">Describe los datos que circulan por el flujo de trabajo.</terms:description>
         <rdfs:label xml:lang="en">Data</rdfs:label>
+        <rdfs:label xml:lang="es">Datos</rdfs:label>
     </owl:Class>
     
 
@@ -721,8 +912,10 @@
     <!-- https://w3id.org/BIGOWLData/DataType -->
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/DataType">
+        <terms:description xml:lang="es">Tipo de los datos que se usan o se producen. Es primitivo o estructurado.</terms:description>
         <terms:description xml:lang="en">Type of the data that is used or produced. It is either primitive or structured.</terms:description>
         <rdfs:label xml:lang="en">Data Type</rdfs:label>
+        <rdfs:label xml:lang="es">Tipo de dato</rdfs:label>
     </owl:Class>
     
 
@@ -731,7 +924,9 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Docx">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Data"/>
+        <terms:description xml:lang="es">Documento de texto en formato Office Open XML.</terms:description>
         <terms:description xml:lang="en">Text document in Office Open XML format.</terms:description>
+        <rdfs:label xml:lang="es">Documento de Word</rdfs:label>
         <rdfs:label xml:lang="en">Word document</rdfs:label>
         <BIGOWLData:typicalFileExtension>docx</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>application/vnd.openxmlformats-officedocument.wordprocessingml.document</BIGOWLData:typicalMediaType>
@@ -744,10 +939,24 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Fastq">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Data"/>
         <terms:description xml:lang="en">Nucleotide sequences with their quality scores.</terms:description>
+        <terms:description xml:lang="es">Secuencias de nucleótidos con sus puntuaciones de calidad.</terms:description>
         <rdfs:label xml:lang="en">Fastq</rdfs:label>
+        <rdfs:label xml:lang="es">Fastq</rdfs:label>
         <BIGOWLData:typicalFileExtension>fastq</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalFileExtension>fq</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>text/plain</BIGOWLData:typicalMediaType>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/ForecastingModel -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/ForecastingModel">
+        <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#PredictiveModel"/>
+        <terms:description xml:lang="es">Modelo predictivo que estima los valores futuros de una serie temporal.</terms:description>
+        <terms:description xml:lang="en">Predictive model that estimates the future values of a time series.</terms:description>
+        <rdfs:label xml:lang="en">Forecasting Model</rdfs:label>
+        <rdfs:label xml:lang="es">Modelo de series temporales</rdfs:label>
     </owl:Class>
     
 
@@ -756,10 +965,26 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/GeoJson">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Json"/>
+        <terms:description xml:lang="es">Elementos geográficos codificados en JSON (RFC 7946).</terms:description>
         <terms:description xml:lang="en">Geographic features encoded in JSON (RFC 7946).</terms:description>
         <rdfs:label xml:lang="en">GeoJSON</rdfs:label>
+        <rdfs:label xml:lang="es">GeoJSON</rdfs:label>
         <BIGOWLData:typicalFileExtension>geojson</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>application/geo+json</BIGOWLData:typicalMediaType>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/GeoPackage -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/GeoPackage">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Data"/>
+        <terms:description xml:lang="es">Capas geográficas guardadas en un solo fichero de base de datos SQLite.</terms:description>
+        <terms:description xml:lang="en">Geographic layers stored in one SQLite database file.</terms:description>
+        <rdfs:label xml:lang="en">GeoPackage</rdfs:label>
+        <rdfs:label xml:lang="es">GeoPackage</rdfs:label>
+        <BIGOWLData:typicalFileExtension>gpkg</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalMediaType>application/geopackage+sqlite3</BIGOWLData:typicalMediaType>
     </owl:Class>
     
 
@@ -769,7 +994,9 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/GeoRaster">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Image"/>
         <terms:description xml:lang="en">Raster with spatial reference, such as GeoTIFF or JPEG 2000.</terms:description>
+        <terms:description xml:lang="es">Ráster con referencia espacial, como GeoTIFF o JPEG 2000.</terms:description>
         <rdfs:label xml:lang="en">Georeferenced raster</rdfs:label>
+        <rdfs:label xml:lang="es">Ráster georreferenciado</rdfs:label>
         <BIGOWLData:typicalFileExtension>jp2</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalFileExtension>tif</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalFileExtension>tiff</BIGOWLData:typicalFileExtension>
@@ -778,12 +1005,29 @@
     
 
 
+    <!-- https://w3id.org/BIGOWLData/Gzip -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/Gzip">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Data"/>
+        <terms:description xml:lang="es">Fichero comprimido con gzip. Contiene un solo fichero, que puede ser un archivo TAR.</terms:description>
+        <terms:description xml:lang="en">Gzip compressed file. It holds one file, which can be a TAR archive.</terms:description>
+        <rdfs:label xml:lang="en">Gzip</rdfs:label>
+        <rdfs:label xml:lang="es">Gzip</rdfs:label>
+        <BIGOWLData:typicalFileExtension>gz</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalFileExtension>tgz</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalMediaType>application/gzip</BIGOWLData:typicalMediaType>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/BIGOWLData/HTML -->
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/HTML">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Text"/>
+        <terms:description xml:lang="es">Página web.</terms:description>
         <terms:description xml:lang="en">Web page.</terms:description>
         <rdfs:label xml:lang="en">HTML</rdfs:label>
+        <rdfs:label xml:lang="es">HTML</rdfs:label>
         <BIGOWLData:typicalFileExtension>html</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>text/html</BIGOWLData:typicalMediaType>
     </owl:Class>
@@ -794,8 +1038,10 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Hdf5">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/ModelFile"/>
+        <terms:description xml:lang="es">Modelo entrenado guardado en HDF5, como hace Keras.</terms:description>
         <terms:description xml:lang="en">Trained model stored in HDF5, as Keras does.</terms:description>
         <rdfs:label xml:lang="en">HDF5 model</rdfs:label>
+        <rdfs:label xml:lang="es">Modelo HDF5</rdfs:label>
         <BIGOWLData:typicalFileExtension>h5</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalFileExtension>hdf5</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>application/x-hdf5</BIGOWLData:typicalMediaType>
@@ -808,7 +1054,24 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Image">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Data"/>
         <terms:description xml:lang="en">Image. Use a subclass when the format matters to the component that reads it.</terms:description>
+        <terms:description xml:lang="es">Imagen. Usa una subclase cuando el formato importe al componente que la lee.</terms:description>
         <rdfs:label xml:lang="en">Image</rdfs:label>
+        <rdfs:label xml:lang="es">Imagen</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/Jpeg -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/Jpeg">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Image"/>
+        <terms:description xml:lang="es">Imagen de mapa de bits en formato JPEG, el habitual en las fotografías.</terms:description>
+        <terms:description xml:lang="en">Raster image in JPEG format, the usual one for photographs.</terms:description>
+        <rdfs:label xml:lang="es">Imagen JPEG</rdfs:label>
+        <rdfs:label xml:lang="en">JPEG image</rdfs:label>
+        <BIGOWLData:typicalFileExtension>jpeg</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalFileExtension>jpg</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalMediaType>image/jpeg</BIGOWLData:typicalMediaType>
     </owl:Class>
     
 
@@ -818,9 +1081,25 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Json">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Text"/>
         <terms:description xml:lang="en">Document encoded in JSON.</terms:description>
+        <terms:description xml:lang="es">Documento codificado en JSON.</terms:description>
         <rdfs:label xml:lang="en">JSON</rdfs:label>
+        <rdfs:label xml:lang="es">JSON</rdfs:label>
         <BIGOWLData:typicalFileExtension>json</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>application/json</BIGOWLData:typicalMediaType>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/Kml -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/Kml">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Xml"/>
+        <terms:description xml:lang="es">Elementos geográficos codificados en KML, como hace Google Earth.</terms:description>
+        <terms:description xml:lang="en">Geographic features encoded in KML, as Google Earth does.</terms:description>
+        <rdfs:label xml:lang="en">KML</rdfs:label>
+        <rdfs:label xml:lang="es">KML</rdfs:label>
+        <BIGOWLData:typicalFileExtension>kml</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalMediaType>application/vnd.google-earth.kml+xml</BIGOWLData:typicalMediaType>
     </owl:Class>
     
 
@@ -830,7 +1109,23 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Map">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Data"/>
         <terms:description xml:lang="en">Cartographic representation of an area.</terms:description>
+        <terms:description xml:lang="es">Representación cartográfica de una zona.</terms:description>
         <rdfs:label xml:lang="en">Map</rdfs:label>
+        <rdfs:label xml:lang="es">Mapa</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/Markdown -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/Markdown">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Text"/>
+        <terms:description xml:lang="es">Documento de texto con formato Markdown.</terms:description>
+        <terms:description xml:lang="en">Text document with Markdown formatting.</terms:description>
+        <rdfs:label xml:lang="en">Markdown</rdfs:label>
+        <rdfs:label xml:lang="es">Markdown</rdfs:label>
+        <BIGOWLData:typicalFileExtension>md</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalMediaType>text/markdown</BIGOWLData:typicalMediaType>
     </owl:Class>
     
 
@@ -839,9 +1134,25 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/ModelFile">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Bin"/>
+        <terms:description xml:lang="es">Fichero que contiene un modelo de aprendizaje automático entrenado.</terms:description>
         <terms:description xml:lang="en">File that holds a trained machine learning model.</terms:description>
+        <rdfs:label xml:lang="es">Fichero de modelo entrenado</rdfs:label>
         <rdfs:label xml:lang="en">Trained model file</rdfs:label>
         <BIGOWLData:typicalMediaType>application/octet-stream</BIGOWLData:typicalMediaType>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/NetCdf -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/NetCdf">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Data"/>
+        <terms:description xml:lang="es">Datos científicos en varias dimensiones, como tiempo, latitud y longitud. Es habitual en datos climáticos.</terms:description>
+        <terms:description xml:lang="en">Scientific data in several dimensions, such as time, latitude and longitude. It is usual in climate data.</terms:description>
+        <rdfs:label xml:lang="en">NetCDF</rdfs:label>
+        <rdfs:label xml:lang="es">NetCDF</rdfs:label>
+        <BIGOWLData:typicalFileExtension>nc</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalMediaType>application/x-netcdf</BIGOWLData:typicalMediaType>
     </owl:Class>
     
 
@@ -850,10 +1161,27 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/NumpyArray">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Bin"/>
+        <terms:description xml:lang="es">Matriz numérica guardada por NumPy.</terms:description>
         <terms:description xml:lang="en">Numeric array serialised by NumPy.</terms:description>
+        <rdfs:label xml:lang="es">Matriz de NumPy</rdfs:label>
         <rdfs:label xml:lang="en">NumPy array</rdfs:label>
         <BIGOWLData:typicalFileExtension>npy</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalFileExtension>npz</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>application/octet-stream</BIGOWLData:typicalMediaType>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/Ods -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/Ods">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
+        <terms:description xml:lang="es">Tabla guardada como hoja de cálculo OpenDocument, como hace LibreOffice.</terms:description>
+        <terms:description xml:lang="en">Table stored as an OpenDocument spreadsheet, as LibreOffice does.</terms:description>
+        <rdfs:label xml:lang="es">Hoja de cálculo OpenDocument</rdfs:label>
+        <rdfs:label xml:lang="en">OpenDocument spreadsheet</rdfs:label>
+        <BIGOWLData:typicalFileExtension>ods</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalMediaType>application/vnd.oasis.opendocument.spreadsheet</BIGOWLData:typicalMediaType>
     </owl:Class>
     
 
@@ -862,7 +1190,9 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Onnx">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/ModelFile"/>
+        <terms:description xml:lang="es">Modelo entrenado en el formato Open Neural Network Exchange.</terms:description>
         <terms:description xml:lang="en">Trained model in the Open Neural Network Exchange format.</terms:description>
+        <rdfs:label xml:lang="es">Modelo ONNX</rdfs:label>
         <rdfs:label xml:lang="en">ONNX model</rdfs:label>
         <BIGOWLData:typicalFileExtension>onnx</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>application/octet-stream</BIGOWLData:typicalMediaType>
@@ -875,9 +1205,25 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Owl">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/RDF"/>
         <terms:description xml:lang="en">OWL ontology serialised in any RDF syntax.</terms:description>
+        <terms:description xml:lang="es">Ontología OWL en cualquier sintaxis RDF.</terms:description>
+        <rdfs:label xml:lang="es">Fichero de ontología OWL</rdfs:label>
         <rdfs:label xml:lang="en">OWL ontology file</rdfs:label>
         <BIGOWLData:typicalFileExtension>owl</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>application/rdf+xml</BIGOWLData:typicalMediaType>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/Parquet -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/Parquet">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
+        <terms:description xml:lang="es">Tabla guardada por columnas en formato Apache Parquet.</terms:description>
+        <terms:description xml:lang="en">Table stored by columns in Apache Parquet format.</terms:description>
+        <rdfs:label xml:lang="en">Parquet</rdfs:label>
+        <rdfs:label xml:lang="es">Parquet</rdfs:label>
+        <BIGOWLData:typicalFileExtension>parquet</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalMediaType>application/vnd.apache.parquet</BIGOWLData:typicalMediaType>
     </owl:Class>
     
 
@@ -887,7 +1233,9 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Pdf">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Data"/>
         <terms:description xml:lang="en">Document in PDF format.</terms:description>
+        <terms:description xml:lang="es">Documento en formato PDF.</terms:description>
         <rdfs:label xml:lang="en">PDF</rdfs:label>
+        <rdfs:label xml:lang="es">PDF</rdfs:label>
         <BIGOWLData:typicalFileExtension>pdf</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>application/pdf</BIGOWLData:typicalMediaType>
     </owl:Class>
@@ -898,7 +1246,9 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Pickle">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/ModelFile"/>
+        <terms:description xml:lang="es">Modelo entrenado guardado con pickle de Python. Al cargar un pickle se ejecuta código: acéptalo solo de una fuente de confianza.</terms:description>
         <terms:description xml:lang="en">Trained model serialised with Python pickle. Loading a pickle runs code: accept it only from a trusted source.</terms:description>
+        <rdfs:label xml:lang="es">Modelo pickle</rdfs:label>
         <rdfs:label xml:lang="en">Pickled model</rdfs:label>
         <BIGOWLData:typicalFileExtension>pickle</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalFileExtension>pkl</BIGOWLData:typicalFileExtension>
@@ -911,7 +1261,9 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Png">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Image"/>
+        <terms:description xml:lang="es">Imagen de mapa de bits en formato PNG.</terms:description>
         <terms:description xml:lang="en">Raster image in PNG format.</terms:description>
+        <rdfs:label xml:lang="es">Imagen PNG</rdfs:label>
         <rdfs:label xml:lang="en">PNG image</rdfs:label>
         <BIGOWLData:typicalFileExtension>png</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>image/png</BIGOWLData:typicalMediaType>
@@ -924,7 +1276,9 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/PrimitiveType">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/DataType"/>
         <terms:description xml:lang="en">Basic atomic data types representing single values (e.g., Integer, Double, Boolean...).</terms:description>
+        <terms:description xml:lang="es">Tipos de datos básicos que representan un solo valor (por ejemplo, Integer, Double o Boolean).</terms:description>
         <rdfs:label xml:lang="en">Primitive Type</rdfs:label>
+        <rdfs:label xml:lang="es">Tipo primitivo</rdfs:label>
     </owl:Class>
     
 
@@ -933,8 +1287,10 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/RDF">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Text"/>
+        <terms:description xml:lang="es">Grafo RDF en cualquier sintaxis (Turtle, RDF/XML, JSON-LD...).</terms:description>
         <terms:description xml:lang="en">RDF graph serialised in any syntax (Turtle, RDF/XML, JSON-LD...).</terms:description>
         <rdfs:label xml:lang="en">RDF</rdfs:label>
+        <rdfs:label xml:lang="es">RDF</rdfs:label>
         <BIGOWLData:typicalFileExtension>jsonld</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalFileExtension>nt</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalFileExtension>rdf</BIGOWLData:typicalFileExtension>
@@ -948,10 +1304,25 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Rar">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Data"/>
+        <terms:description xml:lang="es">Fichero comprimido RAR.</terms:description>
         <terms:description xml:lang="en">RAR compressed file.</terms:description>
         <rdfs:label xml:lang="en">RAR</rdfs:label>
+        <rdfs:label xml:lang="es">RAR</rdfs:label>
         <BIGOWLData:typicalFileExtension>rar</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>application/vnd.rar</BIGOWLData:typicalMediaType>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/RegressionMetric -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/RegressionMetric">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
+        <terms:description xml:lang="es">Tabla con los errores de un modelo de regresión o de series temporales (MAE, RMSE, R2...).</terms:description>
+        <terms:description xml:lang="en">Table with the errors of a regression or forecasting model (MAE, RMSE, R2...).</terms:description>
+        <rdfs:label xml:lang="es">Métricas de regresión</rdfs:label>
+        <rdfs:label xml:lang="en">Regression Metric</rdfs:label>
+        <BIGOWLData:mayBeReadAs rdf:resource="https://w3id.org/BIGOWLData/Csv"/>
     </owl:Class>
     
 
@@ -959,7 +1330,9 @@
     <!-- https://w3id.org/BIGOWLData/Row -->
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Row">
+        <terms:description xml:lang="es">Fila de una tabla de datos.</terms:description>
         <terms:description xml:lang="en">Row of a tabular dataset.</terms:description>
+        <rdfs:label xml:lang="es">Fila</rdfs:label>
         <rdfs:label xml:lang="en">Row</rdfs:label>
     </owl:Class>
     
@@ -969,7 +1342,9 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/SecurityModel">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Xml"/>
+        <terms:description xml:lang="es">Modelo de un sistema exportado como XML que sirve de entrada a un análisis de seguridad o de riesgos.</terms:description>
         <terms:description xml:lang="en">System model exported as XML and used as the input of a security or risk analysis.</terms:description>
+        <rdfs:label xml:lang="es">Modelo de seguridad</rdfs:label>
         <rdfs:label xml:lang="en">Security model</rdfs:label>
         <BIGOWLData:typicalFileExtension>xml</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>application/xml</BIGOWLData:typicalMediaType>
@@ -982,6 +1357,8 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/ShapefileZip">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Zip"/>
         <terms:description xml:lang="en">ESRI shapefile (.shp, .shx, .dbf, .prj) packed in one ZIP file.</terms:description>
+        <terms:description xml:lang="es">Shapefile de ESRI (.shp, .shx, .dbf, .prj) en un solo fichero ZIP.</terms:description>
+        <rdfs:label xml:lang="es">Shapefile comprimido</rdfs:label>
         <rdfs:label xml:lang="en">Zipped shapefile</rdfs:label>
         <BIGOWLData:typicalFileExtension>zip</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>application/zip</BIGOWLData:typicalMediaType>
@@ -993,7 +1370,9 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Spss">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
+        <terms:description xml:lang="es">Tabla guardada en el formato binario de IBM SPSS Statistics.</terms:description>
         <terms:description xml:lang="en">Table stored in the binary format of IBM SPSS Statistics.</terms:description>
+        <rdfs:label xml:lang="es">Fichero de datos de SPSS</rdfs:label>
         <rdfs:label xml:lang="en">SPSS data file</rdfs:label>
         <BIGOWLData:typicalFileExtension>sav</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>application/x-spss-sav</BIGOWLData:typicalMediaType>
@@ -1006,7 +1385,9 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/StructuredType">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/DataType"/>
         <terms:description xml:lang="en">Composite data types with internal structure (e.g., File, Folder, List...).</terms:description>
+        <terms:description xml:lang="es">Tipos de datos compuestos con estructura interna (por ejemplo, File, Folder o List).</terms:description>
         <rdfs:label xml:lang="en">Structured Type</rdfs:label>
+        <rdfs:label xml:lang="es">Tipo estructurado</rdfs:label>
     </owl:Class>
     
 
@@ -1015,7 +1396,9 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Svg">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Image"/>
+        <terms:description xml:lang="es">Imagen vectorial en formato SVG.</terms:description>
         <terms:description xml:lang="en">Vector image in SVG format.</terms:description>
+        <rdfs:label xml:lang="es">Imagen SVG</rdfs:label>
         <rdfs:label xml:lang="en">SVG image</rdfs:label>
         <BIGOWLData:typicalFileExtension>svg</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>image/svg+xml</BIGOWLData:typicalMediaType>
@@ -1027,8 +1410,11 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/TabularDataSet">
         <rdfs:subClassOf rdf:resource="http://www.e-lico.eu/ontologies/dmo/DMOP/DMOP.owl#DataSetClass"/>
-        <terms:description xml:lang="en">Data arranged in rows and columns, whatever its format. Use Csv, Xlsx or Spss when the format matters to the component that reads it.</terms:description>
+        <terms:description xml:lang="en">Data arranged in rows and columns, whatever its format. Use Csv, Xlsx or another subclass when the format matters to the component that reads it.</terms:description>
+        <terms:description xml:lang="es">Datos organizados en filas y columnas, sea cual sea su formato. Usa Csv, Xlsx u otra subclase cuando el formato importe al componente que los lee.</terms:description>
+        <rdfs:label xml:lang="es">Tabla de datos</rdfs:label>
         <rdfs:label xml:lang="en">Tabular Dataset</rdfs:label>
+        <BIGOWLData:mayBeReadAs rdf:resource="https://w3id.org/BIGOWLData/TimeSeries"/>
     </owl:Class>
     
 
@@ -1037,7 +1423,9 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/TempFile">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Data"/>
+        <terms:description xml:lang="es">Fichero intermedio cuyo formato no se declara. Evítalo: no se puede comprobar ninguna compatibilidad con él.</terms:description>
         <terms:description xml:lang="en">Intermediate file whose format is not declared. Avoid it: no compatibility can be checked against it.</terms:description>
+        <rdfs:label xml:lang="es">Fichero temporal</rdfs:label>
         <rdfs:label xml:lang="en">Temp File</rdfs:label>
     </owl:Class>
     
@@ -1048,9 +1436,56 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Text">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Data"/>
         <terms:description xml:lang="en">Plain text or a format based on it.</terms:description>
+        <terms:description xml:lang="es">Texto plano o un formato basado en él.</terms:description>
+        <rdfs:label xml:lang="es">Fichero de texto</rdfs:label>
         <rdfs:label xml:lang="en">Text</rdfs:label>
         <BIGOWLData:typicalFileExtension>txt</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>text/plain</BIGOWLData:typicalMediaType>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/TimeSeries -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/TimeSeries">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
+        <terms:description xml:lang="es">Tabla cuyas filas son observaciones ordenadas en el tiempo, con una columna para la fecha o la hora.</terms:description>
+        <terms:description xml:lang="en">Table whose rows are observations ordered in time, with a column for the date or time.</terms:description>
+        <rdfs:label xml:lang="es">Serie temporal</rdfs:label>
+        <rdfs:label xml:lang="en">Time Series</rdfs:label>
+        <BIGOWLData:mayBeReadAs rdf:resource="https://w3id.org/BIGOWLData/Csv"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/Video -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/Video">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Data"/>
+        <terms:description xml:lang="es">Grabación de vídeo, sea cual sea su formato.</terms:description>
+        <terms:description xml:lang="en">Video recording, whatever its format.</terms:description>
+        <rdfs:label xml:lang="en">Video</rdfs:label>
+        <rdfs:label xml:lang="es">Vídeo</rdfs:label>
+        <BIGOWLData:typicalFileExtension>avi</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalFileExtension>mkv</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalFileExtension>mov</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalFileExtension>mp4</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalFileExtension>webm</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalMediaType>video/mp4</BIGOWLData:typicalMediaType>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/Xls -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/Xls">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
+        <terms:description xml:lang="es">Tabla guardada en el formato binario de las versiones antiguas de Excel. Un componente que lee Xlsx puede no leerla.</terms:description>
+        <terms:description xml:lang="en">Table stored in the binary format of old Excel versions. A component that reads Xlsx may not read it.</terms:description>
+        <rdfs:label xml:lang="en">Excel 97-2003 workbook</rdfs:label>
+        <rdfs:label xml:lang="es">Libro de Excel 97-2003</rdfs:label>
+        <BIGOWLData:typicalFileExtension>xls</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalMediaType>application/vnd.ms-excel</BIGOWLData:typicalMediaType>
     </owl:Class>
     
 
@@ -1059,8 +1494,10 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Xlsx">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/TabularDataSet"/>
+        <terms:description xml:lang="es">Tabla guardada como hoja de cálculo Office Open XML. No es texto plano: un componente que lee CSV no puede leerla.</terms:description>
         <terms:description xml:lang="en">Table stored as an Office Open XML spreadsheet. It is not plain text: a component that parses CSV cannot read it.</terms:description>
         <rdfs:label xml:lang="en">Excel workbook</rdfs:label>
+        <rdfs:label xml:lang="es">Libro de Excel</rdfs:label>
         <BIGOWLData:typicalFileExtension>xlsx</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>application/vnd.openxmlformats-officedocument.spreadsheetml.sheet</BIGOWLData:typicalMediaType>
     </owl:Class>
@@ -1072,10 +1509,27 @@
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Xml">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Text"/>
         <terms:description xml:lang="en">Document encoded in XML.</terms:description>
+        <terms:description xml:lang="es">Documento codificado en XML.</terms:description>
         <rdfs:label xml:lang="en">XML</rdfs:label>
+        <rdfs:label xml:lang="es">XML</rdfs:label>
         <BIGOWLData:mayBeReadAs rdf:resource="https://w3id.org/BIGOWLData/Owl"/>
         <BIGOWLData:typicalFileExtension>xml</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>application/xml</BIGOWLData:typicalMediaType>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/Yaml -->
+
+    <owl:Class rdf:about="https://w3id.org/BIGOWLData/Yaml">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Text"/>
+        <terms:description xml:lang="en">Document encoded in YAML.</terms:description>
+        <terms:description xml:lang="es">Documento codificado en YAML.</terms:description>
+        <rdfs:label xml:lang="en">YAML</rdfs:label>
+        <rdfs:label xml:lang="es">YAML</rdfs:label>
+        <BIGOWLData:typicalFileExtension>yaml</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalFileExtension>yml</BIGOWLData:typicalFileExtension>
+        <BIGOWLData:typicalMediaType>application/yaml</BIGOWLData:typicalMediaType>
     </owl:Class>
     
 
@@ -1084,8 +1538,10 @@
 
     <owl:Class rdf:about="https://w3id.org/BIGOWLData/Zip">
         <rdfs:subClassOf rdf:resource="https://w3id.org/BIGOWLData/Data"/>
+        <terms:description xml:lang="es">Fichero comprimido ZIP.</terms:description>
         <terms:description xml:lang="en">ZIP compressed file.</terms:description>
         <rdfs:label xml:lang="en">ZIP</rdfs:label>
+        <rdfs:label xml:lang="es">ZIP</rdfs:label>
         <BIGOWLData:typicalFileExtension>zip</BIGOWLData:typicalFileExtension>
         <BIGOWLData:typicalMediaType>application/zip</BIGOWLData:typicalMediaType>
     </owl:Class>
@@ -1103,12 +1559,27 @@
     
 
 
+    <!-- https://w3id.org/BIGOWLData/BinaryVector -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/BIGOWLData/BinaryVector">
+        <rdf:type rdf:resource="https://w3id.org/BIGOWLData/StructuredType"/>
+        <BIGOWLData:hasPrimitiveType rdf:resource="https://w3id.org/BIGOWLData/Boolean"/>
+        <terms:description xml:lang="en">Fixed number of true or false values. It represents, for example, which elements are selected.</terms:description>
+        <terms:description xml:lang="es">Número fijo de valores verdadero o falso. Representa, por ejemplo, qué elementos se seleccionan.</terms:description>
+        <rdfs:label xml:lang="en">Binary vector</rdfs:label>
+        <rdfs:label xml:lang="es">Vector binario</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
     <!-- https://w3id.org/BIGOWLData/Boolean -->
 
     <owl:NamedIndividual rdf:about="https://w3id.org/BIGOWLData/Boolean">
         <rdf:type rdf:resource="https://w3id.org/BIGOWLData/PrimitiveType"/>
         <terms:description xml:lang="en">True or false.</terms:description>
+        <terms:description xml:lang="es">Verdadero o falso.</terms:description>
         <rdfs:label xml:lang="en">Boolean</rdfs:label>
+        <rdfs:label xml:lang="es">Booleano</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -1118,7 +1589,9 @@
     <owl:NamedIndividual rdf:about="https://w3id.org/BIGOWLData/Date">
         <rdf:type rdf:resource="https://w3id.org/BIGOWLData/PrimitiveType"/>
         <terms:description xml:lang="en">Calendar date without the time.</terms:description>
+        <terms:description xml:lang="es">Fecha del calendario, sin la hora.</terms:description>
         <rdfs:label xml:lang="en">Date</rdfs:label>
+        <rdfs:label xml:lang="es">Fecha</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -1128,7 +1601,9 @@
     <owl:NamedIndividual rdf:about="https://w3id.org/BIGOWLData/Double">
         <rdf:type rdf:resource="https://w3id.org/BIGOWLData/PrimitiveType"/>
         <terms:description xml:lang="en">Double-precision floating-point number.</terms:description>
+        <terms:description xml:lang="es">Número en coma flotante de doble precisión.</terms:description>
         <rdfs:label xml:lang="en">Double</rdfs:label>
+        <rdfs:label xml:lang="es">Número decimal de doble precisión</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -1138,6 +1613,8 @@
     <owl:NamedIndividual rdf:about="https://w3id.org/BIGOWLData/File">
         <rdf:type rdf:resource="https://w3id.org/BIGOWLData/StructuredType"/>
         <terms:description xml:lang="en">A file.</terms:description>
+        <terms:description xml:lang="es">Un fichero.</terms:description>
+        <rdfs:label xml:lang="es">Fichero</rdfs:label>
         <rdfs:label xml:lang="en">File</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1147,8 +1624,10 @@
 
     <owl:NamedIndividual rdf:about="https://w3id.org/BIGOWLData/Float">
         <rdf:type rdf:resource="https://w3id.org/BIGOWLData/PrimitiveType"/>
+        <terms:description xml:lang="es">Número en coma flotante de precisión simple.</terms:description>
         <terms:description xml:lang="en">Single-precision floating-point number.</terms:description>
         <rdfs:label xml:lang="en">Float</rdfs:label>
+        <rdfs:label xml:lang="es">Número decimal de precisión simple</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -1158,6 +1637,8 @@
     <owl:NamedIndividual rdf:about="https://w3id.org/BIGOWLData/Folder">
         <rdf:type rdf:resource="https://w3id.org/BIGOWLData/StructuredType"/>
         <terms:description xml:lang="en">A folder that contains files.</terms:description>
+        <terms:description xml:lang="es">Una carpeta que contiene ficheros.</terms:description>
+        <rdfs:label xml:lang="es">Carpeta</rdfs:label>
         <rdfs:label xml:lang="en">Folder</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1168,6 +1649,8 @@
     <owl:NamedIndividual rdf:about="https://w3id.org/BIGOWLData/InputColumn">
         <rdf:type rdf:resource="https://w3id.org/BIGOWLData/StructuredType"/>
         <terms:description xml:lang="en">A column of an input table.</terms:description>
+        <terms:description xml:lang="es">Una columna de una tabla de entrada.</terms:description>
+        <rdfs:label xml:lang="es">Columna de entrada</rdfs:label>
         <rdfs:label xml:lang="en">Input Column</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1177,8 +1660,23 @@
 
     <owl:NamedIndividual rdf:about="https://w3id.org/BIGOWLData/Integer">
         <rdf:type rdf:resource="https://w3id.org/BIGOWLData/PrimitiveType"/>
+        <terms:description xml:lang="es">Número entero.</terms:description>
         <terms:description xml:lang="en">Whole number.</terms:description>
         <rdfs:label xml:lang="en">Integer</rdfs:label>
+        <rdfs:label xml:lang="es">Número entero</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/IntegerVector -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/BIGOWLData/IntegerVector">
+        <rdf:type rdf:resource="https://w3id.org/BIGOWLData/StructuredType"/>
+        <BIGOWLData:hasPrimitiveType rdf:resource="https://w3id.org/BIGOWLData/Integer"/>
+        <terms:description xml:lang="en">Fixed number of whole numbers.</terms:description>
+        <terms:description xml:lang="es">Número fijo de números enteros.</terms:description>
+        <rdfs:label xml:lang="en">Integer vector</rdfs:label>
+        <rdfs:label xml:lang="es">Vector de enteros</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -1187,8 +1685,36 @@
 
     <owl:NamedIndividual rdf:about="https://w3id.org/BIGOWLData/List">
         <rdf:type rdf:resource="https://w3id.org/BIGOWLData/StructuredType"/>
+        <terms:description xml:lang="es">Colección ordenada de valores.</terms:description>
         <terms:description xml:lang="en">Ordered collection of values.</terms:description>
         <rdfs:label xml:lang="en">List</rdfs:label>
+        <rdfs:label xml:lang="es">Lista</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/Permutation -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/BIGOWLData/Permutation">
+        <rdf:type rdf:resource="https://w3id.org/BIGOWLData/StructuredType"/>
+        <BIGOWLData:hasPrimitiveType rdf:resource="https://w3id.org/BIGOWLData/Integer"/>
+        <terms:description xml:lang="es">Orden de un conjunto de elementos, como las paradas de una ruta. Cada uno aparece una vez.</terms:description>
+        <terms:description xml:lang="en">Order of a set of elements, such as the stops of a route. Each one appears once.</terms:description>
+        <rdfs:label xml:lang="es">Permutación</rdfs:label>
+        <rdfs:label xml:lang="en">Permutation</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/BIGOWLData/RealVector -->
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/BIGOWLData/RealVector">
+        <rdf:type rdf:resource="https://w3id.org/BIGOWLData/StructuredType"/>
+        <BIGOWLData:hasPrimitiveType rdf:resource="https://w3id.org/BIGOWLData/Double"/>
+        <terms:description xml:lang="en">Fixed number of real numbers.</terms:description>
+        <terms:description xml:lang="es">Número fijo de números reales.</terms:description>
+        <rdfs:label xml:lang="en">Real vector</rdfs:label>
+        <rdfs:label xml:lang="es">Vector de números reales</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -1197,8 +1723,10 @@
 
     <owl:NamedIndividual rdf:about="https://w3id.org/BIGOWLData/String">
         <rdf:type rdf:resource="https://w3id.org/BIGOWLData/PrimitiveType"/>
+        <terms:description xml:lang="es">Cadena de texto.</terms:description>
         <terms:description xml:lang="en">Text.</terms:description>
         <rdfs:label xml:lang="en">String</rdfs:label>
+        <rdfs:label xml:lang="es">Texto</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -1208,6 +1736,8 @@
     <owl:NamedIndividual rdf:about="https://w3id.org/BIGOWLData/Timestamp">
         <rdf:type rdf:resource="https://w3id.org/BIGOWLData/PrimitiveType"/>
         <terms:description xml:lang="en">Date and time.</terms:description>
+        <terms:description xml:lang="es">Fecha y hora.</terms:description>
+        <rdfs:label xml:lang="es">Fecha y hora</rdfs:label>
         <rdfs:label xml:lang="en">Timestamp</rdfs:label>
     </owl:NamedIndividual>
 </rdf:RDF>

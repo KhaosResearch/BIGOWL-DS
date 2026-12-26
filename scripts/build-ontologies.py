@@ -58,11 +58,11 @@ def problems(modules):
     """Mistakes that no format conversion would reveal."""
     found = []
     for name, graph in modules.items():
-        for term in sorted({s for t in TERMS for s in graph.subjects(RDF.type, t) if isinstance(s, URIRef)}):
+        ours = {s for s in graph.subjects(RDF.type, OWL.AnnotationProperty) if "w3id.org/BIGOWL" in s}
+        for term in sorted(ours | {s for t in TERMS for s in graph.subjects(RDF.type, t) if isinstance(s, URIRef)}):
             for what in (RDFS.label, DCTERMS.description):
-                values = list(graph.objects(term, what))
-                if len(values) != 1 or values[0].language != "en":
-                    found.append(f"{name}: {term} needs one {what.split('/')[-1].split('#')[-1]} in English")
+                if sorted(str(v.language) for v in graph.objects(term, what)) != ["en", "es"]:
+                    found.append(f"{name}: {term} needs one {what.split('/')[-1].split('#')[-1]} in English and one in Spanish")
     # A term can appear in several modules, but it must say the same in all of them.
     names = list(modules)
     for i, a in enumerate(names):
@@ -80,6 +80,9 @@ def problems(modules):
         values = {str(g.value(iri(n), what)) for n, g in headers.items()}
         if len(values) != 1:
             found.append(f"The ontologies have different {what.split('/')[-1].split('#')[-1]}: {', '.join(sorted(values))}")
+    for n, g in headers.items():
+        if g.value(iri(n), OWL.versionIRI) != URIRef(f"{iri(n)}/{g.value(iri(n), OWL.versionInfo)}"):
+            found.append(f"{n}: the versionIRI does not match the versionInfo")
     return found
 
 
